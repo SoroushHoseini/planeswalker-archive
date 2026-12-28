@@ -1,0 +1,17 @@
+/* Shared campaign display helpers. Source rules keep their variable tokens;
+   only the rendered text changes. Never evaluate arbitrary expressions. */
+(function(root){
+'use strict';
+const normalize=k=>String(k).toLowerCase().replace(/[^a-z0-9]/g,'');
+const signed=n=>Number(n)>=0?'+'+n:String(n);
+const aliases={spelldc:'spellDC',spellsavedc:'spellDC',spellattack:'spellAttack',spellattackbonus:'spellAttack',spellattackmodifier:'spellAttack',authorityoffense:'authorityOffense',authoritydefense:'authorityDefense',proficiency:'proficiencyBonus',pb:'proficiencyBonus',proficiencybonus:'proficiencyBonus',ac:'armorClass',armorclass:'armorClass',hp:'hp',maxhp:'hp',manamax:'manaMax',maxmana:'manaMax',pp:'planeswalkerPoints',planeswalkerpoints:'planeswalkerPoints',initiative:'initiative',spellcastingabilitymodifier:'castingModifier',spellcastingmodifier:'castingModifier',necromancydc:'necromancyDC',necromancyattack:'necromancyAttack',darknessdc:'darknessDC',darknessattack:'darknessAttack',concentrationslots:'concentrationSlots',walkingspeed:'walkingSpeed',flightspeed:'flightSpeed'};
+const signedKeys=new Set(['spellAttack','authorityOffense','proficiencyBonus','initiative','castingModifier','necromancyAttack','darknessAttack']);
+for(const k of ['str','dex','con','int','wis','cha']){aliases[k]=k+'Score';aliases[k+'score']=k+'Score';aliases[k+'modifier']=k+'Modifier';aliases[k+'mod']=k+'Modifier';aliases[k+'save']=k+'Save';aliases[k+'savingthrow']=k+'Save';signedKeys.add(k+'Modifier');signedKeys.add(k+'Save')}
+function resolve(text,values){return String(text??'').replace(/(\+?)(?:\{\{\s*([A-Za-z][A-Za-z0-9_ .-]{0,63})\s*\}\}|\{\s*([A-Za-z][A-Za-z0-9_ .-]{0,63})\s*\})/g,(whole,plus,a,b)=>{let k=aliases[normalize(a||b)];let v=values?.[k];if(typeof v!=='number'||!Number.isFinite(v))return whole;return plus||signedKeys.has(k)?signed(v):String(v)})}
+function values(c={},attributes=[]){const v={spellDC:c.spell_save_dc,spellAttack:c.spell_attack,authorityOffense:c.authority_offense,authorityDefense:c.authority_defense,proficiencyBonus:c.proficiency_bonus,initiative:c.initiative,armorClass:c.base_ac,hp:c.hp,manaMax:c.mana_max,planeswalkerPoints:c.planeswalker_points,necromancyDC:c.necromancy_dc,necromancyAttack:c.necromancy_attack,darknessDC:c.darkness_dc,darknessAttack:c.darkness_attack,concentrationSlots:c.concentration_slots,walkingSpeed:c.walking_speed,flightSpeed:c.flight_speed};for(const a of attributes){let k=String(a.name).toLowerCase();v[k+'Score']=a.score;v[k+'Modifier']=a.modifier;v[k+'Save']=a.save}return v}
+function record(r,v){function walk(x){if(typeof x==='string')return resolve(x,v);if(Array.isArray(x))return x.map(walk);if(x&&typeof x==='object')return Object.fromEntries(Object.entries(x).map(([k,z])=>[k,walk(z)]));return x}return walk(r)}
+function mastery(m){return ({prepared:'prepared',mastered:'mastered',signature:'signature','at will':'at-will',archived:'archived'})[String(m||'').toLowerCase()]||''}
+function masteryAttr(m){const k=mastery(m);return k?' data-mastery="'+k+'"':''}
+function legend(){return '<div class="spell-mastery-legend" aria-label="Spell border key"><span data-mastery="prepared">Prepared · reduced conventional mana</span><span data-mastery="mastered">Mastered · printed cost</span><span data-mastery="signature">Signature · listed discount</span><span>At will / archived · default border</span></div>'}
+root.CampaignDisplay={resolve,values,record,masteryAttr,legend,signed};
+})(typeof window!=='undefined'?window:globalThis);

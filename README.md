@@ -26,3 +26,7 @@ Automatic T13 spark interception of unauthorized temporal initiations originatin
 ## State and maintenance
 
 Alice's local state is browser-origin scoped; moving to a different site/origin does not automatically carry over saves. Export/import where supported. Never commit personal secrets or private campaign information to a public repository. Use a branch and review changes before merging substantial mechanical changes.
+
+## Shared display conventions
+
+`shared/app/campaign-display.js` resolves known single- and double-brace stat variables from the owning character's numeric profile (for example `{spellDC}`, `{{spell dc}}`, `{spellAttack}`, `{dexSave}`). Use `CampaignDisplay.values(character, attributes)` plus applicable current modifiers, and resolve only display text; keep raw rules and fixed NPC statistics intact. Use `CampaignDisplay.masteryAttr(spell.mastery)` on spell cards and `CampaignDisplay.legend()` in spellbooks. Prepared is teal, Mastered periwinkle, Signature gold. Mastery does not itself change the printed price; epic Mastered spells may have no discount. Unknown variables are preserved for diagnosis rather than assigned invented values.
