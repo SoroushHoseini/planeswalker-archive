@@ -1,0 +1,338 @@
+ID,Name,Register,Construction tier,Manifested authority,Printed reach,Scope observation
+spell-black-needle,Black Needle,spell,1,T1 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-vital-cessation,Vital Cessation,spell,3,T3 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-knell,Knell,spell,4,T4 construction; designated T12 necromantic effect,60 ft radius self,Local or conditional interface; no inferred world/universe output
+spell-black-blood,Black Blood,spell,5,T5 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-extrusion,Extrusion,spell,6,T6 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-circle-of-extinction,Circle of Extinction,spell,7,T7 construction; designated T12 necromantic effect,"300 ft, 120 ft radius",Local or conditional interface; no inferred world/universe output
+spell-death-sentence,Death Sentence,spell,8,T8 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-mass-power-word-kill,Mass Power Word Kill,spell,9,T9 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-grasp-heart,Grasp Heart,spell,9,T9 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-cardiac-arrest,Cardiac Arrest,spell,5,T5 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-selective-aphysia,Selective Aphysia,spell,6,T6 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-borrowed-heart,The Borrowed Heart,spell,7,T7 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-denervation,Denervation,spell,8,T8 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-cadaverous-transformation,Cadaverous Transformation,spell,8,T8 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-interment,Interment,spell,9,T9 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-mass-execution,Mass Execution,spell,10,T10 construction; designated T12 necromantic effect,1 mile; 500 ft radius,Local or conditional interface; no inferred world/universe output
+spell-repeated-termination,Repeated Termination,spell,10,T10 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-black-rain,The Black Rain,spell,10,T10 construction; designated T12 necromantic effect,1 mile radius within 3 miles,Local or conditional interface; no inferred world/universe output
+spell-soul-collapse,Soul Collapse,spell,11,T11 construction; designated T12 necromantic effect,600 ft,Local or conditional interface; no inferred world/universe output
+spell-abrogate,Abrogate,spell,11,T11 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-death-of-the-undying,Death of the Undying,spell,11,T11 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-the-thousand-funerals,The Thousand Funerals,spell,11,T11 construction; designated T12 necromantic effect,10 miles,Local or conditional interface; no inferred world/universe output
+spell-death-by-association,Death by Association,spell,11,T11 construction; designated T12 necromantic effect,1000 ft; linked manifestations,Local or conditional interface; no inferred world/universe output
+spell-excision,Excision,spell,12,T12 construction; designated T12 necromantic effect,1 mile or established soul link,Local or conditional interface; no inferred world/universe output
+spell-the-last-death,The Last Death,spell,12,T12 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-obliteration,Obliteration,spell,12,T12 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-death-without-distance,Death Without Distance,spell,12,T12 construction; designated T12 necromantic effect,Cross-plane through mark,Explicit cross-universe/planar channel; verify dependencies
+spell-the-extinction-decree,The Extinction Decree,spell,12,T12 construction; designated T12 necromantic effect,10 miles radius,Local or conditional interface; no inferred world/universe output
+spell-the-empty-kingdom,The Empty Kingdom,spell,12,T12 construction; designated T12 necromantic effect,1 mile radius within 10 miles,Local or conditional interface; no inferred world/universe output
+spell-irreparable-injury,Irreparable Injury,spell,12,T12 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-the-disembodied-prison,The Disembodied Prison,spell,12,T12 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-absolute-death,Vivisection,spell,13,T13 genuine spark; applicable death/soul effect,Multiversal via soul signature,Explicit cross-universe/planar channel; verify dependencies
+spell-the-second-funeral,The Second Funeral,spell,13,T13 genuine spark; applicable death/soul effect,Multiversal via soul signature,Explicit cross-universe/planar channel; verify dependencies
+spell-the-death-of-a-faculty,The Death of a Faculty,spell,12,T12 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-obedient-remains,Obedient Remains,spell,2,T2 construction; designated T12 necromantic effect,30 ft,Local or conditional interface; no inferred world/universe output
+spell-anatomical-exhibition,Anatomical Exhibition,spell,3,T3 construction; designated T12 necromantic effect,30 ft,Local or conditional interface; no inferred world/universe output
+spell-pallid-attendant,Pallid Attendant,spell,3,T3 construction; designated T12 necromantic effect,30 ft,Local or conditional interface; no inferred world/universe output
+spell-cadaverous-messenger,Cadaverous Messenger,spell,5,T5 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-histogenesis,Histogenesis,spell,6,T6 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-sepulchral-suspension,Sepulchral Suspension,spell,7,T7 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-empty-vessel,Empty Vessel,spell,8,T8 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-the-private-funeral,The Private Funeral,spell,8,T8 construction; designated T12 necromantic effect,"Same plane, linked surrogate",Local or conditional interface; no inferred world/universe output
+spell-the-reconstruction-of-the-dead,The Reconstruction of the Dead,spell,10,T10,Touch,Local or conditional interface; no inferred world/universe output
+spell-biogenesis,Biogenesis,spell,11,T11 construction; designated T12 necromantic effect,Prepared lab,Local or conditional interface; no inferred world/universe output
+spell-the-interment-of-a-city,The Interment of a City,spell,11,T11,10 miles,Local or conditional interface; no inferred world/universe output
+spell-the-anatomy-of-gods,The Anatomy of Gods,spell,12,T12,Any directly perceived entity,Local or conditional interface; no inferred world/universe output
+spell-personal-continuity,Personal Continuity,spell,12,T12,Touch,Local or conditional interface; no inferred world/universe output
+spell-the-separation-of-being,The Separation of Being,spell,12,T12 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-the-conservation-of-the-dead,The Conservation of the Dead,spell,12,T12,Prepared archive,Local or conditional interface; no inferred world/universe output
+spell-secondary-existence,Secondary Existence,spell,12,T12,Prepared refuge,Local or conditional interface; no inferred world/universe output
+spell-the-inviolable-sphere,The Inviolable Sphere,spell,12,T12,"Self, 10 ft radius",Local or conditional interface; no inferred world/universe output
+spell-spell-consumption,Spell Consumption,spell,11,T11,300 ft,Local or conditional interface; no inferred world/universe output
+spell-inviolability,Inviolability,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-leave-me-alone,Leave Me Alone,spell,11,T11,300 ft,Local or conditional interface; no inferred world/universe output
+spell-nondetection-ascendant,Nondetection Ascendant,spell,10,T10,Self,Local or conditional interface; no inferred world/universe output
+spell-permanent-mind-blank,Permanent Mind Blank,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-soul-opacity,Soul Opacity,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-arcane-invisibility,Arcane Invisibility,spell,11,T11,Self,Local or conditional interface; no inferred world/universe output
+spell-untraceable-passage,Untraceable Passage,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-historical-occlusion,Historical Occlusion,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-prospective-occlusion,Prospective Occlusion,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-sympathetic-dissociation,Sympathetic Dissociation,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-false-presence,False Presence,spell,11,T11,Self,Local or conditional interface; no inferred world/universe output
+spell-identity-obfuscation,Identity Obfuscation,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-cognitive-privacy,Cognitive Privacy,spell,11,T11,Self,Local or conditional interface; no inferred world/universe output
+spell-invisible-correspondence,Invisible Correspondence,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-unrecorded,Unrecorded,spell,11,T11,Self,Local or conditional interface; no inferred world/universe output
+spell-specimen-confidentiality,Specimen Confidentiality,spell,12,T12,Prepared lab,Local or conditional interface; no inferred world/universe output
+spell-the-observer-s-blindness,The Observer’s Blindness,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-reciprocal-observation,Reciprocal Observation,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-predatory-reflection,Predatory Reflection,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-the-unlisted-plane,The Unlisted Plane,spell,12,T12,Current plane,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-the-register,The Register,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-sterility,Sterility,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-foreign-body-response,Foreign Body Response,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-environmental-rejection,Environmental Rejection,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-inhospitable-matter,Inhospitable Matter,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-unlicensed-movement,Unlicensed Movement,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-no-second-arrival,No Second Arrival,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-the-collection-mechanism,The Collection Mechanism,spell,11,T11,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-automatic-enforcement,Automatic Enforcement,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-contagious-silence,Contagious Silence,spell,11,T11,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-exterior-nonexistence,Exterior Nonexistence,spell,12,T12 territorial infrastructure,Prepared plane,Local or conditional interface; no inferred world/universe output
+spell-chill-touch,Chill Touch,spell,0,T0 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-toll-the-dead,Toll the Dead,spell,0,T0 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-find-familiar,Find Familiar,spell,1,T1 construction; designated T12 necromantic effect,10 ft,Local or conditional interface; no inferred world/universe output
+spell-animate-dead,Animate Dead,spell,3,T3 construction; designated T12 necromantic effect,10 ft,Local or conditional interface; no inferred world/universe output
+spell-wither,Wither,spell,4,T4 construction; designated T12 necromantic effect,30 ft,Local or conditional interface; no inferred world/universe output
+spell-polymorph,Polymorph,spell,4,T4 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-danse-macabre,Danse Macabre,spell,5,T5 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-negative-energy-flood,Negative Energy Flood,spell,5,T5 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-enervation,Enervation,spell,5,T5 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-circle-of-death,Circle of Death,spell,6,T6 construction; designated T12 necromantic effect,150 ft,Local or conditional interface; no inferred world/universe output
+spell-create-undead,Create Undead,spell,6,T6 construction; designated T12 necromantic effect,10 ft,Local or conditional interface; no inferred world/universe output
+spell-soul-cage,Soul Cage,spell,6,T6 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-magic-jar,Magic Jar,spell,6,T6 construction; designated T12 necromantic effect,Self,Local or conditional interface; no inferred world/universe output
+spell-finger-of-death,Finger of Death,spell,7,T7 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-simulacrum,Simulacrum,spell,7,T7 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-clone,Clone,spell,8,T8 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-true-polymorph,True Polymorph,spell,9,T9 construction; designated T12 necromantic effect,30 ft,Local or conditional interface; no inferred world/universe output
+spell-shapechange,Shapechange,spell,9,T9 construction; designated T12 necromantic effect,Self,Local or conditional interface; no inferred world/universe output
+spell-power-word-kill,Power Word Kill,spell,9,T9 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-crown-of-the-dead-world,Crown of the Dead World,spell,9,T9 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-create-undead-sovereign,Artificial Life,spell,9,T9 construction; designated T12 necromantic effect,Prepared site,Local or conditional interface; no inferred world/universe output
+spell-the-census-of-final-breath,The Census of Final Breath,spell,10,T10,10 miles,Local or conditional interface; no inferred world/universe output
+spell-the-chamber-of-the-last-breath,The Chamber of the Last Breath,spell,10,T10 construction; designated T12 necromantic effect,600 ft,Local or conditional interface; no inferred world/universe output
+spell-the-procession-without-end,The Procession Without End,spell,10,T10 construction; designated T12 necromantic effect,1 mile,Local or conditional interface; no inferred world/universe output
+spell-the-dead-remember-their-names,The Dead Remember Their Names,spell,11,T11,100 miles,Local or conditional interface; no inferred world/universe output
+spell-the-crown-of-bone-and-night,Bone and Night,spell,11,T11,Self,Local or conditional interface; no inferred world/universe output
+spell-testament-of-the-unwilling-king,Kneel,spell,11,T11 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-mortuary-law,The Mortuary Law,spell,12,T12 construction; designated T12 necromantic effect,Current plane,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-the-city-of-the-absent,The City of the Absent,spell,12,T12 construction; designated T12 necromantic effect,100 miles,Local or conditional interface; no inferred world/universe output
+spell-the-unburied-name,The Unburied Name,spell,12,T12 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-creation,Creation,spell,5,T5 construction; designated T12 necromantic effect,30 ft,Local or conditional interface; no inferred world/universe output
+spell-etherealness,Etherealness,spell,7,T7 construction; designated T12 necromantic effect,Self,Local or conditional interface; no inferred world/universe output
+spell-unseen-servant,Unseen Servant,spell,1,T1 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-enlarge-reduce,Enlarge/Reduce,spell,2,T2 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-vampiric-touch,Vampiric Touch,spell,3,T3 construction; designated T12 necromantic effect,Self,Local or conditional interface; no inferred world/universe output
+spell-phantom-steed,Phantom Steed,spell,3,T3 construction; designated T12 necromantic effect,30 ft,Local or conditional interface; no inferred world/universe output
+spell-gaseous-form,Gaseous Form,spell,3,T3 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-paper-familiar,Paper Familiar,spell,4,T4 construction; designated T12 necromantic effect,60 ft,Local or conditional interface; no inferred world/universe output
+spell-animate-objects,Animate Objects,spell,5,T5 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-planar-binding,Planar Binding,spell,5,T5 construction; designated T12 necromantic effect,60 ft; eligible extraplanar creature,Local or conditional interface; no inferred world/universe output
+spell-reconstruction,Reconstruction,spell,12,T5,1 mile,Local or conditional interface; no inferred world/universe output
+spell-flesh-to-stone,Flesh to Stone,spell,6,T6 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-greater-lethal,Greater Lethal,spell,7,T7 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-death,Death,spell,7,T7 construction; T12 manifested death,120 ft,Local or conditional interface; no inferred world/universe output
+spell-fixative,Fixative,spell,2,T2 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-organ-culture,Organ Culture,spell,4,T4 construction; designated T12 necromantic effect,Prepared lab,Local or conditional interface; no inferred world/universe output
+spell-tissue-exchange,Tissue Exchange,spell,5,T5 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-osteogenesis,Osteogenesis,spell,4,T4 construction; designated T12 necromantic effect,Touch,Local or conditional interface; no inferred world/universe output
+spell-selective-putrefaction,Selective Putrefaction,spell,4,T4 construction; designated T12 necromantic effect,90 ft,Local or conditional interface; no inferred world/universe output
+spell-marrow-drain,Marrow Drain,spell,5,T5 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-vital-inversion,Vital Inversion,spell,6,T6 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-necrotic-resonance,Necrotic Resonance,spell,6,T6 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-final-exhalation,Final Exhalation,spell,7,T7 construction; designated T12 necromantic effect,90 ft cone,Local or conditional interface; no inferred world/universe output
+spell-pulseless,Pulseless,spell,7,T7 construction; designated T12 necromantic effect,120 ft,Local or conditional interface; no inferred world/universe output
+spell-bone-dust,Bone Dust,spell,8,T8 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-requital,Requital,spell,8,T8 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-rupture-of-continuity,Rupture of Continuity,spell,9,T9 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-cessation-wave,Cessation Wave,spell,9,T9 construction; designated T12 necromantic effect,120 ft radius,Local or conditional interface; no inferred world/universe output
+spell-negative-census,Negative Census,spell,10,T10 construction; designated T12 necromantic effect,1 mile,Local or conditional interface; no inferred world/universe output
+spell-anatomical-verdict,Anatomical Verdict,spell,10,T10 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-tissue-insolvency,Tissue Insolvency,spell,11,T11 construction; designated T12 necromantic effect,600 ft,Local or conditional interface; no inferred world/universe output
+spell-the-fatal-interval,The Fatal Interval,spell,11,T11 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-silence-of-the-soul,Silence of the Soul,spell,11,T11 construction; designated T12 necromantic effect,600 ft,Local or conditional interface; no inferred world/universe output
+spell-causal-obituary,Causal Obituary,spell,12,T12 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-erasure-of-the-cadaver,Erasure of the Cadaver,spell,12,T12 construction; designated T12 necromantic effect,1 mile radius,Local or conditional interface; no inferred world/universe output
+spell-succession-denied,Succession Denied,spell,12,T12 construction; designated T12 necromantic effect,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-discontinuous-armor,Discontinuous Armor,spell,10,T10,Self,Local or conditional interface; no inferred world/universe output
+spell-inertial-screen,Inertial Screen,spell,11,T11,Self,Local or conditional interface; no inferred world/universe output
+spell-the-null-layer,The Null Layer,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-countermeasure,Countermeasure,spell,12,T12,300 ft,Local or conditional interface; no inferred world/universe output
+spell-unwitnessed-research,Unwitnessed Research,spell,10,T10,100 ft radius,Local or conditional interface; no inferred world/universe output
+spell-the-inaccessible-archive,The Inaccessible Archive,spell,11,T11,Prepared library,Local or conditional interface; no inferred world/universe output
+spell-the-absence-of-a-name,The Absence of a Name,spell,12,T12,Self,Local or conditional interface; no inferred world/universe output
+spell-call-firstborn,Call Firstborn,spell,12,T12 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-call-behemoth,Call Behemoth,spell,12,T12 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-call-the-widow,Call the Widow,spell,12,T12 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-call-axiom,Call Axiom,spell,12,T12 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-call-nullwyrm,Call Nullwyrm,spell,11,T11 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-call-ophanim,Call Ophanim,spell,11,T11 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-call-executor,Call Executor,spell,11,T11 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-call-nacre,Call Nacre,spell,11,T11 spatial,120 ft,Local or conditional interface; no inferred world/universe output
+spell-the-bell-of-the-necropolis,The Bell of the Necropolis,spell,10,T10 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-cathedral-of-bones,The Cathedral of Bones,spell,10,T10 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-hundred-dead-magicians,The Hundred Dead Magicians,spell,11,T11 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-call-the-praetorians,Call the Praetorians,spell,11,T11 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-procession-of-ten-thousand-coffins,The Procession of Ten Thousand Coffins,spell,12,T12 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-dead-colossus,The Dead Colossus,spell,12,T12 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-call-the-twelve,Call the Twelve,spell,12,T12 construction; designated T12 necromantic effect,300 ft,Local or conditional interface; no inferred world/universe output
+spell-blight,Blight,spell,12,,10 miles,Local or conditional interface; no inferred world/universe output
+spell-pall,Pall,spell,12,,100 miles,Local or conditional interface; no inferred world/universe output
+spell-the-open-grave,The Open Grave,spell,12,,100 miles,Local or conditional interface; no inferred world/universe output
+spell-blackout,Blackout,spell,10,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-black-hands,Black Hands,spell,10,,1000 ft,Local or conditional interface; no inferred world/universe output
+spell-submersion,Submersion,spell,11,,5 miles,Local or conditional interface; no inferred world/universe output
+spell-starless,Starless,spell,12,,100 miles,Local or conditional interface; no inferred world/universe output
+spell-black-rot,Black Rot,spell,12,,1 mile or established soul link,Local or conditional interface; no inferred world/universe output
+spell-you-are-not-finished,You Are Not Finished,spell,12,,Any accessible location through established soul signature,Local or conditional interface; no inferred world/universe output
+spell-get-up,Get Up,spell,10,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-disturb-the-grave,Disturb the Grave,spell,11,,Same plane,Local or conditional interface; no inferred world/universe output
+spell-nothing-mends,Nothing Mends,spell,12,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-foreign-flesh,Foreign Flesh,spell,12,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-mutilation,Mutilation,spell,12,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-shared-wound,The Shared Wound,spell,12,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-a-perfect-specimen,A Perfect Specimen,spell,12,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-there-is-no-afterlife,There Is No Afterlife,spell,13,,Multiversal,Explicit cross-universe/planar channel; verify dependencies
+spell-all-graves-open,All Graves Open,spell,13,,One identified world,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-the-dead-belong-to-me,The Dead Belong to Me,spell,13,,One identified plane,Local or conditional interface; no inferred world/universe output
+spell-no-place-left-to-die,No Place Left to Die,spell,13,,One identified plane,Local or conditional interface; no inferred world/universe output
+spell-putrescence,Putrescence,spell,13,,Multiversal via soul signature,Explicit cross-universe/planar channel; verify dependencies
+spell-night-without-end,Night Without End,spell,13,,One identified world,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-black-reliquary,Summon Black Reliquary,spell,10,T10 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-charnel-wyvern,Summon Charnel Wyvern,spell,10,T10 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-pale-cathedral,Summon Pale Cathedral,spell,10,T10 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-obituary-engine,Summon Obituary Engine,spell,11,T11 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-sepulcher-herald,Summon Sepulcher Herald,spell,11,T11 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-marrow-leviathan,Summon Marrow Leviathan,spell,11,T11 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-eclipsed-archlich,Summon Eclipsed Archlich,spell,12,T12 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-summon-ossuary-world-eater,Summon Ossuary World-Eater,spell,12,T12 construction; conjured creature’s listed authority,One identified accessible region of the current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-mass-cathedral-procession,Cathedral Procession,spell,10,T10 construction; each unit has its listed native authority,Accessible region of current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-mass-world-funeral-host,World Funeral Host,spell,11,T11 construction; each unit has its listed native authority,Accessible region of current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-mass-universal-ossuary-host,Universal Ossuary Host,spell,12,T12 construction; each unit has its listed native authority,Accessible region of current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+abilities-perfect-concentration,Perfect Concentration,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-permanent-spell-architecture,Permanent Spell Architecture,ability,,T12 ceiling,,Local or conditional interface; no inferred world/universe output
+abilities-mortuary-authority,Putrefaction,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-greater-necromantic-expertise,Greater Necromantic Expertise,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-grim-harvest-ascendant,Grim Harvest Ascendant,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-death-perception,Spiritual Sight,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-thanatological-intuition,Thanatological Intuition,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-inured-to-undeath,Inured to Undeath,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-death-s-familiarity,Death’s Familiarity,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-extinguish-life,Extinguish Life,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-mortuary-gaze,Mortuary Gaze,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-reap-the-dying,Reap the Dying,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-refusal-of-resurrection,Refusal of Resurrection,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-soul-extraction,Soul Extraction,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-soul-surgery,Soul Surgery,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-necromantic-reversal,Necromantic Reversal,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-corpse-appropriation,Reanimation,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-greater-undead-thralls,Greater Undead Thralls,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-autogenesis,Autogenesis,ability,,T1–12 by body,,Local or conditional interface; no inferred world/universe output
+abilities-selective-inheritance,Selective Inheritance,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-composite-anatomy,Composite Anatomy,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-necromantic-optimization,Necromantic Optimization,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-artificial-soulcraft,Artificial Soulcraft,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-reclamation-of-property,Repossession,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-mortuary-delegation,Mortuary Delegation,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-necromantic-apotheosis,Fabrication,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-mortuary-recall,Shadow Burial,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-death-command-network,The Dead Hear,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-funeral-census,Funeral Census,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-sepulchral-interposition,Sepulchral Interposition,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-distributed-personhood,Distributed Personhood,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-deathless-research,Deathless Research,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-command-undead-sovereign,Obedience,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-permanent-abjuration,Permanent Abjuration,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-arcane-shell,Arcane Shell,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-absolute-interception,Absolute Interception,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-autonomous-abjuration,Autonomous Abjuration,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-phylactic-failsafe,Phylactic Failsafe,ability,,T12,,Local or conditional interface; no inferred world/universe output
+abilities-ontological-privacy,Ontological Privacy,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-planeswalk,Planeswalk,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-dimensional-passage,Dimensional Passage,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-planar-sanctuary,Planar Sanctuary,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-planar-anchor,Planar Anchor,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-temporal-interdiction,Temporal Interdiction,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-death-signature-survey,Death-Signature Survey,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-mana-restoration,Mana Restoration,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-death-contingency,Death Contingency,ability,,T12/T13,,Local or conditional interface; no inferred world/universe output
+abilities-covenant-of-the-unbroken-thread,Covenant of the Unbroken Thread,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-the-far-shore,The Far Shore,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-the-unmistakable-presence,The Unmistakable Presence,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-the-unbroken-correspondence,The Unbroken Correspondence,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-keeper-of-my-remains,Keeper of My Remains,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-the-last-witness,The Last Witness,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-the-shared-refuge,The Shared Refuge,ability,,T13,,Local or conditional interface; no inferred world/universe output
+abilities-the-bequest,The Bequest,ability,,T13,,Local or conditional interface; no inferred world/universe output
+ability-black-matter,Black Matter,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-light-consumption,Light Consumption,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-shadowform,Shadowform,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-nightwalking,Nightwalking,ability,,T13,,Local or conditional interface; no inferred world/universe output
+ability-unseen,Unseen,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-necrotic-conduction,Necrotic Conduction,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-unnatural-presence,Unnatural Presence,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-anatomical-expertise,Anatomical Expertise,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-refusal-to-lie-still,Refusal to Lie Still,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-veiled-presence,Veiled Presence,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-private-line,Private Line,ability,,T13,,Local or conditional interface; no inferred world/universe output
+ability-no-address,No Address,ability,,T13,,Local or conditional interface; no inferred world/universe output
+ability-recognition-of-the-dead,Recognition of the Dead,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-dead-flesh-restoration,Dead Flesh Restoration,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-necrotic-reinforcement,Necrotic Reinforcement,ability,,T12,,Local or conditional interface; no inferred world/universe output
+ability-direct-link,Direct Link,ability,,T13,,Local or conditional interface; no inferred world/universe output
+ability-remote-core,Remote Core,ability,,T13,,Local or conditional interface; no inferred world/universe output
+ability-emergency-recall,Emergency Recall,ability,,T13,,Local or conditional interface; no inferred world/universe output
+ability-v27-procession-of-the-dead,Procession of the Dead,ability,,T13 spark-linked spatial transfer,,Local or conditional interface; no inferred world/universe output
+ability-v27-mortuary-network,Mortuary Network,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+ability-v27-standing-orders,Standing Orders,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+ability-v27-collective-perception,Collective Perception,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+ability-v27-emergency-extraction,Emergency Extraction,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+ability-v27-core-preservation,Core Preservation,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+ability-v27-reconstruction-protocol,Reconstruction Protocol,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+ability-v27-formation-deployment,Formation Deployment,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+ability-v27-necromantic-triage,Necromantic Triage,ability,,T12 necromantic,,Local or conditional interface; no inferred world/universe output
+weapon-funeral-thorn,Funeral Thorn,gear,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,1000 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-vespera,Vespera,gear,MULTIVERSAL ARTIFACT / T13,"T13 vitality, necromancy, recovery and covenant transit",20 ft,Local or conditional interface; no inferred world/universe output
+weapon-blackwood-staff,Blackwood Staff,gear,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,As listed,Local or conditional interface; no inferred world/universe output
+item-black-reliquary-gown,Black Reliquary Gown,gear,MULTIVERSAL ARTIFACT / T13,MULTIVERSAL ARTIFACT / T13,As listed,Local or conditional interface; no inferred world/universe output
+item-blackglass,Blackglass,gear,MULTIVERSAL ARTIFACT / T13,MULTIVERSAL ARTIFACT / T13,As listed,Local or conditional interface; no inferred world/universe output
+item-grimoire-of-ten-thousand-names,Grimoire of Ten Thousand Names,gear,MULTIVERSAL ARTIFACT / T13,MULTIVERSAL ARTIFACT / T13,As listed,Local or conditional interface; no inferred world/universe output
+item-vesper-mantle,Vesper Mantle,gear,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,As listed,Local or conditional interface; no inferred world/universe output
+item-midnight-lace-gloves,Midnight Lace Gloves,gear,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,As listed,Local or conditional interface; no inferred world/universe output
+item-mirror-of-the-unseen,Mirror of the Unseen,gear,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,As listed,Local or conditional interface; no inferred world/universe output
+item-specimen-cabinet,Specimen Cabinet,gear,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As listed,Local or conditional interface; no inferred world/universe output
+item-blackglass-screen,Blackglass Screen,gear,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As listed,Local or conditional interface; no inferred world/universe output
+items-necropolis-key,Necropolis Key,gear,Utility / T10,,Prepared portal to the necropolis,Local or conditional interface; no inferred world/universe output
+items-veil-of-funeral-silence,Veil of Funeral Silence,gear,Utility / T10,,20-ft-radius room around veil,Local or conditional interface; no inferred world/universe output
+items-blackglass-surgical-instrumentarium,Blackglass Surgical Instrumentarium,gear,Utility / T10,,Touch; corpse or undead vessel,Local or conditional interface; no inferred world/universe output
+items-sable-slippers-of-the-quiet-procession,Sable Slippers of the Quiet Procession,gear,Utility / T10,,Self,Local or conditional interface; no inferred world/universe output
+items-the-bell-without-a-clapper,The Bell Without a Clapper,gear,Utility / T10,,60-ft-radius sphere within 120 ft,Local or conditional interface; no inferred world/universe output
+items-mourning-mirror-of-prior-faces,Mourning Mirror of Prior Faces,gear,Utility / T10,,One eligible dead face or skull within 10 ft,Local or conditional interface; no inferred world/universe output
+items-hearse-of-the-nocturne,Hearse of the Nocturne,gear,Utility / T10,,Prepared road or grave-route on same plane,Local or conditional interface; no inferred world/universe output
+items-silver-suture-kit,Silver Suture Kit,gear,Utility / T10,,,Local or conditional interface; no inferred world/universe output
+item-necropolis-anchor-obelisks,Necropolis Anchor Obelisks,gear,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,As listed,Local or conditional interface; no inferred world/universe output
+summons-firstborn,Firstborn,summon,,T11 general; T12 necromancy/soul,,Local or conditional interface; no inferred world/universe output
+summons-bell,Bell,summon,,"T11 general; T12 necromancy, concealment and local core; specific T13 linked faculties only",,Local or conditional interface; no inferred world/universe output
+summons-behemoth,Behemoth,summon,,T12 reinforcement,,Local or conditional interface; no inferred world/universe output
+summons-the-widow,The Widow,summon,,T12 soul,,Local or conditional interface; no inferred world/universe output
+summons-axiom,Axiom,summon,,T12 abjuration,,Local or conditional interface; no inferred world/universe output
+summons-nullwyrm,Nullwyrm,summon,,T12 breath,,Local or conditional interface; no inferred world/universe output
+summons-ophanim,Ophanim,summon,,T12 soul; T11 barrier,,Local or conditional interface; no inferred world/universe output
+summons-executor,Executor,summon,,T11 casting; T12 command,,Local or conditional interface; no inferred world/universe output
+summons-nacre,Nacre,summon,,T11 necromancy,,Local or conditional interface; no inferred world/universe output
+summons-praetorian,Praetorian,summon,,T10,,Local or conditional interface; no inferred world/universe output
+summons-bastion,Bastion,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-suture,Suture,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-vector,Vector,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-censure,Censure,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-crucible,Crucible,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-talon,Talon,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-palisade,Palisade,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-penumbra,Penumbra,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-bulwark,Bulwark,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-scission,Scission,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-oblique,Oblique,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-terminus,Terminus,summon,,T11 general; specialized T12 where listed,,Local or conditional interface; no inferred world/universe output
+summons-moth,Moth,summon,,T11 general; T12 necromancy and local core; specific T13 linked faculties only,,Local or conditional interface; no inferred world/universe output
+summons-black-reliquary,Black Reliquary,summon,,T10,,Local or conditional interface; no inferred world/universe output
+summons-charnel-wyvern,Charnel Wyvern,summon,,T10,,Local or conditional interface; no inferred world/universe output
+summons-pale-cathedral,Pale Cathedral,summon,,T10,,Local or conditional interface; no inferred world/universe output
+summons-obituary-engine,Obituary Engine,summon,,T11,,Local or conditional interface; no inferred world/universe output
+summons-sepulcher-herald,Sepulcher Herald,summon,,T11,,Local or conditional interface; no inferred world/universe output
+summons-marrow-leviathan,Marrow Leviathan,summon,,T11,,Local or conditional interface; no inferred world/universe output
+summons-eclipsed-archlich,Eclipsed Archlich,summon,,T12,,Local or conditional interface; no inferred world/universe output
+summons-ossuary-world-eater,Ossuary World-Eater,summon,,T12,,Local or conditional interface; no inferred world/universe output

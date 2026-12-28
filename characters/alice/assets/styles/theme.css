@@ -1,0 +1,2 @@
+
+:root{--block:#1c1524;--block-ink:#ede5f2;--heading:#d6b7ec;--soft:#281d32;--rule:#a784ca;--paperline:#584467;--bg:#121018;--panel:#21192b;--line:#51415e;--accent:#d4b7e8;--muted:#baabc5} .creature-icon{background:#17121f;border-color:var(--line)}.creature-entry[open]{grid-column:1/-1}.creature-entry>summary.creature-summary{min-height:90px}.creature-icon{width:88px;min-width:75px}.monster-section .glyph{width:26px;height:26px;vertical-align:middle;margin-right:6px}.record-section + p{margin-top:0}.monster-block .creature-link small{color:var(--muted)}

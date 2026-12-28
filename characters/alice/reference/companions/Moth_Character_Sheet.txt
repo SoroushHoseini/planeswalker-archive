@@ -1,0 +1,134 @@
+Alice Mortimer — The Private Necropolis / V2.11
+Approved portrait: art/moth.png
+ENTRY: Moth
+Id: summons-moth
+Kind: Permanent
+Estimated cr: 65–85 (provisional, low confidence)
+Hp: 3000
+Mana: 800
+Ac: 36
+Regeneration: 160
+Attack: 30
+Save dc: 38
+Authority: T11 general; T12 necromancy and local core; specific T13 linked faculties only
+Actions: 2
+Bonus actions: 2
+Reactions: 3
+Walking speed: 120
+Flight speed: 240
+Strength: 22
+Dexterity: 36
+Constitution: 32
+Intelligence: 14
+Wisdom: 24
+Charisma: 8
+Dependency: Surviving core; shared darkness link
+Base hp: 2400
+Reinforced: Yes
+Physical damage reduction percent: 25
+Core authority: T12 local; T13 Remote Core continuity
+Spark: No
+Pp: 0
+Concentration slots: 2
+Reconstitution hp: 1200
+Notes: Moth is a beloved familiar, not an expendable summon. Base HP2400, installed reinforcement +600; no additional attacks from four wings or six walking limbs. Printed multiple action slots are explicit engineered concurrent motor/spell-control channels in the artificial animating architecture, not time manipulation or additional turns. No generic extra slots from limb count; no transfer to Alice.
+Historical cr: Unrated after V2.5 upgrade; earlier CR45–50 obsolete as current estimate
+Cr basis: V4.2 qualitative design band; current native sheet, no benchmark combat trials.
+Role: Companion
+Size: Tiny
+Icon: art/undead/summons-moth.svg
+Catalog group: Named creations
+Effect: 3.8 kg, 38 cm head-to-rump animal body, 65 cm serpentine tail; predominantly skeletal amalgam with sparse tufts of hair and muscle, six walking limbs (two rear limbs and two forelimb assemblies that each branch at an unusual joint into two distal limbs), ratlike forepaws and avian claws. Four raven-like feathered wings in two pairs, distinct from the walking limbs; short beak-like upper skull and a separate toothed lower jaw, violet eyes recessed in the skull, wispy hair. Wretched but oddly endearing, curious head tilt. Warm, affectionate, curious; purrs, chirps, clicks. Pet and familiar, not designed as soldier. Likes fabric, shiny objects, scratches and sleeping on Alice. Independent personality and permanent loyalty. Solomon ordinarily permitted. Approved portrait: art/moth.png. Four wings and branching limbs do not add movement, attacks or actions.
+Signature — Six-point grip: Can hold onto a moving willing creature using four limbs while leaving two free; advantage on checks against ordinary falling, no extra attacks. Behavioral quirk: Collects soft cloth for its preferred sleeping places.
+World-spanning recall sense: T11, 100 mana, action: recognize the direction of an already authorized local link to Alice anywhere on the same world, if accessible. Existing Direct Link and recall rules govern, no added travel ability.
+Bite: Action, T12. Two attacks +30, reach 5 ft; each 8d12 piercing + 16d12 necrotic; heal half actual necrotic damage from the bite component. Bad Touch triggers separately on each eligible hit; it does not grant extra healing.
+Bad Touch: T12 passive; each distinct eligible hostile contact, including its own successful bite, inflicts 20d12 necrotic, no ordinary save. Connected melee weapons conduct to the wielder; detached projectiles do not maintain a connection. Prolonged hostile contact repeats at start of contacting creature’s turn. Selectively suppressible.
+Scuttle: T12, at will, free movement through accessible owned darkness, subject to actual routes and boundaries; no additional attacks or turns.
+Screech: T12 action, 40 mana; selected hostile creatures within 120 ft take 20d12 psychic + 20d12 necrotic, WIS DC38 half; frightened for 1 minute on failure, repeat save end of own turn. Applicable superior protections contest.
+Play Dead: T12 passive on bodily destruction, surviving local core retreats to accessible shadow; reconstruct in 10 minutes at 1200 HP capped by surviving maximum, no mana/charge refill. Requires intact local core and legal refuge; Remote Core is separate and not a second body.
+Come Home: T13 linked, free return/recall through an authorized accessible owned-shadow route; no duplication or bypass of higher barriers. If this route is unavailable, Emergency Recall is separate and spends Alice’s PP.
+Hide: T12 passive within accessible darkness, selectively suppressible; ordinary and applicable T11-or-lower detection fails, relevant T12+ contests. Does not inherently conceal a visible exposed body outside darkness.
+Don’t Touch: T12 reaction, 25 mana, against a specific attempted confinement, restraint or capture affecting Moth. Contest that effect using applicable T12 defense, +30/DC38 as relevant; on success negate it and, if legal, enter adjacent accessible darkness. Not a blanket immunity or free planar transit.
+Self-repair: 160 HP beginning of its own turn while local core intact; cannot restore an annihilated core.
+Installed Reinforcement: T12 permanent. Base HP 2,400; current maximum 3,000 includes exactly one +25% infusion. After ordinary mitigation reduce incoming bludgeoning, piercing and slashing damage by 25% (round final damage down). No repeated stacking or extra regeneration. Obedience intact.
+Direct Link / Remote Core / Emergency Recall: T13 through Alice; see shared named-creation faculties for status monitoring, information, protected continuity and 1-PP emergency extraction. No spark or independent PP. Prioritize Alice’s survival, then own survival; withdraw rather than waste existence.
+STAT BLOCK SECTIONS:
+ACTIONS:
+Bite: Action, T12. Two attacks +30, reach 5 ft; each 8d12 piercing + 16d12 necrotic; heal half actual necrotic damage from the bite component. Bad Touch triggers separately on each eligible hit; it does not grant extra healing.
+Screech: T12 action, 40 mana; selected hostile creatures within 120 ft take 20d12 psychic + 20d12 necrotic, WIS DC38 half; frightened for 1 minute on failure, repeat save end of own turn. Applicable superior protections contest.
+TRAITS:
+Bad Touch: T12 passive; each distinct eligible hostile contact, including its own successful bite, inflicts 20d12 necrotic, no ordinary save. Connected melee weapons conduct to the wielder; detached projectiles do not maintain a connection. Prolonged hostile contact repeats at start of contacting creature’s turn. Selectively suppressible.
+Scuttle: T12, at will, free movement through accessible owned darkness, subject to actual routes and boundaries; no additional attacks or turns.
+Hide: T12 passive within accessible darkness, selectively suppressible; ordinary and applicable T11-or-lower detection fails, relevant T12+ contests. Does not inherently conceal a visible exposed body outside darkness.
+Self-repair: 160 HP beginning of its own turn while local core intact; cannot restore an annihilated core.
+Installed Reinforcement: T12 permanent. Base HP 2,400; current maximum 3,000 includes exactly one +25% infusion. After ordinary mitigation reduce incoming bludgeoning, piercing and slashing damage by 25% (round final damage down). No repeated stacking or extra regeneration. Obedience intact.
+CONTINUITY & LINKED FACULTIES:
+Play Dead: T12 passive on bodily destruction, surviving local core retreats to accessible shadow; reconstruct in 10 minutes at 1200 HP capped by surviving maximum, no mana/charge refill. Requires intact local core and legal refuge; Remote Core is separate and not a second body.
+Come Home: T13 linked, free return/recall through an authorized accessible owned-shadow route; no duplication or bypass of higher barriers. If this route is unavailable, Emergency Recall is separate and spends Alice’s PP.
+Direct Link / Remote Core / Emergency Recall: T13 through Alice; see shared named-creation faculties for status monitoring, information, protected continuity and 1-PP emergency extraction. No spark or independent PP. Prioritize Alice’s survival, then own survival; withdraw rather than waste existence.
+REACTIONS:
+Don’t Touch: T12 reaction, 25 mana, against a specific attempted confinement, restraint or capture affecting Moth. Contest that effect using applicable T12 defense, +30/DC38 as relevant; on success negate it and, if legal, enter adjacent accessible darkness. Not a blanket immunity or free planar transit.
+APPEARANCE & ANATOMY:
+Appearance: 3.8 kg, 38 cm head-to-rump animal body, 65 cm serpentine tail; predominantly skeletal amalgam with sparse tufts of hair and muscle, six walking limbs (two rear limbs and two forelimb assemblies that each branch at an unusual joint into two distal limbs), ratlike forepaws and avian claws. Four raven-like feathered wings in two pairs, distinct from the walking limbs; short beak-like upper skull and a separate toothed lower jaw, violet eyes recessed in the skull, wispy hair. Wretched but oddly endearing, curious head tilt. Warm, affectionate, curious; purrs, chirps, clicks. Pet and familiar, not designed as soldier. Likes fabric, shiny objects, scratches and sleeping on Alice. Independent personality and permanent loyalty. Solomon ordinarily permitted. Approved portrait: art/moth.png. Four wings and branching limbs do not add movement, attacks or actions.
+SPECIAL FEATURES:
+Six-point grip: Can hold onto a moving willing creature using four limbs while leaving two free; advantage on checks against ordinary falling, no extra attacks.
+Behavioral quirk: Collects soft cloth for its preferred sleeping places.
+World-spanning recall sense: T11, 100 mana, action: recognize the direction of an already authorized local link to Alice anywhere on the same world, if accessible. Existing Direct Link and recall rules govern, no added travel ability.
+
+Moth is the culmination of Alice’s pet and familiar research, following the losses of Pip and Nell. Exact creation date remains open. He is 3.8 kg (8.4 lb), 38 cm head to rump, with a 65 cm serpentine tail, six walking limbs (two hind legs plus two branching forelimb assemblies), four raven-like feathered wings, a short beak-like upper skull, separate toothed lower jaw, sparse hair and muscle on a predominantly skeletal animal body, and recessed violet eyes. He is wretched-looking but can appear oddly endearing through familiar pet behavior. His warmth is deliberately maintained, not biological life. He is not an insect, humanoid, living animal or expendable soldier.
+
+Moth’s INT14 is organized around an animal-like emotional life. He understands language, routines, ownership, spatial relationships, complex instructions and familiar identities. He remembers events across centuries, but is not a small human scholar. He likes fabric, warmth, shiny objects, scratches, soft sleeping places, interesting smells and proximity to Alice. He can be foolish, mischievous, curious, affectionate and demanding. His independent personality is real even though obedience is absolute. He can distinguish an idle complaint from an actual instruction; when Alice commands him, he obeys. He hoards little objects under furniture, investigates cabinets and inserts his skull between Alice and a book. Four wings fold around him, his tail curls around her wrist, and the branching limbs let him cling to chairs and clothing. He may purr, chirp, rattle, hiss or click; no ordinary human speech. His soul link conveys simple images, emotional impressions, immediate wants and memories rather than articulate monologues. Alice can read his state with great precision.
+
+Alice is the center of his life and a source of safety; her wrongness and necrotic energy do not frighten him. He likes being held, sleeping beside her and following her between rooms. He enjoys privileges other undead do not receive. He loves Solomon genuinely and regards him as his second favorite independent person; recognizes familiar voice, scent, physical appearance and authenticated identity, without depending on exposed mana or spark. He associates arrivals with attention and novelty. He can chirp, scuttle toward him, unfold wings and climb onto him. He may seek Solomon when Alice is busy, or insert himself between the two when he wants attention. His jealousy is pet-like, not romantic. He is content when both are present. No specific shared game or historical visit is invented for Solomon.
+
+Moth trusts Bell and Firstborn as familiar creations; he may climb Firstborn and treat him as furniture, follow Bell on rounds, or accept a blanket or cushion from her. Bell cares for him because Alice loves him and may genuinely enjoy the creature herself. Moth is wary of strangers, hides first, and may hiss or display his wings and jaw if approached. He can be vicious if a genuine threat arises, but is explicitly not to attack a superior entity in a futile defense. Strong self-preservation and a standing command to come home alive take priority over defending objects or indulging curiosity. His attachment does not justify attacking someone Alice loves during an argument. He may follow a distressed Alice, curl against her or hide from raised voices. His offensive faculties are not reasons to turn ordinary household play into combat. No worms or uncontrolled living organisms exist on Neris.
+
+Moth has been upgraded for the dangers of interplanar environments: T12 necromancy and local core protection, effective HP3000 after reinforcement, mana800 and improved escape faculties. Direct Link, Remote Core and Emergency Recall protect his actual continuity without creating genuine spark immunity. Alice cannot replace him by building an identical animal; he is the original individual. She prefers extraction to heroics and has explicitly taught him to flee.
+
+Characterization scale (0–100, not mechanical modifiers): loyalty and love for Alice 100, hatred of living strangers 65, distrust of living strangers 90, affection for Solomon 95, trust in Solomon 100, self-preservation 95, social competence 20, concealment of emotions 25, concern for Alice’s happiness 95, concern for her dignity 10, personal vanity 5, enjoyment of refined clothing 0, compassion toward strangers 10, desire for independence 0, fear of permanent destruction 90, intellectual curiosity 75, playfulness 95, emotional expressiveness 100, desire for physical affection 100.
+
+ENTRY: Direct Link
+Id: ability-direct-link
+Activation: Permanent, at will
+Cost: None ongoing
+Authority: T13
+Target: Alice, Firstborn, Bell, Moth
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-direct-link.svg
+Effect: Individually bound, permanent information-only multiversal connection, anchored to original identities. Reciprocal deliberate communication, sensory access, relevant memories, emotional impressions, status and position monitoring (HP, mana, core integrity, danger and abnormal suppression) and orders; Alice can directly operate senses or motor faculties of a linked creation when necessary. No free extra actions, independent duplicate turns, transferred damage, automatic remote spell targeting or planar address leakage. Separate from Private Line. Interception and severance through T12 fail; specifically applicable T13+ contests. Alice may restrict participant access; links do not connect Solomon automatically. Authorized under No Address and Contagious Silence.
+
+ENTRY: Remote Core
+Id: ability-remote-core
+Activation: Construction / reconstruction ritual
+Cost: 150 mana + 3 PP per creation (installation)
+Authority: T13
+Target: Firstborn, Bell, Moth individually
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-remote-core.svg
+Effect: Already installed for all three. One original artificial soul/identity with a non-conscious continuity anchor kept in a protected repository on Neris; local cores are T12, remote continuity T13. If local body and cores are lost, a surviving anchor retains actual continuity, not a copy. Alice can reconstruct the original in a 24-hour ritual costing 150 mana, at half the surviving maximum HP (rounded down); no mana/charges/reflex/rest refill, no duplicate body, no second turn. The ritual time and cost are V2.5 design defaults. Ordinary local reconstruction works first if eligible; remote reconstruction is a separate fallback. If a relevant T13+ mechanism defeats the anchor and actual continuity is lost, ordinary reconstruction fails; no genuine spark, PP, blanket T15 immunity or guaranteed recovery from annihilation. A destroyed local body is still defeated in that encounter. Repository protected by actual No Address layers and relevant independent defenses.
+
+ENTRY: Emergency Recall
+Id: ability-emergency-recall
+Activation: Reaction
+Cost: 1 PP from Alice per creation recalled
+Authority: T13
+Target: Firstborn, Bell or Moth; individually authorized
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-emergency-recall.svg
+Effect: With intact Direct Link, Alice may spend her reaction to recall one creation, or the endangered creation may spend its reaction to request immediate recall using Alice’s available PP with standing permission. One reaction total for the initiating actor, no second charge or action; no PP means no recall. Transfer original body/eligible belongings to an authorized safe location on Neris, unrestricted multiversal distance subject to actual transit and boundary contests. No resource refill, body duplication, rescue of a destroyed identity or automatic breach of superior seals. Free legal return through owned darkness remains available separately and preferred. No Address explicitly authenticates the three named creations for permitted return and departure; no third-party passengers or usable address for outsiders.
+

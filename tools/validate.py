@@ -1,0 +1,45 @@
+"""Static archive integrity checks; run with Python 3, optionally Node for JS."""
+from pathlib import Path
+import json,re,xml.etree.ElementTree as ET,hashlib,subprocess,shutil
+from html.parser import HTMLParser
+root=Path(__file__).resolve().parents[1]
+files=[p for p in root.rglob('*') if p.is_file() and '.git' not in p.parts]
+dirs=[root]+[p for p in root.rglob('*') if p.is_dir() and '.git' not in p.parts]
+max_entries=max(sum(x.name!='.git' for x in p.iterdir()) for p in dirs)
+assert max_entries<=100,max_entries
+registry=json.loads((root/'characters/registry.json').read_text())
+for row in registry:
+    for key in ('icon','href'):assert (root/row[key]).is_file(),row
+    assert row['href'] in (root/'index.html').read_text()
+class Links(HTMLParser):
+    def __init__(self):super().__init__();self.links=[]
+    def handle_starttag(self,tag,attrs):
+        self.links.extend(v for k,v in attrs if k in ('src','href') and v and not re.match(r'^(?:[a-z]+:|#|//)',v,re.I))
+for p in [root/'index.html',root/'shared/rules/authority-scale.html']+[root/r['href'] for r in registry]:
+    parser=Links();parser.feed(p.read_text())
+    for link in parser.links:assert (p.parent/link.split('#')[0].split('?')[0]).exists(),(p,link)
+svgs=[p for p in files if p.suffix=='.svg']
+for p in svgs:assert ET.parse(p).getroot().tag.endswith('svg'),p
+assert len({hashlib.sha256(p.read_bytes()).digest() for p in svgs})==len(svgs)
+for r in registry:
+    char=(root/r['href']).parent; manifest=json.loads((char/'data/art-manifest.json').read_text());
+    # Alice's manifest has a different shape than Solomon's; traverse recursively for local asset paths.
+    def paths(obj):
+        if isinstance(obj,dict):
+            for x in obj.values():yield from paths(x)
+        elif isinstance(obj,list):
+            for x in obj:yield from paths(x)
+        elif isinstance(obj,str) and obj.startswith('assets/') and not '\n' in obj:yield obj
+    count=0
+    for path in paths(manifest):assert (char/path).is_file(),path;count+=1
+    assert count>0
+    print(r['name'],count,'manifest links')
+sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1033,len(records)
+r=next(x for x in records if x['id']=='ability-temporal-interdiction');assert r['tier']=='T13';assert 'no action, bonus action or reaction' in r['body'];assert 'eleven attempts leave 1 PP' in r['body'];assert 'no free reaction' not in r['body']
+js=(sol/'data/solomon-data.js').read_text().strip();assert json.loads(js.removeprefix('window.SOLOMON_DATA=').removesuffix(';'))==records
+for p in [sol/'reference/ai-text/Solomon_AI_01_Character_Rules_Lore.txt',sol/'reference/ai-text/Solomon_AI_04_Crossverse_Register.txt',sol/'data/crossverse.js']:
+    s=p.read_text();assert not any(x in s for x in ['2 PP and one reaction','2 PP and reaction','2 PP and 1 available reaction','third hostile time effect after reactions are spent']),p
+if shutil.which('node'):
+    for p in files:
+        if p.suffix=='.js':subprocess.run(['node','--check',str(p)],check=True,stdout=subprocess.DEVNULL)
+print(f'{len(files)} files, {len(dirs)} directories, {len(svgs)} unique valid SVGs, maximum {max_entries} immediate directory entries')

@@ -1,29 +1,28 @@
 # Planeswalker Archive
 
-A shared static campaign reference for Alice Mortimer (V2.13) and Solomon Amiri (V8.9), designed for GitHub Pages.
+One static GitHub Pages site. Alice V2.13 and Solomon V8.9 retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
 
-## Import status
+## First publication
 
-Repository initialized. The complete character site archive has not yet been imported. Extract the complete archive into the repository root (preserving directories), commit, and push to main before publishing Pages.
+Create a new GitHub repository named `planeswalker-archive`. Choose public visibility only if you intend the campaign contents and artwork to be public. Extract this archive into a local folder and push its contents (not the enclosing folder) to `main`. In Settings → Pages choose Deploy from a branch → `main` → `/ (root)` → Save. `.nojekyll` serves the static files unchanged. A single git push is preferable to thousands of web uploads.
 
 ## Structure
 
-- index.html: landing page and character roster.
-- characters/registry.json: roster metadata.
-- characters/alice/: Alice's original interactive character sheet, artwork and references.
-- characters/solomon/: Solomon's character sheet, artwork and references.
-- shared/styles/: shared dark-mode D&D-style presentation.
-- shared/icons/: character SVG insignia.
-- shared/rules/: shared campaign authority and ability scale.
-- shared/templates/: starter shell for future characters.
-- tools/: roster builder and validator.
+- `index.html`: generated landing page.
+- `characters/registry.json`: roster metadata; edit then run `python tools/build_index.py`.
+- `characters/<id>/`: index, app, data, assets, references and tools for each character. Preserve relative paths and each character's data schema. The two existing character renderers are intentionally independent.
+- `shared/styles/`: shared stat-block CSS, homepage styling and sheet navigation. Character base CSS and theme overrides remain local.
+- `shared/icons/`: editable original SVG insignia.
+- `shared/rules/authority-scale.md`: canonical shared rules, with an HTML reading copy. Legacy embedded rule text and local reference snapshots are retained; keep them synchronized when rules change.
+- `shared/templates/character-index.html`: starter shell for future characters; supply a character renderer and data.
+- `tools/`: roster builder and validator.
 
-Keep at most 100 immediate entries per directory, including subdirectories. Use SVG for new illustrations and preserve Alice's original raster art. Keep both player characters' native ability scores unchanged.
+To add a character, use an ID directory inside `characters`, copy the starter shell to `index.html`, add local `app`, `data`, `assets/styles`, `assets/art`, and `reference` directories, register the dossier in the roster, and rebuild. Keep at most 100 immediate entries (files plus directories) per directory; use numbered artwork batches of up to 80. Do not move existing artwork without updating its manifest and data links. Keep all new artwork SVG; preserve Alice's pre-existing raster art only. Run `python tools/validate.py` after changes. No external source libraries are needed.
 
-## Publication
+## Temporal Interdiction — Solomon V8.9
 
-After importing the full site, enable Settings → Pages → Deploy from a branch → main → / (root). The repository is public; do not commit private information or secrets.
+Automatic T13 spark interception of unauthorized temporal initiations originating within 1 mile. Costs 2 PP per attempt; no action, bonus action or reaction. Through T12 denied automatically; T13+ relevant contests. No per-round limit; attempts cost PP even on failure. Harmless unauthorized time effects can bait the ward. One initiation costs once, not once per tick of an ongoing effect. With 23 PP, eleven attempts leave 1 PP, and the twelfth is not intercepted absent recovery. Standing permissions can prevent eligible triggers from spending resources; no retroactive refusal after activation. Alice's corresponding rules are unchanged. The original SVG analogue retains its T12 authority ceiling; ordinary simulacra lack the faculty. This is a rules change, not an automatic encounter engine for Solomon's reference viewer.
 
-## Solomon V8.9
+## State and maintenance
 
-Temporal Interdiction automatically attempts to intercept unauthorized temporal initiations within one mile, costing 2 PP per attempt without using an action, bonus action or reaction. Attempts can be deliberately baited by adversaries. T12 and lower temporal alterations are denied automatically; relevant T13+ effects require a contest. Alice's corresponding rules are unchanged.
+Alice's local state is browser-origin scoped; moving to a different site/origin does not automatically carry over saves. Export/import where supported. Never commit personal secrets or private campaign information to a public repository. Use a branch and review changes before merging substantial mechanical changes.

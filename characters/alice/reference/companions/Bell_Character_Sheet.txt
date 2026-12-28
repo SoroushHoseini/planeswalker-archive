@@ -1,0 +1,158 @@
+Alice Mortimer — The Private Necropolis / V2.11
+Approved portrait: art/bell.png
+ENTRY: Bell
+Id: summons-bell
+Kind: Permanent
+Estimated cr: 80–95 (provisional, low confidence)
+Base hp: 4800
+Hp: 6000
+Reinforced: Yes
+Physical damage reduction percent: 25
+Mana: 1600
+Ac: 38
+Regeneration: 240
+Authority: T11 general; T12 necromancy, concealment and local core; specific T13 linked faculties only
+Attack: 34
+Save dc: 42
+General spell attack: 30
+General spell dc: 38
+Actions: 2
+Bonus actions: 2
+Reactions: 3
+Concentration slots: 3
+Walking speed: 120
+Flight speed: 180
+Strength: 30
+Dexterity: 34
+Constitution: 36
+Intelligence: 30
+Wisdom: 32
+Charisma: 32
+Core authority: T12 local; T13 Remote Core continuity
+Spark: No
+Pp: 0
+Reconstitution hp: 2400
+Dependency: Three local cores; Direct Link, Remote Core, authorized transit. No deployment cap. Alice first; preserve self.
+Notes: Historical Bell was HP240/mana110/AC22, not her present form. Current HP includes installed reinforcement. No genuine spark or T15 gate. Printed multiple action slots are explicit engineered concurrent motor/spell-control channels in the artificial animating architecture, not time manipulation or additional turns. No generic extra slots from limb count; no transfer to Alice.
+Historical cr: 75–80 provisional design target, not calibrated
+Cr basis: V4.2 qualitative design band; current native sheet, no benchmark combat trials.
+Role: Emissary
+Size: Medium
+Icon: art/undead/summons-bell.svg
+Catalog group: Named creations
+Effect: Artificial greater undead woman, originally created circa 923 IC (projected), approximately 1,018 years old. Apparent age 27; height 5 ft 7 in, weight 138 lb; bust 39 in, underbust 32 in, waist 25 in, hips 39 in (approx. US 32G, sizing varies). Voluptuous, elegantly proportioned, full naturally shaped breasts, narrow waist, wide hips, shapely thighs, long legs, slender neck and shoulders. Smooth unblemished pale ivory skin, muted lips, softly defined cheekbones, delicate straight nose, almond-shaped deep violet eyes, 34-inch straight black hair; five fingers per hand. Refined fitted gowns, silk, lace, gloves, elegant jewelry, black, ivory, burgundy and muted violet. Unheated body approximately 55°F; no heartbeat, respiration, aging, reproductive physiology or ordinary bodily processes. Simulated warmth, pulse, blinking and breathing optional. Reinforced bones, artificial musculature and redundant distributed organs. Lady, administrator and emissary, not human or a maid; her pleasant performance conceals enduring hatred of the living, including Solomon. Approved portrait: art/bell.png.
+Signature — Parallel civic audit: Assigns one of her existing 256 administrative processes to reconcile a district's registry; discrepancies are reported within one hour, not extra turns. Behavioral quirk: Rejects improperly finished seams even on clothes no one will see.
+Universal civic registry: T12 necromantic concealment, 300 mana, 10 minutes: distribute a single authorized registry change to all connected obedient undead administrative nodes within the current universe. No forced access, new authority, or extra administrative processes.
+Perfect Composure: T11 passive. Voluntary simulation of expression, voice, warmth, pulse, breathing and other apparent biological signals; can deliberately display or conceal emotion. Not a mind-affecting effect or an automatic deception success.
+Borrowed Life: T12 passive, free, selectively suppressible. Conceals undead nature, artificial soul architecture and mana signatures against applicable T11 and below; relevant T12+ contests. Appears living on ordinary examination while simulation active. Does not copy Alice’s congenital wrongness or grant a genuine spark.
+Perfect Disguise: T11 action, at will, no mana. Changes apparent face, attire and voice until dismissed; physical examination and relevant equal/superior detection may reveal the disguise. Does not change actual anatomy or identity.
+Necrotic Conduction: T12 passive: 16d12 necrotic per distinct eligible hostile contact including connected blade strikes, weapons and grapples; no ordinary save. Conducts to connected wielder, not detached projectiles. Prolonged contact repeats at start of contacting turn; selectively suppressible.
+Distributed Anatomy: T12. Three redundant local cores; no conventional essential organs. Loss of each core reduces regeneration by 80 HP/round; loss of all ends ordinary autonomous reconstruction. Applicable T12+ spiritual attacks contest. No duplicate identity or body.
+Emergency Reconstruction: T12, 1/LR, on actual bodily destruction with at least one intact local core; reconstruct at 2400 HP capped by surviving maximum, no mana or other pool restoration.
+Administrative Cognition: T11 passive. Up to 256 simultaneous administrative processes, reports, tasks and resource ledgers; no extra combat actions, concentration slots or independent selves.
+Personal Restoration: T12 action, 30 mana; self or one eligible undead within 120 ft regains up to 600 HP, plus repair of damaged anatomy where eligible. Cannot restore annihilated identity or bypass higher protections.
+Funeral Blade: T12 action, free. Form a narrow black blade of structured necrotic energy. Three melee attacks +34, reach 5 ft; 8d12 physical + 10d12 necrotic each. Connected hostile contact adds 16d12 Necrotic Conduction; no intrinsic life steal.
+Necrotic Threads: T12 action, 25 mana, range 300 ft. Select up to four accessible targets; damage mode: 24d12 necrotic each, DEX DC42 half. Restraint mode instead attempts T12 immobilization, STR DC42 negates, for up to 1 minute with concentration; repeat save end of turn. Resolve authority/eligibility first. No damage in restraint mode.
+Anatomical Severance: T12 action, 60 mana, 300 ft, one accessible target; 60d12 necrotic, CON DC42 half, and on failure attempt to disable one selected accessible anatomical faculty until qualifying restoration. Applicable spiritual/anatomical protections contest separately; no spark extraction or annihilation.
+Refusal: T12 reaction, 40 mana, against one incoming applicable magical effect upon Bell; attempt to negate its effect on her alone. Use relevant +30/DC38 or +34/DC42 as domain requires; T13+ contests where eligible. Does not cancel unrelated effects or protect others.
+Silent Execution: T12 action, 100 mana, 300 ft, one accessible target. Independently attempts bodily death (CON DC42 negates) and spiritual incapacitation (WIS DC42 negates, 1 minute, repeat at end of turn). Resolve eligibility and relevant authority separately. No annihilation of spark-coupled souls or automatic bypass of explicit protections.
+Spatial Withdrawal: T11 action, 20 mana, same plane only; teleport self and eligible belongings to a known location within 1 mile. Actual spatial barriers contest. Interplanar errands use authorized shadow routes or Alice’s assistance, never an innate spark.
+Installed Reinforcement: T12 permanent. Base HP 4,800; current maximum 6,000 includes exactly one +25% infusion. After ordinary mitigation reduce incoming bludgeoning, piercing and slashing damage by 25% (round final damage down). No repeated stacking or extra regeneration. Obedience intact.
+Direct Link / Remote Core / Emergency Recall: T13 through Alice; see shared named-creation faculties for status monitoring, information, protected continuity and 1-PP emergency extraction. No spark or independent PP. Prioritize Alice’s survival, then own survival; withdraw rather than waste existence.
+Independent spell repertoire: See Bell formula access in Research & design ledger for the 35 selected formulas, native tiers and cost rules. No copy of Alice’s full grimoire.
+STAT BLOCK SECTIONS:
+TRAITS:
+Perfect Composure: T11 passive. Voluntary simulation of expression, voice, warmth, pulse, breathing and other apparent biological signals; can deliberately display or conceal emotion. Not a mind-affecting effect or an automatic deception success.
+Borrowed Life: T12 passive, free, selectively suppressible. Conceals undead nature, artificial soul architecture and mana signatures against applicable T11 and below; relevant T12+ contests. Appears living on ordinary examination while simulation active. Does not copy Alice’s congenital wrongness or grant a genuine spark.
+Necrotic Conduction: T12 passive: 16d12 necrotic per distinct eligible hostile contact including connected blade strikes, weapons and grapples; no ordinary save. Conducts to connected wielder, not detached projectiles. Prolonged contact repeats at start of contacting turn; selectively suppressible.
+Distributed Anatomy: T12. Three redundant local cores; no conventional essential organs. Loss of each core reduces regeneration by 80 HP/round; loss of all ends ordinary autonomous reconstruction. Applicable T12+ spiritual attacks contest. No duplicate identity or body.
+Administrative Cognition: T11 passive. Up to 256 simultaneous administrative processes, reports, tasks and resource ledgers; no extra combat actions, concentration slots or independent selves.
+Installed Reinforcement: T12 permanent. Base HP 4,800; current maximum 6,000 includes exactly one +25% infusion. After ordinary mitigation reduce incoming bludgeoning, piercing and slashing damage by 25% (round final damage down). No repeated stacking or extra regeneration. Obedience intact.
+ACTIONS:
+Perfect Disguise: T11 action, at will, no mana. Changes apparent face, attire and voice until dismissed; physical examination and relevant equal/superior detection may reveal the disguise. Does not change actual anatomy or identity.
+Personal Restoration: T12 action, 30 mana; self or one eligible undead within 120 ft regains up to 600 HP, plus repair of damaged anatomy where eligible. Cannot restore annihilated identity or bypass higher protections.
+Funeral Blade: T12 action, free. Form a narrow black blade of structured necrotic energy. Three melee attacks +34, reach 5 ft; 8d12 physical + 10d12 necrotic each. Connected hostile contact adds 16d12 Necrotic Conduction; no intrinsic life steal.
+Necrotic Threads: T12 action, 25 mana, range 300 ft. Select up to four accessible targets; damage mode: 24d12 necrotic each, DEX DC42 half. Restraint mode instead attempts T12 immobilization, STR DC42 negates, for up to 1 minute with concentration; repeat save end of turn. Resolve authority/eligibility first. No damage in restraint mode.
+Anatomical Severance: T12 action, 60 mana, 300 ft, one accessible target; 60d12 necrotic, CON DC42 half, and on failure attempt to disable one selected accessible anatomical faculty until qualifying restoration. Applicable spiritual/anatomical protections contest separately; no spark extraction or annihilation.
+Silent Execution: T12 action, 100 mana, 300 ft, one accessible target. Independently attempts bodily death (CON DC42 negates) and spiritual incapacitation (WIS DC42 negates, 1 minute, repeat at end of turn). Resolve eligibility and relevant authority separately. No annihilation of spark-coupled souls or automatic bypass of explicit protections.
+Spatial Withdrawal: T11 action, 20 mana, same plane only; teleport self and eligible belongings to a known location within 1 mile. Actual spatial barriers contest. Interplanar errands use authorized shadow routes or Alice’s assistance, never an innate spark.
+CONTINUITY & LINKED FACULTIES:
+Emergency Reconstruction: T12, 1/LR, on actual bodily destruction with at least one intact local core; reconstruct at 2400 HP capped by surviving maximum, no mana or other pool restoration.
+Direct Link / Remote Core / Emergency Recall: T13 through Alice; see shared named-creation faculties for status monitoring, information, protected continuity and 1-PP emergency extraction. No spark or independent PP. Prioritize Alice’s survival, then own survival; withdraw rather than waste existence.
+REACTIONS:
+Refusal: T12 reaction, 40 mana, against one incoming applicable magical effect upon Bell; attempt to negate its effect on her alone. Use relevant +30/DC38 or +34/DC42 as domain requires; T13+ contests where eligible. Does not cancel unrelated effects or protect others.
+SPELLCASTING:
+Independent spell repertoire: See Bell formula access in Research & design ledger for the 35 selected formulas, native tiers and cost rules. No copy of Alice’s full grimoire.
+APPEARANCE & ANATOMY:
+Appearance: Artificial greater undead woman, originally created circa 923 IC (projected), approximately 1,018 years old. Apparent age 27; height 5 ft 7 in, weight 138 lb; bust 39 in, underbust 32 in, waist 25 in, hips 39 in (approx. US 32G, sizing varies). Voluptuous, elegantly proportioned, full naturally shaped breasts, narrow waist, wide hips, shapely thighs, long legs, slender neck and shoulders. Smooth unblemished pale ivory skin, muted lips, softly defined cheekbones, delicate straight nose, almond-shaped deep violet eyes, 34-inch straight black hair; five fingers per hand. Refined fitted gowns, silk, lace, gloves, elegant jewelry, black, ivory, burgundy and muted violet. Unheated body approximately 55°F; no heartbeat, respiration, aging, reproductive physiology or ordinary bodily processes. Simulated warmth, pulse, blinking and breathing optional. Reinforced bones, artificial musculature and redundant distributed organs. Lady, administrator and emissary, not human or a maid; her pleasant performance conceals enduring hatred of the living, including Solomon. Approved portrait: art/bell.png.
+SPECIAL FEATURES:
+Parallel civic audit: Assigns one of her existing 256 administrative processes to reconcile a district's registry; discrepancies are reported within one hour, not extra turns.
+Behavioral quirk: Rejects improperly finished seams even on clothes no one will see.
+Universal civic registry: T12 necromantic concealment, 300 mana, 10 minutes: distribute a single authorized registry change to all connected obedient undead administrative nodes within the current universe. No forced access, new authority, or extra administrative processes.
+
+Bell is the same artificial undead who first served as Alice’s proxy during her confrontation with Solomon, not a new duplicate or replacement. Originally created approximately forty-two years before their first meeting, circa 923 IC on the projected calendar (Alice about 79 years old, 58 spark years); approximately 1,018 years old today. Her early body was 4 ft 9 in, HP240, mana110, AC22, INT16 WIS14 CHA8, T8 general/T11 communication, 15 HP/round regeneration. Alice modified her voice and sensory link for the conversation in Hadrin. Bell was physically present; Alice supplied the actual speech and motor control. Bell remembers that encounter, the preceding 143-day pursuit, Alice’s fear and exhaustion, and how little she wanted a stranger near her home. Her original artificial soul has remained continuous through centuries of upgrades.
+
+Bell is a deliberately beautiful, mature-looking undead woman and Alice’s aesthetic ideal, not a beautified copy of Alice. Apparent age 27; 5 ft 7 in, 138 lb, bust39/underbust32/waist25/hips39 inches; approximate US 32G (size convention varies). Large, naturally shaped full breasts, narrow waist, wide hips, shapely thighs, long legs, softly defined cheekbones, delicate straight nose, full muted lips, almond-shaped deep violet eyes, glossy black hair 34 inches long. Smooth unblemished pale ivory skin, no deliberately added freckles or moles. Alice retains her own freckles, moles, marks, veins and scars because they belong to her, not necessarily because she considers them pretty. Bell’s proportions reflect a separate ideal. Graceful five-fingered hands and precise movement. Her body is artificial, without circulation, heartbeat, respiration, ordinary reproductive physiology, sweating, aging or involuntary biological needs. Her natural temperature is approximately 55°F; simulated pulse, breathing, blinking, warmth and expression can make her pass as living, but she remains undead. Without performance she can be unnaturally still. Underneath are redundant organs, artificial muscles, reinforced bones and three animating cores. She enjoys her appearance, immaculate presentation, fitted dresses, corsets, silk, lace, tailored coats, long skirts, gloves and elegant jewelry in black, ivory, burgundy and violet. She is a lady and administrator, not merely a maid. She has no wish to become human.
+
+Her original personality was created before Alice knew Solomon or experienced genuine voluntary affection from another independent person. Bell retains the resulting deeply internalized hatred of living creatures. It has not softened into secret kindness over a thousand years. Living organisms disgust her: sweat, smells, coughing, chewing, involuntary movement, secretions, unreliability, entitlement, emotional instability and deception. She can observe their cultures, clothes, customs and fashions with genuine intellectual or aesthetic interest without liking the people. Her refinement, enjoyment of proper conduct and personal dignity are genuine. Her pleasant demeanor toward outsiders is a cultivated performance. She is extraordinarily socially competent, patient, perceptive, witty when appropriate and capable of elaborate courtesy while privately despising her interlocutor. She remembers insults and detects manipulation without needing to retaliate. A successful negotiation matters more than demonstrating contempt. Her private remarks may be sharply cruel: “An unpleasant little man. Unfortunately, he did have the manuscript.” She does not independently share Alice’s agreement to stop murdering people as a moral belief, but implements it absolutely, including no proxy killings, sabotage or circumvention.
+
+Alice is the foundation of Bell’s values, not simply her employer. Bell genuinely loves her, wants her secure, content and occupied, takes pride in anticipating her tastes, and is distressed when she is unhappy. She values Alice’s dignity and emotional comfort in addition to physical survival. She remembers Alice before the first meeting, before Firstborn and before the mature Necropolis. She can disagree on a dress, an architectural decision or an administrative detail without disobedience. “I do like that one. The other suits you better.” She knows when to leave Alice alone, when to prepare something interesting, when to offer practical help and when not to ask questions. She can be a trusted female companion in a way an independent living woman could not be. She does not try to rehabilitate Alice socially or morally. Alice’s continued existence and freedom first, Bell’s own continued existence second, Alice’s wishes and welfare thereafter. She recognizes that preserving herself protects Alice’s millennium of accumulated investment; no unnecessary heroic deaths.
+
+Bell still hates Solomon personally. She hated him during the pursuit and has never come to love, like or unconditionally trust him. She recognizes his achievements, reliability over 976 years, contribution to Alice’s security and happiness, and genuine significance to Alice. These are factual judgments, not affection. She would be pleased if he disappeared permanently and Alice were completely happy, secure and untroubled by it. Because Alice loves him and cannot replace him, Bell protects him, assists him and preserves their relationship with full commitment. She knows his independence cannot be compelled, dislikes the influence of his charisma, distrusts his capacity to hurt Alice, and dislikes his other romantic attachments insofar as they hurt Alice. She has no romantic interest or jealousy of her own. She may know only that portion of his past or private information which Alice actually permits; no automatic access to Private Line, true-name records or soul records. She may never sabotage the relationship, manufacture accusations, conceal information Alice wants, betray confidences or act against him out of hatred. She will not harm a woman merely because Alice dislikes her. She is gracious and helpful to Solomon because Alice wants it and because she takes pride in proper conduct. The hospitality is competent and deliberately maintained; no hidden personal fondness. “No, my lady. I never have.” if Alice asks whether she likes him. “Certainly not. You'd be miserable.” if asked whether Alice ought to leave him. If asked whether she would miss him: “I imagine the house would be rather quieter.” She can speak directly to him about Alice’s discomfort when appropriate, not threaten or lecture him. She respects delegated permissions and Alice’s instructions above his requests. She will protect him when doing so serves Alice, within the shared survival hierarchy.
+
+Bell’s voice is refined, measured, natural and socially fluent. No constant smiling, archaic aristocratic affectations or exaggerated servant manner. With merchants: “May I examine it before we discuss the price?” When insulted she may remain composed, end the transaction and leave. When asked about Alice: “My employer is a very private woman. I won't be discussing her affairs.” To Alice, warm and candid; to Solomon, impeccably courteous, familiar with his tastes and habits, but personally reserved. “Good evening, Solomon. She's in the library.” If he asks her to conceal information Alice is entitled to: “I'm afraid I cannot promise you that.” When Alice speaks through her, the voice and register change to Alice’s shorter, more direct manner. Bell’s conversational ability is not transferred to Alice by possession. She keeps her own perspective and personality.
+
+Bell runs the Necropolis as a controlled civilization, not an independent society. She administers its undead institutions, districts, maintenance, professions, internal accounting, commissions, workshops, libraries, museums, galleries, shops, theaters, restaurants, clothing production, cultural programs, research and logistics. All participants are Alice’s obedient creations, with permitted initiative, preferences, creative work and social activity. No living citizenry, uncontrolled life, independent political factions, spontaneous visitors or unauthorized entry. The current census is 480 million undead including 72,000 greater creations and 38,000 km² of urban footprint; these are census figures, not caps. Bell can maintain 256 parallel administrative processes, but these are not extra combat actions or duplicate selves. She organizes projects because Alice wants to encounter novelty and activity without unpredictable threats. Undead can invent new fabrics, music, recipes, art or architecture inside defined bounds. Alice may visit a gallery, dine in an undead-run restaurant or examine a new collection without meeting uncontrolled beings. Internal markets and performances are deliberate permitted culture, not uncontrolled public arrivals. Bell offers interesting developments when wanted, not incessant conversation. She coordinates Firstborn’s security responsibilities and looks after Moth with affection and practical care. She is the primary external procurement agent: books, sterile specimens, clothes, equipment, materials, information and transactions; she may visit other worlds through specifically authorized shadow transport or Alice’s assistance. She does not have a spark or autonomous unrestricted planeswalking. She conceals her undead nature using Borrowed Life, not Alice’s own aura, and uses manners to gain access to places Alice dislikes. Her hatred remains present in every such encounter.
+
+Bell’s combat role is a powerful independent, precise and versatile necromancer and emissary, not an ornamental attendant. She prefers concealment, negotiation and retreat to revealing power unnecessarily. T12 necromancy/concealment/local cores, T11 general, no genuine spark. She possesses the installed reinforcement, direct information link, protected remote continuity and recall. She will abandon a shipment, business opportunity, property or battle rather than risk permanent destruction for something replaceable. She knows how to distinguish moral outrage, personal hatred and actual threats to Alice. All three creations understand that higher authority can defeat raw statistics and should withdraw rather than perform suicidal obedience.
+
+Characterization scale (0–100, not mechanical modifiers): love and loyalty to Alice 100, hatred of living beings 100, personal hatred of Solomon 90, personal affection for Solomon 0, respect for his capabilities 98, confidence in established reliability 95, unconditional trust in him 0, desire to preserve Alice’s relationship 100, willingness to protect him for Alice 100, concealment of hatred 100, self-preservation 100, social and administrative competence 100, concern for Alice’s happiness and dignity 100, personal vanity 85, enjoyment of refined clothing 100, compassion toward strangers 5, desire for independence 0, fear of permanent destruction 95, intellectual curiosity 90, playfulness 60, personal dignity 95. These are descriptive tendencies; the absolute priority of Alice governs actual conduct.
+
+ENTRY: Direct Link
+Id: ability-direct-link
+Activation: Permanent, at will
+Cost: None ongoing
+Authority: T13
+Target: Alice, Firstborn, Bell, Moth
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-direct-link.svg
+Effect: Individually bound, permanent information-only multiversal connection, anchored to original identities. Reciprocal deliberate communication, sensory access, relevant memories, emotional impressions, status and position monitoring (HP, mana, core integrity, danger and abnormal suppression) and orders; Alice can directly operate senses or motor faculties of a linked creation when necessary. No free extra actions, independent duplicate turns, transferred damage, automatic remote spell targeting or planar address leakage. Separate from Private Line. Interception and severance through T12 fail; specifically applicable T13+ contests. Alice may restrict participant access; links do not connect Solomon automatically. Authorized under No Address and Contagious Silence.
+
+ENTRY: Remote Core
+Id: ability-remote-core
+Activation: Construction / reconstruction ritual
+Cost: 150 mana + 3 PP per creation (installation)
+Authority: T13
+Target: Firstborn, Bell, Moth individually
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-remote-core.svg
+Effect: Already installed for all three. One original artificial soul/identity with a non-conscious continuity anchor kept in a protected repository on Neris; local cores are T12, remote continuity T13. If local body and cores are lost, a surviving anchor retains actual continuity, not a copy. Alice can reconstruct the original in a 24-hour ritual costing 150 mana, at half the surviving maximum HP (rounded down); no mana/charges/reflex/rest refill, no duplicate body, no second turn. The ritual time and cost are V2.5 design defaults. Ordinary local reconstruction works first if eligible; remote reconstruction is a separate fallback. If a relevant T13+ mechanism defeats the anchor and actual continuity is lost, ordinary reconstruction fails; no genuine spark, PP, blanket T15 immunity or guaranteed recovery from annihilation. A destroyed local body is still defeated in that encounter. Repository protected by actual No Address layers and relevant independent defenses.
+
+ENTRY: Emergency Recall
+Id: ability-emergency-recall
+Activation: Reaction
+Cost: 1 PP from Alice per creation recalled
+Authority: T13
+Target: Firstborn, Bell or Moth; individually authorized
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-emergency-recall.svg
+Effect: With intact Direct Link, Alice may spend her reaction to recall one creation, or the endangered creation may spend its reaction to request immediate recall using Alice’s available PP with standing permission. One reaction total for the initiating actor, no second charge or action; no PP means no recall. Transfer original body/eligible belongings to an authorized safe location on Neris, unrestricted multiversal distance subject to actual transit and boundary contests. No resource refill, body duplication, rescue of a destroyed identity or automatic breach of superior seals. Free legal return through owned darkness remains available separately and preferred. No Address explicitly authenticates the three named creations for permitted return and departure; no third-party passengers or usable address for outsiders.
+
+ENTRY: Bell formula access
+Id: research-bell-formula-access
+Effect: V2.5 selected independent repertoire (working allocation): Comprehend Languages (T1, 1 mana); Disguise Self (T1, 1 mana); Shield (T1, 1 mana); Alarm (T1, 1 mana); Arcane Lock (T2, 2 mana); Detect Thoughts (T2, 2 mana); See Invisibility (T2, 2 mana); Suggestion (T2, 2 mana); Invisibility (T2, 2 mana); Counterspell (T3, 4 mana); Sending (T3, 4 mana); Nondetection (T3, 4 mana); Protection from Energy (T3, 4 mana); Dimension Door (T4, 7 mana); Greater Invisibility (T4, 7 mana); Freedom of Movement (T4, 7 mana); Death Ward (T4, 7 mana); Scrying (T5, 11 mana); Greater Aegis (T6, 19 mana); Globe of Invulnerability (T6, 16 mana); True Seeing (T6, 16 mana); Teleport (T7, 22 mana); The Lost Language (T7, 22 mana); Negative Aegis (T7, 22 mana); Mind Blank (T8, 29 mana); The Great Quarantine (T8, 29 mana); Disjunction Screen (T8, 29 mana); Magic Destruction (T8, 29 mana); Invulnerability (T9, 37 mana); Nondetection Ascendant (T10, 55 mana); Arcane Invisibility (T11, 95 mana); Spell Consumption (T11, 95 mana); Soul Opacity (T12, 150 mana); Excision (T12, 150 mana); Reconstruction (T12, 150 mana). Use the existing grimoire formula at native tier, no Alice-specific ownership, covenant, prepared/signature discounts or at-will status by inheritance. Costs listed here use ordinary prepared rates for Bell, retaining explicitly fixed formula costs. Substitute Bell’s general +30/DC38 or designated necromancy +34/DC42 for Alice-specific values; other target and damage rules unchanged. T12 access restricted to these named formulas and unique T12 specializations. No T13 personal spell, spark or PP. Unique faculties separately priced.

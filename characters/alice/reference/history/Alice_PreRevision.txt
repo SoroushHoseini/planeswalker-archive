@@ -1,0 +1,2685 @@
+
+========================================================================================================
+00  IMMEDIATE REFERENCE
+========================================================================================================
+    NAME: Alice Mortimer
+    TITLE: Sovereign of the Planar Necropolis
+    ORIGIN: Accidental Planeswalker; necromantic sovereign
+    CLASS_LEVELS: Wizard 20 / Planeswalker 10
+    SUBCLASS: School of Necromancy
+    LEVEL: 30
+    HP: 350
+    BASE_AC: 22
+    UMBRELLA_AC: 22
+    SHIELD_AC: 27
+    INITIATIVE: 15
+    WALKING_SPEED: 30
+    FLIGHT_SPEED: 60
+    PROFICIENCY_BONUS: 9
+    SPELL_ATTACK: 19
+    SPELL_SAVE_DC: 27
+    BARDIC_INSPIRATION: 0
+    BARDIC_DIE: —
+    PLANESWALKER_POINTS: 10
+    EPIC_INVOCATIONS: 1
+    DEATH_CONTINGENCY: 1
+    LEGENDARY_RESILIENCE: 3
+    SIGNATURE_COUNT: 2
+    CONCENTRATION_SLOTS: 2
+    ATTUNEMENT_SLOTS: 6
+    OCCUPATION: Necromancer, collector and ruler of the Black Kingdom
+    KINGDOM_POPULATION: Approximately 1.2 million registered undead residents; up to 10,000 actively
+    commanded field undead
+    ELITE_CAPACITY: 12
+    QUICK_ABILITY: Crown of the Dead World
+    QUICK_WEAPON: Staff of Sepulchral Authority
+    PERSONALITY: Brilliant, precise, territorial, anti-social and contemptuous of most living beings.
+    Closely guarded affection and possessiveness toward Solomon Amiri; prefers patient research, elegant
+    black clothing and silent undead company. Her austerity is not an invitation to sociability.
+    RELATIONSHIP: Solomon has been her lover and intermittent companion for approximately six centuries; he
+    is an independent multiversal traveler and one of the rare people capable of contradicting or
+    outmaneuvering her without automatic submission.
+    SLOTS: TIER 1 = 6, TIER 2 = 6, TIER 3 = 6, TIER 4 = 6, TIER 5 = 5, TIER 6 = 5, TIER 7 = 4, TIER 8 = 4,
+    TIER 9 = 4
+    COUNTS: 65 prepared; 10 cantrips; 2 signatures; 9 epic; 42 archived
+
+========================================================================================================
+01  ATTRIBUTES & SKILLS
+========================================================================================================
+    STR: score 12 / modifier +1 / save +1
+    DEX: score 22 / modifier +6 / save +6
+    CON: score 26 / modifier +8 / save +8
+    INT: score 30 / modifier +10 / save +19
+    WIS: score 24 / modifier +7 / save +16
+    CHA: score 22 / modifier +6 / save +6
+    ACROBATICS: DEX +6
+    ANIMAL HANDLING: WIS +7
+    ARCANA: INT +28 EXPERTISE
+    ATHLETICS: STR +1
+    DECEPTION: CHA +6
+    HISTORY: INT +28 EXPERTISE
+    INSIGHT: WIS +16
+    INTIMIDATION: CHA +6
+    INVESTIGATION: INT +28 EXPERTISE
+    MEDICINE: WIS +7
+    NATURE: INT +10
+    PERCEPTION: WIS +16
+    PERFORMANCE: CHA +6
+    PERSUASION: CHA +6
+    RELIGION: INT +28 EXPERTISE
+    SLEIGHT OF HAND: DEX +6
+    STEALTH: DEX +6
+    SURVIVAL: WIS +7
+
+========================================================================================================
+02  WIZARD MASTERY
+========================================================================================================
+
+  Spellbook and Scribing
+    ACTIVATION: Downtime / scribing
+    TARGET: Wizard spells discovered or researched
+    DURATION: Permanent entry
+    COST: Research, components, ink and time
+    EFFECT: Maintains hundreds of researched wizard spells in the Grimoire of Ten Thousand Names and backup
+    grimoires. Sixty-five daily preparations do not limit the number of spells recorded in her books.
+
+  Archmage Spellcasting
+    ACTIVATION: 1 action per normal action spell
+    TARGET: Prepared wizard spell
+    DURATION: As spell
+    COST: Spell slot, unless feature says otherwise
+    EFFECT: Intelligence 30; spell attack +19; spell save DC 27; 65 prepared spells, 10 cantrips, 4 ninth-
+    level slots. May cast two separate one-action leveled spells in a turn through Archmage Chronometry,
+    subject to the bonus-action spell restriction.
+
+  Wizard Ritual Adept
+    ACTIVATION: Spell ritual time + 10 minutes
+    TARGET: Ritual-tag wizard spell in spellbook
+    DURATION: As spell
+    COST: No spell slot
+    EFFECT: Casts ritual wizard spells directly from her spellbook without preparing them. Other archive
+    spells require ordinary preparation or an explicitly granted ability.
+
+  Greater Arcane Recovery
+    ACTIVATION: During short rest
+    TARGET: Self
+    DURATION: Instant
+    COST: Once per long rest
+    EFFECT: Recover expended spell slots whose combined tiers total no more than 15, with no slot above tier
+    5. Cannot exceed maximum capacity.
+
+  Deep Arcane Recovery
+    ACTIVATION: During short rest
+    TARGET: Self
+    DURATION: Instant
+    COST: Once per long rest
+    EFFECT: Recover one expended tier-6, tier-7 or tier-8 spell slot; separate from Greater Arcane Recovery.
+
+  Greater Spell Mastery
+    ACTIVATION: As normal spell casting
+    TARGET: Shield, False Life, Misty Step, Blindness/Deafness
+    DURATION: As spell
+    COST: At will at lowest spell tier
+    EFFECT: Each of these four prepared spells may be cast at its minimum spell tier without spending a
+    slot. A free Misty Step is still a bonus-action spell and triggers ordinary spellcasting limits.
+
+  Supreme Signature Spells
+    ACTIVATION: As normal spell casting
+    TARGET: Animate Dead, Counterspell, Blight, Danse Macabre
+    DURATION: As spell
+    COST: One free lowest-tier casting of EACH per short rest
+    EFFECT: Each named prepared spell may be cast once for free per short rest: Animate Dead (tier 3),
+    Counterspell (3), Blight (4), Danse Macabre (5). Subsequent casts cost ordinary slots.
+
+  Perfected Wish Architecture
+    ACTIVATION: When Wish duplicates a spell
+    TARGET: One spell of tier 8 or lower
+    DURATION: As duplicated spell
+    COST: Once per long rest; normal tier-9 Wish slot
+    EFFECT: Treat the duplicated spell as though cast using an eighth-tier slot if it has legal higher-slot
+    scaling. Does not duplicate ninth-tier magic, upgrade spells without upcasting benefits, or remove Wish
+    risks for non-duplication uses.
+
+========================================================================================================
+03  SCHOOL OF NECROMANCY
+========================================================================================================
+
+  Inured to Undeath Ascendant
+    ACTIVATION: Passive
+    TARGET: Self
+    DURATION: Permanent
+    COST: None
+    EFFECT: Resistance to necrotic damage; immune to reductions of maximum hit points from ordinary
+    necromancy. Epic or divine necromancy can overcome this defense.
+
+  Deathless Research
+    ACTIVATION: Eight-hour ritual
+    TARGET: One studied corpse or soul signature
+    DURATION: Permanent knowledge
+    COST: One research rite per site per day
+    EFFECT: Extracts practical memories surrounding death, identifying provenance and cause of death without
+    guaranteeing ownership of, control over, or return of a freely departed soul.
+
+  Grim Harvest Ascendant
+    ACTIVATION: On killing an enemy with wizard spell
+    TARGET: Self
+    DURATION: Instant
+    COST: Once per turn
+    EFFECT: Regain hit points equal to three times the spell tier if the killing spell is necromancy, or
+    twice the spell tier otherwise (minimum one). Provides no recovery from constructs or undead.
+
+  Undead Thralls Imperium
+    ACTIVATION: On creating or binding ordinary undead
+    TARGET: Controlled skeletons, zombies and similar minions
+    DURATION: Persistent
+    COST: Eligible bodies, components and command supply
+    EFFECT: Ordinary undead gain 60 + wizard level (90) bonus maximum HP and +9 on qualifying attacks.
+    Resolve army formations separately rather than giving each minion its own turn on Alice’s initiative.
+
+  Death Command Network
+    ACTIVATION: 1 bonus action
+    TARGET: Up to 12 elite undead slots across the same plane
+    DURATION: Until new orders
+    COST: One bonus action; no PP
+    EFFECT: Coordinates up to twelve elite undead (approximately CR 15–20 using approved templates; one
+    crafted CR-25 sovereign champion occupies three of these twelve elite slots) through a shared command
+    network. The necropolis also supports up to 10,000 actively commanded ordinary undead, dependent on
+    supply, corpses and infrastructure. The population of lesser resident dead may be much larger; those
+    residents do not all become independent combat actions.
+
+  Necromantic Reclamation
+    ACTIVATION: Reaction when eligible hostile dies
+    TARGET: Hostile CR 5+ dying within 120 ft
+    DURATION: Instant
+    COST: Three uses per long rest
+    EFFECT: Recover one expended tier-1, tier-2 or tier-3 spell slot. Sacrificed, summoned or farmed
+    creatures do not qualify. Does not restore ninth-level spell slots.
+
+  Command Undead Sovereign
+    ACTIVATION: 1 action
+    TARGET: One undead within 120 ft
+    DURATION: While domination persists
+    COST: One use per long rest per major target
+    EFFECT: Target makes a Charisma save against DC 27. Very intelligent or powerful undead may repeat
+    saves; Legendary Resistance and comparable epic defenses apply. This is not unconditional control of
+    rival liches or sovereign undead.
+
+  Black Kingdom
+    ACTIVATION: 30 days to establish; 1 action to direct
+    TARGET: Up to 100 square miles around one prepared necropolis
+    DURATION: Until anchors are destroyed
+    COST: One site; maintained necromantic infrastructure
+    EFFECT: Within the bound dominion, undead obey long-range orders and relay their senses through
+    lieutenants. Local dead rise only when properly bound; ordinary resurrection of marked dead is impeded.
+    Destroying its anchors dismantles the network. Immense resident populations are administratively
+    organized; the actively deployable 10,000-unit cap remains.
+
+  Funeral Census
+    ACTIVATION: Passive while within Black Kingdom
+    TARGET: Marked corpses, bound dead and necropolis residents
+    DURATION: Continuous
+    COST: None within prepared domain
+    EFFECT: Know the number and general distribution of her registered dead, identify failed command links
+    and detect unauthorized necromantic control. Provides no universal sensing of unbound living creatures
+    or souls outside the necropolis.
+
+========================================================================================================
+04  EPIC FACULTIES
+========================================================================================================
+
+  Multiversal Adaptation
+    ACTIVATION: Passive
+    TARGET: Self
+    DURATION: Permanent
+    COST: None
+    EFFECT: Requires no air, food or water and withstands vacuum and ordinary extreme pressure and
+    temperature. Deliberately hostile epic environments may still overcome this adaptation.
+
+  Linguistic Attunement
+    ACTIVATION: Passive
+    TARGET: Intelligible speech in conversational range
+    DURATION: Permanent
+    COST: None
+    EFFECT: Understands spoken languages and can be understood by listeners who possess language; texts,
+    sealed scripts and ciphers still require deciphering.
+
+  Legendary Resilience
+    ACTIVATION: On failed saving throw
+    TARGET: Self
+    DURATION: Instant
+    COST: Three uses per long rest
+    EFFECT: Convert a failed saving throw into a success. Specifically defined absolute effects may require
+    higher-order defenses.
+
+  Archmage Recollection
+    ACTIVATION: Ten uninterrupted minutes
+    TARGET: Self
+    DURATION: Instant on completion
+    COST: Once per long rest
+    EFFECT: Recover one expended ninth-level spell slot, without exceeding the four-slot base maximum.
+
+  Necrotic Sovereignty
+    ACTIVATION: Passive, or as part of casting
+    TARGET: Necromancy damage spells
+    DURATION: Spell duration
+    COST: Immunity conversion 3 times per long rest
+    EFFECT: Ignore resistance to necrotic damage. When a creature is immune, treat immunity as resistance
+    for one spell, up to three times per long rest. Other immunities and protections remain.
+
+  Dual Concentration
+    ACTIVATION: Passive
+    TARGET: Self
+    DURATION: Persistent
+    COST: None
+    EFFECT: Maintain two spells requiring concentration simultaneously. Resolve each threatened
+    concentration saving throw separately, with advantage.
+
+  Archmage Chronometry
+    ACTIVATION: Passive
+    TARGET: Self
+    DURATION: Every turn
+    COST: None
+    EFFECT: Take two unrestricted normal actions each turn, but only one bonus action, one reaction and
+    ordinary movement. Bonus-action spellcasting restrictions remain. Grants no Local Reversion or
+    independent time rewriting.
+
+  Phylactic Failsafe
+    ACTIVATION: Automatic when otherwise killed
+    TARGET: Self; prepared extratemporal replacement vessel
+    DURATION: Instant
+    COST: One use per long rest; a viable prepared vessel
+    EFFECT: Transfer life to a prepared replacement body and restore 175 hit points. This is not lichdom.
+    Soul sealing, destroyed vessels or comparable epic restraints can prevent activation.
+
+  Anticipatory Calculation
+    ACTIVATION: Passive
+    TARGET: Initiative checks
+    DURATION: Persistent
+    COST: None
+    EFFECT: Add the full +9 proficiency bonus to initiative rolls by modeling probable openings. Initiative
+    is +15 (Dexterity +6 plus proficiency +9); does not add proficiency to unrelated untrained checks.
+
+  Throne of Many Voices
+    ACTIVATION: Passive while linked to necropolis
+    TARGET: Undead command intelligence
+    DURATION: Persistent
+    COST: None
+    EFFECT: Receive interpreted field reports from connected elite undead without individually perceiving
+    every sight or sound. Cannot simultaneously personally control the actions of thousands of bodies in one
+    combat round.
+
+  Sepulchral Interposition
+    ACTIVATION: Reaction after attack targets Alice, before damage
+    TARGET: One bound undead bodyguard within 30 ft
+    DURATION: One triggering attack or targeted spell
+    COST: 1 Planeswalker Point; bodyguard must be able to reach the path
+    EFFECT: A controlled undead bodyguard physically interposes itself against a weapon attack or single-
+    target projectile or spell aimed at Alice, becoming the new target if legal. Resolve the attack against
+    the bodyguard’s AC or saving throw, as appropriate. Cannot redirect area effects, mind-only effects with
+    no physical vector or attacks for which no legal intervening space exists. Competes with Shield,
+    Counterspell and other reactions.
+
+  Distributed Personhood
+    ACTIVATION: Reaction when affected by psychic damage or mental coercion
+    TARGET: Self and one prepared, controlled soul-shell undead within 120 ft
+    DURATION: Instant
+    COST: 2 Planeswalker Points and destruction of the soul-shell; once per short rest
+    EFFECT: Alice stores a partition of her thoughts in a prepared bound undead. As a reaction when she
+    would take psychic damage or acquire charmed, frightened, confused or dominated effects, destroy the
+    soul-shell and redirect that instance of psychic damage and those mental conditions into it. Does not
+    prevent force or other nonpsychic damage from the same effect, and cannot be used without an available
+    prepared soul-shell or when reactions are prevented. This is an epic countermeasure, not permanent
+    blanket immunity.
+
+========================================================================================================
+05  PLANESWALKER DISCIPLINES
+========================================================================================================
+
+  Planeswalk
+    ACTIVATION: 1 action
+    TARGET: Self plus up to ten willing creatures within 30 ft
+    DURATION: Instant
+    COST: 3 Planeswalker Points
+    EFFECT: Travel between planes or universes to a known destination or identifiable planar signature,
+    carrying ordinary equipment. Exceptional planar barriers can contest the transition.
+
+  Dimensional Passage
+    ACTIVATION: 1 action
+    TARGET: Self and willing allies within 30 ft
+    DURATION: Instant
+    COST: 1 Planeswalker Point
+    EFFECT: Travel substantial distance within a plane to a known or identifiable location; arbitrary blind
+    coordinates are unreliable.
+
+  Planar Sanctuary
+    ACTIVATION: 1 action
+    TARGET: Self and up to ten willing allies within 30 ft
+    DURATION: 24 hours
+    COST: 2 Planeswalker Points
+    EFFECT: Adapt beneficiaries to foreign atmospheres, pressure and natural planar hazards. Does not
+    protect from deliberate attacks, spells or creatures.
+
+  Planar Anchor
+    ACTIVATION: 1 action
+    TARGET: 60-ft-radius region within 60 ft
+    DURATION: Up to one hour
+    COST: 2 Planeswalker Points
+    EFFECT: Hampers teleportation, portals, banishment, summons and forced planar displacement. Comparable
+    epic magic can contest or penetrate the anchor.
+
+  Graveside Transit
+    ACTIVATION: 1 bonus action
+    TARGET: Self to a prepared grave-anchor on same plane within one mile
+    DURATION: Instant
+    COST: 1 Planeswalker Point
+    EFFECT: Step between two grave-markers whose locations are both known and properly prepared. Cannot
+    enter anti-teleportation wards without defeating their protections. The technique cannot teleport freely
+    to any unprepared location.
+
+  Anchor of Returning Bones
+    ACTIVATION: 1 action
+    TARGET: Up to 12 elite undead connected to a grave-anchor
+    DURATION: Instant
+    COST: 2 Planeswalker Points
+    EFFECT: Recall chosen bound elite undead to an established grave-anchor on the same plane; does not
+    restore destroyed undead or move free-willed creatures.
+
+  Death-Signature Survey
+    ACTIVATION: 1 action
+    TARGET: A 1-mile radius on the current plane
+    DURATION: 10 minutes
+    COST: 1 Planeswalker Point
+    EFFECT: Detect significant necromantic fissures, active soul prisons, mass graves and unusual death-
+    energy concentrations. Does not reveal all concealed souls or pierce stronger epic occlusion.
+
+========================================================================================================
+06  SPELLCASTING OVERVIEW
+========================================================================================================
+    SLOTS: TIER 1: 6 (8 prepared), TIER 2: 6 (8 prepared), TIER 3: 6 (8 prepared), TIER 4: 6 (7 prepared),
+    TIER 5: 5 (8 prepared), TIER 6: 5 (8 prepared), TIER 7: 4 (7 prepared), TIER 8: 4 (5 prepared), TIER 9:
+    4 (6 prepared)
+    PREPARED AND RITUALS: 65 prepared; wizard ritual-tag archived spells can be ritual-cast without
+    preparation; 10 cantrips at will; 9 epic spells share one invocation per long rest
+
+========================================================================================================
+07  ASCENDANT CANTRIPS
+========================================================================================================
+
+  Chill Touch  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: creature
+    DURATION: Instant; healing block 1 round
+    CONCENTRATION: no
+    SAVE: Spell attack +19
+    DAMAGE: 6d8 necrotic
+    COST: At will; no slot
+    EFFECT: Ranged spell attack, 6d8 necrotic; target cannot regain HP until next turn; undead attacker
+    disadvantaged.
+    MORTIMER MASTERY: If the victim dies before the start of Alice’s next turn, its corpse remains
+    detectable to her within 1 mile for 24 hours unless obscured by epic necromancy or planar sealing. The
+    damage and healing block remain unchanged.
+
+  Toll the Dead  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: WIS DC 27
+    DAMAGE: 6d8 / 6d12 necrotic
+    COST: At will; no slot
+    EFFECT: Wisdom save, 6d8 necrotic or 6d12 if target missing any HP.
+    MORTIMER MASTERY: On a failed save, Alice may also imprint a silent funerary mark for 1 minute. The mark
+    identifies the creature to her controlled undead on the same plane within 120 ft; it does not
+    automatically reveal its location or overcome invisibility.
+
+  Mind Sliver  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Instant; penalty until next turn
+    CONCENTRATION: no
+    SAVE: INT DC 27
+    DAMAGE: 6d6 psychic
+    COST: At will; no slot
+    EFFECT: Intelligence save, 6d6 psychic; target subtracts 1d6 from next save before following turn ends .
+    MORTIMER MASTERY: On a failed Intelligence save, Alice can also detect the target’s immediate intended
+    action until the end of its next turn; this conveys a fleeting impulse, not private memories.
+
+  Ray of Frost  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Instant; slow 1 round
+    CONCENTRATION: no
+    SAVE: Spell attack +19
+    DAMAGE: 6d8 cold
+    COST: At will; no slot
+    EFFECT: Ranged spell attack, 6d8 cold; speed reduced by 20 ft until next turn .
+    MORTIMER MASTERY: On a hit, she can spread pale grave-rime across one contiguous 10-ft square adjacent
+    to the target; the square is difficult terrain until the start of her next turn. The spell’s ordinary
+    attack and slowing effects still apply.
+
+  Fire Bolt  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: creature/object
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: Spell attack +19
+    DAMAGE: 6d10 fire
+    COST: At will; no slot
+    EFFECT: Ranged spell attack for 6d10 fire; ignites unattended flammable objects.
+    MORTIMER MASTERY: Alice chooses ordinary flame or lightless corpse-fire; both deal fire damage. Corpse-
+    fire illuminates no area but still ignites eligible unattended flammable objects.
+
+  Minor Illusion  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: 10-ft cube
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: At will; no slot
+    EFFECT: Create one stationary image or one sound occupying no more than a 10-foot cube within 60 feet.
+    Investigation or physical interaction may reveal it; the effect has no substance.
+    MORTIMER MASTERY: Alice can precisely imitate a corpse’s apparent appearance, recorded last breath or an
+    unattended burial object within the 10-ft cube. The image remains stationary; no automatic physical
+    movement or independent mind is created.
+
+  Prestidigitation  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: minor sensory/object effect
+    DURATION: Up to 1 hour
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: At will; no slot
+    EFFECT: Clean, warm, flavor, color, small trick; retain 6 minor sustained effects .
+    MORTIMER MASTERY: Her six sustained minor effects may also preserve a corpse’s outward grooming, remove
+    bloodstains from fabric, mute the odor of decay on a small object, or keep a prepared meal warm. These
+    effects do not prevent biological decay or generate nutrition.
+
+  Mage Hand  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: hand lifting <=50 lb
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: At will; no slot
+    EFFECT: Remotely move unattended objects with action; increased epic lifting capacity.
+    MORTIMER MASTERY: Alice may maintain up to three spectral hands with a combined lifting capacity of 50
+    lb. Directing the hands to perform a coordinated manipulation still uses her action; none can attack.
+
+  Mending  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: Touch
+    TARGET: 3-ft crack
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: At will; no slot
+    EFFECT: As one action, repair one break or tear no greater than 3 feet in any one dimension in an
+    inanimate object. This does not automatically restore destroyed enchantments.
+    MORTIMER MASTERY: May rejoin a broken, nonliving skeletal frame as if it were an object, but cannot
+    animate it, restore a missing soul or repair an artifact’s destroyed magic. The maximum break is still 3
+    ft.
+
+  Message  |  TIER 0  |  AT WILL
+    CAST: Action
+    RANGE: 300 ft
+    TARGET: creature
+    DURATION: 1 round
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: At will; no slot
+    EFFECT: Whisper a short, private message to one creature within 300 feet and permit a brief reply.
+    Barriers and wards may impede communication.
+    MORTIMER MASTERY: When all recipients are her controlled undead within 300 ft, Alice can send the same
+    brief message to up to twelve of them at once; ordinary living recipients still use the single-target
+    version.
+
+========================================================================================================
+08  PREPARED GRIMOIRE
+========================================================================================================
+
+-------------------------------------------------------------------------------------------------------
+TIER 1 / 8 PREPARED / 6 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Shield  |  TIER 1  |  PREPARED
+    CAST: Reaction
+    RANGE: Self
+    TARGET: Self
+    DURATION: Until start of next turn
+    CONCENTRATION: no
+    SAVE: None
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: +5 AC against triggering attack and other attacks; negate Magic Missile.
+
+  Absorb Elements  |  TIER 1  |  PREPARED
+    CAST: Reaction
+    RANGE: Self
+    TARGET: Self
+    DURATION: 1 round
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: 1d6 bonus elemental on next melee hit
+    COST: one eligible spell slot
+    EFFECT: Resist triggering acid, cold, fire, lightning or thunder; next melee hit gains 1d6 of that type.
+    HIGHER SLOTS: The additional damage on the first qualifying melee strike is 1d6 at level 1 and gains
+    +1d6 per higher slot.
+
+  Mage Armor  |  TIER 1  |  PREPARED
+    CAST: Action
+    RANGE: Touch
+    TARGET: willing creature
+    DURATION: 8 hours
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Unarmored AC becomes 13 + Dexterity modifier; no concentration.
+
+  Magic Missile  |  TIER 1  |  PREPARED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: 3 darts
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: None
+    DAMAGE: 1d4+1
+    COST: one eligible spell slot
+    EFFECT: Automatic force darts, 1d4+1 each; add dart per upcast level.
+    HIGHER SLOTS: Slot 1: 3 darts; 2: 4; 3: 5; 4: 6; 5: 7; 6: 8; 7: 9; 8: 10; 9: 11. Each dart deals 1d4+1
+    force.
+
+  False Life  |  TIER 1  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: Self
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: 1d4+4 temporary hit points
+    COST: one eligible spell slot
+    EFFECT: Gain 1d4+4 temporary HP at 1st level; increases with slot level.
+    HIGHER SLOTS: At slot level 1 gain 1d4+4 temporary HP; add +5 temporary HP per slot level above first.
+    Spell Mastery casts only its level-1 version free.
+
+  Find Familiar  |  TIER 1  |  PREPARED
+    CAST: 1 hour
+    RANGE: 10 ft
+    TARGET: spirit familiar
+    DURATION: Until dismissed
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Conjure useful scouting spirit in animal form; limited attacks and range.
+
+  Detect Magic  |  TIER 1  |  PREPARED
+    CAST: Action or ritual
+    RANGE: Self
+    TARGET: 30-ft radius
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Sense magical auras and their schools if visible.
+
+  Disguise Self  |  TIER 1  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: Self
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Alter visual appearance, not physical form; investigation may reveal.
+
+-------------------------------------------------------------------------------------------------------
+TIER 2 / 8 PREPARED / 6 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Misty Step  |  TIER 2  |  PREPARED
+    CAST: Bonus action
+    RANGE: Self
+    TARGET: 30-ft destination
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Teleport to visible unoccupied space.
+
+  Mirror Image  |  TIER 2  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: Self
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Three duplicates absorb qualifying attacks; no concentration.
+
+  Invisibility  |  TIER 2  |  PREPARED
+    CAST: Action
+    RANGE: Touch
+    TARGET: creature
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Invisible until attacks or casts; upcast adds targets.
+    HIGHER SLOTS: Add one target per spell-slot level above second (up to eight additional creatures at
+    level 9).
+
+  Suggestion  |  TIER 2  |  PREPARED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: 1 creature
+    DURATION: Concentration, up to 8 hr
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Wisdom save; compel reasonable-sounding course of action.
+
+  Detect Thoughts  |  TIER 2  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: 30 ft creatures
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Read surface thoughts; deeper probing against Wisdom save.
+
+  Web  |  TIER 2  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: 20-ft cube
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: DEX DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Area difficult terrain; Dexterity save or restrained; can escape with action.
+
+  Blindness/Deafness  |  TIER 2  |  PREPARED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: creature
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: CON DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Constitution save or blinded/deafened; repeat end turn; no concentration.
+    HIGHER SLOTS: One additional creature per slot above level 2; repeat Con save at end of each affected
+    turn.
+
+  Hold Person  |  TIER 2  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: humanoid
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Wisdom save or paralyzed; repeat end-of-turn saves.
+    HIGHER SLOTS: One additional humanoid per slot level above second, all within 30 feet of one another.
+
+-------------------------------------------------------------------------------------------------------
+TIER 3 / 8 PREPARED / 6 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Counterspell  |  TIER 3  |  PREPARED
+    CAST: Reaction
+    RANGE: 60 ft
+    TARGET: creature casting
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: INT check +10 vs DC 10 + enemy spell tier
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Interrupt qualifying spell; high-level casts may need spellcasting check. Automatically stop an
+    ordinary spell if the Counterspell slot is equal to or higher than that spell’s tier (subject to
+    specific exceptions).
+    ABILITY CHECK: Alice uses an Intelligence spellcasting ability check +10 against DC 10 + the opposing
+    spell’s tier if her own slot does not automatically defeat it. Her +19 spell attack modifier is not used
+    for this check.
+
+  Dispel Magic  |  TIER 3  |  PREPARED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: effect/object/creature
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: INT check +10 vs DC 10 + enemy spell tier
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: End applicable magic; high-level spell effects may require ability check. Dispel eligible spells
+    at or below the slot tier automatically; for higher tiers use Intelligence ability check +10 against DC
+    10 plus the opposing tier.
+    ABILITY CHECK: Alice uses an Intelligence spellcasting ability check +10 against DC 10 + the opposing
+    spell’s tier if her own slot does not automatically defeat it. Her +19 spell attack modifier is not used
+    for this check.
+
+  Fireball  |  TIER 3  |  PREPARED
+    CAST: Action
+    RANGE: 150 ft
+    TARGET: 20-ft-radius sphere
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: DEX DC 27
+    DAMAGE: 8d6 fire (tier 3)
+    COST: one eligible spell slot
+    EFFECT: 8d6 fire Dexterity save half; +1d6 per upcast level.
+    HIGHER SLOTS: At tiers 3/4/5/6/7/8/9: 8d6 / 9d6 / 10d6 / 11d6 / 12d6 / 13d6 / 14d6 fire.
+
+  Animate Dead  |  TIER 3  |  PREPARED
+    CAST: 1 minute
+    RANGE: 10 ft
+    TARGET: eligible bones/corpse
+    DURATION: Instant; control 24 hr
+    CONCENTRATION: no
+    SAVE: None
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Raise skeleton/zombie; spend magic periodically to retain control within the limits of Black
+    Kingdom command logistics..
+    HIGHER SLOTS: When cast using a tier 4+ slot, animate or reassert control over two additional bodies for
+    each slot tier above third, subject to eligible body/undead rules.
+    OPERATIONAL RULE: Undead Thralls Imperium modifies the durability and attack proficiency of controlled
+    ordinary undead. Does not generate extra independent combat actions on Alice’s initiative.
+
+  Hypnotic Pattern  |  TIER 3  |  PREPARED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: 30-ft cube
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Wisdom save; creatures charmed, incapacitated, speed 0; damage/shaking ends.
+
+  Slow  |  TIER 3  |  PREPARED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: up to 6 within 40-ft cube
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Wisdom save; halve speed, -2 AC, no reactions, restricted actions/spells.
+
+  Major Image  |  TIER 3  |  PREPARED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: 20-ft cube
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Convincing multi-sensory illusion; 6th+ legacy slot makes permanent, no concentration.
+    HIGHER SLOTS: At slot tier 6 or higher the illusion lasts until dispelled and no longer requires
+    concentration.
+
+  Bestow Curse  |  TIER 3  |  PREPARED
+    CAST: Action
+    RANGE: Touch
+    TARGET: creature
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Wisdom save; impose selected debilitating curse; upcast extends duration.
+    HIGHER SLOTS: 3rd: concentration 1 minute; 4th: concentration 10 minutes; 5th-6th: 8 hours without
+    concentration; 7th-8th: 24 hours without concentration; 9th: until dispelled, no concentration.
+
+-------------------------------------------------------------------------------------------------------
+TIER 4 / 7 PREPARED / 6 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Banishment  |  TIER 4  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: CHA DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Charisma save; exile; can send extraplanar target home after full duration.
+    HIGHER SLOTS: One additional target per slot above fourth. Concentrate for one minute to permanently
+    return an extraplanar creature to its native plane.
+
+  Dimension Door  |  TIER 4  |  PREPARED
+    CAST: Action
+    RANGE: 500 ft
+    TARGET: self plus willing ally
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Teleport to exact distance or described location within range.
+
+  Greater Invisibility  |  TIER 4  |  PREPARED
+    CAST: Action
+    RANGE: Touch
+    TARGET: creature
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Remain invisible when attacking or casting.
+
+  Blight  |  TIER 4  |  PREPARED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: creature or plant
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: CON DC 27
+    DAMAGE: 8d8
+    COST: one eligible spell slot
+    EFFECT: Constitution save; 8d8 necrotic, half success; plants vulnerable.
+    HIGHER SLOTS: At tiers 4/5/6/7/8/9: 8d8 / 9d8 / 10d8 / 11d8 / 12d8 / 13d8 necrotic.
+
+  Polymorph  |  TIER 4  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Transform into qualifying beast; unwilling Wisdom save.
+
+  Arcane Eye  |  TIER 4  |  PREPARED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: invisible sensor
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Remote mobile visual scouting sensor.
+
+  Confusion  |  TIER 4  |  PREPARED
+    CAST: Action
+    RANGE: 90 ft
+    TARGET: 10-ft-radius area
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Wisdom save; affected targets follow confusion behavior; upcast expands area.
+    HIGHER SLOTS: Sphere radius by slot: level 4 = 10 ft; 5 = 15 ft; 6 = 20 ft; 7 = 25 ft; 8 = 30 ft; 9 = 35
+    ft.
+
+-------------------------------------------------------------------------------------------------------
+TIER 5 / 8 PREPARED / 5 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Danse Macabre  |  TIER 5  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: up to 5 corpses
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: None
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Temporarily animate undead servants with enhanced attack/damage.
+    HIGHER SLOTS: At tiers 5/6/7/8/9: animate up to 5/7/9/11/13 temporary undead, subject to eligible
+    remains.
+
+  Negative Energy Flood  |  TIER 5  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: CON DC 27
+    DAMAGE: 5d12
+    COST: one eligible spell slot
+    EFFECT: Con save vs 5d12 necrotic; qualifying dead humanoid may rise as zombie.
+    HIGHER SLOTS: Necrotic damage increases by 1d12 per slot level above fifth.
+
+  Enervation  |  TIER 5  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: Ranged spell attack +19
+    DAMAGE: 4d8 necrotic at tier 5, recurring
+    COST: one eligible spell slot
+    EFFECT: Ranged attack; necrotic tether repeatedly damages and heals caster. A hit deals 4d8 necrotic and
+    can deal 4d8 again when Alice uses an action on later turns while maintaining concentration.
+    HIGHER SLOTS: Initial and subsequent necrotic damage increases by 1d8 per slot level above fifth.
+
+  Cloudkill  |  TIER 5  |  PREPARED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: 20-ft-radius sphere
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: 5d8 poison per exposure (tier 5)
+    COST: one eligible spell slot
+    EFFECT: Moving poisonous cloud damages on Con saves. At tier five, an affected creature makes a
+    Constitution save, taking 5d8 poison on a failure or half on success.
+    HIGHER SLOTS: Increase poison damage by 1d8 per spell-slot level above fifth.
+
+  Wall of Force  |  TIER 5  |  PREPARED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: barrier
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: None
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Invisible indestructible-to-ordinary-means planar wall/dome/sphere.
+
+  Scrying  |  TIER 5  |  PREPARED
+    CAST: 10 minutes
+    RANGE: Self
+    TARGET: distant creature/place
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Remote magical viewing, subject to target save and familiarity.
+
+  Dominate Person  |  TIER 5  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: humanoid
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Wisdom save; charm and telepathic commands, damage may repeat save.
+    HIGHER SLOTS: At tier 5: 1 minute; tier 6: 10 minutes; tier 7: 1 hour; tiers 8-9: 8 hours.
+
+  Telekinesis  |  TIER 5  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: object or creature
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Move up to 1000 lb or contest creature Strength with casting ability.
+
+-------------------------------------------------------------------------------------------------------
+TIER 6 / 8 PREPARED / 5 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Circle of Death  |  TIER 6  |  PREPARED
+    CAST: Action
+    RANGE: 150 ft
+    TARGET: 60-ft-radius sphere
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: CON DC 27
+    DAMAGE: 8d6
+    COST: one eligible spell slot
+    EFFECT: 8d6 necrotic, Constitution save half; large blast.
+    HIGHER SLOTS: At tiers 6/7/8/9: 8d6/10d6/12d6/14d6 necrotic.
+
+  Create Undead  |  TIER 6  |  PREPARED
+    CAST: 1 minute
+    RANGE: 10 ft
+    TARGET: corpses
+    DURATION: Instant; controlled 24 hr
+    CONCENTRATION: no
+    SAVE: None
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Raise higher-tier undead using suitable slot/materials; control normally temporary.
+    HIGHER SLOTS: Higher slots permit higher-tier undead and/or more bodies according to the source spell
+    table; ordinary 24-hour control and material requirements remain unless Black Kingdom infrastructure
+    applies.
+    OPERATIONAL RULE: Black Kingdom does not waive materials for every undead created outside the bound
+    domain; elite-control and ordinary-control caps still matter.
+
+  Soul Cage  |  TIER 6  |  PREPARED
+    CAST: Reaction to humanoid death
+    RANGE: 60 ft
+    TARGET: dying humanoid
+    DURATION: 8 hours or 6 uses
+    CONCENTRATION: no
+    SAVE: None (at death)
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Capture departing soul for limited interrogation, insight, life or vision; release eventually.
+
+  Magic Jar  |  TIER 6  |  PREPARED
+    CAST: 1 minute
+    RANGE: Self
+    TARGET: 100-ft control
+    DURATION: Until dispelled
+    CONCENTRATION: no
+    SAVE: CHA DC 27 on possession
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Project soul into vessel and possess humanoid under special rules.
+    OPERATIONAL RULE: Original soul and body rules still apply; destroying the jar or leaving Alice’s own
+    body unprotected can be fatal. Phylactic Failsafe is not a free escape from every soul trap.
+
+  Disintegrate  |  TIER 6  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: target creature/object
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: DEX DC 27
+    DAMAGE: 10d6+40
+    COST: one eligible spell slot
+    EFFECT: Dexterity save or 10d6+40 force; can turn killed targets to dust.
+    HIGHER SLOTS: At tiers 6/7/8/9: 10d6+40 / 13d6+40 / 16d6+40 / 19d6+40 force.
+
+  Chain Lightning  |  TIER 6  |  PREPARED
+    CAST: Action
+    RANGE: 150 ft
+    TARGET: up to 4 targets
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: DEX DC 27
+    DAMAGE: 10d8 lightning per target
+    COST: one eligible spell slot
+    EFFECT: Dex save; 10d8 lightning, half on success.
+    HIGHER SLOTS: Tier 6: initial + 3 secondary targets; 7: +4 secondary; 8: +5; 9: +6. Each takes 10d8
+    lightning on a failed Dex save, half on success.
+
+  Contingency  |  TIER 6  |  PREPARED
+    CAST: 10 minutes
+    RANGE: Self
+    TARGET: prepared spell
+    DURATION: 10 days
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Specify trigger that releases stored suitable 5th-or-lower spell.
+    OPERATIONAL RULE: Stored spell must be fifth tier or lower, with a casting time of one action, and must
+    target Alice; spell-level components are expended when Contingency is set.
+
+  Globe of Invulnerability  |  TIER 6  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: 10-ft-radius sphere
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Block spells of level 5 or lower cast from outside sphere; upcast better.
+    HIGHER SLOTS: Blocks spells of tier 5 or lower at tier 6, increasing the blocked spell tier by one per
+    slot above sixth (up to tier 8 spells at slot 9).
+
+-------------------------------------------------------------------------------------------------------
+TIER 7 / 7 PREPARED / 4 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Finger of Death  |  TIER 7  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: CON DC 27
+    DAMAGE: 7d8+30
+    COST: one eligible spell slot
+    EFFECT: Con save, 7d8+30 necrotic; qualifying killed humanoid rises as zombie.
+    HIGHER SLOTS: At tiers 7/8/9: 7d8+30 / 9d8+30 / 11d8+30 necrotic.
+
+  Forcecage  |  TIER 7  |  PREPARED
+    CAST: Action
+    RANGE: 100 ft
+    TARGET: 20-ft cage or 10-ft box
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: No initial save; Cha DC 27 to teleport
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: No ordinary initial save; prevents escape except qualifying magic/Cha save.
+
+  Teleport  |  TIER 7  |  PREPARED
+    CAST: Action
+    RANGE: 10 ft
+    TARGET: self plus 8 willing
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Transport across same plane; unfamiliar destinations risk mishaps.
+
+  Simulacrum  |  TIER 7  |  PREPARED
+    CAST: 12 hours
+    RANGE: Touch
+    TARGET: humanoid or beast
+    DURATION: Until destroyed
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Create magical duplicate with special resource limits.
+    OPERATIONAL RULE: A simulacrum does not regain expended spell slots under normal rules. Additional
+    duplicates require explicit adjudication; no infinite self-copy loops.
+
+  Plane Shift  |  TIER 7  |  PREPARED
+    CAST: Action
+    RANGE: Touch
+    TARGET: self + up to 8 willing OR enemy
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Transport to plane or banish unwilling with melee spell attack/save.
+
+  Project Image  |  TIER 7  |  PREPARED
+    CAST: Action
+    RANGE: 500 miles
+    TARGET: projected double
+    DURATION: Concentration, 1 day
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Control illusory duplicate and perceive/speak through it.
+
+  Reverse Gravity  |  TIER 7  |  PREPARED
+    CAST: Action
+    RANGE: 100 ft
+    TARGET: 50-ft radius 100-ft high cylinder
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Reverse gravity, sending creatures/objects upward.
+
+-------------------------------------------------------------------------------------------------------
+TIER 8 / 5 PREPARED / 4 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Demiplane  |  TIER 8  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: planar door
+    DURATION: 1-hour doorway
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Create/access persistent 30-ft extradimensional chamber.
+
+  Clone  |  TIER 8  |  PREPARED
+    CAST: 1 hour
+    RANGE: Touch
+    TARGET: flesh sample/vessel
+    DURATION: Matures after 120 days
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Grow replacement body that can receive willing soul after death.
+    OPERATIONAL RULE: A replacement body must mature 120 days, and a willing free soul can transfer upon
+    death. This spell is independent of the automatic Phylactic Failsafe and does not guarantee escape from
+    soul imprisonment.
+
+  Antimagic Field  |  TIER 8  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: 10-ft radius
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: None
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Suppress most ordinary magic in region, including user's own magic gear.
+    OPERATIONAL RULE: Suppresses Alice’s own magic items and spell effects within the field, so use
+    cautiously around her mantle, dress, grimoire and soul constructs.
+
+  Maze  |  TIER 8  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: 1 creature
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: No initial save; INT DC 20 to escape
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Trap target in extradimensional labyrinth; Intelligence check to escape.
+
+  Feeblemind  |  TIER 8  |  PREPARED
+    CAST: Action
+    RANGE: 150 ft
+    TARGET: creature
+    DURATION: Persistent until recovery
+    CONCENTRATION: no
+    SAVE: INT DC 27
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Intelligence save; profound intellectual/communication spellcasting impairment.
+
+-------------------------------------------------------------------------------------------------------
+TIER 9 / 6 PREPARED / 4 SLOTS
+-------------------------------------------------------------------------------------------------------
+
+  Wish  |  TIER 9  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: spell effect
+    DURATION: Varies
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Duplicate any <=8th-level spell without normal requirements; extraordinary effects risk stress.
+    OPERATIONAL RULE: Duplicating a spell of tier 8 or lower consumes only Wish’s tier-9 slot. Non-
+    duplication wishes risk stress and loss; Perfected Wish Architecture modifies eligible spell duplication
+    only.
+    DUPLICATION LIMIT: Wish duplicates eligible spells of tier 8 or lower. No tier-9 spell, Signature Rite,
+    or tier-10-to-12 epic invocation can be duplicated by its ordinary spell-replication option.
+
+  True Polymorph  |  TIER 9  |  PREPARED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: creature/object
+    DURATION: Concentration, 1 hr, may persist
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Transform creatures or objects into eligible forms; legacy persistent change.
+
+  Time Stop  |  TIER 9  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: Self
+    DURATION: Instant; 1d4+1 turns
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Take extra turns; ends if affecting other creatures/held objects or moving too far.
+
+  Gate  |  TIER 9  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: planar opening
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Create interplanar portal; sometimes summon named extraplanar creature.
+
+  Shapechange  |  TIER 9  |  PREPARED
+    CAST: Action
+    RANGE: Self
+    TARGET: Self
+    DURATION: Concentration, 1 hr
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Assume eligible nonunique creature form and retain qualifying capacities.
+
+  Power Word Kill  |  TIER 9  |  PREPARED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: 1 creature
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: None (HP threshold)
+    DAMAGE: —
+    COST: one eligible spell slot
+    EFFECT: Kill creature with <=100 HP instantly; no initial save.
+    HIGHER SLOTS: Does not gain benefits from upcasting; requires a level-9 slot unless an explicit
+    signature ability provides otherwise.
+    OPERATIONAL RULE: Target must have 100 or fewer current HP; no initial save. Does not inherently erase
+    or claim the soul.
+
+========================================================================================================
+09  SIGNATURE RITES
+========================================================================================================
+
+  Crown of the Dead World  |  TIER 9  |  SIGNATURE
+    CAST: 1 action
+    RANGE: 300 ft
+    TARGET: 300-ft-radius sphere
+    DURATION: Concentration, up to 10 min
+    CONCENTRATION: yes
+    SAVE: CON DC 27
+    DAMAGE: 10d10 necrotic per affected turn
+    COST: Tier-9 slot; once per long rest
+    EFFECT: Hostile living creatures beginning a turn inside the zone make a Constitution saving throw.
+    Failure: 10d10 necrotic; success: half. Allied undead gain 20 temporary HP at the beginning of each turn
+    and +2 on attack rolls. Up to 30 eligible humanoids slain in the region may rise as temporary undead.
+    Ordinary soul safeguards remain in effect.
+    HIGHER SLOTS: Tier 9 only; the area and temporary-undead cap do not scale with a higher slot.
+
+  Create Undead Sovereign  |  TIER 9  |  SIGNATURE
+    CAST: 30-day crafting ritual
+    RANGE: Prepared site
+    TARGET: One suitable corpse and soul signature, plus an engineered vessel
+    DURATION: Permanent while contract holds
+    CONCENTRATION: no
+    SAVE: Unwilling souls resist
+    DAMAGE: —
+    COST: Tier-9 slot on final day; major components; at most one champion
+    EFFECT: Create a unique undead champion no stronger than CR 25 using a suitable corpse or equivalent
+    vessel. Free-willed outsiders and unwilling divine-claimed souls may resist. The champion occupies three
+    of the twelve elite-command slots and cannot be duplicated indefinitely.
+    HIGHER SLOTS: Thirty-day ritual; no upcasting.
+
+========================================================================================================
+10  EPIC SPELLCASTING
+========================================================================================================
+
+TIER 10 / EPIC / SHARED INVOCATION
+
+  The Census of Final Breath  |  TIER 10  |  EPIC
+    CAST: 1 action
+    RANGE: 10 miles
+    TARGET: Named living and undead creatures Alice has personally examined
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: Epic concealment may contest
+    DAMAGE: —
+    COST: One tier-9 slot + 2 PP + shared epic invocation
+    EFFECT: Create a living mortuary register of up to 10,000 previously examined individuals in the region,
+    tracking whether each is alive, dying, dead or magically reanimated and identifying significant soul
+    displacement. Reveals neither private thoughts nor unexamined creatures; extrareal soul anchors may
+    provide misleading or incomplete entries.
+    HIGHER SLOTS: Cannot be upcast.
+
+  The Chamber of the Last Breath  |  TIER 10  |  EPIC
+    CAST: 1 action
+    RANGE: 600 ft
+    TARGET: 120-ft-radius sphere
+    DURATION: Concentration, 1 minute
+    CONCENTRATION: yes
+    SAVE: CON DC 27; repeat at start of each hostile turn
+    DAMAGE: 12d12 necrotic initially; 6d12 at start of turn
+    COST: One tier-9 slot + 2 PP + shared epic invocation
+    EFFECT: Every hostile living creature in the sphere makes a Constitution save when the chamber forms:
+    12d12 necrotic on failure or half on success. At the start of later turns in the area, repeat the save
+    against 6d12 necrotic, half on success. Allied undead inside restore 6d12 hit points at the beginning of
+    their turns; each can benefit only once per round. Necrotic Sovereignty applies as normal.
+    HIGHER SLOTS: Cannot be upcast.
+
+  The Procession Without End  |  TIER 10  |  EPIC
+    CAST: 1 minute
+    RANGE: 1 mile
+    TARGET: Remains within a one-mile radius
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: Formation-based; no individual attacks on Alice’s turn
+    COST: One tier-9 slot + 2 PP + shared epic invocation
+    EFFECT: Animate or conjure up to 5,000 temporary ordinary undead from eligible remains and mortuary
+    energy. Organize them into formations; resolve mass combat on formation initiatives. These formations
+    occupy the ordinary-undead field-capacity budget and dissolve after one hour. A barren site provides
+    only 500 spectral pallbearers unless prepared with grave anchors.
+    HIGHER SLOTS: Cannot be upcast.
+
+TIER 11 / EPIC / SHARED INVOCATION
+
+  The Dead Remember Their Names  |  TIER 11  |  EPIC
+    CAST: 10-minute ritual
+    RANGE: 100 miles
+    TARGET: Burial sites and willing/free lingering death echoes in region
+    DURATION: Instant research; record persists
+    CONCENTRATION: no
+    SAVE: Epic soul occlusion may contest
+    DAMAGE: —
+    COST: One tier-9 slot + 5 PP + shared epic invocation
+    EFFECT: Interrogate the residual history of death throughout the region, identifying buried cities,
+    catastrophe dates, the causes of great die-offs and the last actions of the dead when a surviving
+    imprint exists. The spell assembles a coherent chronicle from death echoes; it does not rewrite any
+    event, compel the living, or force a departed soul to return.
+    HIGHER SLOTS: Cannot be upcast.
+
+  The Crown of Bone and Night  |  TIER 11  |  EPIC
+    CAST: 1 action
+    RANGE: Self
+    TARGET: Three-mile-radius territory
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: Epic ward versus epic ward
+    DAMAGE: —
+    COST: One tier-9 slot + 5 PP + shared epic invocation
+    EFFECT: Establish a roaming necromantic dominion around Alice. Allied ordinary undead recover 15 hit
+    points at the start of each turn and gain +3 on attack rolls; elite undead recover 30 hit points once
+    per round. Newly dead eligible bodies may be bound into formations, subject to command capacity.
+    Resurrection, necromantic domination and corpse retrieval by enemies are contested by Alice’s
+    spellcasting ability check +19 against the opposing spellcaster’s check or an epic DC.
+    HIGHER SLOTS: Cannot be upcast.
+
+  Testament of the Unwilling King  |  TIER 11  |  EPIC
+    CAST: 1 action
+    RANGE: 300 ft
+    TARGET: One undead creature, even intelligent or legendary
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: CHA DC 27; repeat each turn, legendary resistance works
+    DAMAGE: —
+    COST: One tier-9 slot + 5 PP + shared epic invocation
+    EFFECT: Attempt to compel a single undead sovereign regardless of ordinary Command Undead intelligence
+    restrictions. On failure, the creature must obey tactical instructions for up to a minute and cannot use
+    its own command network to attack Alice; it repeats the Charisma saving throw at the end of each turn.
+    Epic soul sovereignty, external phylacteries and legendary resistance remain effective defenses. Does
+    not transfer ownership of a plane or permanently seize its army.
+    HIGHER SLOTS: Cannot be upcast.
+
+TIER 12 / EPIC / SHARED INVOCATION
+
+  The Mortuary Law  |  TIER 12  |  EPIC
+    CAST: 1-hour ritual
+    RANGE: Current plane
+    TARGET: All eligible new deaths on one designated plane
+    DURATION: 24 hours
+    CONCENTRATION: no
+    SAVE: Outside-plane divine or epic sovereignty may contest
+    DAMAGE: —
+    COST: One tier-9 slot + 8 PP + shared epic invocation; once per seven days
+    EFFECT: For one day, Alice may delay the departure of the newly deceased from the designated plane by up
+    to one hour and designate whether a willing soul is returned, released, or sheltered in an unoccupied
+    prepared vessel. She must still spend ordinary magic or materials to restore a body. The law cannot
+    resurrect those dead before casting, permanently seize unwilling independent souls, or override
+    protections anchored beyond the target plane without a successful epic contest.
+    HIGHER SLOTS: Cannot be upcast.
+
+  The City of the Absent  |  TIER 12  |  EPIC
+    CAST: 1-hour ritual
+    RANGE: 100 miles
+    TARGET: Up to 100 square miles of prepared territory
+    DURATION: 24 hours
+    CONCENTRATION: no
+    SAVE: Opposed epic planar defenses
+    DAMAGE: —
+    COST: One tier-9 slot + 8 PP + shared epic invocation
+    EFFECT: Unfold a prepared shadow copy of the necropolis’s wards, structures, workshops, grave routes and
+    logistics across a designated region. The projection can support up to 10,000 active ordinary undead and
+    twelve elites already committed to the campaign, without duplicating an existing creature or the
+    original city’s inhabitants. Destroying projected anchor obelisks collapses the projection. Original
+    structures and terrain return after duration; this is a temporary dominion projection, not a rewriting
+    of history.
+    HIGHER SLOTS: Cannot be upcast.
+
+  The Unburied Name  |  TIER 12  |  EPIC
+    CAST: 1 action
+    RANGE: 120 ft
+    TARGET: One creature with an ascertainable body-soul connection
+    DURATION: Instant damage; wound until epic restoration
+    CONCENTRATION: no
+    SAVE: CON DC 27; half on success; Legendary Resilience works
+    DAMAGE: 40d12 necrotic + 20d12 force
+    COST: One tier-9 slot + 8 PP + shared epic invocation
+    EFFECT: Expose the target’s continuity between body, soul and the moment of death. On a failed
+    Constitution save, take 40d12 necrotic plus 20d12 force; half damage on success. If the target fails,
+    hit points lost to the spell cannot be restored by ordinary regeneration or resurrection, including True
+    Resurrection, until an epic restoration or successful unbinding ends the wound. The effect does not
+    erase an external soul anchor or automatically kill an independently multiversal entity. Necrotic
+    Sovereignty interacts with damage immunity as usual.
+    HIGHER SLOTS: Cannot be upcast.
+
+========================================================================================================
+11  ARCANE ARCHIVE
+========================================================================================================
+    WISH SHORTLIST: Greater Restoration (tier 5), Revivify (tier 3), Raise Dead (tier 5), Resurrection (tier
+    7), Regenerate (tier 7), Heal (tier 6), Death Ward (tier 4), Clone (tier 8), Hallow (tier 5)
+
+TIER 1 / ARCHIVED
+
+  Comprehend Languages  |  TIER 1  |  ARCHIVED
+    CAST: Action or ritual
+    RANGE: Self
+    TARGET: Self
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Understand literal meanings of spoken and written languages.
+
+  Identify  |  TIER 1  |  ARCHIVED
+    CAST: 1 minute or ritual
+    RANGE: Touch
+    TARGET: item or creature
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Determine ordinary magical properties, operation and some active effects.
+
+  Feather Fall  |  TIER 1  |  ARCHIVED
+    CAST: Reaction
+    RANGE: 60 ft
+    TARGET: up to 5 falling creatures
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Slow falls and prevent ordinary fall damage.
+
+  Protection from Evil and Good  |  TIER 1  |  ARCHIVED
+    CAST: Action
+    RANGE: Touch
+    TARGET: creature
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Defense against aberrations, celestials, elementals, fey, fiends and undead; affects attacks and
+    possession/charm/fright.
+
+  Fog Cloud  |  TIER 1  |  ARCHIVED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: 20-ft radius
+    DURATION: Concentration, 1 hour
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Heavily obscure area; higher slots expand radius.
+    HIGHER SLOTS: Radius +20 ft for each slot level above first.
+
+  Grease  |  TIER 1  |  ARCHIVED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: 10-ft square
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: DEX DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Create slippery difficult terrain; Dexterity save or fall prone.
+
+TIER 2 / ARCHIVED
+
+  Rime's Binding Ice  |  TIER 2  |  ARCHIVED
+    CAST: Action
+    RANGE: Self
+    TARGET: 30-ft cone
+    DURATION: Instant; ice until cleared
+    CONCENTRATION: no
+    SAVE: CON DC 27
+    DAMAGE: 3d8 cold
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Constitution save; 3d8 cold, speed 0 until action removes ice on failure.
+
+  Locate Object  |  TIER 2  |  ARCHIVED
+    CAST: Action
+    RANGE: Self
+    TARGET: object within 1000 ft
+    DURATION: Concentration, 10 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Know direction of familiar/described qualifying object.
+
+  See Invisibility  |  TIER 2  |  ARCHIVED
+    CAST: Action
+    RANGE: Self
+    TARGET: Self
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: See invisible creatures and into Ethereal Plane.
+
+  Silvery Barbs  |  TIER 2  |  ARCHIVED
+    CAST: Reaction
+    RANGE: 60 ft
+    TARGET: triggering creature plus ally
+    DURATION: Instant; advantage <=1 min
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Force successful d20 to reroll and use lower; grant another creature advantage.
+
+TIER 3 / ARCHIVED
+
+  Sending  |  TIER 3  |  ARCHIVED
+    CAST: Action
+    RANGE: Unlimited
+    TARGET: known creature
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Transmit 25 words and receive immediate reply, possible planar failure.
+
+  Glyph of Warding  |  TIER 3  |  ARCHIVED
+    CAST: 1 hour
+    RANGE: Touch
+    TARGET: inscribed surface/object
+    DURATION: Until activated/dispelled
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Create explosive magical glyph or spell storage; movement restrictions apply.
+    HIGHER SLOTS: Spell glyph may store a spell of matching or lower tier than the slot used to cast the
+    glyph, subject to component rules.
+
+TIER 4 / ARCHIVED
+
+  Fabricate  |  TIER 4  |  ARCHIVED
+    CAST: 10 minutes
+    RANGE: 120 ft
+    TARGET: raw materials
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Convert materials into finished objects; tool proficiency for fine goods.
+
+  Private Sanctum  |  TIER 4  |  ARCHIVED
+    CAST: 10 minutes
+    RANGE: 120 ft
+    TARGET: up to 100-ft cube
+    DURATION: 24 hours
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Protect region from selected magical surveillance/dimensional access.
+    HIGHER SLOTS: Higher-level casting extends duration: 4th 24 hr, 5th 1 week, 6th 1 month, 7th 1 year, 8th
+    until dispelled; long-term recasts as original rules.
+
+  Stone Shape  |  TIER 4  |  ARCHIVED
+    CAST: Action
+    RANGE: Touch
+    TARGET: stone up to 5-ft cube
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Reshape stone, create passage/opening or new object.
+
+  Phantasmal Killer  |  TIER 4  |  ARCHIVED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: 1 creature
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Wisdom save; terrifying illusion, frightened and psychic damage.
+
+TIER 5 / ARCHIVED
+
+  Modify Memory  |  TIER 5  |  ARCHIVED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: creature
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Alter episode of memory after Wisdom save; level determines historical scope.
+
+  Creation  |  TIER 5  |  ARCHIVED
+    CAST: 1 minute
+    RANGE: 30 ft
+    TARGET: object
+    DURATION: Variable
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Create temporary physical matter; duration varies by substance.
+
+  Legend Lore  |  TIER 5  |  ARCHIVED
+    CAST: 10 minutes
+    RANGE: Self
+    TARGET: named legend
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Receive lore about legendary person, object or location.
+
+  Contact Other Plane  |  TIER 5  |  ARCHIVED
+    CAST: 1 minute or ritual
+    RANGE: Self
+    TARGET: Self
+    DURATION: 1 minute
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Ask extraplanar entity 5 questions; mental risk.
+
+  Passwall  |  TIER 5  |  ARCHIVED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: solid surface
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Open temporary passage through nonmagical wall.
+
+  Hold Monster  |  TIER 5  |  ARCHIVED
+    CAST: Action
+    RANGE: 90 ft
+    TARGET: creature
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Wisdom save or paralyzed; repeat end-turn saves.
+    HIGHER SLOTS: One additional target per slot above fifth, all within 30 feet of one another.
+
+  Seeming  |  TIER 5  |  ARCHIVED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: any number visible creatures
+    DURATION: 8 hours
+    CONCENTRATION: no
+    SAVE: CHA DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Alter appearances; unwilling Charisma save; no concentration.
+
+TIER 6 / ARCHIVED
+
+  Mass Suggestion  |  TIER 6  |  ARCHIVED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: up to 12 creatures
+    DURATION: 24 hours
+    CONCENTRATION: no
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Wisdom save; impose reasonable-sounding action without concentration.
+    HIGHER SLOTS: Tier 6: 24 hours; 7: 10 days; 8: 30 days; 9: 1 year and 1 day.
+
+  True Seeing  |  TIER 6  |  ARCHIVED
+    CAST: Action
+    RANGE: Touch
+    TARGET: creature
+    DURATION: 1 hour
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Grant Truesight 120 ft.
+
+  Programmed Illusion  |  TIER 6  |  ARCHIVED
+    CAST: Action
+    RANGE: 120 ft
+    TARGET: up to 30-ft cube
+    DURATION: Until dispelled
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Store scripted sensory illusion triggered by circumstances, repeated after delay.
+
+  Scatter  |  TIER 6  |  ARCHIVED
+    CAST: Action
+    RANGE: 30 ft
+    TARGET: up to 5 visible creatures
+    DURATION: Instant
+    CONCENTRATION: no
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Wisdom save if unwilling; place targets in visible free spaces within 120 ft.
+
+  Sunbeam  |  TIER 6  |  ARCHIVED
+    CAST: Action
+    RANGE: Self
+    TARGET: 60-ft line
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: CON DC 27
+    DAMAGE: 6d8 radiant
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: 6d8 radiant and blind on Constitution save; repeat with action.
+
+TIER 7 / ARCHIVED
+
+  Etherealness  |  TIER 7  |  ARCHIVED
+    CAST: Action
+    RANGE: Self
+    TARGET: Self
+    DURATION: 8 hours
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Enter Border Ethereal and move through material obstructions.
+
+  Sequester  |  TIER 7  |  ARCHIVED
+    CAST: Action
+    RANGE: Touch
+    TARGET: object or willing creature
+    DURATION: Until dispelled
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Invisible, undetectable suspension with conditional ending.
+
+  Mirage Arcane  |  TIER 7  |  ARCHIVED
+    CAST: 10 minutes
+    RANGE: Sight
+    TARGET: up to 1 square mile
+    DURATION: 10 days
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Large-scale believable terrain illusion with tactile interaction.
+
+  Magnificent Mansion  |  TIER 7  |  ARCHIVED
+    CAST: 1 minute
+    RANGE: 300 ft
+    TARGET: portal to residence
+    DURATION: 24 hours
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Extradimensional furnished mansion, meals and servants.
+
+TIER 8 / ARCHIVED
+
+  Mind Blank  |  TIER 8  |  ARCHIVED
+    CAST: Action
+    RANGE: Touch
+    TARGET: willing creature
+    DURATION: 24 hours
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Shield mind from psychic harm, divination, and charm.
+
+  Control Weather  |  TIER 8  |  ARCHIVED
+    CAST: 10 minutes
+    RANGE: Self
+    TARGET: radius 5 miles
+    DURATION: Concentration, 8 hr
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Alter precipitation, temperature and wind with transition time.
+    HIGHER SLOTS: Does not improve by higher slots.
+
+  Antipathy/Sympathy  |  TIER 8  |  ARCHIVED
+    CAST: 1 hour
+    RANGE: 60 ft
+    TARGET: creature/object/area
+    DURATION: 10 days
+    CONCENTRATION: no
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Repel or attract selected creature type with Wisdom saves.
+
+  Dominate Monster  |  TIER 8  |  ARCHIVED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: creature
+    DURATION: Concentration, 1 hr
+    CONCENTRATION: yes
+    SAVE: WIS DC 27
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Wisdom save; charm and direct telepathic control; damage may repeat save.
+
+  Sunburst  |  TIER 8  |  ARCHIVED
+    CAST: Action
+    RANGE: 150 ft
+    TARGET: 60-ft-radius sphere
+    DURATION: Instant; blindness 1 min
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: 12d6 radiant
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: 12d6 radiant Con save half; may blind creatures.
+
+  Earthquake  |  TIER 8  |  ARCHIVED
+    CAST: Action
+    RANGE: 500 ft
+    TARGET: 100-ft radius
+    DURATION: Concentration, 1 min
+    CONCENTRATION: yes
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Terrain fissures, prone checks, structural damage, widespread tremors.
+
+  Power Word Stun  |  TIER 8  |  ARCHIVED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: 1 creature
+    DURATION: Until save
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Stun eligible target with <=150 HP without initial save; repeated Con saves.
+
+TIER 9 / ARCHIVED
+
+  Foresight  |  TIER 9  |  ARCHIVED
+    CAST: 1 minute
+    RANGE: Touch
+    TARGET: willing creature
+    DURATION: 8 hours
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Advantage on attacks, checks and saves; attackers disadvantage; no concentration.
+
+  Prismatic Wall  |  TIER 9  |  ARCHIVED
+    CAST: Action
+    RANGE: 60 ft
+    TARGET: wall or sphere
+    DURATION: 10 minutes
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: —
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Seven-layer magical barrier; powerful dangerous defenses.
+    WALL LAYER: RED: Dex save; 10d6 fire (half on success). Stops nonmagical ranged attacks. Destroy with
+    >=25 cold damage.
+    WALL LAYER: ORANGE: Dex save; 10d6 acid (half on success). Stops magical ranged attacks. Destroy with
+    strong wind.
+    WALL LAYER: YELLOW: Dex save; 10d6 lightning (half on success). Destroy with >=60 force damage.
+    WALL LAYER: GREEN: Dex save; 10d6 poison (half on success). Destroy with Passwall or qualifying higher
+    portal spell.
+    WALL LAYER: BLUE: Dex save; 10d6 cold (half on success). Destroy with >=25 fire damage.
+    WALL LAYER: INDIGO: Dex save or restrained. Con save each turn; 3 failures petrify, 3 successes end.
+    Blocks spells through wall; destroy with Daylight or equivalent.
+    WALL LAYER: VIOLET: Dex save or blinded; Wis save at start of caster's next turn; failure sends creature
+    to another plane. Destroy with Dispel Magic or equivalent dispelling effect.
+
+  Psychic Scream  |  TIER 9  |  ARCHIVED
+    CAST: Action
+    RANGE: 90 ft
+    TARGET: up to 10 creatures
+    DURATION: Instant; stun until save
+    CONCENTRATION: no
+    SAVE: —
+    DAMAGE: 14d6 psychic
+    COST: spell slot if cast normally; ritual without slot when eligible
+    EFFECT: Int save vs 14d6 psychic and stun; repeat saves, no concentration.
+
+========================================================================================================
+12  ATTUNED EQUIPMENT
+========================================================================================================
+
+  Grimoire of Ten Thousand Names
+    TIER: ARTIFACT
+    ATTUNEMENT: Yes (major slot)
+    ACTIVATION: Ritual/action according to spell
+    RANGE: Self; spell research
+    CHARGES: 1 casting of Create Undead at tier 8 per day
+    RECHARGE: Dawn
+    EFFECT: Holds hundreds of wizard spells, necromantic observations, soul diagrams and annotated research.
+    Allows one daily tier-8 Create Undead without spending a slot. The printed spell attack +19 and save DC
+    27 are Alice’s baseline; the grimoire does not silently add an unlisted +3 to those totals.
+    LIMITS: Scribing requires research, resources and time. Prohibited magic and unique epic spells must be
+    individually acquired.
+    PROPERTIES: Binds pages against theft and casual scrying; Extraordinary protections still require proper
+    components
+
+  Vesper Mantle
+    TIER: LEGENDARY
+    ATTUNEMENT: Yes (major slot)
+    ACTIVATION: Passive
+    RANGE: Self
+    CHARGES: No charges
+    RECHARGE: Continuous
+    EFFECT: A translucent black-silver mantle produces 60-ft concentration-free flight and resistance to
+    force damage. Its +3 protective ward raises the AC furnished by a dress-compatible Mage Armor effect
+    (13+Dex 6) to AC 22. It attaches to gown shoulders without obscuring its tailored lines.
+    LIMITS: Antimagic can suppress flight, force resistance and ward. Wearing another body-armor system may
+    change base AC.
+    PROPERTIES: AC = 13 + 6 Dex + 3 ward = 22; Flight 60 ft hover
+
+  Soul Atlas
+    TIER: LEGENDARY
+    ATTUNEMENT: Yes (major slot)
+    ACTIVATION: 1 action
+    RANGE: Known burial planes and registered necropolis nodes
+    CHARGES: 1 Scrying per day
+    RECHARGE: Dawn
+    EFFECT: Tracks soul-linked places, grave anchors, funerary routes and bound necropolis nodes. Cast
+    Scrying once per day without a slot. Provides an indexed record of known souls, not universal access to
+    every departed soul.
+    LIMITS: Epic soul privacy and inaccessible planes can hide records.
+    PROPERTIES: Connected to the city registry; Automatically indexes new registered burials
+
+  Band of Arcane Recall
+    TIER: LEGENDARY
+    ATTUNEMENT: Yes (major slot)
+    ACTIVATION: 1 bonus action
+    RANGE: Self
+    CHARGES: 3 slot-recovery charges per day
+    RECHARGE: Dawn
+    EFFECT: Recover one expended tier-5-or-lower wizard spell slot per charge, never exceeding the original
+    slot maximum. Independent of Greater and Deep Arcane Recovery.
+    LIMITS: Does not recharge ninth-level magic or Planeswalker Points.
+    PROPERTIES: Polished black platinum with inset smoky quartz
+
+  Mortimer’s Black Reliquary Gown
+    TIER: ARTIFACT
+    ATTUNEMENT: Yes (major slot)
+    ACTIVATION: Passive; shape command 1 bonus action
+    RANGE: Self
+    CHARGES: One radiant-shunt charge per long rest
+    RECHARGE: Long rest
+    EFFECT: A fitted, deep-black silk-crepe and velvet evening gown with a structured bodice, low sculpted
+    neckline, narrow waist and floor-length skirt with an unobtrusive walking slit. It emphasizes Alice’s
+    lean figure and full bust rather than concealing her shape. The fabric is self-tailoring, self-cleaning,
+    resistant to cuts and ash, and can change within black-on-black lace, velvet and satin styles. When
+    Alice takes radiant damage, she can expend its charge as a reaction to gain resistance to that instance
+    of radiant damage. The gown functions as suitable clothing for the mantle’s unarmored AC calculation.
+    LIMITS: No independent +AC bonus: the printed AC 22 already comes from mantle and Mage Armor-equivalent
+    ward. Antimagic suppresses its protective enchantments, not the physical gown.
+    PROPERTIES: Artifact fashion and field garment; Fits over soul-jewelry and beneath the Vesper Mantle
+
+========================================================================================================
+13  WEAPONS & ARTIFACTS
+========================================================================================================
+
+  Staff of Sepulchral Authority
+    TIER: ARTIFACT
+    ATTUNEMENT: Yes (major slot)
+    ACTIVATION: 1 melee action, or 1 action to command
+    ATTACK_BONUS: +13
+    DAMAGE: 1d6+4 (versatile 1d8+4)
+    DAMAGE_TYPE: magical bludgeoning
+    REACH: 5 ft
+    RANGE: Melee
+    ATTACKS_PER_ACTION: 1
+    EXTRA_DAMAGE: On empowered strike: +4d10 necrotic
+    CHARGES: 3 domination charges; 3 strike charges
+    RECHARGE: All domination charges at dawn; 3 strike charges at dawn
+    PROPERTIES: Wizard arcane focus; Staff +3; Strength +1; proficiency +9; +3 item; Can be held during
+    spellcasting
+    PHYSICAL STRIKE: One-handed staff attack +13, 1d6+4 bludgeoning; two-handed versatile strike 1d8+4. On a
+    hit, spend one strike charge for an additional 4d10 necrotic damage. Ordinary reactions and attack rules
+    apply.
+    SEPULCHRAL AUTHORITY: Spend one domination charge as an action to target undead within 60 ft with
+    Dominate Monster against undead only, save DC 27. Duration one minute. Legendary Resistance and epic
+    soul autonomy still apply; the staff does not automatically seize intelligent undead rulers.
+    BONE MARSHAL: When held, Alice can issue Death Command Network instructions through the staff as her
+    normal bonus action. It does not increase the twelve-elite cap or the 10,000 field-ordinary-undead cap.
+    LIMITS: No automatic control of undead immune to domination; effects suppressed in an antimagic field.
+
+  Funeral Thorn
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: 1 weapon attack (action)
+    ATTACK_BONUS: +18
+    DAMAGE: 1d4+9
+    DAMAGE_TYPE: magical piercing
+    REACH: 5 ft
+    RANGE: 60/180 ft thrown; returns on hit or miss
+    ATTACKS_PER_ACTION: 1
+    EXTRA_DAMAGE: 8d8 necrotic when a charge is spent
+    CHARGES: 5 blackglass venom charges
+    RECHARGE: All five charges at dawn
+    PROPERTIES: +3 precision hairpin/throwing stiletto; Dexterity +6 and proficiency +9 included; Returns to
+    hand after thrown strike
+    NEEDLE STRIKE: Hit: 1d4+9 magical piercing. It may be thrown up to 60 feet without long-range
+    disadvantage (maximum 180 feet).
+    FUNERARY TOXIN: Spend one charge on a hit for 8d8 necrotic damage and suppress the target’s ordinary
+    hit-point regeneration until the end of Alice’s next turn. A creature killed by this empowered strike
+    retains a visible spectral death-signature detectable by Alice for one day.
+    COURTLY CONCEALMENT: The thorn can serve as an ornate onyx hairpin. It does not automatically bypass
+    magical searches or exceptional truesight.
+    LIMITS: Legendary and epic necromantic protections still apply; no ninth-level dispelling or permanent
+    body-soul erosion.
+
+========================================================================================================
+14  UTILITY EQUIPMENT
+========================================================================================================
+
+  Censer of Lesser Servitors
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: 1 minute
+    RANGE: Up to twelve eligible nearby corpses
+    CHARGES: 1/day
+    RECHARGE: Dawn
+    EFFECT: Raise up to twelve weak skeletal assistants for twenty-four hours. They count toward ordinary
+    undead supply and command capacity; they cannot cast spells.
+    LIMITS: Requires suitable bodies. Their service does not expand elite command slots.
+
+  Necropolis Key
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: 1 action
+    RANGE: Prepared portal to the necropolis
+    CHARGES: 1/day
+    RECHARGE: Dawn
+    EFFECT: Open a gate to a registered entrance of Alice’s necropolis for up to one hour without expending
+    a spell slot. The portal is visible and can be guarded.
+    LIMITS: Hostile planar seals can block the key; cannot summon arbitrary named entities.
+
+  Cartographer’s Planar Compass
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: 1 action
+    RANGE: Known planar reference
+    CHARGES: At will, maintained up to ten minutes
+    RECHARGE: At will
+    EFFECT: Indicates bearings toward studied planar landmarks and detects major dimensional distortions.
+    Useful when following Solomon’s maps, but does not reveal unknown coordinates.
+    LIMITS: Cannot reshape planar geography or discover an entirely unknown coordinate.
+
+  Restorative Ampoules x6
+    TIER: RARE
+    ATTUNEMENT: No
+    ACTIVATION: 1 action
+    RANGE: Self or adjacent ally
+    CHARGES: Six single-use ampoules
+    RECHARGE: Consumable
+    EFFECT: Each consumed ampoule restores 8d8+10 HP. The ampoules have padded blackglass holders in a
+    temperature-stable case.
+    LIMITS: Do not regrow lost limbs, reverse soul damage or remove curses.
+
+  Emergency Escape Sigils x3
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: Reaction after taking damage
+    RANGE: Self + one willing creature within 5 ft
+    CHARGES: Three consumable sigils
+    RECHARGE: Consumable
+    EFFECT: Consume one sigil to teleport both eligible travelers to a seen unoccupied point within 100 ft.
+    LIMITS: Cannot bypass dimensional lockdown or carry unwilling travelers.
+
+  Mourning Comb of Impeccable Arrangement
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: At will
+    RANGE: Self; hair and dress details
+    CHARGES: At will
+    RECHARGE: Continuous
+    EFFECT: Restores Alice’s meticulous hair arrangement, removes dust and straightens ribbons in one
+    second. Can disguise silver pins beneath black curls or arrange them precisely. Useful in the laboratory
+    and at private dinners.
+    LIMITS: Cannot repair a scalp wound or undo a supernatural change to her body.
+
+  Midnight Lace Gloves
+    TIER: RARE
+    ATTUNEMENT: No
+    ACTIVATION: Passive; 1 action to remove
+    RANGE: Self
+    CHARGES: At will
+    RECHARGE: Continuous
+    EFFECT: Fitted lace gloves prevent ordinary blood, dust and embalming fluid from staining skin or silk.
+    Finger movements remain precise enough for somatic spellcasting and surgical work.
+    LIMITS: Do not remove the need for material components or protect from direct magical attacks.
+
+  Black Pearl Earring Pair
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: 1 bonus action to tune
+    RANGE: Controlled undead within one mile
+    CHARGES: Unlimited while within same plane
+    RECHARGE: Continuous
+    EFFECT: Quietly relay one brief instruction through Alice’s Death Command Network and warn of severed
+    command links. They do not grant an additional bonus action and cannot override active enemy domination.
+    LIMITS: No interplanar real-time army control without separate Planeswalker intervention.
+
+  Veil of Funeral Silence
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: 1 action
+    RANGE: 20-ft-radius room around veil
+    CHARGES: One 1-hour activation per dawn
+    RECHARGE: Dawn
+    EFFECT: Wrap a private room in silent funerary wards. Living voices remain audible to invited occupants;
+    outside scrying, ordinary eavesdropping and most sound transmission are impeded.
+    LIMITS: Comparable epic divination or a permitted Planeswalker can contest.
+
+  Tea Service for Two
+    TIER: MAGIC ITEM
+    ATTUNEMENT: No
+    ACTIVATION: 1 minute to lay table
+    RANGE: 10-ft radius around set table
+    CHARGES: 2/day
+    RECHARGE: Dawn
+    EFFECT: A delicate black porcelain and silver tea service keeps drinks at perfect temperature, supplies
+    mundane refreshments from a stocked cabinet, and establishes safe breathable atmosphere for up to two
+    living guests for two hours.
+    LIMITS: Only protects the table area from environmental conditions, not deliberate attacks or the entire
+    necropolis.
+
+  Exquisite Court Wardrobe
+    TIER: TREASURE
+    ATTUNEMENT: No
+    ACTIVATION: Manual
+    RANGE: Stored in extradimensional garment cases
+    CHARGES: No charges
+    RECHARGE: N/A
+    EFFECT: Twelve tailored black dresses, velvet cloaks, silk underlayers, intricately fitted bodices,
+    ornate shoes, black pearls, onyx hairpieces, mourning jewelry and interchangeable lace sleeves. Includes
+    travel clothes and practical work aprons she dislikes wearing when receiving guests.
+    LIMITS: Mundane wardrobe pieces have no cumulative AC or attunement effects.
+
+  Necropolis Anchor Obelisks
+    TIER: EPIC INFRASTRUCTURE
+    ATTUNEMENT: No
+    ACTIVATION: 30-day construction, maintained through Death Command Network
+    RANGE: One 100-sq-mile necropolis
+    CHARGES: Fixed network
+    RECHARGE: Maintained
+    EFFECT: Forty-nine keyed basalt obelisks sustain the Black Kingdom command lattice, resident dead
+    registry and environmental protections. Destroyed nodes reduce coverage and open gaps in the undead
+    logistics network.
+    LIMITS: Not portable; opponents can target vulnerable nodes.
+
+  Blackglass Surgical Instrumentarium
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: Manual, during 10-minute surgical preparation
+    RANGE: Touch; corpse or undead vessel
+    CHARGES: At will
+    RECHARGE: Continuous
+    EFFECT: A locking case of enchanted scalpels, needle drills, bone saws, forceps, suture silk and
+    preservation prisms. Alice gains +5 on Medicine checks to study cadaver anatomy or restore damaged
+    undead bodies in a properly equipped laboratory.
+    LIMITS: Cannot heal living creatures without appropriate treatment, material, and time; does not replace
+    Clone or Raise Dead.
+
+  Shroud of the Uncounted
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: 1 action to deploy over remains
+    RANGE: One eligible corpse within 30 ft
+    CHARGES: 3 shroud charges
+    RECHARGE: All charges at dusk
+    EFFECT: A ribboned black silk burial shroud stabilizes a body against decay for 30 days per charge and
+    preserves ordinary necromantic reagents. A preserved body remains eligible for subsequent ordinary
+    necromancy.
+    LIMITS: Does not bind a departing soul or defeat resurrection protections.
+
+  Sable Slippers of the Quiet Procession
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: Passive
+    RANGE: Self
+    CHARGES: At will
+    RECHARGE: Continuous
+    EFFECT: Elegant narrow-heeled black slippers make her steps silent and prevent footprints on ordinary
+    floors, grave dust and ash. They retain perfect traction on marble and stairways while leaving the dress
+    and mantle unobstructed.
+    LIMITS: Creatures can still detect Alice visually, magically or through disturbed objects.
+
+  The Bell Without a Clapper
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: 1 action
+    RANGE: 60-ft-radius sphere within 120 ft
+    CHARGES: 3 uses per dawn
+    RECHARGE: Dawn
+    EFFECT: Set a temporary pocket of magical silence lasting up to ten minutes without concentration. Alice
+    chooses up to twelve registered undead to continue hearing the Death Command Network through its magical
+    channel.
+    LIMITS: The sphere also prevents Alice from using ordinary verbal spell components while she remains
+    inside it.
+
+  Mortuary Seal Set x12
+    TIER: RARE
+    ATTUNEMENT: No
+    ACTIVATION: 1 minute to affix
+    RANGE: A corpse or burial vessel
+    CHARGES: Twelve single-use seals
+    RECHARGE: Consumable
+    EFFECT: Each lead-and-onyx seal marks one corpse as registered property of the Black Kingdom and warns
+    Alice through the Soul Atlas if it is disturbed while on the same plane. The seal does not itself
+    reanimate or command a corpse.
+    LIMITS: Epic grave tampering and antimagic effects can bypass or destroy a seal.
+
+  Living Guest Ward Tokens x12
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: 1 action
+    RANGE: One willing living creature touched
+    CHARGES: 12 tokens; each grants one daily protection
+    RECHARGE: Recharge of protection at dawn; tokens persistent
+    EFFECT: A token allows its bearer to breathe safely and ignore ordinary hostile atmospheric, pressure
+    and low-level necrotic environmental conditions within Alice’s necropolis for twenty-four hours. Useful
+    for the rare guests she elects to accommodate.
+    LIMITS: Does not protect against deliberate attacks, magical area damage or the most heavily restricted
+    soul laboratories.
+
+  Mourning Mirror of Prior Faces
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: 1 minute of uninterrupted examination
+    RANGE: One eligible dead face or skull within 10 ft
+    CHARGES: 2 uses per day
+    RECHARGE: Dawn
+    EFFECT: Displays an accurately reconstructed image of the dead creature’s face shortly before death,
+    with clothing as surviving residual memory permits. Useful for identification, historical comparison and
+    forensic records.
+    LIMITS: Cannot access a soul or reveal events absent from the death imprint.
+
+  Hearse of the Nocturne
+    TIER: LEGENDARY
+    ATTUNEMENT: No
+    ACTIVATION: 1 action to call; controlled undead driver
+    RANGE: Prepared road or grave-route on same plane
+    CHARGES: At will at prepared anchors
+    RECHARGE: Continuous
+    EFFECT: An enclosed black-lacquered funeral carriage drawn by four tireless spectral horses; seats six
+    and protects occupants from rain, ordinary temperature and curious observers. Travels 90 ft per round
+    over roads, 60 ft over rough terrain. Alice can summon it at any registered necropolis gate.
+    LIMITS: Not a planar transport spell; cannot cross an ocean or sealed dimensional boundary without other
+    magic.
+
+  Tithe Urn of Ashen Mercy
+    TIER: VERY RARE
+    ATTUNEMENT: No
+    ACTIVATION: Reaction when allied ordinary undead destroyed within 30 ft
+    RANGE: One allied undead within 30 ft
+    CHARGES: 3 stored charges
+    RECHARGE: At dawn
+    EFFECT: Recover one charge of necrotic residue from the destroyed minion and use it to grant an allied
+    undead 4d12 temporary hit points as a reaction. The urn does not reanimate the destroyed body.
+    LIMITS: Only one creature benefits per reaction; charges are finite.
+
+  Lockbox of Unanswered Letters
+    TIER: MAGIC ITEM
+    ATTUNEMENT: No
+    ACTIVATION: 1 action to unlock
+    RANGE: Touch
+    CHARGES: At will
+    RECHARGE: Continuous
+    EFFECT: A personal onyx and silver box preserving six centuries of notes, souvenirs, unsent invitations,
+    rare gifts and correspondence with Solomon. Protects its contents against time, dust and most ordinary
+    divination.
+    LIMITS: Privacy wards are not automatically immune to exceptional epic scrying.
+
+========================================================================================================
+15  BLACK KINGDOM & NECROPOLIS
+========================================================================================================
+
+  The Planar Necropolis
+    EFFECT: One permanent 100-square-mile Black Kingdom built around a terraced gothic city of ossuaries,
+    laboratories, colonnades, funeral towers and subterranean vaults. An estimated 1.2 million registered
+    dead inhabit it, most as quiet, specialized noncombatant workers. Its atmosphere, grave winds and
+    ambient energies are lethal to unprotected visitors.
+
+  The Crown Mausoleum
+    EFFECT: Alice’s private residence and seat of necromantic command. Only Alice and specifically permitted
+    visitors may enter its living quarters, dressing rooms, research archives and private dining room.
+    Physical doors, necromantic locks, identity seals and planar warding overlap.
+
+  Forty-nine Obelisks
+    EFFECT: A network of forty-nine warding and command anchors maintains the 100-square-mile dominion.
+    Losing key nodes degrades resurrection restrictions, army logistics and environmental control; they
+    cannot all be defended by one reaction.
+
+  Residents and Army
+    EFFECT: Approximately 1.2 million resident dead perform labor and ceremonial functions; no more than
+    10,000 ordinary undead can be mobilized simultaneously as actively commanded field formations under
+    supported logistics, alongside twelve elite command slots. Damaged formations require corpses, magic,
+    transport and command links to replenish.
+
+  Visitors and Hospitality
+    EFFECT: The necropolis is not hospitable to living people by default. Alice can easily create guest-safe
+    corridors, breathable apartments and dining rooms, but rarely chooses to accommodate outsiders. The
+    table for two is stocked despite her habitual solitude.
+
+  Research Foundations
+    EFFECT: Soul continuity laboratories, undead-form engineering galleries, death archives, mass
+    resurrection case libraries, clinical dissection halls, failed-ritual containment chambers and workshops
+    for maintaining bound undead. Experimentation and property records have priority over civic ceremony.
+
+========================================================================================================
+16  TEMPERAMENT & PRIVATE LIFE
+========================================================================================================
+
+  Temperament and Speech
+    EFFECT: Alice is extraordinarily intelligent and difficult to impress. She speaks softly, normally with
+    calm contempt rather than raised volume. Her arrogance is genuine, her humor dry and sometimes vulgar,
+    and she dislikes being laughed at. She makes blunt observations, expects obedience and considers
+    ordinary social tact an exhausting pretense.
+
+  Relation to the Living
+    EFFECT: Most living people do not interest her enough to earn kindness or malice. Pain and even death
+    often register as correctable technical inconveniences rather than irreversible disasters. She is not
+    indiscriminately murderous, but she is capable of cruelty through indifference or irritation and has no
+    ambition to become more benevolent.
+
+  Solitude and Routine
+    EFFECT: She can happily spend decades examining cadavers, revising soul diagrams, improving her
+    necropolis, reading obscure texts and collecting beautiful objects without seeing another living person.
+    She deliberately built a civilization whose residents are quiet, obedient and nonintrusive. Loneliness
+    occasionally troubles her, but she would hate to confess it.
+
+  Appearance and Dress
+    EFFECT: A striking, elegant woman with meticulously kept hair and a gothic wardrobe. She favors close-
+    fitting black velvet and silk dresses with sculpted bodices, low necklines, narrow waists and skirts
+    tailored to movement. The silhouettes deliberately display her lean figure and full bust. Black lace,
+    onyx jewelry and precise grooming are routine; no oversized concealment garments are required.
+
+  Solomon Amiri
+    EFFECT: Alice has known and loved Solomon for roughly six centuries. His charm, independence, other
+    lovers and long disappearances infuriate her, but she knows him too well to imagine she can
+    fundamentally change him. She wants him to visit of his own accord and secretly fears becoming merely
+    another fascinating acquaintance he remembers in passing. He can contradict, tease and outmaneuver her
+    without automatic ruin, and she sometimes accepts affectionate manipulation rather than win a lonely
+    argument.
+
+  Jealousy and Petty Reactions
+    EFFECT: Alice is territorial about her possessions, rooms, routines, privacy and especially Solomon’s
+    attention. A disarranged hairstyle, an uninvited guest or a dinner proposal involving unfamiliar women
+    can provoke far more fury than an elaborate necromantic crisis. In private she may sulk, embarrass
+    herself, demand affection or unexpectedly show tenderness without losing her stubbornness.
+
+  Hospitality and the Birthday Dinner
+    EFFECT: Preparing a safe suite for living visitors is trivial; enduring their small talk is not. Alice
+    once pursued Solomon for months under the pretext of a grave magical emergency rather than simply ask
+    him to attend a quiet birthday dinner for two. Her necromantic authority cannot make an admission of
+    longing any less embarrassing to her.
+
+  Sella and Amateur Necromancy
+    EFFECT: Sella’s fascination with necromancy strikes Alice as a grotesquely primitive resemblance to her
+    own craft. She can be amused, insulted and dismissive in the same sentence. Genuine technical insight or
+    persistence could still draw reluctant instruction, though not instant friendship or respect.
+
+  What Loyalty Looks Like
+    EFFECT: For one of the extremely few people who matters to her, Alice can be extraordinarily generous,
+    protective and patient. That selective tenderness does not generalize to strangers. Her loyalty is
+    possessive, deeply felt and occasionally irrational, not a concealed desire for moral redemption.
+
+========================================================================================================
+17  PERSONAL INVENTORY
+========================================================================================================
+
+  Laboratory and cadaver preparation
+    EFFECT: Lead-lined soul crystals, sealed embalming oils, spirit-salt, surgical implements, preservation
+    fluid, funerary seals, bone calipers, tagged tissue specimens, ritual inks and protective gowns.
+
+  Books and research
+    EFFECT: Indexed duplicate grimoires, archaic death-language lexicons, indexed case histories, soul
+    migration diagrams, correspondence from long-dead archmages and annotated journals kept across
+    centuries.
+
+  Necropolis logistics
+    EFFECT: Encoded command charters, grave-anchor registries, field formation plans, restoration schedules,
+    obelisk maintenance tools and mundane supply reserves for a million resident undead.
+
+  Clothing and presentation
+    EFFECT: Fitted black gowns, low-neckline velvet dresses, satin skirts, antique lace gloves, polished
+    boots, tailored travel cloaks, onyx and black-pearl jewelry, hairpins and cosmetics. Alice wears
+    conspicuous beautiful clothing for herself, not to cultivate a court.
+
+  Private dining chamber
+    EFFECT: A private table traditionally laid for two, table wards safe for living visitors, glassware,
+    preserved wine and teas, curated music and a locked guest room reserved for Solomon.
+
+========================================================================================================
+18  RULES & REST TRACKERS
+========================================================================================================
+
+  Ruleset
+    EFFECT: D&D fifth edition (2014 baseline), with the abilities and spells stated in this dossier taking
+    precedence as explicit campaign rules.
+
+  Character advancement
+    EFFECT: Twenty conventional wizard levels plus ten earned through Planeswalking. Wizard-class
+    progression and extra epic abilities follow the level-30 campaign convention.
+
+  Spell-slot capacity
+    EFFECT: 46 ordinary spell slots: tiers 1–4 six each, tier 5–6 five each, tier 7–9 four each. Greater
+    Recovery, Deep Recovery, Recollection, necromantic reclamation, mastery spells and Band of Arcane Recall
+    are separate limited resources.
+
+  Prepared and archived spells
+    EFFECT: 65 prepared wizard spells; 10 cantrips at will; signature spells always available but still
+    require listed resources. Archived spells require normal preparation, except wizard rituals in the
+    spellbook can be cast unprepared with the additional ten-minute ritual time.
+
+  Shared epic invocations
+    EFFECT: One epic invocation per long rest. Tier-10 spell costs a ninth-level slot and 2 PP; tier 11
+    costs a ninth-level slot and 5 PP; tier 12 costs a ninth-level slot and 8 PP. All such spells also
+    consume the single shared invocation. Tier-12 spells carrying a seven-day rest restriction have that
+    additional limit.
+
+  Bonus-action spellcasting
+    EFFECT: Under the 2014 rule, casting a bonus-action spell restricts the other spells on the same turn to
+    one-action cantrips. Bonus-action features such as Death Command Network are not themselves spells.
+
+  Dual concentration
+    EFFECT: Can sustain two concentration spells. Roll independently with advantage for each effect
+    threatened by damage. Concentration does not turn free actions into extra spells.
+
+  Undead command limits
+    EFFECT: 12 elite undead slots at roughly CR 15–20, one separately crafted sovereign champion (CR at most
+    25) consumes three of twelve elite slots, and up to 10,000 ordinary undead in active field command
+    within supported dominion. A city of ~1.2 million registered resident dead does not equal 1.2 million
+    turns or 1.2 million freely deployed soldiers.
+
+  Black Kingdom
+    EFFECT: One 100-square-mile site, thirty days to establish, forty-nine functioning anchor obelisks.
+    Ordinary resurrection of the marked dead is impeded. Destruction of key anchors degrades the command and
+    warding network.
+
+  Initiative
+    EFFECT: Initiative +15 reflects Dexterity +6 plus +9 Anticipatory Calculation. This does not confer Jack
+    of All Trades on unrelated ability checks.
+
+  Magic-item AC
+    EFFECT: AC 22 = Mage Armor-equivalent 13 + Dexterity +6 + Vesper Mantle ward +3. Shield raises this to
+    27. The gown grants no unlisted AC bonus and does not stack another armor formula.
+
+  Soul protection
+    EFFECT: Epic or divine seals, independent external soul anchors, freedom of souls, legendary resistance
+    and comparable multiversal effects may contest soul control. Automatic body backup fails if soul
+    transfer is blocked.
+
+  Necrotic sovereignty
+    EFFECT: Ignore necrotic resistance. Can convert immunity to resistance for one spell three times per
+    long rest; this does not bypass every magic immunity or safeguard.
+
+  Two-action combat
+    EFFECT: Archmage Chronometry grants two normal actions, one bonus action, one reaction and ordinary
+    movement each turn; does not rewind resolved events or rewrite time.
+
+  Attunement
+    EFFECT: Six of six major slots occupied by grimoire, mantle, staff, soul atlas, band and reliquary gown.
+    Utility items are non-attuned unless explicitly recorded.
+
+  Distributed defenses
+    EFFECT: Sepulchral Interposition requires a bodyguard in range and a reaction. Distributed Personhood
+    requires a prepared soul-shell undead within 120 ft, one reaction, two PP and its destruction, once per
+    short rest. They defend Alice through servants and distributed attention, not unrestricted personal
+    immunity.
+
+  Territorial behavior
+    EFFECT: Private chambers, laboratory, wardrobe, soul records and the residence network are sealed by
+    default. Alice rarely grants living visitors access, and her necropolis is physically lethal to
+    unprotected living visitors; safe accommodations are trivial for her to create but seldom offered.
+
+  Private attachments
+    EFFECT: Solomon is an unusually important exception to her general indifference. Around him she may be
+    jealous, affectionate, stubborn, physically demonstrative and embarrassed by direct vulnerability; none
+    of this changes her view of other strangers.
+
+  Necropolis census
+    EFFECT: Resident undead include dormant clerks, tomb artisans, skeleton crews, excavators, curators and
+    household servants. Most never enter a battle and lack initiative outside assigned formations.
+
+  Recovery tracker
+    EFFECT: On a long rest restore spell slots, Planeswalker Points, Archmage Recollection, Deep Arcane
+    Recovery, necromantic reclamation, necrotic sovereignty uses and the epic invocation. On a short rest
+    restore each of the four Supreme Signature Spells and eligible Greater Arcane Recovery activation.
+
+  Signature spell versus tier-10 spell
+    EFFECT: Crown of the Dead World and Create Undead Sovereign are extraordinary ninth-tier necromancy.
+    Tier 10–12 invocations are a separate epic category and are not automatically duplicated by Wish.
+    TRACKER: HP /350; PP /10; Elite /12; Field /10,000; invocation /1; resilience /3; failsafe /1;
+    Recollection /1; recovered tiers /15

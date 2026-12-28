@@ -1,0 +1,22 @@
+[
+  {
+    "id": "alice",
+    "name": "Alice Mortimer",
+    "title": "The Private Necropolis",
+    "version": "V2.13",
+    "className": "Wizard 20 / Planeswalker 10",
+    "theme": "violet",
+    "icon": "shared/icons/alice.svg",
+    "href": "characters/alice/index.html"
+  },
+  {
+    "id": "solomon",
+    "name": "Solomon Amiri",
+    "title": "The Wandering Cartographer",
+    "version": "V8.9",
+    "className": "Bard 20 / Planeswalker 10",
+    "theme": "blue",
+    "icon": "shared/icons/solomon.svg",
+    "href": "characters/solomon/index.html"
+  }
+]

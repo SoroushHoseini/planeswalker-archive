@@ -1,0 +1,160 @@
+Alice Mortimer — The Private Necropolis / V2.11
+Approved portrait: art/firstborn.png
+ENTRY: Firstborn
+Id: summons-firstborn
+Kind: Permanent
+Estimated cr: 85–105 (provisional, low confidence)
+Hp: 7500
+Mana: 1800
+Ac: 40
+Regeneration: 300
+Authority: T11 general; T12 necromancy/soul
+Attack: 35
+Save dc: 43
+Actions: 2
+Bonus actions: 2
+Reactions: 2
+Walking speed: 240
+Flight speed: 240
+Dependency: Functional core or animating structure; actual location and applicable boundary rules. No deployment cap.
+Notes: Firstborn retains his V2.4 pre-infusion combat baseline. Reinforcement installed; no genuine spark, PP or T15 coupled-soul gate. See current provisional CR band; no combat calibration. Printed multiple action slots are explicit engineered concurrent motor/spell-control channels in the artificial animating architecture, not time manipulation or additional turns. No generic extra slots from limb count; no transfer to Alice.
+Strength: 36
+Dexterity: 32
+Constitution: 40
+Intelligence: 39
+Wisdom: 24
+Charisma: 8
+Initiative: 22
+Concentration slots: 3
+Legendary resilience: 4
+Reconstitution hp: 3000
+Base hp: 6000
+Reinforced: Yes
+Physical damage reduction percent: 25
+Core authority: T12 local; T13 Remote Core continuity
+Spark: No
+Pp: 0
+Historical cr: 90 historical target; uncalibrated in V2.5
+Cr basis: V4.2 qualitative design band; current native sheet, no benchmark combat trials.
+Role: Guardian
+Size: Medium
+Icon: art/undead/summons-firstborn.svg
+Catalog group: Named creations
+Effect: Seven-foot pale androgynous skeletal humanoid, with white hair, deep-set black eyes with violet highlights in the approved artwork, six fingers per hand, no heartbeat. Sophisticated interlocking bone lattice, elongated neck, crown-like skeletal arches, a narrow nearly sealed screaming mouth formed by vertical bony ridges, and dark plum robes. Two arms, each with three articulated long segments and two elbow-like joints; slender inhuman grasping digits. Two legs join the pelvis at distinct hip sockets, with articulated knees, ankles and taloned feet. Artificial soul and redundant distributed anatomy. Independent thought, tactical judgment, no unrelated ambitions. Approximately 857 years of development. Approved portrait: art/firstborn.png. The illustration does not alter stat values or number of actions.
+Signature — Lattice audit: Once per round as part of an existing analysis action, maps one exposed damaged undead core within 30 ft; grants the next repair attempt +2 on its check, never raises authority. Behavioral quirk: Arranges surgical instruments by measured length before operating.
+Universal anatomical survey: T12, 300 mana, 10 minutes: inspect the anatomy and continuity of one specifically identified accessible undead lineage throughout the current universe, recording compatible core dependencies. No automatic control or creation, no crossing sealed domains.
+Cognitive architecture: INT 39, highest of all Alice’s creations (including temporary summons), just below Alice’s 40. Its artificial soul and learned anatomical model support independent hypothesis formation, cross-lineage comparative reasoning and original research. This is general analytical aptitude, not omniscience or all-domain superiority. Bell retains civic parallelism, Moth remains the familiar, and the Eclipsed Archlich retains its dedicated mass-casting throughput. Firstborn’s spell attack +35/DC43; fixed physical attacks +32 and fixed trait DC40 remain native.
+Necrotic Conduction: T12 passive. Every distinct hostile contact, including Firstborn’s attacks, melee weapons, bites, grapples and collisions, deals 20d12 necrotic (130 average), no ordinary save. Conducts through contacting weapon to wielder; detached projectiles have no ongoing connection. Prolonged contact triggers again at start of hostile turn. Selectively suppressible.
+Parasitic Contact: Recover half actual Necrotic Conduction damage, rounded down. No healing from immune targets, fabricated allies or damage not suffered.
+Vital Predation: One action: three attacks +32, each 12d12 physical +12d12 necrotic on hit; heals actual necrotic damage of attack, plus distinct conduction and its healing. Reach 10 ft.
+The Feeding Radius: T12, hostile creatures starting turn within 30 ft take 12d12 necrotic, CON DC40 half. Heal half actual damage, capped 240 HP per round.
+Consumption of the Fallen: Bonus action, suitable corpse within 60 ft; recover up to 400 HP and 50 mana, limited by actual residual energy. Each once; no renewable sacrifice.
+Contaminated Wounds: Natural attack necrotic damage reduces max HP by 25% of actual necrotic damage, rounded down, until qualifying restoration. Conduction separate, no additional corrosion.
+Distributed Anatomy: No essential head, heart, lungs or conventional circulatory system. Organ-dependent execution ineligible. T12 soul defense blocks relevant lower-tier interference.
+Rejection of Foreign Matter: T12; embedded hostile objects or parasites take 20d12 necrotic/corrosive damage per round, appropriate material defenses apply.
+Adaptive Histology: T11; upon cumulative 200 actual damage of type since LR, acquire resistance to type, up to 3, fourth replaces oldest; does not retroactively reduce triggering damage.
+Reverse Injury: Reaction, 30 mana, after injury; restore half actual injury (not permanent max HP loss); attempt equal necrotic damage to identifiable source within 300 ft, T12 relevant defenses.
+Autogenous Reconstruction: 300 HP beginning of own turn even while incapacitated/dismembered if core active; cannot revive destroyed core.
+Reassembly: 1/LR, actual bodily death with intact core, automatically reconstruct at 3000 HP capped at surviving max; no mana restoration, no duplicate body.
+Interment Protocol: Action, 150 mana, 1000 ft; T12 direct death, physical disintegration and soul imprisonment as independent operations against one target. Actual soul/spark limits apply.
+Other spell access: Independent learned repertoire: use Appendix Firstborn formula list; no copying Alice’s full spellbook. At most T11 ordinary construction and selected T12 formulations. No spark, PP or covenants.
+Redundant core: Three interlinked spiritual cores; loss of one disables 1/3 of regeneration (100 HP/round); all must fail before ordinary core destruction prevents reconstruction. Shared identity, HP and mana; no extra turns. Applicable T12+ spiritual attack contests.
+Reconfigurable anatomy: Bonus action, 20 mana: relocate organs, change reach 10–30 ft, adapt locomotion or acquire one analyzed physical resistance within existing Adaptive Histology limit. Does not create new faculties or duplicate body.
+Installed Reinforcement: T12 permanent. Base HP 6,000; current maximum 7,500 includes exactly one +25% infusion. After ordinary mitigation reduce incoming bludgeoning, piercing and slashing damage by 25% (round final damage down). No repeated stacking or extra regeneration. Obedience intact.
+Direct Link / Remote Core / Emergency Recall: T13 through Alice; see shared named-creation faculties for status monitoring, information, protected continuity and 1-PP emergency extraction. No spark or independent PP. Prioritize Alice’s survival, then own survival; withdraw rather than waste existence.
+Cognitive architecture: INT 39; spell attack +35/DC43. Independent learned reasoning and original research; highest general intelligence among Alice’s creations. Physical +32 and specified trait DC40 remain fixed. Universal anatomical survey is a T12 inquiry across one identified accessible undead lineage, not unrestricted omniscience or forced access.
+STAT BLOCK SECTIONS:
+TRAITS:
+Necrotic Conduction: T12 passive. Every distinct hostile contact, including Firstborn’s attacks, melee weapons, bites, grapples and collisions, deals 20d12 necrotic (130 average), no ordinary save. Conducts through contacting weapon to wielder; detached projectiles have no ongoing connection. Prolonged contact triggers again at start of hostile turn. Selectively suppressible.
+Parasitic Contact: Recover half actual Necrotic Conduction damage, rounded down. No healing from immune targets, fabricated allies or damage not suffered.
+The Feeding Radius: T12, hostile creatures starting turn within 30 ft take 12d12 necrotic, CON DC40 half. Heal half actual damage, capped 240 HP per round.
+Contaminated Wounds: Natural attack necrotic damage reduces max HP by 25% of actual necrotic damage, rounded down, until qualifying restoration. Conduction separate, no additional corrosion.
+Distributed Anatomy: No essential head, heart, lungs or conventional circulatory system. Organ-dependent execution ineligible. T12 soul defense blocks relevant lower-tier interference.
+Rejection of Foreign Matter: T12; embedded hostile objects or parasites take 20d12 necrotic/corrosive damage per round, appropriate material defenses apply.
+Adaptive Histology: T11; upon cumulative 200 actual damage of type since LR, acquire resistance to type, up to 3, fourth replaces oldest; does not retroactively reduce triggering damage.
+Autogenous Reconstruction: 300 HP beginning of own turn even while incapacitated/dismembered if core active; cannot revive destroyed core.
+Redundant core: Three interlinked spiritual cores; loss of one disables 1/3 of regeneration (100 HP/round); all must fail before ordinary core destruction prevents reconstruction. Shared identity, HP and mana; no extra turns. Applicable T12+ spiritual attack contests.
+Installed Reinforcement: T12 permanent. Base HP 6,000; current maximum 7,500 includes exactly one +25% infusion. After ordinary mitigation reduce incoming bludgeoning, piercing and slashing damage by 25% (round final damage down). No repeated stacking or extra regeneration. Obedience intact.
+Cognitive architecture: INT 39; spell attack +35/DC43. Independent learned reasoning and original research; highest general intelligence among Alice’s creations. Physical +32 and specified trait DC40 remain fixed. Universal anatomical survey is a T12 inquiry across one identified accessible undead lineage, not unrestricted omniscience or forced access.
+ACTIONS:
+Vital Predation: One action: three attacks +32, each 12d12 physical +12d12 necrotic on hit; heals actual necrotic damage of attack, plus distinct conduction and its healing. Reach 10 ft.
+Interment Protocol: Action, 150 mana, 1000 ft; T12 direct death, physical disintegration and soul imprisonment as independent operations against one target. Actual soul/spark limits apply.
+BONUS ACTIONS:
+Consumption of the Fallen: Bonus action, suitable corpse within 60 ft; recover up to 400 HP and 50 mana, limited by actual residual energy. Each once; no renewable sacrifice.
+Reconfigurable anatomy: Bonus action, 20 mana: relocate organs, change reach 10–30 ft, adapt locomotion or acquire one analyzed physical resistance within existing Adaptive Histology limit. Does not create new faculties or duplicate body.
+REACTIONS:
+Reverse Injury: Reaction, 30 mana, after injury; restore half actual injury (not permanent max HP loss); attempt equal necrotic damage to identifiable source within 300 ft, T12 relevant defenses.
+CONTINUITY & LINKED FACULTIES:
+Reassembly: 1/LR, actual bodily death with intact core, automatically reconstruct at 3000 HP capped at surviving max; no mana restoration, no duplicate body.
+Direct Link / Remote Core / Emergency Recall: T13 through Alice; see shared named-creation faculties for status monitoring, information, protected continuity and 1-PP emergency extraction. No spark or independent PP. Prioritize Alice’s survival, then own survival; withdraw rather than waste existence.
+SPELLCASTING:
+Other spell access: Independent learned repertoire: use Appendix Firstborn formula list; no copying Alice’s full spellbook. At most T11 ordinary construction and selected T12 formulations. No spark, PP or covenants.
+APPEARANCE & ANATOMY:
+Appearance: Seven-foot pale androgynous skeletal humanoid, with white hair, deep-set black eyes with violet highlights in the approved artwork, six fingers per hand, no heartbeat. Sophisticated interlocking bone lattice, elongated neck, crown-like skeletal arches, a narrow nearly sealed screaming mouth formed by vertical bony ridges, and dark plum robes. Two arms, each with three articulated long segments and two elbow-like joints; slender inhuman grasping digits. Two legs join the pelvis at distinct hip sockets, with articulated knees, ankles and taloned feet. Artificial soul and redundant distributed anatomy. Independent thought, tactical judgment, no unrelated ambitions. Approximately 857 years of development. Approved portrait: art/firstborn.png. The illustration does not alter stat values or number of actions.
+SPECIAL FEATURES:
+Lattice audit: Once per round as part of an existing analysis action, maps one exposed damaged undead core within 30 ft; grants the next repair attempt +2 on its check, never raises authority.
+Behavioral quirk: Arranges surgical instruments by measured length before operating.
+Universal anatomical survey: T12, 300 mana, 10 minutes: inspect the anatomy and continuity of one specifically identified accessible undead lineage throughout the current universe, recording compatible core dependencies. No automatic control or creation, no crossing sealed domains.
+
+Firstborn is an original artificial individual, not a harvested human soul. Construction began in projected 1084 IC, when Alice was 240 years old, after approximately 119 years of knowing Solomon; 857 years of subsequent development. He is seven feet tall, pale, androgynous, with white hair, black eyes (violet highlights in the portrait), a nearly sealed screaming mouth, two double-jointed arms and six grasping fingers on each hand. He does not breathe, blink conventionally or need ordinary rest. His anatomy is a deliberate intellectual achievement, not a costume. He values cleanliness, proper alignment of his joints, maintenance of his clothing and improvements to his construction. He considers his body appropriate and takes pride in his competence.
+
+Firstborn is calm, observant, intellectually curious and unusually patient. INT32 and WIS24 support independent tactical and research judgment. He has genuine but restrained affection, satisfaction, amusement, disappointment and irritation. He is neither sadistic nor compassionate toward living strangers, whom he regards as potential complications; he has no reproductive or sexual desires, political ambition or wish to escape Alice. He has a strong preservation instinct and does not regard himself as expendable. He will not defend a replaceable object, army or victory at the expense of his identity. Alice’s survival first, his own second. He wants to live, be useful and continue his own intellectual work under her authority. He has no need to posture or prove himself.
+
+Alice is his creator, absolute authority and most important individual. He understands her as a fallible person rather than a goddess. He knows her fears, routines, irritability, intellectual habits and need for silence. He offers factual correction when useful: “Your conclusion assumes the soul remained intact throughout the procedure. It did not.” A disagreement is not disobedience; after an instruction he complies. He can wait motionless for hours and notice fatigue without forcing her to stop: “Your last three measurements disagree with one another.” If she is upset and wants Solomon, he facilitates contact only within standing permissions. He does not demand affection or praise, but takes satisfaction in her approval and improvements to his body.
+
+Firstborn has known Solomon for essentially his entire existence. He respects his abilities and has genuine quiet personal fondness for him, unlike Bell. He regards him as a valuable independent companion to Alice and an intellectual interlocutor, never a second absolute owner. He can assist, converse and execute ordinary delegated orders, but Alice’s instructions supersede them. “She instructed me not to permit that.” He understands Solomon’s charisma and deliberately cultivated demeanor, and can find his humor entertaining without seeking approval. He does not compete for Alice’s romantic attention. Research interests include structural engineering, artificial cognition, efficiency, combat organization, comparative anatomy and magical mechanisms. No additional actions or autonomous command rights arise from affection.
+
+His voice is low, quiet and resonant, with very little motion of the nearly sealed mouth. He speaks precisely and without habitual theatrical threats, archaic villain phrases, filler or grand declarations. To a subordinate: “Remove the damaged components. Preserve the core.” To Alice: “The reconstruction is complete.” To Solomon: “She is upstairs.” He can be unintentionally funny: “She has asked when you intend to return four times. She instructed me not to ask you.” He does not reveal confidential information or take sides in ordinary domestic arguments. A genuine threat is a separate matter. He assesses authority, escape routes, core integrity, resistance and the actual opponent rather than assuming his HP assures victory. He retreats when the outcome is unsafe.
+
+Firstborn directs strategic defense, military preparedness, dangerous containment and advanced undead engineering; Bell runs the civilian civilization. Both can independently reason and disagree about methods, but neither overrides Alice. He tolerates Moth climbing his shoulders, sleeping in his robes or investigating his chains. He can move the pet aside gently and repair minor damage within his actual capabilities. He has quiet affection for Moth and will care for him if Alice entrusts him to do so. He does not want a pet’s position in Alice’s bed or Bell’s administrative responsibilities.
+
+Characterization scale (0–100, not mechanical modifiers): loyalty to Alice 100, love for Alice 95, hatred of living strangers 45, distrust of living strangers 95, affection for Solomon 85, trust in Solomon 95, self-preservation 98, social competence 75, concealment of emotions 95, concern for Alice’s happiness 90, concern for her dignity 85, personal vanity 20, enjoyment of refined clothing 25, compassion toward strangers 5, desire for independence 0, fear of permanent destruction 80, intellectual curiosity 95, administrative competence 95, playfulness 10, personal dignity 95.
+
+ENTRY: Direct Link
+Id: ability-direct-link
+Activation: Permanent, at will
+Cost: None ongoing
+Authority: T13
+Target: Alice, Firstborn, Bell, Moth
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-direct-link.svg
+Effect: Individually bound, permanent information-only multiversal connection, anchored to original identities. Reciprocal deliberate communication, sensory access, relevant memories, emotional impressions, status and position monitoring (HP, mana, core integrity, danger and abnormal suppression) and orders; Alice can directly operate senses or motor faculties of a linked creation when necessary. No free extra actions, independent duplicate turns, transferred damage, automatic remote spell targeting or planar address leakage. Separate from Private Line. Interception and severance through T12 fail; specifically applicable T13+ contests. Alice may restrict participant access; links do not connect Solomon automatically. Authorized under No Address and Contagious Silence.
+
+ENTRY: Remote Core
+Id: ability-remote-core
+Activation: Construction / reconstruction ritual
+Cost: 150 mana + 3 PP per creation (installation)
+Authority: T13
+Target: Firstborn, Bell, Moth individually
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-remote-core.svg
+Effect: Already installed for all three. One original artificial soul/identity with a non-conscious continuity anchor kept in a protected repository on Neris; local cores are T12, remote continuity T13. If local body and cores are lost, a surviving anchor retains actual continuity, not a copy. Alice can reconstruct the original in a 24-hour ritual costing 150 mana, at half the surviving maximum HP (rounded down); no mana/charges/reflex/rest refill, no duplicate body, no second turn. The ritual time and cost are V2.5 design defaults. Ordinary local reconstruction works first if eligible; remote reconstruction is a separate fallback. If a relevant T13+ mechanism defeats the anchor and actual continuity is lost, ordinary reconstruction fails; no genuine spark, PP, blanket T15 immunity or guaranteed recovery from annihilation. A destroyed local body is still defeated in that encounter. Repository protected by actual No Address layers and relevant independent defenses.
+
+ENTRY: Emergency Recall
+Id: ability-emergency-recall
+Activation: Reaction
+Cost: 1 PP from Alice per creation recalled
+Authority: T13
+Target: Firstborn, Bell or Moth; individually authorized
+Duration: Permanent installed faculty
+Dependency: Alice and original linked identities; actual authority and boundaries
+Kind: ability
+Group: NECROMANCY
+Source: V2.5 named-creation architecture
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: art/records/ability/ability-emergency-recall.svg
+Effect: With intact Direct Link, Alice may spend her reaction to recall one creation, or the endangered creation may spend its reaction to request immediate recall using Alice’s available PP with standing permission. One reaction total for the initiating actor, no second charge or action; no PP means no recall. Transfer original body/eligible belongings to an authorized safe location on Neris, unrestricted multiversal distance subject to actual transit and boundary contests. No resource refill, body duplication, rescue of a destroyed identity or automatic breach of superior seals. Free legal return through owned darkness remains available separately and preferred. No Address explicitly authenticates the three named creations for permitted return and departure; no third-party passengers or usable address for outsiders.
+
+ENTRY: Firstborn formula access
+Id: research-firstborn-formula-access
+Effect: Firstborn uses the following recorded formulas at their base tier and its own +35/DC43 (necromantic T12 effect when listed): Black Needle, Vital Cessation, Knell, Black Blood, Extrusion, Circle of Extinction, Death Sentence, Mass Power Word Kill, Grasp Heart, Interment, Mass Execution, Repeated Termination, The Black Rain, Soul Collapse, Abrogate, Death of the Undying, The Thousand Funerals, Death by Association, The Private Funeral, Greater Aegis, Spell Consumption, Don’t Touch Me, Leave Me Alone, Chill Touch, Toll the Dead, Shield, Absorb Elements, Mage Armor, Counterspell, Blight, Negative Energy Flood, Enervation, Wall of Force, Circle of Death, Soul Cage, Magic Jar, Contingency, Globe of Invulnerability, Finger of Death, Antimagic Field, Power Word Kill, Crown of the Dead World, The Chamber of the Last Breath, Kneel, Protection from Evil and Good, Silvery Barbs, Prismatic Wall, Alarm, Arcane Lock, Blur, Protection from Energy, Ward of Clean Passage, Vampiric Touch, Magic Circle, Nondetection, Tiny Hut, Otiluke's Resilient Sphere, Freedom of Movement, Fire Shield, Death Ward, Stoneskin, Quiet Chamber, Pressure Cathedral, Guards and Wards, Wall of Ice, Greater Lethal, Symbol, Death, Negative Impact Shield, The Great Quarantine, Disjunction Screen, Magic Destruction, Prismatic Sphere, Power Word Sever, Invulnerability, The Quiet Sky, Selective Putrefaction, Marrow Drain, Vital Inversion, Necrotic Resonance. Interment Protocol is its unique T12 operation. No Alice-specific covenants, innate faculties or ownership permissions.

@@ -1,0 +1,38 @@
+{
+  "schema_version": "2.0",
+  "character": {
+    "name": "New Character",
+    "title": "Reference",
+    "class_levels": "",
+    "subclass": "",
+    "hp": 1,
+    "base_hp": 1,
+    "mana_max": 0,
+    "base_mana": 0,
+    "planeswalker_points": 0,
+    "base_ac": 10,
+    "spell_attack": 0,
+    "spell_save_dc": 8,
+    "necromancy_attack": 0,
+    "necromancy_dc": 8,
+    "mastery_counts": {}
+  },
+  "attributes": [],
+  "skills": [],
+  "spells": [],
+  "abilities": [],
+  "items": [],
+  "weapons": [],
+  "inventory": [],
+  "summons": [],
+  "history": [],
+  "personality": [],
+  "rules": [],
+  "territory": [],
+  "research": [],
+  "notes": [],
+  "spell_categories": [],
+  "presentation": {
+    "save_key": "new-character"
+  }
+}

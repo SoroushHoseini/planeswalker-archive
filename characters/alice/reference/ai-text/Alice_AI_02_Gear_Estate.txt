@@ -1,0 +1,880 @@
+ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.12 — AI REFERENCE 02_Gear_Estate
+Canonical source: master.json. Current state is separate. Use all four current sheets or the combined reference. Sheet 01 contains the complete expanded narrative; the standalone lore TXT is optional. Historical archives are inactive.
+
+========================================================================
+SECTION: GEAR COMMON RULES
+========================================================================
+ENTRY: Bonded equipment
+Effect: Six major slots, twelve lesser bonds; unlimited unbonded utility. Vespera separate joint covenant. Bonded gear T13 soul/spark anchored; recall/equip free from accessible universes, applicable protected boundaries retain restrictions. Native item functions retain listed tiers.
+
+ENTRY: Integrity and continuity
+Effect: While Alice lives, reconstruct destroyed bonded manifestation in six seconds, free; preserve suppression, contents, uses and records; no copy or refill. Independent estates and joint covenant persist separately.
+
+ENTRY: World-equivalent protection
+Effect: One functioning carried bonded T11+ artifact provides nonstacking protection against lower direct world-authority overwrites; not immunity to damage.
+
+ENTRY: Use and recharge
+Effect: Every T11+ artifact has an ultimate and explicit independent use pool. Refill after eligible genuine long rest, not reattunement, transfer, destruction or temporary acceleration. Passives only if worn/operated; reserve not equipped. Vespera shared pool and held recall permission unchanged.
+
+
+========================================================================
+SECTION: THE NECROPOLIS
+========================================================================
+ENTRY: World and city
+Id: territory-world-and-city
+Astronomy: star_name: Blot; cosmic_age_years: 6.158856429731141e+23; star_mass_solar: 0.6; star_radius_km: 8500; star_temperature_K: 340; planet_radius_km: 5000; planet_density_kg_m3: 5500; planet_mass_kg: 2.8797932657906434e+24; initial_orbit_AU: 1.0; maintained_orbit_AU: 0.071; orbital_period_days: 8.9208; irradiation_temperature_K: 6.8011; unassisted_remaining_inspiral_years: 1.5651087212148204e+19; gw_power_W: 5464055.51; gw_torque_Nm: 670273749568.0; unassisted_drift_m_per_year: -1.6965992e-10
+Effect: Working designation of the universe: Ashen Continuum. Its former astronomical civilization is the Ossen (not Ithrai or Ithari; neither is an alternate spelling). The black dwarf is named Blot; B-318 is its obsolete working designation, not a second object. Neris is the planet on which she arrived. Edrath is the earlier working name of the abandoned metropolitan region beneath her residence; the exact Ossen language and naming scheme remain open. Alice calls the remnant Blot. The Ashen Continuum is approximately 6.159 × 10^23 years past its Big Bang, long after ordinary stellar production. Blot is a cooled white-dwarf remnant, not a substellar brown dwarf. There are no surviving living populations, native ecosystems, functioning stars producing useful visible light, or natural biological activity. This is not an evil, cursed or necromantically aligned plane. It is cosmologically dead. Its death is an environmental fact. Alice did not cause its extinction and did not choose her arrival location consciously.
+
+Neris radius 5,000 km; surface area approximately 314.16 million km². Blot is a 0.60 solar-mass black dwarf, radius 8,500 km, effective temperature approximately 340 K, maintained by weak but persistent dark-matter energy deposition in this plane (fictional particle-physics assumption). Neris orbits at 0.071 AU, period approximately 8.9 days, with zero-albedo uniform irradiation equilibrium approximately 6.8 K. Thermal radiation is infrared; no useful visible starlight, twilight or day. The planet has an effectively vacuum exterior, frozen volatiles and no ambient liquid water, weather or biology. Local surface temperatures vary with artificial heat and geography. The prior 31-Jupiter-mass model and 19 K estimate are obsolete. Alice perceives darkness through her own faculties. Interior climate is engineered; the Mausoleum stays at 24°C. Ordinary matter and the dark-matter heating mechanism are stipulated to survive this age in the Ashen Continuum; this is not an established prediction of real particle physics. Blot and Neris are not intrinsically orbitally stable without intervention.
+
+Orbital history: Neris entered a nearly circular 1 AU orbit around the 0.60-solar-mass stellar remnant after the progenitor's mass loss. With a 5,000 km radius, mean density 5,500 kg/m³ and mass 2.880 × 10^24 kg, gravitational-wave emission alone brought it to 0.071 AU in 6.158856 × 10^23 years. This is approximately 6.159 × 10^23 years after the plane's Big Bang; the earlier stellar lifetime and Alice's 1,076 years of residence are negligible at this precision. The orbital history does not assert that Neris occupied 1 AU during the progenitor's giant phase. The adopted circular, isolated, constant-mass model neglects other torques, encounters and tides. Without intervention the formal remaining inspiral time is 1.565 × 10^19 years; disruption or contact occurs earlier. At the current separation the GW loss is 5.46 MW, angular momentum loss 6.70 × 10^11 N m, and radial shrinkage 0.170 nm/year. The Necropolis now actively maintains the 0.071 AU orbit through the Still Orbit Program.
+
+Absolute sterility: no native or introduced living plants, animals, fungi, bacteria, parasites, worms, larvae, insects, spores, eggs or surviving foreign organisms freely inhabiting any part of the plane. No maggots in corpses, worms in tea, pests in bedding, infestation in a laboratory, animals hiding in ruins, or surviving Ossen discovered by chance. Dead matter does not spontaneously animate or move except through a defined mechanism authorized by Alice. Her phobia of worms remains real, but examples involving actual worms belong to childhood on Veyren, encounters elsewhere or hypotheticals. She has taken great pains to eliminate even the possibility of accidental biological contamination at home. The Ossen ruins are not a convenient source of living or independent animate surprises. No unregistered automaton or dormant independent civilization is assumed to exist. The premise is a perfectly dead plane under her control, not a dungeon awaiting random encounters.
+
+Every permanent animate resident other than Alice is an owned, obedient creation. They may have intelligence, personality, initiative and affection, but cannot deliberately disobey or circumvent her command. The only standing exception to the ownership principle is Solomon as a trusted, expressly authorized visitor and partner, not a subject or property. Any temporary guest or living research material would require a deliberate decision by Alice and explicit containment/authorization; no such resident population is assumed, and imported biological material does not introduce an independent ecosystem. Ordinary provisions and luxuries can be prepared from sterilized or nonliving matter and magically sustained processes. Food, textiles, fragrances, warm baths and comfortable furniture do not require a living ecosystem on Neris. Moth's warmth is deliberately maintained and its undead status is not a contradiction.
+
+ENTRY: Permanent Closed Horizon
+Id: territory-permanent-closed-horizon
+Effect: Generic Solomon T12 Closed Horizon retains its 4× PP known-boundary spark exception outside this installation. On Neris, No Address separately rejects unauthorized genuine T13 spark transit; paying 12 PP does not bypass it. No accidental discovery/entry, including by Vehreks. See No Address. No change to Solomon’s global spell.
+
+ENTRY: Registry
+Id: territory-registry
+Effect: The Register classifies residents, objects and guests through identity records. Solomon has standing authorization, revocable by Alice, and is not property. His guests do not inherit permission. Other guests limited to explicit time, location and rights. Alice controls authorization, including revocation. No automatic passenger inheritance; cargo and Private Line authorized separately.
+
+ENTRY: Automatic hostility
+Id: territory-automatic-hostility
+Effect: Unauthorized entry triggers Foreign Body Response (40d12 necrotic then direct death), then 20d12 at each start of turn. Sterility eliminates unauthorized biological growth. Inhospitable Matter 12d12 per contact, prolonged once per turn. Environmental Rejection contests regeneration, healing and mana restoration. Unlicensed Movement contests local phasing and teleport. No Second Arrival contests resurrection. Relevant independent protections resolve normally. Collection Mechanism quarantines dead bodies; Automatic Enforcement dispatches actual defenders. Contagious Silence suppresses unauthorized remote communication. Applies only after actual deliberate breach or internal authorization violation; not a random-arrival hook. Private Line and the three named creations’ Direct Link are specifically exempt from Contagious Silence; no transport or remote spell targeting via information links.
+
+ENTRY: Warding infrastructure
+Id: territory-warding-infrastructure
+Effect: 49 primary towers and 4096 secondary stations. Dedicated reservoirs and maintained infrastructure, independent of Alice’s 1109 mana; repair structures remain subject to anchor destruction. No automatic authority increase from planet-scale jurisdiction. The Unlisted Plane and Exterior Nonexistence conceal location and interior separately. No Address is fixed T13, not a T12 upcast; independent layers resolve separately.
+
+ENTRY: Population
+Id: territory-population
+Census: permanent_undead: 480000000; greater_included: 72000; urban_km2: 38000; industrial_territory_km2: 2400000; urban_regions: 12; registered_individual_subset: 116; primary_assignments: industry_and_construction: 180000000; infrastructure_and_logistics: 105000000; domestic_craft_service: 75000000; defense: 45000000; research_archives: 40000000; culture_education_administration: 35000000; continuity_assignments_subset: industry_and_construction: 120000000; infrastructure_and_logistics: 65000000; research_archives: 30000000; continuity_total_subset: 215000000
+Effect: 480,000,000 permanently animate undead, including 72,000 greater creations. Census by primary assignment: 180,000,000 industrial/extraction and construction; 105,000,000 infrastructure/logistics; 75,000,000 domestic, craft and service; 45,000,000 defense; 40,000,000 research and archives; 35,000,000 culture, education and administration. Totals include greater creations and named companions; no double counting. Temporary summons and shadow storage duplicates excluded. 116 individually registered combat reserve identities are a subset. No ownership, field, command or elite cap. Firstborn directs defense and containment; Bell administers civilian activity; Moth is a companion. Solomon remains an independent authorized visitor, not a resident creation. Of the existing assignments, 120 million industrial/construction workers, 65 million infrastructure/logistics workers and 30 million research/archive workers are primarily assigned to energy and planetary continuity (215 million total; 44.79% of the whole population). These are subsets, not additional residents.
+
+ENTRY: Mausoleum
+Id: territory-crown-mausoleum
+Effect: Private residence and research seat; 60×40-ft bedroom, 24°C, canopy bed, black carpets, silk curtains, private baths, dressing room, reading rooms and adjoining laboratories. Several thousand household attendants, ordinarily sees five or six. No knocking, unsolicited speech or unregistered matter. Solomon’s guest room and table for two maintained.
+
+ENTRY: Research sites
+Id: territory-research-sites
+Effect: Soul continuity labs, cadaver preparation, artificial body engineering galleries, clinical dissection halls, resurrection case libraries, archives and isolated failed-experiment vaults. Major additional campuses study long-duration power generation, orbital dynamics, dark-matter interactions, vacuum thermodynamics, matter stability, core endurance, closed material cycles and redundant control systems.
+
+ENTRY: Guest rules
+Id: territory-guest-rules
+Effect: Authorization must cover crossing, territorial registry, access and duration separately. Guest-safe corridors and suites can be configured. Ordinary visitors never admitted by default. No spontaneous independent living markets, festivals or public gatherings. Bell may organize internal undead-only cultural activity and venues under Alice’s authority. No uninvited arrival, hidden living civilization, independent animate residents, or accidental organisms. Any authorized temporary visitor is a deliberate exception, not ordinary population.
+
+ENTRY: No Address — installed boundary
+Id: territory-no-address
+Effect: Kind: unique joint fixed T13 territorial construction. Domain: spatial boundary, planar signature concealment, transit authentication. Prerequisites: intact Closed Horizon (Solomon's standard fixed T12 formulation), The Unlisted Plane and Exterior Nonexistence (Alice's fixed T12 formulations), and jointly prepared anchors. Casting time: 24 hours. Range: the entire plane presently occupied by both originals. Cost: 150 mana + 4 PP each; prerequisite spells paid separately at their native costs (150 mana each). Duration: permanent until deliberately dismantled or overcome; no concentration or daily upkeep. Anchor structure: coupled original identities, with 49 primary and 4,096 secondary ward sites as the present mature installation, not a required historical initial site count. No ordinary spell slot or additional personal T13 spell learned by either participant; this is a unique jointly constructed installation. Not an upcast of Closed Horizon.
+Effect: the plane has no externally discoverable address through ordinary or relevant T12-or-lower surveys, navigation, trace recovery, portal search, summons or blind divination. External observation of interior structures/residents is blocked; the perimeter rejects incoming and outgoing unauthorized crossings, including genuine T13 spark travel. Paying 12 PP does not itself cross this additional T13 boundary. Existing exterior paths are inaccessible without authorized identity authentication. Alice and Solomon are individually authorized, with Alice controlling the installation’s admission registry and able to revoke authorization (including Solomon’s); each enters/exits using their own normal legal transit costs/faculties. Alice controls guest admission; no automatic passenger inheritance or third-party entitlement. Specific objects and information channels may be authorized independently. Her owned creations and deliveries require her explicit standing or individual authorization. The reciprocal Private Line and named-creation Direct Link are exempt as information only, and grant no transport permissions. Standing authenticated permissions cover Firstborn, Bell and Moth’s authorized shadow travel and Emergency Recall; no passenger inheritance. No accidental discovery or arrival is possible, including for other planeswalkers or Vehreks. No uninvited spontaneous visitor plot hooks. Higher-tier specifically applicable attacks against a deliberately identified installation are not automatically impossible: a targeted breach would require independently established identification, actual boundary-defeating mechanism and qualifying authority contests, resolving independent concealment and boundary protections in order. The seal does not grant blanket T15 immunity, and stronger transit alone does not reveal an unknown plane. Elder Vehrek Planar Trail and Rift Transit are T15 and must be treated accordingly if a deliberate, supported attack is ever explicitly established; their existence does not authorize random discovery. Ordinary loss of one bearer or dormancy does not erase the installed wards or reset authorized identities. No routine resource expenditure, and no repair/recasting unless a relevant anchor or layer is actually damaged. Neris remains completely frozen, sterile, pitch black, no native or uncontrolled life, no worms, no accidental visitors.
+
+Use Solomon V8.5 common tier contests: first check actual eligibility, relevant domain, required minimum tier and explicit automatic outcomes. Where a contest is permitted, attacker d20 + current applicable spell attack, defender d20 + current applicable spell save DC, +2 per tier of relevant authority superiority for the higher-tier side only; defender wins ties. No combining both casters' full modifiers into one check. For No Address use the better currently valid original's applicable defender modifier, or the recorded construction-time modifier if neither can participate; Alice's current necromancy/darkness DC45 is only used where relevant, not for unrelated spatial checks. Independent layers are resolved separately; no invented aggregate authority. Record the actual construction-time modifiers once historical stats are settled.
+
+ENTRY: Controlled civilization — Bell
+Id: territory-v25-bell
+Effect: Bell is chief civilian administrator, procurement agent and representative; Firstborn is strategic defense and engineering lead. Moth is a companion, not an administrator. All residents obey Alice; activity, internal markets, galleries, restaurants, theaters, crafts, research and professions are deliberate permitted initiatives. No independent living populace, ecosystem or accidental visitor. Bell’s 256 administrative processes do not increase actions or concentration. No Address remains intact.
+
+ENTRY: The twelve urban regions
+Id: territory-urban-system
+Effect: Edrath is the capital around the Mausoleum; eleven satellite arcologies connected by sealed rail and shadow transit. Total developed urban footprint 38,000 km², average 12,632 residents/km². Vast empty cryogenic wastes separate districts. Buildings use ceramic, black stone, bone composites and salvaged Ossen alloys; streets have rail conduits and recessed guide-lights, not sunlight. 49 primary towers and 4,096 secondary stations remain the mature No Address installation; additional mundane service nodes do not raise authority.
+
+ENTRY: Economy and material cycle
+Id: territory-civic-economy
+Effect: No biological agriculture, birth, disease, retirement or ordinary food requirement. Production uses mined frozen volatiles, recovered Ossen machinery, sterile matter synthesis, controlled corpse/core manufacture and imported sterilized goods authorized by Alice. Foundries use dedicated mana reservoirs and engineered power; Blot’s diffuse infrared output is not the main industrial fuel. Power generation, storage, materials recovery and planetary preservation dominate industrial investment. The Still Orbit Program, Blot Observatory and Continuity Grid form a permanent civil service; see their dedicated records. Internal credits track labor, material and commissioned luxuries, not independent property rights against Alice. Undead may choose permitted craft projects, trade allocations, create fashion and art, and request modifications; Bell can override assignments. No permanent conjured bodies or infinite matter from temporary summons.
+
+ENTRY: Civilization of the dead
+Id: territory-civic-life
+Effect: Bell administers districts through appointed undead stewards and her existing 256 processes. Firstborn directs security, engineering and containment; Moth remains a companion. Residents range from repetitive low-cognition labor constructs to fully articulate artificial personalities. Intelligent residents form friendships, workshops, salons, orchestras and artistic schools within their programming. They cannot deliberately disobey Alice; there are no independent factions, elections, living markets, religious rivals or spontaneous arrivals. Service is the organizing purpose, not a claim of uniform personality. Museums catalogue extinct Ossen artifacts; libraries maintain external languages; restaurants simulate cuisines from nonliving ingredients for Alice and other authorized diners. No ordinary need for sleep, water or meals; leisure is a permitted preference. The city has no natural day/night cycle; shift bells and clocks coordinate activity.
+
+ENTRY: Millennium of construction
+Id: territory-growth
+Effect: Working historical reconstruction: first shelter and small workshops in years 0–100; distributed manufacturing and initial civic districts in years 100–400; regional arcologies and high-throughput artificial-core production in years 400–800; mature population of 480 million by year 1,076. The historical 1.2 million census is an earlier snapshot, not a present limit. Average net production over 1,076 years is about 446,000 permanent bodies/year, roughly 1,222/day, with recent production much greater. Permanent residents derive from authorized manufacture and reanimation, not temporary conjuration or living reproduction. Exact early milestones remain design estimates.
+
+ENTRY: Planetary defense and reserves
+Id: territory-defense-doctrine
+Effect: 45 million defense-assigned residents include local patrols, engineers, ward crews, retrieval formations and regular troops; most are conventional, not 45 million epic beings. The 72,000 greater creations span all occupations and are not all T11/T12. Named companions and the Twelve remain distinct. Epic summons are temporary strategic weapons: T11 planetary operations and T12 single-universe operations require Alice’s deliberate authorization and are never released as incidental encounters. No Address remains T13 and does not yield to ordinary universal summons.
+
+ENTRY: Still Orbit Program — planetary stationkeeping
+Id: territory-still-orbit
+Engineering: gw_energy_loss_W: 5464055.51; gw_angular_momentum_loss_Nm: 670273750000.0; required_prograde_force_N: 63.10568; ideal_photon_beam_power_W: 18918600000.0; installed_beam_capacity_W: 30000000000.0; nominal_electrical_allocation_W: 24000000000.0
+Effect: Firstborn directs engineering and orbital stability; Bell allocates crews and supplies. The reference orbit is 0.071 AU about Blot's barycenter with Neris (planet-star separation). The preferred long-term physical correction is distributed prograde photon recoil: emit directed infrared photons retrograde from phase-controlled, equatorial and orbital installations mechanically coupled to Neris or exchanging momentum with it. A net tangential force of 63.1 N at 86.59 km/s restores the 5.46 MW of orbital energy and 6.70 × 10^11 N m of angular momentum radiated by gravity. An ideal collimated photon thrust system needs approximately 18.92 GW of emitted beam power (F=P/c), not 5.46 MW of electrical input. Nominal installed beam capacity 30 GW, with a 24 GW operating power allocation allowing conversion loss and redundancy; actual emitted power is trimmed to the measured net torque. Counter-torques, heat rejection, tidal effects, orientation, and other perturbations are monitored separately. No matter or momentum appears from nothing; outgoing photons carry the compensating momentum. Beam paths stay inside the closed plane and avoid inhabited regions. Alice's magic provides an independently authorized emergency correction, not an assumed passive infinite energy source. The orbital target is monitored by distributed laser ranging, clocks and gravimeters; tiny secular drift is inferred from orbital models and accumulated phase, not measured as a single annual displacement. A power loss does not make the planet suddenly fall: natural inspiral is extraordinarily slow. The installation aims at indefinite maintenance under the setting's physics, not a mathematical guarantee of eternity.
+
+ENTRY: Continuity Grid — energy and material independence
+Id: territory-continuity-grid
+Engineering: firm_installed_electrical_W: 4000000000000.0; routine_electrical_demand_W: 1200000000000.0; blot_infrared_luminosity_W: 6.879789e+17; neris_intercepted_radiation_W: 38114270000.0
+Effect: The Necropolis maintains isolated, cross-connected power districts, hardened converters, stored thermal/electrical energy and separate mana reservoirs. Working design capacity: 4 TW firm installed electrical generation and 1.2 TW routine demand inclusive of the Still Orbit Program, not including unrelated magical mana units. Primary engineered sources include recovered Ossen nuclear systems, actinide and isotope recovery, advanced fusion where viable, and authorized arcane energy conversion. Their outputs require fuel, maintenance or a specified mana input; none are presumed perpetual or free. Blot radiates about 6.88 × 10^17 W in infrared at 340 K; Neris intercepts only about 38.1 GW before losses, so surface collection is supplemental. Dedicated collectors, test arrays and heat sinks investigate its persistent dark-matter heating; actual extractable output is limited by collection, thermal gradients and particle coupling. The Continuity Grid studies renewable-in-setting magical reservoirs, dark-matter energy capture, high-efficiency heat engines, deep material recycling and long-lived reserve stocks to reduce reliance on finite fuel. All extraction and exchange must respect No Address; no unlicensed portals or imported biosphere. Waste heat is rejected through infrared radiators and designated exterior zones; the inhabited interiors are thermally isolated from the cryogenic exterior. Generators can black-start isolated districts; protected archives retain independent restart instructions, replacement components and calibration standards. Long-lived power, clocks, core continuity and fuel replacement are research goals, not proof of perpetual motion.
+
+ENTRY: Blot Observatory and the Institute of Eternal Neris
+Id: territory-blot-observatory
+Effect: A civilizational-scale research network occupies buried laboratories, remote polar radiators, sterile test ranges and authorized stations within the Blot–Neris system. Its long-term charter is to preserve Neris, Blot and the Necropolis across cosmological epochs. The 30 million research personnel devoted to continuity include orbital dynamicists, particle physicists, nuclear engineers, material scientists, artificial-soul researchers and long-horizon archivists. The 120 million industrial workers produce reactors, collectors, heat exchangers, spare cores, radiation-resistant structures and replacement machinery. The 65 million infrastructure workers maintain distribution, reserve inventories, stationkeeping, data networks and inspection schedules. Laboratories investigate why dark-matter energy deposition persists, whether ordinary matter and artificial souls remain stable, how to replace finite fuels, and how to handle eventual remnant cooling or mass loss. They distinguish verified local results from hypotheses. No unproven power source is treated as operational; no cosmological survival outcome is guaranteed. Apprenticeships and technical journals can span centuries; redundant copies of every design are kept in separate vaults. Most residents experience the preservation effort as routine work: calibration, replacement, testing, inventory, fabrication and long-term experiments, rather than a daily existential emergency. Bell oversees the civil budget; Firstborn enforces containment and maintains independent failure recovery. Alice retains final authority over major interventions. All staff and research sites remain absolutely sterile and subject to the existing privacy boundary.
+
+
+========================================================================
+SECTION: WEAPONS
+========================================================================
+ENTRY: Funeral Thorn
+Id: weapon-funeral-thorn
+Kind: weapon
+Tier: UNIVERSAL ARTIFACT / T12
+Authority tier: 12
+Authority: UNIVERSAL ARTIFACT / T12
+Category: Weapons
+Group: WEAPONS
+Attunement: Yes (major slot)
+Activation: As listed
+Range: 1000 ft
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: +9 enhancement; INT weapon expertise; Spiritual incision; Corpse Claim
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: equipped
+Attack bonus: +42
+Damage: 30d12+24
+Damage type: 10d12+24 piercing; 20d12 necrotic
+Reach: 5 ft
+Attacks per action: 3
+Attack formula: baseline: 42; ability: INT; baseline_modifier: 15; proficiency_multiplier: 2; baseline_proficiency: 9
+Damage formula ability: INT
+Extra damage: max(80d12,30% max HP) venom, five uses/LR
+Authority scope: Universal-class domain authority; one-universe-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/weapon-funeral-thorn.svg
+Effect: Onyx hairpin / surgical blade, telekinetic 1000 ft; +42, three strikes/action, crit 19–20.
+Weapon formula: INT +15 +18 expertise +9 enhancement = +42; damage 10d12 piercing +20d12 necrotic +24 piercing; crit doubles base dice only. Range 1000 ft, reach 5 ft when held. Free recall.
+Penetration: Bypass applicable T11 and lower physical/necrotic mitigation; T12+ contest.
+Spiritual Incision: Strike exposed souls and incorporeal entities; physical portion becomes spiritual piercing on a bodiless soul. Actual spiritual injury persists through bodily replacement.
+Corpse Claim: Eligible victim killed by Thorn automatically reconstructs as obedient undead, original soul if accessible; no extra cost or cap.
+ACTIVE — Necrotic Venom: On hit | 1 use(s) from weapon-funeral-thorn-pool-1
+On hit add max(80d12 necrotic,30% pre-hit max HP); actual venom damage permanently reduces max HP; recovery suppressed through T11 for 1 minute; T12+ contest. No crit doubling.
+ULTIMATE — Black Venom: No action | 1 minute | 1 / Long rest
+Every successful strike for 1 minute gains Necrotic Venom free. Establish infection; beginning of each target turn max(40d12 necrotic,15% current max HP), actual damage reduces max HP. Repeated strikes refresh single infection, no recursion; persists until applicable T12+ purification, including through resurrection.
+POOL — Black Venom: 1 / Long rest | ID: weapon-funeral-thorn-ultimate-1
+POOL — Necrotic Venom: 5 / Long rest | ID: weapon-funeral-thorn-pool-1
+
+ENTRY: Vespera
+Kind: weapon
+Id: weapon-reserve-vespera
+Category: Weapons
+Group: PAIRED
+Tier: MULTIVERSAL ARTIFACT / T13
+Authority: T13 vitality, necromancy, recovery and covenant transit
+Attunement: Independent paired covenant with Alice; no ordinary slot
+Activation: As listed in modes
+Charges: As listed in modes
+Storage: Paired covenant; normally callable by either bearer
+Collection: Distinctive weapons
+Source: Gift from Alice Mortimer, later developed together through their covenant.
+Limits: No spark extraction, PP theft or soul consumption. Only one physical weapon; no copy or SVG replica. Recall requires consent if held by the other bearer.
+Attack bonus: +44 (Alice darkness wielding)
+Damage: 40d12+26
+Damage type: necrotic
+Reach: 20 ft
+Range: 20 ft
+Attacks per action: 2
+Display order: 0
+Extra damage: max(80d12,20% max HP), 3 shared uses/LR
+Properties: T13 joint covenant armament; Vitality, mana and stamina harvest; Recovery suppression; The Final Harvest
+Estate location: equipped
+Authority tier: 13
+Attack formula: baseline: 44; ability: INT; baseline_modifier: 15; proficiency_multiplier: 2; baseline_proficiency: 9
+Damage formula ability: INT
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/weapon-reserve-vespera.svg
+Effect: Alice’s black scythe with pale ivory blade and red veins. A single T13 covenant weapon, normally available to either bearer. Two strikes per action, 20-ft reach.
+Insatiable Harvest: Each actual point of weapon damage (including Final Harvest, excluding overkill, Psychic Blades and ordinary objects) restores 1 HP. Excess becomes cumulative temporary HP capped at recipient maximum HP, expires one hour after last harvest. Drain and restore 1 mana per 4 actual damage, capped by victim reserves and recipient missing mana; drain and restore 1 unspent/expended Hit Die per 100 actual damage, or supported equivalent stamina resource. Round down each hit. No absent resources are invented. Allocate all harvests freely between Alice and Solomon across planes.
+Withering Wound: On hit, suppress HP, mana and stamina recovery until end of target’s next turn through T12; T13+ recovery contests.
+The Final Harvest: 3 uses/LR shared, on hit add max(80d12 necrotic,20% max HP); actual damage feeds all harvests.
+Covenant Recall: Either bearer may recall Vespera if unattended or the other consents. One original, one shared set of resources; the joint covenant is independent of its physical manifestation.
+Alice-specific use: INT +15 +18 expertise +11 enhancement = +44; 40d12+26 necrotic when wielded through darkness, 20-ft reach; Solomon original V8.5 formula unchanged. Shared pools must be synchronized between sheets.
+ACTIVE — The Final Harvest: On hit | 1 use(s) from vespera-harvest
+Add max(80d12 necrotic, 20% target max HP); actual damage feeds Insatiable Harvest.
+ULTIMATE — The Last Reaping: No action | 1 minute | 1 / Long rest
+Every successful Vespera strike gains Final Harvest without spending ordinary shared uses. Actual damage feeds Insatiable Harvest; allocate harvests between either bearer across universes.
+ULTIMATE — Until the Last Star Dies: No action / automatic on dual death | Instantaneous | 1 / Long rest
+Restore both bearers to full surviving maximum HP and repair eligible permanent bodily degradation and injuries. Reunite any dead bearer with their intact soul across universes. Either may invoke for the other, or both. If both are dead and the ultimate is available, automatically reconstruct both around Vespera itself at its actual location (or its covenant-anchored manifestation if destroyed), without needing a surviving bearer. Restoration and soul-recovery contests use max(+50, invoking bearer’s applicable modifier); for dual death use the higher applicable bearer modifier or +50. Apply normal tier difference and permitted modifiers. T13 restoration; does not recreate annihilated souls or sparks, duplicate bodies, or recharge resources. When both are dead, this ultimate takes priority over ordinary post-death revival. If only one has died, follow normal single-death priority.
+POOL — Final Harvest (shared): 3 / Long rest | ID: vespera-harvest
+POOL — The Last Reaping: 1 / Long rest | ID: weapon-reserve-vespera-ultimate-1
+POOL — Until the Last Star Dies: 1 / Long rest | ID: weapon-reserve-vespera-ultimate-2
+
+
+========================================================================
+SECTION: ATTUNED
+========================================================================
+ENTRY: Black Reliquary Gown
+Id: item-black-reliquary-gown
+Kind: item
+Tier: MULTIVERSAL ARTIFACT / T13
+Authority tier: 13
+Authority: MULTIVERSAL ARTIFACT / T13
+Category: Attuned
+Group: ATTUNED
+Attunement: Yes (major slot)
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: +8 AC; T13 body record; Damage insulation; 5 reconstruction charges
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: equipped
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-black-reliquary-gown.svg
+Effect: Adaptive living black silk; +8 AC; T13 bodily integrity.
+Living Fabric: At-will tailoring, cleaning and repair; ordinary pressure, vacuum, radiation, toxins, corrosive atmosphere and temperature protection.
+Damage Insulation: Resistance to B/P/S, fire, cold, acid, lightning, thunder, radiant, force, necrotic through T12; T13+ penetration contests. No psychic/soul immunity.
+Anatomical Integrity: Prevent involuntary transformation, aging, supernatural organ removal, petrification, max HP reduction through T12; ordinary injury remains.
+Recorded Anatomy: Record preferred body; repair without restoring mana, PP, charges or spent faculties.
+ACTIVE — Reflexive Reconstruction: No action | 1 use(s) from item-black-reliquary-gown-pool-1
+After damage restore up to 300 HP; if killed reconstruct around surviving soul at up to 300 HP. Automatic on otherwise lethal damage unless disabled; one trigger per damage instance.
+ULTIMATE — Unbroken Flesh: No action; automatic on eligible death if enabled | 1 minute | 1 / Long rest
+Immediately restore full surviving HP; for 1 minute reconstruct after each actual damaging instance up to 300 HP (including eligible death) without spending charges. T13+ suppression contests. No new actions, souls or spark.
+POOL — Unbroken Flesh: 1 / Long rest | ID: item-black-reliquary-gown-ultimate-1
+POOL — Reflexive Reconstruction: 5 / Long rest | ID: item-black-reliquary-gown-pool-1
+
+ENTRY: Blackglass
+Id: item-blackglass
+Kind: item
+Tier: MULTIVERSAL ARTIFACT / T13
+Authority tier: 13
+Authority: MULTIVERSAL ARTIFACT / T13
+Category: Attuned
+Group: ATTUNED
+Attunement: Yes (major slot)
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: T13 spiritual confinement; Uncapped archive; Forced extraction and implantation
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: equipped
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-blackglass.svg
+Effect: Pendant; unlimited protected storage and records of souls/spiritual components.
+Spiritual Archive: Store acquired souls/fragments indefinitely, independent cells, no mass; choose consciousness/sensation; escape/reincarnation through T12 fails.
+Recording: Free preserve accessible structure seen by Spiritual Sight; records are information, not duplicated original souls.
+Retrieval: Bonus action retrieve selected stored components; return free; no consent.
+Shared surgery pool: Extraction or implantation uses one of same five charges. Implant within 1000 ft overrides T12 and lower conflicting bindings; T13+ contest +37; no consent.
+ACTIVE — Extraction / Implantation: Action | 1 use(s) from item-blackglass-pool-1
+Within 1000 ft extract one soul/component or implant selected stored components into viable vessels. T12 or lower protection fails; T13+ contest +37. No ordinary save or consent. Soul-dependent body dies or becomes inoperative on extraction.
+ULTIMATE — Disassembly: Action | Permanent result | 1 / Long rest
+Identify one spiritual continuity across universes; separate accessible original consciousness, memories, learned faculties, organs, dependent fragments and anchors; transfer selected parts to archive. T12 or lower protection fails; T13+ contest individually. Removed components cease function until rebuilt; spark gates remain.
+POOL — Disassembly: 1 / Long rest | ID: item-blackglass-ultimate-1
+POOL — Extraction / Implantation: 5 / Long rest | ID: item-blackglass-pool-1
+
+ENTRY: Grimoire of Ten Thousand Names
+Id: item-grimoire-of-ten-thousand-names
+Kind: item
+Tier: MULTIVERSAL ARTIFACT / T13
+Authority tier: 13
+Authority: MULTIVERSAL ARTIFACT / T13
+Category: Attuned
+Group: ATTUNED
+Attunement: Yes (major slot)
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: T13 information protection; Parallel modelling; Archived casting; 5 reserve uses
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: equipped
+Authority scope: Multiversal mechanism; explicit cross-universe or spark-dependent interface only. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-grimoire-of-ten-thousand-names.svg
+Effect: Expanding protected spellbook; +10 applicable research checks; unlimited records.
+Indelible Record: Recorded information protected from alteration/destruction/extraction through T12; manifestation destruction does not erase it.
+Parallel Study: +10 Arcana, Medicine, Nature, Religion, Investigation when actual research with grimoire; INT expertise +43. No attack/DC bonus.
+Automatic Transcription: Record observed mechanisms; distinguishes verified and inferred, no fabricated unknown knowledge.
+Experimental Modelling: Unlimited concurrent simulations of recorded systems; accuracy limited by inputs.
+Archived Casting: Archived spells at prepared price; retain action, components, construction and PP; do not grant unlearned spells.
+ACTIVE — Arcane Reserve: No action | 1 use(s) from item-grimoire-of-ten-thousand-names-pool-1
+Reduce final mana price up to 75, minimum zero, after normal pricing. One per cast; PP/nonmana unchanged.
+ULTIMATE — Unabridged: No action | 1 minute | 1 / Long rest
+All learned recorded spells treated as prepared; each receives up to 75 mana reduction for 1 minute without reserve charges. No change to PP, construction, components, action or concentration.
+POOL — Unabridged: 1 / Long rest | ID: item-grimoire-of-ten-thousand-names-ultimate-1
+POOL — Arcane Reserve: 5 / Long rest | ID: item-grimoire-of-ten-thousand-names-pool-1
+
+ENTRY: Vesper Mantle
+Id: item-vesper-mantle
+Kind: item
+Tier: UNIVERSAL ARTIFACT / T12
+Authority tier: 12
+Authority: UNIVERSAL ARTIFACT / T12
+Category: Attuned
+Group: ATTUNED
+Attunement: Yes (major slot)
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: Radius 5000 ft; STR60; 5000 tonnes aggregate lift; 2400 barrier HP
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: equipped
+Authority scope: Universal-class domain authority; one-universe-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-vesper-mantle.svg
+Effect: +3 AC, hover flight 240 ft; enhances native darkness and shared barrier.
+Shadow Amplification: Black Matter radius 5000 ft; STR60; 5000 tonnes aggregate sustained lift (~49 MN at 1g); +37 attack; 2 strikes/action at 60d12 physical + separate 30d12 conduction; restraint DC50; 2400 shared barrier HP, repair 1200/BA at 1 mana/2 HP, regen 240/round.
+Interposition: Reaction intercept applicable damage targeting creature/object within 5000 ft; use existing shared barrier. No extra pool.
+Concentrated Darkness: T12 material integrity; independent tendrils do not each gain full barrier HP.
+ACTIVE — Compression: On hit | 1 use(s) from item-vesper-mantle-pool-1
+On successful shadow strike add max(60d12 bludgeoning,20% pre-hit maximum HP); no critical doubling.
+ULTIMATE — Black Tide: Bonus action | 1 minute | 1 / Long rest
+Five-mile radius for 1 minute; aggregate lift 100000 tonnes, STR80, six strikes/action, each 100d12 physical plus 30d12 conduction; DC55 restraint; barrier max 4800 (gain 2400 current HP on activation capped at max), regen 480/round; Compression free on every successful strike. On expiry clamp current barrier to 2400. No extra actions.
+POOL — Black Tide: 1 / Long rest | ID: item-vesper-mantle-ultimate-1
+POOL — Compression: 5 / Long rest | ID: item-vesper-mantle-pool-1
+
+ENTRY: Midnight Lace Gloves
+Id: item-midnight-lace-gloves
+Kind: item
+Tier: UNIVERSAL ARTIFACT / T12
+Authority tier: 12
+Authority: UNIVERSAL ARTIFACT / T12
+Category: Attuned
+Group: ATTUNED
+Attunement: Yes (major slot)
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: T12 anatomical access; 300 ft; 5 surgery charges
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: equipped
+Authority scope: Universal-class domain authority; one-universe-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-midnight-lace-gloves.svg
+Effect: Precision surgical extension 300 ft, 1 nm physical resolution; +10 surgery checks.
+Surgical Extension: Manipulate exposed physical/spiritual anatomy through darkness as held in fingers; 1 nm physical precision. Relevant hidden anatomy defenses remain.
+Precision: +10 Medicine surgery; stacks with grimoire only if actual research (+53 maximum). No combat DC change.
+Sterility: Prevent accidental contamination, infection or injury; selectively disable.
+Internal Manipulation: Action, unlimited; hostile accessible tissue up to 30d12 physical + separate conduction; protected anatomy contests. Excision/reconstruction use same pool.
+ACTIVE — Excision / Reconstruction: Action | 1 use(s) from item-midnight-lace-gloves-pool-1
+Excision remove identified exposed organ/component, T11 and lower protection bypassed, T12+ contest; actual consequences depend on anatomy. Reconstruction restore up to 800 HP and missing organs/limbs, T11 and lower degradation repaired; T12+ contest; no resource refill.
+ULTIMATE — Open Anatomy: Action | 1 minute | 1 / Long rest
+Within 1 mile expose selected subjects physical/spiritual anatomy; T11 and lower protections fail, T12+ contest. For 1 minute one Excision or Reconstruction per selected subject per action without charges, separate protections per operation. No new actions.
+POOL — Open Anatomy: 1 / Long rest | ID: item-midnight-lace-gloves-ultimate-1
+POOL — Excision / Reconstruction: 5 / Long rest | ID: item-midnight-lace-gloves-pool-1
+
+
+========================================================================
+SECTION: RESERVE ARSENAL
+========================================================================
+ENTRY: Blackwood Staff
+Id: weapon-blackwood-staff
+Kind: weapon
+Tier: UNIVERSAL ARTIFACT / T12
+Authority tier: 12
+Authority: UNIVERSAL ARTIFACT / T12
+Category: Reserve arsenal
+Group: RESERVE ARSENAL
+Attunement: No; facility operation
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: Reserve, not equipped; T12 command; Independent 3-charge pools
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: Necropolis reserve
+Damage: 1d6+2
+Attack bonus: +11
+Attacks per action: 1
+Authority scope: Universal-class domain authority; one-universe-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/weapon-blackwood-staff.svg
+Effect: Retired T12 +3 staff, melee +11, 1d6+2 or 1d8+2 versatile; necromantic focus.
+Strike: On hit spend one of 3 strike charges to add 4d10 necrotic; no critical doubling.
+Command: Action, one of 3 command charges; one eligible undead within 120 ft, CHA DC45 after authority; permanent obedience, no repeated saves.
+ACTIVE — Command: Action | 1 use(s) from weapon-blackwood-staff-pool-1
+As above.
+ACTIVE — Strike: On hit | 1 use(s) from weapon-blackwood-staff-pool-2
+As above.
+ULTIMATE — Procession: Action | Permanent result | 1 / Long rest
+Action; within 1 mile seize control of selected undead, T11 and lower protection fails; T12+ contest; permanent command, no cap.
+POOL — Procession: 1 / Long rest | ID: weapon-blackwood-staff-ultimate-1
+POOL — Command: 3 / Long rest | ID: weapon-blackwood-staff-pool-1
+POOL — Strike: 3 / Long rest | ID: weapon-blackwood-staff-pool-2
+
+
+========================================================================
+SECTION: MAJOR ARTIFACTS
+========================================================================
+ENTRY: Mirror of the Unseen
+Id: item-mirror-of-the-unseen
+Kind: item
+Tier: UNIVERSAL ARTIFACT / T12
+Authority tier: 12
+Authority: UNIVERSAL ARTIFACT / T12
+Category: Major artifacts
+Group: MAJOR ARTIFACTS
+Attunement: No; facility operation
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: T12 reflective concealment
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: Necropolis reserve
+Authority scope: Universal-class domain authority; one-universe-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-mirror-of-the-unseen.svg
+Effect: Vanity mirror conceals unauthorized observation; shows selected reflection.
+Reflection: Passive blocks unauthorized scrying through reflected surfaces through T11; T12+ contest. Choose visible reflected subjects.
+ULTIMATE — No Reflection: Action | 24 hours | 1 / Long rest
+Action: 1-mile radius reflective and divination concealment, suppress T11 and lower remote observation, identity tracking and reflected images for 24 h; T12+ contest. Authorized observation exempt.
+POOL — No Reflection: 1 / Long rest | ID: item-mirror-of-the-unseen-ultimate-1
+
+
+========================================================================
+SECTION: LABORATORY
+========================================================================
+ENTRY: Specimen Cabinet
+Id: item-specimen-cabinet
+Kind: item
+Tier: WORLD ARTIFACT / T11
+Authority tier: 11
+Authority: WORLD ARTIFACT / T11
+Category: Laboratory
+Group: LABORATORY
+Attunement: No; facility operation
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: T11 stasis; 1000 sample cells
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: Necropolis reserve
+Authority scope: World-class domain authority; planetary-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-specimen-cabinet.svg
+Effect: Stasis cabinet; 1000 separately isolated physical sample cells, facility not army cap.
+Preservation: Passive preserves stored tissue in sterile time-stable cells; no alteration through T10, T11+ contest.
+ULTIMATE — Fixed Section: Action | 30 days | 1 / Long rest
+Action; preserve selected exposed specimens within 300 ft in individually keyed stasis cells up to 1000 physical samples, T10 or lower decay/contamination suppressed for 30 days; T11+ contest. No soul captivity by this function.
+POOL — Fixed Section: 1 / Long rest | ID: item-specimen-cabinet-ultimate-1
+
+ENTRY: Blackglass Screen
+Id: item-blackglass-screen
+Kind: item
+Tier: WORLD ARTIFACT / T11
+Authority tier: 11
+Authority: WORLD ARTIFACT / T11
+Category: Laboratory
+Group: LABORATORY
+Attunement: No; facility operation
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: T11 observation ward
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: Necropolis reserve
+Authority scope: World-class domain authority; planetary-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-blackglass-screen.svg
+Effect: Portable privacy screen, 20-ft-radius ward.
+Screen: Passive while deployed, block unauthorized remote observation through T10; T11+ contest.
+ULTIMATE — Closed Room: Action | 24 hours | 1 / Long rest
+Action; expand ward to 1000-ft radius, 24 hours; block unauthorized remote observation and ordinary information leakage through T10. T11+ contest. No planar seal or transit block.
+POOL — Closed Room: 1 / Long rest | ID: item-blackglass-screen-ultimate-1
+
+ENTRY: Necropolis Anchor Obelisks
+Id: item-necropolis-anchor-obelisks
+Kind: item
+Tier: UNIVERSAL ARTIFACT / T12
+Authority tier: 12
+Authority: UNIVERSAL ARTIFACT / T12
+Category: Laboratory
+Group: LABORATORY
+Attunement: No; facility operation
+Activation: As listed
+Range: As listed
+Charges: See independent pools
+Recharge: Eligible genuine long rest
+Properties: T12 infrastructure; Independent energy
+Limits: Native listed mechanisms only; no tier elevation, duplicated pools or resource refill.
+Source: V2.0 revision
+Estate location: Necropolis reserve
+Authority scope: Universal-class domain authority; one-universe-class dependencies within the stated interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/item-necropolis-anchor-obelisks.svg
+Effect: 49 primary towers, 4096 secondary stations; separate territorial reservoir and ward network.
+Registry: Passive world-scale registry, repair, logistics and wards. Destruction degrades coverage; existing territory effects retain their separate authority.
+Independent repair: Repair intact links at normal facility rates; no free matter or infinite energy.
+ULTIMATE — Reknit: Action | 1 minute | 1 / Long rest
+Action at primary tower; restore all reachable damaged secondary links and up to 49 primary ward nodes with surviving anchors over 1 minute; T12+ suppression contests. Destroyed anchors require physical reconstruction; no automatic duplicated nodes.
+POOL — Reknit: 1 / Long rest | ID: item-necropolis-anchor-obelisks-ultimate-1
+
+
+========================================================================
+SECTION: MISCELLANEOUS
+========================================================================
+ENTRY: Censer of Lesser Servitors
+Id: items-censer-of-lesser-servitors
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 minute
+Range: Up to twelve eligible nearby corpses
+Charges: 1/day
+Recharge: Dawn
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-censer-of-lesser-servitors.svg
+Effect: Raise up to twelve weak skeletal assistants for twenty-four hours. No ownership or command cap; they cannot cast spells.
+
+ENTRY: Necropolis Key
+Id: items-necropolis-key
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: 1 action
+Range: Prepared portal to the necropolis
+Charges: 1/day
+Recharge: Dawn
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-necropolis-key.svg
+Effect: Open a gate to a registered entrance of Alice’s necropolis for up to one hour without expending a mana allocation. The portal is visible and can be guarded.
+
+ENTRY: Cartographer’s Planar Compass
+Id: items-cartographer-s-planar-compass
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 action
+Range: Known planar reference
+Charges: At will, maintained up to ten minutes
+Recharge: At will
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-cartographer-s-planar-compass.svg
+Effect: Indicates bearings toward studied planar landmarks and detects major dimensional distortions. Useful when following Solomon’s maps, but does not reveal unknown coordinates.
+
+ENTRY: Restorative Ampoules x6
+Id: items-restorative-ampoules-x6
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 action
+Range: Self or adjacent ally
+Charges: Six single-use ampoules
+Recharge: Consumable
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-restorative-ampoules-x6.svg
+Effect: Each consumed ampoule restores 8d8+10 HP. The ampoules have padded blackglass holders in a temperature-stable case.
+
+ENTRY: Emergency Escape Sigils x3
+Id: items-emergency-escape-sigils-x3
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: Reaction after taking damage
+Range: Self + one selected creature within 5 ft
+Charges: Three consumable sigils
+Recharge: Consumable
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-emergency-escape-sigils-x3.svg
+Effect: Consume one sigil to teleport both eligible travelers to a seen unoccupied point within 100 ft.
+
+ENTRY: Mourning Comb of Impeccable Arrangement
+Id: items-mourning-comb-of-impeccable-arrangement
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: At will
+Range: Self; hair and dress details
+Charges: At will
+Recharge: Continuous
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-mourning-comb-of-impeccable-arrangement.svg
+Effect: Restores Alice’s meticulous hair arrangement, removes dust and straightens ribbons in one second. Can disguise silver pins beneath black curls or arrange them precisely. Useful in the laboratory and at private dinners.
+
+ENTRY: Veil of Funeral Silence
+Id: items-veil-of-funeral-silence
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: 1 action
+Range: 20-ft-radius room around veil
+Charges: One 1-hour activation per dawn
+Recharge: Dawn
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-veil-of-funeral-silence.svg
+Effect: Wrap a private room in silent funerary wards. Living voices remain audible to invited occupants; outside scrying, ordinary eavesdropping and most sound transmission are impeded.
+
+ENTRY: Tea Service for Two
+Id: items-tea-service-for-two
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 minute to lay table
+Range: 10-ft radius around set table
+Charges: 2/day
+Recharge: Dawn
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-tea-service-for-two.svg
+Effect: A delicate black porcelain and silver tea service keeps drinks at perfect temperature, supplies mundane refreshments from a stocked cabinet, and establishes safe breathable atmosphere for up to two living guests for two hours.
+
+ENTRY: Exquisite Court Wardrobe
+Id: items-exquisite-court-wardrobe
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: Manual
+Range: Stored in extradimensional garment cases
+Charges: No charges
+Recharge: N/A
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-exquisite-court-wardrobe.svg
+Effect: Approximately 10,000 dresses, velvet cloaks, silk underlayers, fitted bodices, jewelry and lace; no cumulative AC. Stored and indexed by domestic attendants.
+
+ENTRY: Blackglass Surgical Instrumentarium
+Id: items-blackglass-surgical-instrumentarium
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: Manual, during 10-minute surgical preparation
+Range: Touch; corpse or undead vessel
+Charges: At will
+Recharge: Continuous
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-blackglass-surgical-instrumentarium.svg
+Effect: A locking case of enchanted scalpels, needle drills, bone saws, forceps, suture silk and preservation prisms. Alice gains +5 on Medicine checks to study cadaver anatomy or restore damaged undead bodies in a properly equipped laboratory.
+
+ENTRY: Shroud of the Uncounted
+Id: items-shroud-of-the-uncounted
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 action to deploy over remains
+Range: One eligible corpse within 30 ft
+Charges: 3 shroud charges
+Recharge: All charges at dusk
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-shroud-of-the-uncounted.svg
+Effect: A ribboned black silk burial shroud stabilizes a body against decay for 30 days per charge and preserves ordinary necromantic reagents. A preserved body remains eligible for subsequent ordinary necromancy.
+
+ENTRY: Sable Slippers of the Quiet Procession
+Id: items-sable-slippers-of-the-quiet-procession
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: Passive
+Range: Self
+Charges: At will
+Recharge: Continuous
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-sable-slippers-of-the-quiet-procession.svg
+Effect: Elegant narrow-heeled black slippers make her steps silent and prevent footprints on ordinary floors, grave dust and ash. They retain perfect traction on marble and stairways while leaving the dress and mantle unobstructed.
+
+ENTRY: The Bell Without a Clapper
+Id: items-the-bell-without-a-clapper
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: 1 action
+Range: 60-ft-radius sphere within 120 ft
+Charges: 3 uses per dawn
+Recharge: Dawn
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-the-bell-without-a-clapper.svg
+Effect: Set a temporary pocket of magical silence lasting up to ten minutes without concentration. Alice chooses up to twelve registered undead to continue hearing the The Dead Hear through its magical channel.
+
+ENTRY: Mortuary Seal Set x12
+Id: items-mortuary-seal-set-x12
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 minute to affix
+Range: A corpse or burial vessel
+Charges: Twelve single-use seals
+Recharge: Consumable
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-mortuary-seal-set-x12.svg
+Effect: Each lead-and-onyx seal marks one corpse as registered property of the Black Kingdom and warns Alice through the Blackglass if it is disturbed while on the same plane. The seal does not itself reanimate or command a corpse.
+
+ENTRY: Living Guest Ward Tokens x12
+Id: items-living-guest-ward-tokens-x12
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 action
+Range: One selected living creature touched
+Charges: 12 tokens; each grants one daily protection
+Recharge: Recharge of protection at dawn; tokens persistent
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-living-guest-ward-tokens-x12.svg
+Effect: 12 permission tokens; Alice may grant or revoke registered temporary guest status for 24 hr. Exempt holder from territorial hostile environment only, not hostile deliberate attacks; Closed Horizon permission separately required.
+
+ENTRY: Mourning Mirror of Prior Faces
+Id: items-mourning-mirror-of-prior-faces
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: 1 minute of uninterrupted examination
+Range: One eligible dead face or skull within 10 ft
+Charges: 2 uses per day
+Recharge: Dawn
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-mourning-mirror-of-prior-faces.svg
+Effect: Displays an accurately reconstructed image of the dead creature’s face shortly before death, with clothing as surviving residual memory permits. Useful for identification, historical comparison and forensic records.
+
+ENTRY: Hearse of the Nocturne
+Id: items-hearse-of-the-nocturne
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: 1 action to call; controlled undead driver
+Range: Prepared road or grave-route on same plane
+Charges: At will at prepared anchors
+Recharge: Continuous
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-hearse-of-the-nocturne.svg
+Effect: An enclosed black-lacquered funeral carriage drawn by four tireless spectral horses; seats six and protects occupants from rain, ordinary temperature and curious observers. Travels 90 ft per round over roads, 60 ft over rough terrain. Alice can summon it at any registered necropolis gate.
+
+ENTRY: Tithe Urn of Ashen Mercy
+Id: items-tithe-urn-of-ashen-mercy
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: Reaction when allied ordinary undead destroyed within 30 ft
+Range: One allied undead within 30 ft
+Charges: 3 stored charges
+Recharge: At dawn
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-tithe-urn-of-ashen-mercy.svg
+Effect: Recover one charge of necrotic residue from the destroyed minion and use it to grant an allied undead 4d12 temporary hit points as a reaction. The urn does not reanimate the destroyed body.
+
+ENTRY: Lockbox of Unanswered Letters
+Id: items-lockbox-of-unanswered-letters
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T8
+Attunement: No; household/reserve use
+Activation: 1 action to unlock
+Range: Touch
+Charges: At will
+Recharge: Continuous
+Limits: Modern rules and printed card take precedence; no unlisted bonuses.
+Estate location: Necropolis; not normally equipped
+Authority tier: 8
+Artwork: assets/art/artifacts/items-lockbox-of-unanswered-letters.svg
+Effect: A personal onyx and silver box preserving 976 years of notes, souvenirs, unsent invitations, rare gifts and correspondence with Solomon. Protects its contents against time, dust and most ordinary divination.
+
+ENTRY: Silver Suture Kit
+Id: items-silver-suture-kit
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T10
+Attunement: No; household/reserve use
+Activation: Passive or as described
+Charges: As described
+Estate location: Necropolis; not normally equipped
+Authority tier: 10
+Authority scope: Epic independent rule; named local/regional interface. Only expressly stated domains; no new output or access.
+Artwork: assets/art/artifacts/items-silver-suture-kit.svg
+Effect: T10 toolset; repairs 100 HP of allied undead once per short rest; tools self-clean.
+
+ENTRY: The Unoccupied Chair
+Id: items-the-unoccupied-chair
+Kind: item
+Category: Miscellaneous
+Tier: Utility / T9
+Attunement: No; household/reserve use
+Activation: Passive or as described
+Charges: As described
+Estate location: Necropolis; not normally equipped
+Authority tier: 9
+Artwork: assets/art/artifacts/items-the-unoccupied-chair.svg
+Effect: T9 domestic furnishing; recognizes unauthorized occupant and gently ejects them unless Alice chooses hostile ward.
+
+ENTRY: Laboratory
+Id: inventory-laboratory
+Kind: inventory
+Category: Personal
+Effect: Lead-lined soul crystals, spirit-salt, embalming oils, preservation fluid, surgical tools, bone calipers, ritual inks, protective gowns.
+
+ENTRY: Library
+Id: inventory-library
+Kind: inventory
+Category: Personal
+Effect: Duplicate grimoires, death-language lexicons, case histories, soul migration diagrams, correspondence, centuries of journals.
+
+ENTRY: Private wardrobe
+Id: inventory-private-wardrobe
+Kind: inventory
+Category: Personal
+Effect: Black velvet gowns, satin, silk, lace, onyx and pearls, soft stockings, robes, slippers, hairpins, cosmetics.
+
+ENTRY: Solomon collection
+Id: inventory-solomon-collection
+Kind: inventory
+Category: Personal
+Effect: Letters, souvenirs, unsent invitations, broken instruments, clothing, preserved hair samples and exact visit dates in protected lockbox.
+
+ENTRY: Private dining room
+Id: inventory-private-dining-room
+Kind: inventory
+Category: Personal
+Effect: Table for two, safe atmosphere, preserved wine and tea, curated music, reserved guest suite.
+

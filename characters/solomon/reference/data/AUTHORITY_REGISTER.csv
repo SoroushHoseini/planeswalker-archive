@@ -1,0 +1,222 @@
+ID,Name,Register,Construction tier,Manifested authority,Printed reach,Scope observation
+ability-cognitive-ruin,Cognitive Ruin,Character / faculties,,T12 cognitive modifier,,Local or conditional interface; no inferred world/universe output
+ability-null-interest-ward,Null Interest Ward,Character / faculties,,T11,,Local or conditional interface; no inferred world/universe output
+ability-faceless-relic,Faceless Relic,Character / faculties,,T12,,Local or conditional interface; no inferred world/universe output
+ability-veiled-presence,Veiled Presence,Character / faculties,,T12 concealment,,Local or conditional interface; no inferred world/universe output
+ability-ageless-spark,Ageless Spark,Character / faculties,,Engraved physiology; T13 spark endowment,,Local or conditional interface; no inferred world/universe output
+ability-multiversal-acclimatization,Multiversal Acclimatization,Character / faculties,,T12 environmental coherence,,Local or conditional interface; no inferred world/universe output
+ability-sovereignty-of-the-ignited-spark,Spark Inviolability,Character / faculties,,T13 in relevant domain; SVG T12,,Local or conditional interface; no inferred world/universe output
+ability-planeswalk,Planeswalk,Character / faculties,,T13 spatial; SVG T12,,Local or conditional interface; no inferred world/universe output
+ability-dimensional-passage,Dimensional Passage,Character / faculties,,T13 spatial; SVG T12,,Local or conditional interface; no inferred world/universe output
+ability-planar-anchor,Planar Anchor,Character / faculties,,T13 spatial; SVG T12,,Local or conditional interface; no inferred world/universe output
+ability-temporal-interdiction,Temporal Interdiction,Character / faculties,T13,T13 temporal; SVG T12,,Local or conditional interface; no inferred world/universe output
+ability-planar-sanctuary,Planar Sanctuary,Character / faculties,,T13 in relevant domain; SVG T12,,Local or conditional interface; no inferred world/universe output
+ability-local-reversion,Local Reversion,Character / faculties,,T13 in relevant domain; SVG T12,,Local or conditional interface; no inferred world/universe output
+ability-horizon-trace-footstep-echo,Horizon Trace / Footstep Echo,Character / faculties,,T12 divination,,Local or conditional interface; no inferred world/universe output
+ability-spark-resonance,Spark Resonance,Character / faculties,,T12 learned / engraved; transit inherits actual authority where applicable,,Local or conditional interface; no inferred world/universe output
+ability-the-returning-traveler,The Returning Traveler,Character / faculties,,T12 learned / engraved; transit inherits actual authority where applicable,,Local or conditional interface; no inferred world/universe output
+ability-planar-cartographic-intuition,Planar Cartographic Intuition,Character / faculties,,T12 learned / engraved; transit inherits actual authority where applicable,,Local or conditional interface; no inferred world/universe output
+ability-mnemonic-integration,Mnemonic Integration,Character / faculties,,T12 learned / engraved; transit inherits actual authority where applicable,,Local or conditional interface; no inferred world/universe output
+ability-the-art-of-arrival,The Art of Arrival,Character / faculties,,T12 learned / engraved; transit inherits actual authority where applicable,,Local or conditional interface; no inferred world/universe output
+ability-chronal-overlap,Chronal Overlap,Character / faculties,,T12 temporal,,Local or conditional interface; no inferred world/universe output
+ability-second-version-generation,Second Version Generation (SVG),Character / faculties,,T12 temporal,,Local or conditional interface; no inferred world/universe output
+ability-sovereignty-of-the-unclaimed-mind,Sovereignty of the Unclaimed Mind,Character / faculties,,T12 learned / T13 spark reinforcement; Sovereign Whisper exception,,Local or conditional interface; no inferred world/universe output
+ability-the-cartographer-s-mark,The Cartographer’s Mark,Character / faculties,,T11 spatial/divination,,Local or conditional interface; no inferred world/universe output
+ability-arcane-autopsy,Arcane Autopsy,Character / faculties,,T12 investigative,,Local or conditional interface; no inferred world/universe output
+ability-the-unbroken-person,The Unbroken Person,Character / faculties,,T12 cognitive restoration,,Local or conditional interface; no inferred world/universe output
+ability-covenant-of-the-unbroken-thread,Covenant of the Unbroken Thread,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-keeper-of-my-remains,Keeper of My Remains,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-no-address,No Address,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-private-line,Private Line,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-the-bequest,The Bequest,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-the-far-shore,The Far Shore,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-the-last-witness-reciprocal-covenant,The Last Witness (reciprocal covenant),Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-the-shared-refuge,The Shared Refuge,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-the-unbroken-correspondence,The Unbroken Correspondence,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+ability-joint-the-unmistakable-presence,The Unmistakable Presence,Character / faculties,,T13,,Local or conditional interface; no inferred world/universe output
+weapon-the-fourteen-paths,The Fourteen Paths,Gear / estate,UNIVERSAL ARTIFACT / T12,"T12 material, spatial handling, specialty bodily defense/recovery, and separately listed secondary techniques",600 ft (existing independent flight envelope retained),Local or conditional interface; no inferred world/universe output
+weapon-tarrasque-umbrella,Tarrasque Umbrella,Gear / estate,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,Melee,Local or conditional interface; no inferred world/universe output
+weapon-reserve-vespera,Vespera,Gear / estate,MULTIVERSAL ARTIFACT / T13,"T13 vitality, necromancy, recovery and covenant transit",20 ft,Local or conditional interface; no inferred world/universe output
+weapon-v8-aperture,Aperture,Gear / estate,WORLD ARTIFACT / T11,T11,Encounter-defined,Local or conditional interface; no inferred world/universe output
+weapon-v8-prometheus,Prometheus,Gear / estate,UNIVERSAL ARTIFACT / T12,T12,Encounter-defined,Local or conditional interface; no inferred world/universe output
+weapon-v8-discontinuity,Discontinuity,Gear / estate,UNIVERSAL ARTIFACT / T12,T12,Encounter-defined,Local or conditional interface; no inferred world/universe output
+weapon-v8-spectrum,Spectrum,Gear / estate,WORLD ARTIFACT / T11,T11,Encounter-defined,Local or conditional interface; no inferred world/universe output
+weapon-v8-event-horizon,Event Horizon,Gear / estate,UNIVERSAL ARTIFACT / T12,T12,Encounter-defined,Local or conditional interface; no inferred world/universe output
+item-atlas-of-the-unwritten-meridian,Atlas of the Unwritten Meridian,Gear / estate,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,Global surveying on current world; interplanar routes to surveyed destinations,Local or conditional interface; no inferred world/universe output
+item-boots-of-the-unbound-horizon,Boots of the Unbound Horizon,Gear / estate,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,,Local or conditional interface; no inferred world/universe output
+item-bracer-of-the-last-second,Bracer of the Last Second,Gear / estate,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,"Self; 1,000-ft defensive radius",Local or conditional interface; no inferred world/universe output
+item-cloak-of-the-wandering-cartographer,Cloak of the Wandering Cartographer,Gear / estate,MULTIVERSAL ARTIFACT / T13,MULTIVERSAL ARTIFACT / T13,Self; permanent extradimensional estate,Local or conditional interface; no inferred world/universe output
+item-nightglass-shirt,Nightglass Shirt,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,Worn,Local or conditional interface; no inferred world/universe output
+item-nightglass-trousers,Nightglass Trousers,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,Worn,Local or conditional interface; no inferred world/universe output
+item-spectacles-of-the-wandering-cartographer,Spectacles of the Wandering Cartographer,Gear / estate,UNIVERSAL ARTIFACT / T12,UNIVERSAL ARTIFACT / T12,Self (Foresight); 120 ft truesight,Local or conditional interface; no inferred world/universe output
+weapon-reserve-parallax,Parallax,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,10 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-lament,Lament,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,100 miles; valid targeting and line of sight,Local or conditional interface; no inferred world/universe output
+weapon-reserve-nemesis,Nemesis,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,15 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-palimpsest,Palimpsest,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,15 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-axiom,Axiom,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,"2,000 ft thrown",Local or conditional interface; no inferred world/universe output
+weapon-reserve-calamity,Calamity,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,15 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-eidolon,Eidolon,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,15 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-null-testament,Null Testament,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,5 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-nocturne,Nocturne,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,"2,000 ft",Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-mountainbreaker,The Mountainbreaker,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,15 ft,Local or conditional interface; no inferred world/universe output
+item-reserve-bastion-plate,Bastion Plate,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-last-argument,The Last Argument,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,15 ft,Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-gauntlets-of-silence,The Gauntlets of Silence,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,touch,Local or conditional interface; no inferred world/universe output
+item-staff-of-the-last-coordinate,Staff of the Last Coordinate,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-staff-of-the-drowned-star,Staff of the Drowned Star,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-staff-of-the-hollow-cathedral,Staff of the Hollow Cathedral,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-armor-of-the-second-impact,Armor of the Second Impact,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-mantle-of-the-unbuilt-city,Mantle of the Unbuilt City,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-ring-of-closed-geodesics,Ring of Closed Geodesics,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-ring-of-the-long-fall,Ring of the Long Fall,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-ring-of-the-unspent-wound,Ring of the Unspent Wound,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-gauntlets-of-the-far-grip,Gauntlets of the Far Grip,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-chain-of-the-unfinished-sentence,Chain of the Unfinished Sentence,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-last-meridian,The Last Meridian,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,50 miles,Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-six-witnesses,The Six Witnesses,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,one-mile formation radius,Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-chain-of-still-horizons,The Chain of Still Horizons,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,300 ft,Local or conditional interface; no inferred world/universe output
+item-reserve-the-unopened-room,The Unopened Room,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-final-tithe,The Final Tithe,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,20 ft,Local or conditional interface; no inferred world/universe output
+item-reserve-the-ring-of-unquiet-ash,The Ring of Unquiet Ash,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+weapon-reserve-the-pale-needle,The Pale Needle,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,10 ft,Local or conditional interface; no inferred world/universe output
+item-reserve-the-crown-of-interference,The Crown of Interference,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-shield-of-nine-horizons,The Shield of Nine Horizons,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-red-orchestra,The Red Orchestra,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-bell-of-broken-enchantments,The Bell of Broken Enchantments,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-weight-of-heaven,The Weight of Heaven,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-mirror-of-returned-violence,The Mirror of Returned Violence,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-mask-of-the-nameless,The Mask of the Nameless,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-standard-of-the-last-legion,The Standard of the Last Legion,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-reserve-the-crownless-throne,The Crownless Throne,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-borrowed-afternoon,The Borrowed Afternoon,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-mirror-of-yesterday,The Mirror of Yesterday,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-book-of-unfinished-questions,The Book of Unfinished Questions,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-cabinet-of-impossible-specimens,The Cabinet of Impossible Specimens,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-ring-of-roads-remembered,The Ring of Roads Remembered,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-coin-of-equivalence,The Coin of Equivalence,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-bottle-of-foreign-weather,The Bottle of Foreign Weather,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-portable-arcane-laboratory,Portable Arcane Laboratory,Gear / estate,EPIC / T10,EPIC / T10,As described,Local or conditional interface; no inferred world/universe output
+item-multiversal-assayer,Multiversal Assayer,Gear / estate,EPIC / T10,EPIC / T10,As described,Local or conditional interface; no inferred world/universe output
+item-the-empty-museum,The Empty Museum,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-mnemonic-crystal-collection,Mnemonic Crystal Collection,Gear / estate,EPIC / T10,EPIC / T10,As described,Local or conditional interface; no inferred world/universe output
+item-the-lantern-of-other-skies,The Lantern of Other Skies,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-orchestra-in-a-box,The Orchestra in a Box,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-unending-inkwell,The Unending Inkwell,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-the-unfolding-table,The Unfolding Table,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,As described,Local or conditional interface; no inferred world/universe output
+item-archivist-s-quill,Archivist's Quill,Gear / estate,EPIC / T10,EPIC / T10,,Local or conditional interface; no inferred world/universe output
+item-black-lotus-living-specimen,Black Lotus — Living Specimen,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-compass-of-the-unreachable-north,Compass of the Unreachable North,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-crucible-of-dead-worlds,Crucible of Dead Worlds,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-door-to-nothingness-wayfarer-s-gate,Door to Nothingness — Wayfarer’s Gate,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-geometer-s-dividers,Geometer’s Dividers,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-immortal-sun-research-derivative,Immortal Sun — Research Derivative,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-mindslaver-cognitive-relay,Mindslaver — Cognitive Relay,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-orrery-of-impossible-worlds,Orrery of Impossible Worlds,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-paradoxs-folded-kingdom,Paradox’s Folded Kingdom,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-physician-s-seal,Physician's Seal,Gear / estate,EPIC / T10,EPIC / T10,Touch,Local or conditional interface; no inferred world/universe output
+item-ring-of-distant-correspondence,Ring of Distant Correspondence,Gear / estate,EPIC / T10,EPIC / T10,,Local or conditional interface; no inferred world/universe output
+item-signet-of-the-unaltered-record,Signet of the Unaltered Record,Gear / estate,WORLD ARTIFACT / T11,WORLD ARTIFACT / T11,Touch; one written or engraved document,Local or conditional interface; no inferred world/universe output
+item-the-first-measure,The First Measure,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-the-hunter-s-diamond,The Hunter’s Diamond,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-uvuudaum-sensory-specimen,Uvuudaum Sensory Specimen,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domain,,Local or conditional interface; no inferred world/universe output
+item-the-archive-of-extinct-hours,The Archive of Extinct Hours,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-confluence-bell,The Confluence Bell,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-continental-loom,The Continental Loom,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-glass-monsoon,The Glass Monsoon,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-horizon-surveyor,The Horizon Surveyor,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-museum-of-rain,The Museum of Rain,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-night-jar,The Night Jar,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-planetary-orrery,The Planetary Orrery,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-pocket-aurora,The Pocket Aurora,Gear / estate,WORLD ARTIFACT / T11,T11 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-tide-clock,The Tide Clock,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+item-the-universal-seed-bank,The Universal Seed Bank,Gear / estate,UNIVERSAL ARTIFACT / T12,T12 in listed domains,,Local or conditional interface; no inferred world/universe output
+spell-unwritten-moment,Unwritten Moment,Grimoire,13,T13 temporal,Self; up to 3 selected creatures within 30 ft,Local or conditional interface; no inferred world/universe output
+spell-erased-hour,Erased Hour,Grimoire,11,,10-mile-radius region on current plane,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-time-leech,Time Leech,Grimoire,11,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-sovereign-dominion,Absolute Dominion,Grimoire,10,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-sovereign-imperative,Absolute Imperative,Grimoire,10,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-power-word-obey,Power Word Obey,Grimoire,10,T10; relevant domain only,300 ft,Local or conditional interface; no inferred world/universe output
+spell-truth-tribunal,Truth Tribunal,Grimoire,10,,Up to ten creatures within 300 ft,Local or conditional interface; no inferred world/universe output
+spell-crownless-decree,Crownless Decree,Grimoire,11,,One 10-mile-radius region on your current plane,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-incarnate-nightmare,Incarnate Nightmare,Grimoire,11,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-mass-edict,Mass Edict,Grimoire,11,,1-mile radius centered on a point within 1 mile,Local or conditional interface; no inferred world/universe output
+spell-the-black-archive,The Black Archive,Grimoire,11,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-event-horizon-lance,Event Horizon Lance,Grimoire,10,,Self,Local or conditional interface; no inferred world/universe output
+spell-cataclysmic-resonance,Cataclysmic Resonance,Grimoire,10,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-cyclonic-rift,Cyclonic Rift,Grimoire,10,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-hellball,Hellball,Grimoire,10,,2 miles,Local or conditional interface; no inferred world/universe output
+spell-wrath-of-god,Wrath of God,Grimoire,10,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-all-is-dust,All Is Dust,Grimoire,11,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-dimensional-shear,Dimensional Shear,Grimoire,11,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-geodesic-collapse,Geodesic Collapse,Grimoire,11,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-gravitational-singularity,Gravitational Singularity,Grimoire,11,,2 miles,Local or conditional interface; no inferred world/universe output
+spell-obliterate,Obliterate,Grimoire,11,,2 miles,Local or conditional interface; no inferred world/universe output
+spell-decree-of-annihilation,Decree of Annihilation,Grimoire,12,,5 miles,Local or conditional interface; no inferred world/universe output
+spell-worldfire,Worldfire,Grimoire,12,,30 miles,Local or conditional interface; no inferred world/universe output
+spell-amiri-s-controlled-engagement,Controlled Engagement,Grimoire,10,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-gravitational-arrest,Gravitational Arrest,Grimoire,10,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-meridian-lock,Meridian Lock,Grimoire,10,,1-mile radius centered on you,Local or conditional interface; no inferred world/universe output
+spell-the-missing-step,The Missing Step,Grimoire,10,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-the-silent-battlefield,The Silent Battlefield,Grimoire,10,T10 base; effective tier governs contests,1 mile,Local or conditional interface; no inferred world/universe output
+spell-the-tether,The Tether,Grimoire,10,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-convergence,Convergence,Grimoire,11,,10 miles,Local or conditional interface; no inferred world/universe output
+spell-damnation,Damnation,Grimoire,11,,"2,000 ft",Local or conditional interface; no inferred world/universe output
+spell-klein-labyrinth,Klein Labyrinth,Grimoire,11,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-knotted-space,Knotted Space,Grimoire,11,,2 miles,Local or conditional interface; no inferred world/universe output
+spell-sovereign-arrest,Spatial Arrest,Grimoire,11,T11 base; effective tier governs contests,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-a-room-between-worlds,A Room Between Worlds,Grimoire,12,,5 miles,Local or conditional interface; no inferred world/universe output
+spell-closed-horizon,Closed Horizon,Grimoire,12,,One plane you currently occupy,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-folded-battlefield,Folded Battlefield,Grimoire,12,,100 miles,Local or conditional interface; no inferred world/universe output
+spell-gather-the-horizon,Gather the Horizon,Grimoire,12,,"1,000 miles",Local or conditional interface; no inferred world/universe output
+spell-mass-tether,Mass Tether,Grimoire,12,,100 miles,Local or conditional interface; no inferred world/universe output
+spell-power-word-denial,Power Word Denial,Grimoire,12,T12; relevant domain only,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-the-closed-hand,The Closed Hand,Grimoire,12,,50 miles,Local or conditional interface; no inferred world/universe output
+spell-the-uncrossable-boundary,The Uncrossable Boundary,Grimoire,12,,20 miles,Local or conditional interface; no inferred world/universe output
+spell-sovereign-restoration,Absolute Restoration,Grimoire,10,,120 ft,Local or conditional interface; no inferred world/universe output
+spell-power-word-restore,Power Word Restore,Grimoire,10,T10; relevant domain only,300 ft,Local or conditional interface; no inferred world/universe output
+spell-thousandfold-restoration,Thousandfold Restoration,Grimoire,11,,1 mile,Local or conditional interface; no inferred world/universe output
+spell-continuity-of-self,Continuity of Self,Grimoire,12,,Touch,Local or conditional interface; no inferred world/universe output
+spell-sovereign-benediction,Grand Benediction,Grimoire,10,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-borrowed-sovereignty,Borrowed Authority,Grimoire,11,,300 ft,Local or conditional interface; no inferred world/universe output
+spell-the-cartographer-s-exemption,The Cartographer’s Exemption,Grimoire,11,,120 ft,Local or conditional interface; no inferred world/universe output
+spell-revised-atlas,Revised Atlas,Grimoire,12,,"One personally surveyed contiguous region, radius up to 2,000 miles on a single plane",Local or conditional interface; no inferred world/universe output
+spell-armageddon,Armageddon,Grimoire,10,,5 miles,Local or conditional interface; no inferred world/universe output
+spell-grand-disjunction,Grand Disjunction,Grimoire,10,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-empty-distance,Empty Distance,Grimoire,12,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-power-word-release,Power Word Release,Grimoire,12,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-worldbridge,Worldbridge,Grimoire,12,,"Any two fully surveyed regions, same or different planes",Explicit cross-universe/planar channel; verify dependencies
+spell-ghost-road,Ghost Road,Grimoire,10,,"Personally surveyed points within 1,000 miles",Local or conditional interface; no inferred world/universe output
+spell-impossible-angle,Impossible Angle,Grimoire,10,,Self,Local or conditional interface; no inferred world/universe output
+spell-nailed-to-the-sky,Nailed to the Sky,Grimoire,10,,5 miles,Local or conditional interface; no inferred world/universe output
+spell-inside-out,Inside Out,Grimoire,11,,"1,000 ft",Local or conditional interface; no inferred world/universe output
+spell-folded-kingdom,Folded Kingdom,Grimoire,12,,Surveyed region,Local or conditional interface; no inferred world/universe output
+spell-spatial-superposition,Spatial Superposition,Grimoire,12,,10 miles or two surveyed points on same plane,Local or conditional interface; no inferred world/universe output
+spell-unseen-horizon,Unseen Horizon,Grimoire,12,,2 miles,Local or conditional interface; no inferred world/universe output
+spell-i-shub-niggurath,Iä Shub-Niggurath,Grimoire,10,,"2,000 ft",Local or conditional interface; no inferred world/universe output
+spell-soulforged-armament,Soulforged Armament,Grimoire,10,,Self,Local or conditional interface; no inferred world/universe output
+spell-fault-of-creation,Fault of Creation,Grimoire,11,,2 miles,Local or conditional interface; no inferred world/universe output
+spell-pocket-cosmos,Pocket Cosmos,Grimoire,12,,60 ft,Local or conditional interface; no inferred world/universe output
+spell-omniscience,Omniscience,Grimoire,12,,Self,Local or conditional interface; no inferred world/universe output
+spell-perfect-warrior,Perfect Warrior,Grimoire,11,,Self,Local or conditional interface; no inferred world/universe output
+spell-veil-of-the-unseen-form,Veil of the Unseen Form,Grimoire,12,,Self,Local or conditional interface; no inferred world/universe output
+spell-cartographer-s-witness,Cartographer's Witness,Grimoire,11,,Entire current planet or comparable connected world,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-census-of-minds,Census of Minds,Grimoire,12,,Self,Local or conditional interface; no inferred world/universe output
+spell-universal-coordinate,Universal Coordinate,Grimoire,12,,Touch,Local or conditional interface; no inferred world/universe output
+spell-the-universal-reference,The Universal Reference,Grimoire,12,,Current universe,Whole-world/universe jurisdiction expressly named; check excluded domains
+spell-eclipse,Eclipse,Grimoire,10,,25 miles,Local or conditional interface; no inferred world/universe output
+spell-inverted-world,Inverted World,Grimoire,11,,2 miles,Local or conditional interface; no inferred world/universe output
+spell-wish,Wishful Decree,Grimoire,12,,100 miles; region radius ≤10 miles,Local or conditional interface; no inferred world/universe output
+path-aberration,Aberration Path,Gear / estate,T12,T12 specialty + spatial survey,Hit; 30-ft local survey,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-beast,Beast Path,Gear / estate,T12,T12 specialty + physical trace,"Hit; trace within 600 ft, same plane",Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-celestial,Celestial Path,Gear / estate,T12,T12 specialty + visual disclosure,Hit; unobstructed view,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-construct,Construct Path,Gear / estate,T12,T12 specialty + physical locking,Accessible mechanism within 600 ft,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-dragon,Dragon Path,Gear / estate,T12,T12 specialty + energy ward,Self; next eligible hit,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-elemental,Elemental Path,Gear / estate,T12,T12 specialty + elemental interface,600 ft; 10-ft cube segment,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-fey,Fey Path,Gear / estate,T12,T12 specialty + spatial transit,Self; 30-ft relocation,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-fiend,Fiend Path,Gear / estate,T12,T12 specialty + ward interface,Hit; one identified buff,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-giant,Giant Path,Gear / estate,T12,T12 specialty + physical leverage,Hit; displacement up to 30 ft,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-humanoid,Humanoid Path,Gear / estate,T12,T12 specialty + physical handling,Hit; held item up to 10 ft,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-monstrosity,Monstrosity Path,Gear / estate,T12,T12 specialty + physical diagnostic,Hit; one exposed system,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-ooze,Ooze Path,Gear / estate,T12,T12 specialty + material interface,600 ft; 5-ft patch,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-plant,Plant Path,Gear / estate,T12,T12 specialty + material terrain,600 ft; 10-ft-radius surface,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+path-undead,Undead Path,Gear / estate,T12,T12 specialty + external recovery interface,Hit; one external healing source,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
