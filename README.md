@@ -17,7 +17,7 @@ Create a new GitHub repository named `planeswalker-archive`. Choose public visib
 - `shared/templates/character-index.html`: starter shell for future characters; supply a character renderer and data.
 - `tools/`: roster builder and validator.
 
-To add a character, use an ID directory inside `characters`, copy the starter shell to `index.html`, add local `app`, `data`, `assets/styles`, `assets/art`, and `reference` directories, register the dossier in the roster, and rebuild. Keep at most 100 immediate entries (files plus directories) per directory; use numbered artwork batches of up to 80. Do not move existing artwork without updating its manifest and data links. Keep all new artwork SVG; preserve Alice's pre-existing raster art only. Run `python tools/validate.py` after changes. No external source libraries are needed.
+To add a character, use an ID directory inside `characters`, copy the starter shell to `index.html`, add local `app`, `data`, `assets/styles`, `assets/art`, and `reference` directories, register the dossier in the roster, and rebuild. Organize artwork by subject and character; no fixed file-count limit applies. Do not move existing artwork without updating its manifest and data links. Keep all new artwork SVG; preserve Alice's pre-existing raster art only. Run `python tools/validate.py` after changes. No external source libraries are needed.
 
 ## Temporal Interdiction — Solomon V8.9
 

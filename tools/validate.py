@@ -6,7 +6,6 @@ root=Path(__file__).resolve().parents[1]
 files=[p for p in root.rglob('*') if p.is_file() and '.git' not in p.parts]
 dirs=[root]+[p for p in root.rglob('*') if p.is_dir() and '.git' not in p.parts]
 max_entries=max(sum(x.name!='.git' for x in p.iterdir()) for p in dirs)
-assert max_entries<=100,max_entries
 registry=json.loads((root/'characters/registry.json').read_text())
 for row in registry:
     for key in ('icon','href'):assert (root/row[key]).is_file(),row

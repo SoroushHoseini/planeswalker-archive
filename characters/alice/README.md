@@ -17,7 +17,7 @@ index.html              Website entry point
 app/                    Interactive renderer
 data/                   Canonical JSON, browser-ready data and art manifest
 assets/styles/           Character theme and shared rulebook styling
-assets/art/              Categorized SVG art, subdivided in groups of 80
+assets/art/              Categorized SVG art
 reference/ai-text/       Active text campaign references
 reference/rules/         Shared rules and reference documents
 reference/data/          Authority register and other structured references
@@ -29,7 +29,7 @@ manifest.webmanifest    Installable website metadata
 sw.js                   Core offline cache; artwork cached on first access
 ```
 
-Every directory is capped at 100 immediate entries (including subdirectories); art chunks contain at most 80 files. All artwork paths in the live data are root-relative, so keep the directory structure intact.
+There is no fixed per-directory file-count limit. All artwork paths in the live data are root-relative, so keep the directory structure intact.
 
 ## Editing
 
@@ -39,4 +39,4 @@ Edit `data/master.json`, then run `python tools/sync_data.py` to update the site
 
 Existing Alice portraits and other original raster images are preserved byte-for-byte. New art is not raster-generated. Legacy printable PDF exports are retained under `reference/legacy-pdfs/`; they are not restyled in this release. The existing resource ledger, simulator, bestiary and spell-to-summon links are retained.
 
-Validation: all artwork references resolve, all SVGs are valid XML, no directory exceeds 100 entries, and record generation and selected navigation flows were tested using the actual JavaScript renderers in Node. Full browser visual QA could not be completed because the environment blocks navigation.
+Validation: all artwork references resolve, all SVGs are valid XML, and record generation and selected navigation flows were tested using the actual JavaScript renderers in Node. Full browser visual QA could not be completed because the environment blocks navigation.

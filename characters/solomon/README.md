@@ -17,7 +17,7 @@ index.html              Website entry point
 app/                    Interactive renderer
 data/                   Canonical JSON, browser-ready data and art manifest
 assets/styles/           Character theme and shared rulebook styling
-assets/art/              Categorized SVG art, subdivided in groups of 80
+assets/art/              Categorized SVG art
 reference/ai-text/       Active text campaign references
 reference/rules/         Shared rules and reference documents
 reference/data/          Authority register and other structured references
@@ -26,7 +26,7 @@ tools/                  JSON → browser data synchronization script
 .nojekyll               Serve as a plain GitHub Pages website
 ```
 
-Every directory is capped at 100 immediate entries (including subdirectories); art chunks contain at most 80 files. All artwork paths in the live data are root-relative, so keep the directory structure intact.
+There is no fixed per-directory file-count limit. All artwork paths in the live data are root-relative, so keep the directory structure intact.
 
 ## Editing
 
@@ -34,6 +34,6 @@ Edit `data/catalog.json`, then run `python tools/sync_data.py` to update the sit
 
 ## Version and limitations
 
-All illustrations in this site are SVG. The Fourteen Paths is one artifact with fourteen nested blade entries and a separate expandable shared-mechanics section. Use the Fourteen Paths tab, search by a blade name or secondary technique, or link to `index.html#path-dragon` (change the suffix for other blades). Complete companion sheets remain available under the companion entries; Vehrek life-stage sheets remain independent records. New secondary techniques are proposed campaign mechanics, not playtested.
+All illustrations in this site are SVG. The Fourteen Paths is one artifact with fourteen nested blade entries and a separate expandable shared-mechanics section. Use Gear → Weapons, search by a blade name or secondary technique, or link to `index.html#path-dragon` (change the suffix for other blades). Complete companion sheets remain available under the companion entries; Vehrek life-stage sheets remain independent records. New secondary techniques are proposed campaign mechanics, not playtested.
 
-Validation: all artwork references resolve, all SVGs are valid XML, no directory exceeds 100 entries, and record generation and selected navigation flows were tested using the actual JavaScript renderers in Node. Full browser visual QA could not be completed because the environment blocks navigation.
+Validation: all artwork references resolve, all SVGs are valid XML, and record generation and selected navigation flows were tested using the actual JavaScript renderers in Node. Full browser visual QA could not be completed because the environment blocks navigation.
