@@ -9,7 +9,7 @@ const topRecords=records.filter(r=>!r.id.startsWith('path-')&&!sheetMap.has(r.id
 const groups=['Overview','Combat simulator','Spellbook','Abilities','Gear','Estate','Lore & companions','Rules'];
 let group='Overview',q='',section='',tier='',pg=0,openId='',openChild=''; const PAGE=60;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const el=x=>document.getElementById(x);
-const img=(r,cls='record-art')=>r.artwork?`<img class="${cls}" loading="lazy" src="${esc(r.artwork)}" alt="${esc(r.name)} illustration">`:'';
+const img=(r,cls='record-art')=>r.artwork?`<img class="${cls}" loading="lazy" src="${esc(r.artwork)}?art=20261228" alt="${esc(r.name)} illustration">`:'';
 const wedge='<div class="rule-wedge"></div>';
 const fmtTitle=s=>s.replace(/_/g,' ').replace(/^./,x=>x.toUpperCase());
 const meta=(rows)=>rows.length?`<div class="record-meta">${rows.map(([k,v])=>`<div><b>${esc(fmtTitle(k))}.</b> ${esc(v)}</div>`).join('')}</div>`:'';
