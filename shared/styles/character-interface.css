@@ -45,3 +45,15 @@ footer{font-size:.73rem;letter-spacing:.08em}
 @media(max-width:1050px){.sheet-nav{justify-content:flex-start}}
 @media(max-width:700px){.sheet-header,.sheet-global,.shell{padding-inline:12px}.sheet-brand h1{font-size:1.8rem}.sheet-brand img{width:54px;height:54px}.sheet-records{grid-template-columns:1fr}.sheet-hero{grid-template-columns:1fr;gap:12px;padding:14px}.sheet-hero>img{max-width:125px;margin:auto}.sheet-abilities{grid-template-columns:repeat(3,minmax(0,1fr))}.sheet-resourcegrid{grid-template-columns:repeat(2,minmax(0,1fr))}.sheet-resource .sheet-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.sheet-resource input{grid-column:1/-1;grid-row:1;width:100%}.sheet-resource strong{font-size:1.1rem}.sheet-panel{padding:12px}.sheet-open-record{padding:12px}#global-results:not(:empty){left:12px;right:12px}.toolbar{padding:8px 0}.sheet-companion-icon{width:58px;height:58px}}
 @media(max-width:350px){.sheet-resourcegrid{grid-template-columns:1fr}}
+
+/* Dossier category tabs: a second, independently scrollable navigation row. */
+.sheet-category-tabs{display:flex;flex-wrap:wrap;gap:7px;padding:10px 0 15px;margin-bottom:12px;border-bottom:1px solid var(--line);background:transparent;position:static}
+.sheet-category-tabs button{min-height:38px;font-size:.84rem;white-space:normal;text-align:left;padding:7px 10px}
+.section-search{width:100%;margin:0 0 10px}
+.sheet-filter-panel{border:1px solid var(--line);border-radius:9px;background:var(--panel);padding:10px 12px;margin-bottom:12px}
+.sheet-filter-panel>summary{cursor:pointer;font-size:.88rem;color:var(--accent)}
+.sheet-filter-panel .sheet-form{margin-bottom:0}.sheet-filter{display:flex;flex-direction:column;gap:4px}
+.favorite-filter{display:flex!important;flex-direction:row!important;align-items:center;gap:6px}.favorite-filter input{width:18px!important;min-height:18px}
+.sheet-record-actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}.sheet-record-actions button{min-height:35px;font-size:.83rem}
+.table-scroll{overflow-x:auto}.sheet-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.sheet-table th,.sheet-table td{padding:7px 9px;text-align:right;border-bottom:1px solid var(--line)}.sheet-table th:first-child,.sheet-table td:first-child{text-align:left}
+@media(max-width:700px){.sheet-category-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:10px}.sheet-category-tabs button{white-space:nowrap;flex:none}.sheet-filter-panel .sheet-form{grid-template-columns:repeat(2,minmax(0,1fr))}}
