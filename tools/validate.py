@@ -33,7 +33,8 @@ for r in registry:
     for path in paths(manifest):assert (char/path).is_file(),path;count+=1
     assert count>0
     print(r['name'],count,'manifest links')
-sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1033,len(records)
+sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1034,len(records)
+void=next(x for x in records if x['id']=='spell-create-void'); assert void['tier']=='13' and '150 mana + 5 PP' in void['body'] and 'Mastery: Mastered' in void['body']; assert (sol/void['artwork']).is_file()
 r=next(x for x in records if x['id']=='ability-temporal-interdiction');assert r['tier']=='T13';assert 'no action, bonus action or reaction' in r['body'];assert 'eleven attempts leave 1 PP' in r['body'];assert 'no free reaction' not in r['body']
 js=(sol/'data/solomon-data.js').read_text().strip();assert json.loads(js.removeprefix('window.SOLOMON_DATA=').removesuffix(';'))==records
 for p in [sol/'reference/ai-text/Solomon_AI_01_Character_Rules_Lore.txt',sol/'reference/ai-text/Solomon_AI_04_Crossverse_Register.txt',sol/'data/crossverse.js']:

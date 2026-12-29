@@ -1,4 +1,4 @@
-SOLOMON AMIRI — V8.8 AI REFERENCE 02_Gear_Estate
+SOLOMON AMIRI — V8.10 AI REFERENCE 02_Gear_Estate
 
 Canonical supplied text reference (V8.8); original master.json was not included in the upload. For shared authority/character rules load 01; gear, estate and attunement load 02; spells load 03; full crossverse register load 04. Current campaign state is separate. {spellDC}, {spellAttack}, {dexSave} are derived variables.
 

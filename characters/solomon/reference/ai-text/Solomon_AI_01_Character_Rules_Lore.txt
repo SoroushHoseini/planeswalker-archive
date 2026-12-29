@@ -1,4 +1,4 @@
-SOLOMON AMIRI — V8.8 AI REFERENCE 01_Character_Rules_Lore
+SOLOMON AMIRI — V8.10 AI REFERENCE 01_Character_Rules_Lore
 
 Canonical supplied text reference (V8.8); original master.json was not included in the upload. For shared authority/character rules load 01; gear, estate and attunement load 02; spells load 03; full crossverse register load 04. Current campaign state is separate. {spellDC}, {spellAttack}, {dexSave} are derived variables.
 
@@ -61,14 +61,14 @@ Spark authority: 13
 Spell tier ceiling: 13
 Signature count: 20
 Prepared spell limit: 220
-Total spell count: 642
-Epic spell count: 76
-Epic capable count: 76
+Total spell count: 643
+Epic spell count: 77
+Epic capable count: 77
 Cantrip count: 30
 Archive spell count: 301
 Ability count: 82
 Whispers feature count: 27
-Mastery counts: At will: 30; Prepared: 220; Signature: 20; Archived: 301; Mastered: 71
+Mastery counts: At will: 30; Prepared: 220; Signature: 20; Archived: 301; Mastered: 72
 Mastery progression: age_basis: completed genuinely experienced years since first ignition, independent of current spark age; base_signature: 16; signature_interval_years: 500; signature_per_interval: 1; base_prepared: 120; prepared_interval_years: 100; prepared_per_interval: 5; constitution_sensitive_hit_dice: 20; current_signature_capacity: 20; current_prepared_capacity: 220
 Resource progression: age_field: spark_age; hp: base: 243; years_per_increment: 2; increment: 1; mana: base: 218; years_per_increment: 2; increment: 1; pp: base: 3; years_per_increment: 100; increment: 1; bi: base: 12; years_per_increment: 200; increment: 1; age_field: personal_experience_years
 Reserve artifact count: 39
@@ -446,7 +446,7 @@ ENTRY: Magic-tier contests
 Effect: Check eligibility, relevant domain, specific minimum tier and explicit automatic outcomes first. If an opposed contest is permitted, active attacker rolls d20 + current spell attack modifier (Solomon +32, +38 under Self Actualization); defender rolls d20 + current spell save DC (+40, +46 enhanced). Award +2 per tier of relevant authority superiority to the higher-tier side only. Defender wins ties. Foresight, BI and other explicitly applicable modifiers operate normally. This is symmetric for foreign opponents. Then resolve the effect and any ordinary save separately. No numerical roll supplies missing mechanism or minimum tier; no universal higher-tier auto-win. Explicit automatic exclusions and specific procedures remain. Fixed unrelated DCs remain fixed.
 
 ENTRY: Prepared, archive, signature, epic
-Effect: Mastery and tier are independent. Conventional prepared/archived/signature costs use table; T10 Epic, T11 World, T12 Universal normally 55/95/150 mana; signatures 28/48/75. Fixed costs override. Unwritten Moment is the sole T13 spell: 19 mana + 5 PP. Signature mastery waives ordinary casting components and permits precise cosmetic and downward effect control without authority loss; intrinsic limits remain.
+Effect: Mastery and tier are independent. Conventional prepared/archived/signature costs use table; T10 Epic, T11 World, T12 Universal normally 55/95/150 mana; signatures 28/48/75. Fixed costs override. Fixed T13 spells: Unwritten Moment (19 mana + 5 PP, Signature) and Create Void (150 mana + 5 PP, Mastered). Signature mastery waives ordinary casting components and permits precise cosmetic and downward effect control without authority loss; intrinsic limits remain.
 
 ENTRY: Upcasting and power tiers
 Effect: T0 cantrip, T1–9 conventional, T10 Epic, T11 World, T12 Universal, T13 Multiversal, T14 higher Multiversal, T15+ transcendent. ONLY conventional T1–9 spells may upcast, never beyond T9. Every T0 or T10+ spell is fixed at its learned base tier. Epic spells are independently learned constructions, not epic versions of conventional spells. No conversion, epic upcasting or metamagic tier elevation. Authority is domain-specific, distinct from range, output and construction. Independent casting ceiling T12; genuine spark enables T13.
@@ -563,7 +563,7 @@ ENTRY: Reading spell records
 Effect: The target field identifies the eligible subject, count or geometry; range limits selection and duration limits persistence. Choose targets at casting unless the card says otherwise. Area effects apply to every eligible creature in the area unless the spell explicitly allows selection; a recipient’s willingness is not a general magical defense. Unilateral effects do not require consent unless an explicit, intrinsic cooperative mechanism is retained. Listed forced-target saves and applicable authority still apply. Listed saves apply separately to each eligible target. When a card says half on success, only damage is halved; failed-save conditions do not apply. A save that negates prevents the effect. For repeating damage, the card’s timing controls; if only per-round damage is stated without timing, apply at first entry or start of turn, once per round. For spell attacks use current spell attack; fixed unrelated DCs are unchanged. Concentration follows the explicit flag. Utility effects cannot infer facts not supplied or accessible. Short but complete rules are intentionally concise.
 
 ENTRY: Conventional and epic spellcasting
-Effect: T1–9 conventional; T10–12 independently learned Epic/World/Universal; T13 sole spark spell Unwritten Moment. Counterspell interrupts eligible conventional construction, not higher-tier construction. Domain-specific defense and artifact abilities may oppose manifestations. No redundant upgraded conventional variants. T0 and every T10+ spell are fixed-tier; no upcasting, no epic variants of conventional spells. Base-tier indexing is distinct from legal casting tier selection.
+Effect: T1–9 conventional; T10–12 independently learned Epic/World/Universal; T13 fixed spark spells Unwritten Moment and Create Void; both require mastered, non-improvisable spark-discharge formulations. Counterspell interrupts eligible conventional construction, not higher-tier construction. Domain-specific defense and artifact abilities may oppose manifestations. No redundant upgraded conventional variants. T0 and every T10+ spell are fixed-tier; no upcasting, no epic variants of conventional spells. Base-tier indexing is distinct from legal casting tier selection.
 
 ENTRY: Power Words: direct imposition
 Effect: Power Words impose defined states or instructions directly, not through a conventional projectile, damage roll or physical restraint. They remain magic, not the informational exception of Sovereign Whisper. Use the listed initial saves, condition immunities and authority rules; a no-save spell does not automatically bypass a distinct protection unless its card says so. Subtle Casting allows internal formulation and magical delivery without audible speech. Select recipients within range, with perception or sufficient identification as required by the card; no new targeting permission follows solely from the family. Persistent words continue without concentration, proximity or awareness and can be dismissed individually by their caster without action across planes. Fixed durations, conditional awakening and successful recovery saves remain card-specific.

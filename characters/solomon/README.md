@@ -1,6 +1,6 @@
-# Solomon Amiri — V8.8
+# Solomon Amiri — V8.10
 
-This directory is a self-contained, static, GitHub Pages-ready campaign site. The prior V8.7 character and authority data is preserved. The only mechanical additions are the fourteen separately defined T12 secondary blade techniques and their shared usage rule. Native character and companion ability scores are unchanged.
+This directory is a self-contained, static, GitHub Pages-ready campaign site. V8.10 adds Create Void, Solomon’s second fixed T13 spell, and preserves V8.9 Temporal Interdiction and earlier blade mechanics. Create Void is Mastered at 150 mana + 5 PP. Native character and companion ability scores are unchanged.
 
 ## Open or publish
 

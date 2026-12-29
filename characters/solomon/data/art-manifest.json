@@ -6970,5 +6970,11 @@
     "name": "Undead Path",
     "kind": "T12 knife",
     "artwork": "assets/art/fourteen-paths/undead.svg"
+  },
+  {
+    "id": "spell-create-void",
+    "name": "Create Void",
+    "kind": "Grimoire",
+    "artwork": "assets/art/spells/03/spell-create-void.svg"
   }
 ]

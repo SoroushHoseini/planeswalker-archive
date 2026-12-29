@@ -1,4 +1,4 @@
-SOLOMON AMIRI — V8.8 AI REFERENCE 03_Grimoire
+SOLOMON AMIRI — V8.10 AI REFERENCE 03_Grimoire
 
 Canonical supplied text reference (V8.8); original master.json was not included in the upload. For shared authority/character rules load 01; gear, estate and attunement load 02; spells load 03; full crossverse register load 04. Current campaign state is separate. {spellDC}, {spellAttack}, {dexSave} are derived variables.
 
@@ -7473,6 +7473,38 @@ Effect: Maintain safe ordinary air traffic and wind conditions in surveyed 2-mil
 
 
 SECTION: SPACE & TRAVEL
+
+ENTRY: Create Void
+ID: spell-create-void
+Tier: 13
+Authority scope: Genuine multiversal spark-dependent excision of a bounded spacetime region from its host universe; spatial and temporal domain only. Printed jurisdiction and hard gates apply.
+Casting time: 1 action
+Range: 10 miles
+Target: One precisely specified contiguous three-dimensional region in the current universe, entirely within range and a 300-ft-radius enclosing sphere; no minimum volume
+Duration: Instantaneous excision; permanent discontinuity
+Concentration: No
+Save: DEX DC {spellDC} for half damage; relevant T13+ spatial/temporal defenses contest excision
+Damage: 100% pre-effect maximum HP multiplied by actual fraction of occupied body volume excised; half on successful DEX save
+Cost: 150 mana + 5 PP
+Upcast: Fixed T13; no upcasting, improvised variants, or increase of intrinsic envelope. Mandatory PP cannot be discounted.
+Keywords: EPIC SPELL; DAMAGE; SPATIAL; TIME; CONTROL
+Mana cost: 150
+Categories: Space & travel; Damage; Battlefield control; Environment & terrain
+Valid tiers: 13
+Manifestation: A region disappears from the geometry of the universe. The surviving boundary is a discontinuity, not a black substance, vacuum, singularity or portal. Light cannot propagate through absent spacetime.
+Source: Solomon's fixed spark-discharge formulation, developed through spatial geometry and planeswalking research.
+Authority: T13 spatial and temporal excision
+Dependency: Active genuine spark and mastered fixed formula; no ordinary simulacrum. Original SVG may reproduce only the reduced T12 artificial analogue, subject to T12+ relevant opposition and its existing limits.
+Power class: Multiversal
+Mastery: Mastered
+Pp cost: 5
+Effect: Activate the spark's intrinsic departure from a universe's geometry without transporting Solomon, and shape the discharge with mana to excise one bounded contiguous region of the current universe's spacetime. Designate any shape within a sphere of radius at most 300 ft (maximum spherical volume 113,097,336 cubic feet); all selected points must be within 10 miles. No minimum volume; smaller applications cost the same. The operation removes the present spacetime and its future continuation within the designated region, together with unprotected local matter, energy and physical manifestations, without retroactively erasing their history. Resolve applicable hard gates and relevant authority before ordinary saves and damage. T12 and lower spatial/temporal protections, physical durability, damage resistance and immunity cannot prevent genuine T13 excision; eligible T13+ mechanisms contest. No inherent soul annihilation, spark extraction, spark extinction, divine identity extinction or bypass of independently protected continuity.
+VOLUMETRIC DAMAGE
+For each affected creature, f = actual initially encompassed occupied physical body volume / actual total occupied physical body volume, bounded from 0 to 1. Use actual anatomy, not combat space or bounding boxes. Damage equals f times the creature's pre-effect maximum HP, rounded down; Dexterity save against current spell DC ({spellDC}) halves this amount. Fully encompassed: 100% maximum HP on failure, 50% on success. A successful save represents evasion or partial preservation at the boundary; place surviving physical portions in the nearest viable exterior geometry if necessary. A successful save cannot leave a creature occupying nonexistent space. Resolve actual anatomical loss separately using the portion ultimately removed; on success reduce effective exposure in accordance with the half-damage result rather than automatically deleting the whole originally targeted body. Loss of a vital dependency can be fatal independently of HP, but never assume an unfamiliar creature requires a given organ or that destroying a manifestation destroys distributed continuity. No extra arbitrary percentage damage for anatomical loss.
+PERMANENT GEOMETRY
+The void has no interior, traversable distance, destination or internal time. Ordinary matter and light cannot enter; ordinary transit cannot target it. Surviving geometry borders the missing region. Excision resolves once; the boundary is not a recurring damage field, gravitational singularity, perpetual erasure trap or automatic propagating collapse. Eligible T13+ spatial reconstruction can restore the missing geometry, not automatically its former matter, energy or occupants. No retroactive alteration of history. Unaffected portions and independent anchors persist where their own mechanisms permit.
+SPARK FORMULATION
+Fixed T13 hybrid construction: PP supplies the multiversal spark operation; mana shapes the discharge. Cannot be improvised, acquired by ordinary fusion, Wishful Decree, upcasting or metamagic tier elevation. No ordinary simulacrum; original SVG manifests its explicit reduced T12 analogue only, with the same numeric output and narrower authority. No ordinary preparation or signature slot required.
 
 ENTRY: Greater Teleport
 ID: spell-amiri-s-greater-teleport

@@ -1,6 +1,6 @@
 # Planeswalker Archive
 
-One static GitHub Pages site. Alice V2.13 and Solomon V8.9 retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
+One static GitHub Pages site. Alice V2.13 and Solomon V8.10 retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
 
 ## First publication
 
@@ -22,6 +22,10 @@ To add a character, use an ID directory inside `characters`, copy the starter sh
 ## Temporal Interdiction — Solomon V8.9
 
 Automatic T13 spark interception of unauthorized temporal initiations originating within 1 mile. Costs 2 PP per attempt; no action, bonus action or reaction. Through T12 denied automatically; T13+ relevant contests. No per-round limit; attempts cost PP even on failure. Harmless unauthorized time effects can bait the ward. One initiation costs once, not once per tick of an ongoing effect. With 23 PP, eleven attempts leave 1 PP, and the twelfth is not intercepted absent recovery. Standing permissions can prevent eligible triggers from spending resources; no retroactive refusal after activation. Alice's corresponding rules are unchanged. The original SVG analogue retains its T12 authority ceiling; ordinary simulacra lack the faculty. This is a rules change, not an automatic encounter engine for Solomon's reference viewer.
+
+## Create Void — Solomon V8.10
+
+Second fixed T13 spell, Mastered: 150 mana + 5 PP, one action, range 10 miles, contiguous excision within a 300-ft-radius envelope. Fully encompassed targets take 100% maximum HP (DEX save halves); partial exposure uses actual occupied body volume and distinct anatomical consequences. Permanent spacetime discontinuity, not a recurring damage field. Genuine spark and domain-specific authority restrictions apply. Spellbook: 643 learned spells, 77 epic or higher, 2 fixed T13 formulations. See the spell card and AI 03 for full resolution.
 
 ## State and maintenance
 
