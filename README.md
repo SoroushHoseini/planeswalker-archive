@@ -1,6 +1,6 @@
 # Planeswalker Archive
 
-One static GitHub Pages site. Alice V2.13, Solomon V8.10 and Nixie V1.0 share the archive; the existing dossiers retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
+One static GitHub Pages site. Alice V2.13, Solomon V8.10 and Nixie V1.1 share the archive; the existing dossiers retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
 
 ## First publication
 
@@ -27,13 +27,17 @@ Automatic T13 spark interception of unauthorized temporal initiations originatin
 
 Second fixed T13 spell, Mastered: 150 mana + 5 PP, one action, range 10 miles, contiguous excision within a 300-ft-radius envelope. Fully encompassed targets take 100% maximum HP (DEX save halves); partial exposure uses actual occupied body volume and distinct anatomical consequences. Permanent spacetime discontinuity, not a recurring damage field. Genuine spark and domain-specific authority restrictions apply. Spellbook: 643 learned spells, 77 epic or higher, 2 fixed T13 formulations. See the spell card and AI 03 for full resolution.
 
-## Nixie Kline — V1.0
+## Nixie Kline — V1.1
 
-The Universal Architect is the third dossier: 18,000-year-old albino feline humanoid, no learned spells, active genuine spark, 17,000-year-old independently constructed manaless universe. 199 active engineering, character and lore records and 199 SVG record illustrations. Current and legacy sources are explicitly separated. See characters/nixie/README.md for image and validation notes.
+The Universal Architect is the third dossier: 18,000-year-old albino feline humanoid, no learned spells, active genuine spark, 17,000-year-old independently constructed manaless universe. 199 active engineering, character and lore records and 199 SVG record illustrations. Current and legacy sources are explicitly separated. V1.1 aligns navigation with the existing characters and nests related records under shared sections; no mechanical changes. See characters/nixie/README.md for image and validation notes.
 
 ## State and maintenance
 
 Alice's local state is browser-origin scoped; moving to a different site/origin does not automatically carry over saves. Export/import where supported. Never commit personal secrets or private campaign information to a public repository. Use a branch and review changes before merging substantial mechanical changes.
+
+## Shared navigation conventions
+
+Use the existing primary labels wherever applicable: Overview, Combat simulator, Spellbook, Abilities, Gear, Estate, Lore & companions, Rules. Character-specific replacements or extra sections are permitted only when they describe genuine differences (e.g. Nixie's Engineering instead of Spellbook, Machines instead of Alice's Undead). Put related records under descriptive subsections instead of adding new main tabs. Use Abilities rather than Faculties for visible section names. Do not rename named artifacts, spells or abilities merely to standardize navigation. Preserve record IDs, links, and local state.
 
 ## Shared display conventions
 

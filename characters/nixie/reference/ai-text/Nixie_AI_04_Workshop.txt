@@ -1,9 +1,9 @@
-NIXIE KLINE — UNIVERSAL ARCHITECT / V1.0
+NIXIE KLINE — UNIVERSAL ARCHITECT / V1.1
 Canonical: data/catalog.json. Legacy records inactive. Working design values:
 {
   "name": "Nixie Kline",
   "title": "Universal Architect",
-  "version": "1.0",
+  "version": "1.1",
   "origin": "Feline humanoid home universe; native name and coordinates not yet established",
   "species": "Feline humanoid; congenital albinism",
   "class_levels": "Artificer 20 / Planeswalker 10",
@@ -57,7 +57,7 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
   "lesser_bonds": 12
 }
 
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Causal Diagnostic Array
 ID: workshop-systems-causal-diagnostic-array
 Authority: T10
@@ -76,7 +76,7 @@ build: 40 hours assembly; 250 kg rare optical components
 recharge: Heat sink cools after long rest
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Matter Compiler: Field Unit
 ID: workshop-systems-matter-compiler-field-unit
 Authority: T10
@@ -95,7 +95,7 @@ build: 250 metric tons fixed cell or 40-ton deployable model
 recharge: One hour coolant purge
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Selective Disjunction Grid
 ID: workshop-systems-selective-disjunction-grid
 Authority: T10
@@ -114,7 +114,7 @@ build: Two days fabricate, 400 kg rare conductors
 recharge: Rebuild capacitors after a long rest
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Continuity Reconstruction Engine
 ID: workshop-systems-continuity-reconstruction-engine
 Authority: T11
@@ -133,7 +133,7 @@ build: Six months assembly at full foundry
 recharge: Needs 24 hours coolant maintenance after activation
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Planetary Sentry Charter
 ID: workshop-systems-planetary-sentry-charter
 Authority: T11
@@ -152,7 +152,7 @@ build: Existing Planetary Sentry Net or equivalent must be constructed
 recharge: Rearm each platform from on-site stores
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Autonomous World Foundry
 ID: workshop-systems-autonomous-world-foundry
 Authority: T11
@@ -171,7 +171,7 @@ build: Requires a 30-day on-site commissioning team
 recharge: Maintenance consumes 20% output
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Axiom Forge
 ID: workshop-systems-axiom-forge
 Authority: T12
@@ -190,7 +190,7 @@ build: One year plus 2 million tons structural material, cross-planar calibratio
 recharge: Core overhaul 30 days after shutdown
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Cosmological Test Chamber
 ID: workshop-systems-cosmological-test-chamber
 Authority: T12
@@ -209,7 +209,7 @@ build: 180 days, 500,000-ton shell and instrumentation
 recharge: Seven-day cooldown and field realignment
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Interplanar Supply Constellation
 ID: workshop-systems-interplanar-supply-constellation
 Authority: T12
@@ -228,7 +228,7 @@ build: One year and at least 100,000 tons rare alloys each end
 recharge: 30-day realignment after forced shutdown
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: M-20 Mountain Rail Battery
 ID: workshop-systems-m-20-mountain-rail-battery
 Authority: T11
@@ -244,7 +244,7 @@ effect: A 1,000,000-kg projectile accelerated to 20 km/s carries 2 x 10^14 J (ab
 limits: Targeting requires an observed trajectory and unobstructed path. Atmosphere, interception, orbital geometry and ammunition supply matter. Cannot fire once per combat round.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Planetary Sentry Net
 ID: workshop-systems-planetary-sentry-net
 Authority: T11
@@ -260,7 +260,7 @@ effect: Track an object at least 20 meters across within 200,000 km, subject to 
 limits: Station count, ammunition and intercept geometry are real limits. Planar portals opening inside the net's coverage require separate ward emitters; orbit does not prevent teleportation.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Zero-Person Industrial Moon
 ID: workshop-systems-zero-person-industrial-moon
 Authority: T12
@@ -276,105 +276,105 @@ effect: After maturation mines and refines 100,000 metric tons per day of common
 limits: Source ore, heat rejection, component fabrication and transport constrain output. Does not produce unique artifact components or bypass research requirements.
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: The Workshop
 ID: workshop-the-workshop
 Authority: T13 creation
 An actual independent universe created 17,000 years ago when Nixie was age 1,000, after 970 years of spark research. It has real spacetime, galaxies, stars, black holes, nebulae, planets, fields, and a custom cosmological specification. Not a pocket plane, folded estate, simulation or ongoing spell; it survives her departure/desparking/death. Its finite periodic approximately flat space has three macroscopic spatial and one time dimension, proposed comoving side length 100 million light-years; no edge. Spatially extended initial matter distributions allow young real galaxies without falsely claiming 17,000 years of standard big-bang structure formation. Expansion is deliberately selected; native field content contains no mana. Stable custom laws and conservation, no free infinite energy. Nixie did not populate it with a civilization. Vast majority untouched, no naturally evolved complex life, Nixie sole permanent biological resident (visitors and controlled samples possible).
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: Physical constants and experiments
 ID: workshop-physical-constants-and-experiments
 Authority: T13
 Engineered dimensionless constants and particle spectrum, not mere rescaling of dimensionful units. Her chosen values are stored in the actual cosmological specification; selected working values are listed in Workshop cosmological specification; remaining nuclear-sector details are not yet specified. Controlled stable chemistry, nuclear stability, gravitational coupling, vacuum energy, information storage, and topology are distinct adjustable research subjects. Local test chambers can impose alternative characterized conditions without rewriting the host universe. This is a design decision, not claimed real-world cosmology. No universal access to foreign laws, no arbitrary T14 by being creator.
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: Astronomical inventory
 ID: workshop-astronomical-inventory
 Authority: Not a tiered effect
 Working baseline: 50,000 galaxies; 2,400 directly developed stellar systems, of which 240 dedicated industrial systems; 12,000 artificial research planets, 96,000 industrial moons, 600 stellar collection networks, 180 active black-hole research facilities, approximately 10^13 autonomous machines. 4,096 independent experimental districts, 128 multiversal chambers, 64 specialist artifact facilities and 6 T14-capable specialized facilities as a subset of developed regions. No naturally evolved complex biosphere. Counts refer to current working infrastructure; not every body is inhabited or armed. A whole system may be abandoned after one experiment.
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: Energy economy
 ID: workshop-energy-economy
 Authority: Not a tiered effect
 Stellar radiation, fusion, matter-antimatter conversion, black-hole accretion and rotational energy, engineered microscopic black-hole Hawking reactors, gravitational reservoirs, stored mana and eligible exotic substrates are distinct energy/authority channels. No perpetual motion or arbitrary vacuum energy. Physical joules do not substitute for multiversal authority. Most industry is not mana powered. Track installed generator capacity, heat rejection, feedstock, storage, and actual transport separately; no fictitious joule-to-mana conversion.
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: Mana extraction and storage
 ID: workshop-mana-extraction-and-storage
 Authority: T13
 Permanent universe-wide extraction network, 10% of accessible maximum mana per ordinary second; current reserve reaches zero in ten seconds from full absent sufficient generation/resistance. Applies to creatures, imported artifacts and batteries including Nixie. Captured mana goes to isolated industrial storage and loads; protected delivery/storage circuitry exempt from re-extraction. No ambient native mana. Specifically applicable T13+ preservation contests; no HP, PP or spark drain. Nixie's spark contributes 26,955 mana/day while active. All her generation is routed to machines, both in Workshop and normally in field. See Rules: Mana drainage for formula.
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: Universe construction apparatus
 ID: workshop-universe-construction-apparatus
 Authority: T13
 Historical fixed engineering project using genuine spark-dependent external geometry and prepared multiversal substrates. At age 1,000 created a new independently existing universe with custom initial conditions and laws; finished universe does not consume PP or mana for existence. This is not a personal spell, repeatable at will, or permission to destroy any universe. Exact original design, resource bill, and current reactivation status remain unestablished; no instantaneous second universe creation in combat.
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: Primary research enclave
 ID: workshop-primary-research-enclave
 Authority: Not a tiered effect
 Legacy enclave: three test halls, 2 million m³ isolated experimental volume, 18 industrial robots, 1 GW reserve power. Preserved as one historical working site within a much larger universe. Two moon-scale factories, eight planetary workshops, and one orbital observatory are founding infrastructure, not present totals. She has a personal laboratory with guest facilities; reminders and automated visitor life-support exist, but she routinely ignores them.
 
 ======================================================================
-SECTION: Workshop
+SECTION: Estate / The Workshop
 ENTRY: Research archives and logistics
 ID: workshop-research-archives-and-logistics
 Authority: T13
 Distributed authenticated data vaults, freight stations, matter compilers and registered fabrication lines maintain measurement histories, samples, stock and tested blueprints. Rare multiversal materials remain finite and cannot be fabricated by ordinary matter conversion. Solomon's expeditions and commissions provide particularly valuable samples. Uncharacterized universes need actual observations. No universal remote access to forbidden domains.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Phase Caliper
 ID: workshop-systems-phase-caliper
 Authority: T12
 Standard portable universal-law metrology. Touch/30-ft exposed component, action or ten-minute calibrated scan. Compares observed distances, material fields, boundary response and measured phase to known standards. T12 metrology only. 30 W idle, 1 kW scan, six-hour cell or station power. Manufacture two hours with verified stock. +43 instrument-assisted checks when applicable, not cumulative with Nacre.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Boundary Jig
 ID: workshop-systems-boundary-jig
 Authority: T13
 Reusable fabrication fixture for verified multiversal reference elements. Two independently surveyed external geometrical references and a characterized multiversal substrate align the exposed component to a fixed interuniversal relationship, not a spark. 10 m³ envelope; 100 MW electrical feed plus 1,000 stored mana per calibration cycle when mana-shaped controls used. Seven days per established element with stock; new substrates need research. T13 alignment only, no teleportation or hard gate bypass. Underlying family for Pocket Foundry, Nacre Probe and Exclusion Array. No true spark or exotic substance made from ordinary matter.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Parallax Relay
 ID: workshop-systems-parallax-relay
 Authority: T13
 Authenticated two-endpoint data and metrology relay. Requires two installed surveyed stations with eligible Boundary Jig reference elements, 10 MW per active link; up to 10^12 bits/sec under synchronized load. Cross-universe communication only; no automatic observation through walls or protected domains. A new pair takes weeks and actual endpoint installation.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Sample Casket
 ID: workshop-systems-sample-casket
 Authority: T13
 Portable multiversal specimen containment, 1 m³ working volume, 1 metric ton load, four field charges per active hour or authorized station power. Characterized spatial/chemical/environmental isolation through T12; applicable T13+ contest. Eligible reference lattice, actual specimen, appropriate capture method. Not a universal prison or spark binding; no automatic containment of superior entities.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Closed-Loop Reservoir
 ID: workshop-systems-closed-loop-reservoir
 Authority: T12/T13
 Standard protected industrial storage 1,000,000 mana maximum, metered inlet and outlet each 100,000 mana/sec. Network actual modules and pipes or authorized links. T13 isolation for authenticated closed delivery channels, ordinary T12 storage creates no mana. Extraction grid directs excess to other live reservoirs or approved loads. No infinite storage or arbitrary mana-to-joules conversion. Nixie's spark contributes 0.311979 mana/sec.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Adaptive Tissue Vat
 ID: workshop-systems-adaptive-tissue-vat
 Authority: T14 specialized
 Capstone method from elder tarrasque commission. Actual eligible tissue, nutrients/matter, characterization and long controlled development required. Preserve existing adaptation and install specific T14 ceiling; cannot elevate ordinary tissue to T14. Confirmed finished external commission is Solomon's umbrella. No assumed retained spare elder tissue or duplicate umbrella. Capstone facility requires stock; new project years to centuries.
 
 ======================================================================
-SECTION: Workshop systems
+SECTION: Estate / Installations
 ENTRY: Capstone testing bays
 ID: workshop-systems-capstone-testing-bays
 Authority: T14 conditional

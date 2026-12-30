@@ -1,9 +1,9 @@
-NIXIE KLINE — UNIVERSAL ARCHITECT / V1.0
+NIXIE KLINE — UNIVERSAL ARCHITECT / V1.1
 Canonical: data/catalog.json. Legacy records inactive. Working design values:
 {
   "name": "Nixie Kline",
   "title": "Universal Architect",
-  "version": "1.0",
+  "version": "1.1",
   "origin": "Feline humanoid home universe; native name and coordinates not yet established",
   "species": "Feline humanoid; congenital albinism",
   "class_levels": "Artificer 20 / Planeswalker 10",
@@ -57,378 +57,378 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
   "lesser_bonds": 12
 }
 
-SECTION: Lore
+SECTION: Lore & companions / Chronology
 ENTRY: Origin and chronology
 ID: lore-origin-and-chronology
 Authority: Not a tiered effect
 Nixie is an albino feline humanoid born 18,000 years ago. Her native universe and species name remain unrecorded rather than invented. At age 30 she ignited; 17,970 years have elapsed personally and for her spark. At age 1,000 she created the Workshop, which is now 17,000 years old. No accelerated external chronology is assumed. Her appearance stopped aging at mature adulthood. The original universe is not her estate. She has no desire for worship, rulership or conquest.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Identity & appearance
 ENTRY: Appearance and physical measurements
 ID: lore-appearance-and-physical-measurements
 Authority: Not a tiered effect
 Height 8 ft 6 in (259.08 cm) excluding ears; proposed mass 125 kg, body fat 10–12%, long slender tail 305 cm, large mobile ears approximately 25.4 cm. Congenital albinism: pale nearly unpigmented humanlike skin, snow-white fur and hair, ruby-red slit-pupil eyes, small feline nose, mobile white whiskers, humanlike mouth. There are two feline ears and no human ears. Fur concentrates on the arms, legs, neck and shoulders; most torso and face are smooth skin. Very tall, narrow-waisted, slender, sinewy and densely muscled, little body fat, modest firm breasts and hips. Retractable claws, humanoid hands and feet. Hair is a messy medium-length white bob; white laboratory-style Softshell Coat over practical graphite researchwear. The approved athletic body map governs the visual silhouette. Albinism makes bright light and UV unpleasant; properly worn equipment protects her. No magical origin for her coloration.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Identity & appearance
 ENTRY: Sensory anatomy
 ID: lore-sensory-anatomy
 Authority: Not a tiered effect
 The tail has the greatest total number of sensory nerve endings of any single bodily structure. Whisker follicles have the second-highest local sensory nerve density, behind the clitoris; ears are exceptionally innervated as well. These are anatomy, not magical or sexual behavior rules. Even among her species she is unusually sensitive. Touching her tail, whiskers or ears is extraordinarily intolerable; accidental contact can produce an involuntary recoil or defensive reflex. She does not tolerate casual petting. Her long tail is a counterbalance and air/vibration sensor; whiskers detect fine nearby disturbance; ears turn independently toward sound. Biology provides reflexes and balance, not inherent T13 awareness.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Chronology
 ENTRY: Childhood and ignition
 ID: lore-childhood-and-ignition
 Authority: Not a tiered effect
 She was an oddball before acquiring her spark. She dismantled useful household objects, followed craftsmen, approached strangers with intrusive technical questions, forgot social plans, and could remain occupied by a single mechanism for weeks. She liked people but was oblivious to how much time they had waited. She refused to learn spellcasting even when instructed: she wanted to measure how a levitation effect distributed its force and reproduce it mechanically. At thirty, working in a crowded workshop with her long tail across the floor, someone carrying equipment stepped on it. The intense sudden sensory overload triggered her spark; she vanished into an unknown universe, still holding the instrument she had been examining. Once the pain subsided, she investigated the transit instead of promptly returning. Her ignition was accidental, not a tragedy or a deliberate magical accomplishment.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Personality
 ENTRY: Personality and social behavior
 ID: lore-personality-and-social-behavior
 Authority: Not a tiered effect
 Outgoing, curious, friendly, extraordinarily awkward and eccentric. She likes conversation, visits, friendship and sharing observations; she is not socially indifferent, misanthropic or deliberately reclusive. Her isolation results solely from forgetting everything not relevant to her current project. She may go thousands of years without seeing another person, then resume a conversation as though it had been interrupted yesterday. She remembers measurements from 11,000 years ago while forgetting an appointment for centuries. Ageless physiology removes ordinary interruptions such as sleep, hunger and thirst. She ignores reminder systems when an experiment is interesting. She may forget guests require sleep, food, bathrooms or water, ask bluntly intimate or bizarre questions, answer a question hours after it was asked, interrupt a sentence to fetch a demonstration, and assume technical concepts are common knowledge. She is enthusiastically pleased when visitors arrive, not cold or secretly hostile. Do not soften this into ordinary quirky scientist behavior. She is extremely socially inexperienced despite enormous intellectual and chronological age.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Personality
 ENTRY: Speech and everyday habits
 ID: lore-speech-and-everyday-habits
 Authority: Not a tiered effect
 Fast, direct, highly technical and associative. Her ears swivel toward noises; she gestures with tools and changes subject when a connection occurs to her. She may say: “Solomon! You're early. Wait. What year is it where you live?” Or: “I made the spectrometer smaller. It only weighs eleven million tonnes now. Do you remember the question about the fish?” Her attention is selective, not stupid: archival recall, measurements and inference can be superb while social scheduling fails catastrophically. A visitor should not assume that a postponed meeting or unanswered message means rejection. She labels research apparatus with distinctive names such as Nacre Probe, Vector Dial, Axiom Forge and Personal Exclusion Array, not her own surname or repetitive grandiose titles. Lab coat rather than ceremonial armor.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Relationships
 ENTRY: Solomon Amiri
 ID: lore-solomon-amiri
 Authority: Not a tiered effect
 Established friend and research collaborator, not merely a commercial contact. Solomon supplied an elder world-ending tarrasque which he had starved of matter instead of overpowering its adaptation. Nixie preserved fang, carapace and digestive tissue to engineer the Tarrasque Umbrella, a T12 artifact with specific T14 adaptive ceilings. She does not possess remote control, a tracker, or a hidden shutdown. She also worked with Paradox to build Solomon's T12 spectacles, reproducing a limited aspect of his temporal precognition. The finished artifacts are independently functional and retain their existing Solomon dossier mechanics. Solomon can commission or gather rare materials and provide information from worlds she has never examined. She may remember a specimen's exact measurements and forget when she last saw him.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Relationships
 ENTRY: Alice Mortimer and Paradox
 ID: lore-alice-mortimer-and-paradox
 Authority: Not a tiered effect
 Alice is the deliberate social misanthrope; Nixie is the sociable person who accidentally disappears for millennia. Both have INT 40, in different specialties. Alice researches souls, necromancy and darkness; Nixie investigates physical and magical mechanisms through instruments. Nixie may be fascinated by Alice's creations, but no unrecorded meetings, friendship intensity, ownership or access to Neris are assumed. Paradox is an independent ancient time dragon and established collaborator on Solomon's spectacles. He is not her machine or subject. She has no automatic knowledge of his complete T15 mechanism or Solomon's secret spark contents.
 
 ======================================================================
-SECTION: Lore
+SECTION: Lore & companions / Research
 ENTRY: Commercial and scientific practice
 ID: lore-commercial-and-scientific-practice
 Authority: Not a tiered effect
 She accepts commissions when they offer interesting phenomena, useful materials, unfamiliar universes or research access. Money and prestige are secondary. She is a friend as well as a collaborator and does not require every social interaction to be transactional. She seeks reproducible results, avoids uncontrolled disruption of experiments, and does not enjoy suffering. She can investigate dangerous phenomena without assuming all experimental subjects are available or consented. Her technology does not imply omniscience, unrestricted access or immunity to another being's sovereignty.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Core rules
 ENTRY: Native attributes and progression
 ID: rules-native-attributes-and-progression
 Authority: Not a tiered effect
 STR 20 (+5), DEX 32 (+11), CON 24 (+7), INT 40 (+15), WIS 26 (+8), CHA 18 (+4); PB +9. Saves STR +5, DEX +20, CON +16, INT +24, WIS +8, CHA +4. INT/CON artificer and DEX natural proficiency. HP 243 = 8+19×5+20×7 independent; +8,985 spark = 9,228. Independent mana 0 (no trained casting), spark mana capacity 8,985; usual current mana zero because she continuously routes generation into devices. PP 3+floor(17970/100)=182. No personal cantrips, spells, prepared slots, signatures, spell attacks or concentration. Equipment attack +33 and operator DC 41 for eligible intelligence-controlled epic mechanisms; conventional proficiency-based equipment +24 plus enhancement. Fixed machine DCs remain fixed. AC 21 unassisted, 42 equipped. Initiative +20 unassisted (DEX + proficiency), +24 via predictive instruments instead, not additive. 90-ft walk/climb; powered flight specified by coat. One action, bonus action, reaction, movement. Six genuine major attunements and twelve lesser bonds; technical connections do not count as soul bonds. Three Legendary Resilience and one death contingency; no invented CR.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Core rules
 ENTRY: Recovery and power accounting
 ID: rules-recovery-and-power-accounting
 Authority: Not a tiered effect
 HP and mana recover at 300% of accessible permanent maximum per 24 genuinely elapsed hours, fractional carry. Active spark: HP 1,153.5/hour or 1.9225/round; generated mana 1,123.125/hour, 0.311979/second, 1.871875/round. In 24 hours the spark produces 26,955 mana if continuously drained. Nixie routes all generation to machines; the internal pool is ordinarily zero. In the Workshop all unprotected mana drains; no ambient mana exists. Active spark generation is independent of environment; desparked or dormant Nixie cannot generate mana there. Dormancy locks endowment and PP; no refill on reactivation. Current archive PP recharge is eligible genuine long rest; the agreed future shared passive PP revision would give 22.75 PP/hour, 0.0379167/round, about 158.24 seconds per PP, but is not applied as a Nixie-only exception. No extra recovery ticks for extra actions or accelerated spell rounds. HP recovery stops after actual death. Device charge, electrical energy, stored mana and PP are separate; no arbitrary conversion from joules to mana, no spell slots or slot inverter.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Combat & authority
 ENTRY: Authority and materials
 ID: rules-authority-and-materials
 Authority: Not a tiered effect
 T0–12 mana-limited mechanisms and ordinary physical machinery remain distinct. T12 is common in the Workshop's mature infrastructure. T13 regular specialist construction requires demonstrated multiversal foundations, not mana alone. T14 capstones require eligible exotic material and characterized superior mechanisms (e.g. tarrasque adaptive tissue); native artifact tier and specific manifested authority may differ. No manufacture of genuine sparks; no automatic spark binding or extraction, T15 extinction, universal omniscience or unlimited tier elevation. Shared rule: hard gates, applicable domain, targeting and reach first; d20+relevant attack +2 per positive tier difference vs d20+defense DC +2 per positive defensive difference; ties defender. Ordinary saves separate. Physical kinetic output and cosmological reach are not automatically authority. Explicit native channels may work across universes without upgrading every function. No ordinary mana at home; devices use contained mana, mechanical power or demonstrated exotic mechanisms.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Research
 ENTRY: Manufacturing and research
 ID: rules-manufacturing-and-research
 Authority: Not a tiered effect
 Established T0–9 devices seconds–hours, T10 minutes–days, T11 hours–weeks, portable T12 1 hour–3 days, infrastructure T12 days–months, verified T13 1 week–6 months; new T13 research months–centuries; T14 custom projects years–centuries. Times require appropriate facilities, stock, tested blueprints and power. No arbitrary invention during combat. General INT +15, proficient +24, expert technical +33, instrument-assisted +43, full relevant lab +53; no stacking both instrument/lab bonuses. Advantage on known-domain experimental analysis with independent evidence. Complete-data ordinary analysis at 1% baseline, not a universal research-time reduction for unknown laws. Unfamiliar systems need observation and experiment. T12–14 tier is domain-specific and no material is conjured just because she has the blueprint. Existing legacy production figures are lower-grade tested subsystem throughput, not civilization-wide limits.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Gear rules
 ENTRY: Artifact interface and attunement
 ID: rules-artifact-interface-and-attunement
 Authority: Not a tiered effect
 Technical connection count is limited by interfaces, hands, placement, command bandwidth and actual device requirements, not a blanket ten-host cap. Ordinary class/species/proficiency prerequisites can be addressed by compatible instrument interfaces; INT substitutes for genuinely operator-dependent functions. Does not bypass active refusal, genuine spark, owner-specific covenants, hard sealed topology, protected identities or independent consent. Genuine soul-bound artifacts follow common six major/twelve lesser rules unless a specific lawful interface has been established. No infinite stacking, unlimited hands or remote operation of another's equipment.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Core rules
 ENTRY: Machine command and autonomy
 ID: rules-machine-command-and-autonomy
 Authority: Not a tiered effect
 No global ownership or deployment limit. Standing mission orders persist; change a reachable group order with one bonus action. Machines use their own power, sensors, movement, actions and stats. A drone flight with shared controller acts as a unit; independent units with separate controllers act independently. Finite actual transport and local equipment; no automatic reinforcement from home in a sealed universe. No extra personal actions merely from running more machines. A lost link executes last valid mission or safety routine. Autonomous non-sapient machinery is not a population of enslaved minds.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Combat & authority
 ENTRY: Mana drainage
 ID: rules-mana-drainage
 Authority: T13
 Workshop-wide fixed installation extracts 10% of each accessible unprotected reservoir's maximum mana per ordinary second, floored at zero; no percentage of remaining mana asymptote. At full reserves no recovery, empty in ten seconds, 60% of capacity per six-second round. For maximum C, current M, generation R mana/sec: dM/dt=R-C/10 per second until zero, then capture incoming generation up to extraction capacity. No HP or PP drain; sparks are not mana. Through T12 no resistance; specifically applicable T13+ preservation contests. Applies to entrants, devices, imported stock, Nixie herself. Protected internal industrial reservoirs and closed delivery channels are expressly exempt from recapture, not blanket visitor immunity. Captured mana is stored without loss by machinery up to actual reservoir capacity; excess redirected to installed loads. No natural ambient mana; the drain is an independent installed technology, not inherent manalessness. Does not suppress non-mana mechanisms or consume sparks. Nixie's field bus is separately supplied by electrical power. On exit drainage ceases; stored mana can recover according to actual environment and spark.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Combat & authority
 ENTRY: Turn, defense and death
 ID: rules-turn-defense-and-death
 Authority: Not a tiered effect
 One action, bonus action, reaction. Native Evasion, Uncanny Dodge and artifact interception resolve eligible instances without multiplying damage reductions on the same named mechanism. Before HP: actual authority eligibility, attack/save, eligible automatic interceptions, reaction if chosen, coat integrity then HP. Six installed fuse modules, one reaction to reroll a failed save or remain at 1 HP instead of 0; no trigger if inaccessible or network destroyed. True death uses one registered reconstruction contingency only if original soul/spark continuity and route valid; no independent replacement mind, no resource refill or duplicate. Otherwise existing campaign death rules. No automatic resurrection merely from a memory backup.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Racial abilities
 ENTRY: Evasion
 ID: faculties-evasion
 Authority: Not a tiered effect
 Passive biological reflex. When a Dexterity saving throw ordinarily permits half damage, success instead causes zero damage and failure half, only if movement/evasion is actually possible and applicable. Does not supply spatial authority or prevent anatomically unavoidable excision.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Racial abilities
 ENTRY: Uncanny Dodge
 ID: faculties-uncanny-dodge
 Authority: Not a tiered effect
 Reaction: halve one perceived incoming attack's damage, if evasion is physically applicable. One personal reaction; no stacking same reduction or bypass of superior relevant authority.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Racial abilities
 ENTRY: Feline Agility
 ID: faculties-feline-agility
 Authority: Not a tiered effect
 Double walking/climbing movement for one turn to 180 ft. Recharges after an ordinary turn without movement.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Racial abilities
 ENTRY: Cunning Action
 ID: faculties-cunning-action
 Authority: Not a tiered effect
 Bonus action Dash, Disengage or Hide. No additional action.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Racial abilities
 ENTRY: Balance and locomotion
 ID: faculties-balance-and-locomotion
 Authority: Not a tiered effect
 90 ft walking and suitable climbing speed; standing horizontal jump 30 ft, vertical jump 15 ft, subject to clearance and available movement. Advantage on Acrobatics and physically resisting loss of balance. STR 20 ordinary carrying uses actual body capability.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Racial abilities
 ENTRY: Feline perception
 ID: faculties-feline-perception
 Authority: Not a tiered effect
 Advantage on Perception checks involving sound, vibration, air disturbance or nearby motion. Natural low-light vision 240 ft, not sight in complete absence of light. Albino glare sensitivity; equipment filters protect when worn. No supernatural penetration or knowledge.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Racial abilities
 ENTRY: Retractable claws
 ID: faculties-retractable-claws
 Authority: Not a tiered effect
 Finesse natural melee attack +20 using DEX and PB, 5-ft reach, 2d8+11 slashing; no extra attack beyond the action's stated options. Retract or extend freely on own turn. Native physical rather than mana or spark effect.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Planeswalker abilities
 ENTRY: Ageless spark
 ID: faculties-ageless-spark
 Authority: T13
 Ignition fixed maturity, no physiological need for food, water, sleep or air, environmental acclimatization and linguistic attunement permanently engraved; genuine spark endowment, mana generation and PP require active integration. Original identity and soul retained. Shared T13 integrity, T14 direct binding/extraction and T15 extinction hard gates; 3 PP rejection before isolation under common rule.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Planeswalker abilities
 ENTRY: Planeswalk
 ID: faculties-planeswalk
 Authority: T13
 Action, 3 PP, known universe signature, self plus up to ten selected passengers within 30 ft; actual passenger permission and defenses individually resolved. Deliberate T12 or lower hostile boundary 12 PP per unauthorized genuine spark; relevant higher authority contests, absolute topology gates remain. No invented access to Neris or Meridian House.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Planeswalker abilities
 ENTRY: Dimensional Passage
 ID: faculties-dimensional-passage
 Authority: T12/T13
 Action, 1 PP same-plane known or identified destination; 4 PP for qualifying hostile T12 or lower ward, relevant T13+ contests. Self and eligible selected passengers within 30 ft, up to ten. No arbitrary unknown destinations. Actual hard gates apply.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Planeswalker abilities
 ENTRY: Spatial metrology
 ID: faculties-spatial-metrology
 Authority: T12
 Learned observational skill supported by Nacre Probe; detects measurable transitions, scars and portals within 1 mile actual sensor coverage. Direction and approximate magnitude, not secret destinations or superior concealed signatures. Passive biological senses are distinct.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Planeswalker abilities
 ENTRY: Cross-Plane Calibration
 ID: faculties-cross-plane-calibration
 Authority: T12
 Calibrate compatible device to one studied environment at a bench for ten minutes or via carried hot-swap module as action, 2 charges +1 PP for emergency 10-minute mode. Does not bypass absence of required fuel, unique physical laws or protected boundaries.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Planeswalker abilities
 ENTRY: Planar Power Coupler
 ID: faculties-planar-power-coupler
 Authority: T12
 Action, 1 PP to establish a temporary link to a known authorized compatible station, 1 MW for up to 10 minutes; equipment must sustain it. Not a free universal bypass; throughput and station source tracked. Cross-universe channel follows actual access.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Universal Scientific Mastery
 ID: faculties-universal-scientific-mastery
 Authority: Not a tiered effect
 Expertise in established mathematics, physics, chemistry, biology, medicine, materials, robotics, computing, cosmology, comparative magic, dimensional topology and technical tools. +33 base technical checks, +43 instrument, +53 full lab (not additive). Advantage with complete known-domain evidence; analysis at 1% ordinary time. No roll to recall well-established personal data; unknown laws require experiments. Knowledge is not universal perception.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Perfect Operational Intelligence
 ID: faculties-perfect-operational-intelligence
 Authority: Not a tiered effect
 Substitute INT +15 for genuinely device-mediated STR/DEX/WIS/CHA checks; conventional proficient +24, expert +33; epic attack +33/DC 41 when explicitly operator controlled. Physical lifting, unassisted AC, personal saves and social checks unchanged. Independent machines retain their own stats.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Universal Artifact Interface
 ID: faculties-universal-artifact-interface
 Authority: Not a tiered effect
 Use compatible technical interfaces to operate devices despite ordinary class, species, level and proficiency prerequisites. Does not create charges, hands or ownership; no overriding independent sentient refusal or genuine soul/spark locks. Actual major/lesser attunements still govern metaphysical bonds. No unlimited additive save bonuses.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Tool Expertise & Instant Instruments
 ID: faculties-tool-expertise-instant-instruments
 Authority: Not a tiered effect
 Technical expertise +33 before instruments/lab. Fabricate a calibrated artisan/scientific kit in 1 hour with 5 kg appropriate stock, or faster with installed verified manufacturing capacity. No creation of exotic components.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Flash of Genius Ascendant
 ID: faculties-flash-of-genius-ascendant
 Authority: Not a tiered effect
 Reaction after visible creature within 30 ft rolls check/save before outcome, +15 to that roll, 15 uses per genuine long rest. No attacks, damage, extra turns or retroactive alteration.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Six Protected Fuses
 ID: faculties-six-protected-fuses
 Authority: Not a tiered effect
 Six physically installed fuse units. Reaction when failed personal save or otherwise reduced to 0 HP: consume one to reroll and use new roll or remain at 1 HP. Genuine long rest recharges present intact modules from equipment power; destroyed modules require replacement. No protection from soul extinction or invalid bodily survival.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Modular Loadout
 ID: faculties-modular-loadout
 Authority: Not a tiered effect
 10 minutes at bench, or action 2 charges +1 PP for explicitly hot-swappable module for 10 minutes before thermal shutdown. Requires actual carried compatible module, not arbitrary redesign. Twenty original infusion designs become modular engineering standards; no global ten-host limitation.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Precision Reverse Engineering
 ID: faculties-precision-reverse-engineering
 Authority: T12
 At least eight hours scan and disassembly for ordinary devices; DC20/25/30/35/40 for progressively harder known classes as legacy baselines. T12–14 novel mechanisms require appropriate physical evidence, facilities and research periods, not a single roll for unknown laws. Record reproducible specifications; unique identity dependencies cannot be copied.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Prototype Fabrication
 ID: faculties-prototype-fabrication
 Authority: T12
 Pocket Foundry 100 kg ordinary components per ten minutes minimum verified field line; full ordinary workshop legacy 20 metric tons/day. Larger installed systems list their own throughput. New T12/13/14 designs follow manufacturing rules and actual feedstock; no instant artifact fabrication.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Technological Equivalence
 ID: faculties-technological-equivalence
 Authority: T12
 Reproduce a fully characterized magical effect mechanically using compatible apparatus, power and materials. Legacy starting research 30 days and DC40 for difficult prototypes, not a guarantee or upper limit. No personal spellcasting. Construction tier and actual domain distinguish physical from magical modules.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Universal Synthesis
 ID: faculties-universal-synthesis
 Authority: T13
 Combine compatible measured principles from separate universes into fixed engineered systems; independently prove each connection and material dependency. T13 only where a genuine multiversal substrate supports it. No improvised universal transmutation or free access to foreign laws.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Capstone Engineering
 ID: faculties-capstone-engineering
 Authority: T14
 Specialized T14 projects with demonstrably eligible material, knowledge, testing and containment. Tarrasque adaptive tissue is the established example. Highest demonstrated construction specialization, not general T14 attacks or existence. No true spark manufacture or T15 extinction capability.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Predictive Instrument Network
 ID: faculties-predictive-instrument-network
 Authority: T12
 Powered Nacre/Softshell link supplies networked initiative +24 in place of native +20; tracks observed trajectories and routes alerts. No stacking, no future knowledge beyond actually measured data; separate from Solomon's Paradox-derived precognition.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Autonomous Threat Intercepts
 ID: faculties-autonomous-threat-intercepts
 Authority: T13
 Softshell's Personal Exclusion Array automatically intercepts up to three eligible distinct incoming hits per ordinary round before integrity/HP; each reduces damage by 4d10+15 (legacy mechanism) or uses a specified exclusion mode. Does not consume personal reaction. Domain opposition and actual sensor coverage apply; no arbitrary immunity.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Contingent Body Reconstruction
 ID: faculties-contingent-body-reconstruction
 Authority: T13
 Registered original continuity anchor, 1 contingency per eligible long rest after rearming at appropriate laboratory. If actual death and original soul/spark route remains accessible, rebuild one original body with valid stored records after one minute, up to surviving permanent HP; no refill mana/PP, no duplicate. A memory scan is not the original soul. Otherwise fail; superior identity hard gates apply.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Integrated Generator and Spark Interface
 ID: faculties-integrated-generator-and-spark-interface
 Authority: T12
 36 field charges, electrically powered compact reactor (legacy 120 kW rated). Long-rest service refills bus while power available; one 10-minute external connection restores 12 charges between long rests. Ordinary modules consume listed charges. Direct spark-to-storage interface redirects all generated mana; no personal spell slots, no slot inversion. Mana-fed modules draw from isolated storage where actual link permits. Electrical supply cannot substitute for a genuine T13 substrate.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Artificer abilities
 ENTRY: Programmable Instrument Matrix
 ID: faculties-programmable-instrument-matrix
 Authority: T12
 Prepare a modular physical instrument implementing one verified effect; 30 activations for compatible low-tier handheld templates before serviced/recharged. One action per activation, use actual device authority and cost. Replaces Spell-Storing Instrument, rituals, spell slots and infusion matrix. No concentration by Nixie; sustained device functions occupy actual circuit/channel and draw power. Not arbitrary spellcasting.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Tool proficiencies
 ENTRY: Tinker, smith, jeweler and glassblower tools
 ID: faculties-tinker-smith-jeweler-and-glassblower-tools
 Authority: Not a tiered effect
 Technical tools: expert +33; Proficient technical work using Intelligence 40; ordinary labor still uses physical capabilities.. Actual calibrated kit and data required. +43 instrument/+53 full lab only when applicable.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Tool proficiencies
 ENTRY: Alchemist, chemist and surgeon tools
 ID: faculties-alchemist-chemist-and-surgeon-tools
 Authority: Not a tiered effect
 Technical tools: expert +33; Laboratory analysis, materials processing and instrument-guided surgical operations.. Actual calibrated kit and data required. +43 instrument/+53 full lab only when applicable.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Tool proficiencies
 ENTRY: Machinist, precision measurement and survey tools
 ID: faculties-machinist-precision-measurement-and-survey-tools
 Authority: Not a tiered effect
 Technical tools: expert +33; Calibrated instruments, construction drawings, mapping and metrology.. Actual calibrated kit and data required. +43 instrument/+53 full lab only when applicable.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Tool proficiencies
 ENTRY: Programming, data analysis and electronic design
 ID: faculties-programming-data-analysis-and-electronic-design
 Authority: Not a tiered effect
 Technical tools: expert +33; Engineering proficiency in compatible computing systems; unfamiliar operating logic must first be studied.. Actual calibrated kit and data required. +43 instrument/+53 full lab only when applicable.
 
 ======================================================================
-SECTION: Faculties
+SECTION: Abilities / Tool proficiencies
 ENTRY: Arcane circuit design and artifact assay
 ID: faculties-arcane-circuit-design-and-artifact-assay
 Authority: Not a tiered effect
 Technical tools: expert +33; Intelligence-based measured enchantment systems, not unrestricted innate spell knowledge.. Actual calibrated kit and data required. +43 instrument/+53 full lab only when applicable.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Core rules
 ENTRY: Skills and expertise
 ID: rules-skills-and-expertise
 Authority: Not a tiered effect
 Acrobatics +20 (advantage for balance), Athletics +5, Animal Handling +8, Arcana +33, History +24, Investigation +33, Nature +24, Medicine +24 when instrument/INT controlled else WIS +8, Perception +17 (sensory advantage), Sleight of Hand +20, Stealth +11, Survival +8, Insight +8, Religion +15, Deception/Intimidation/Performance/Persuasion +4. Specialist tool expertise +33, technical bonuses not general social bonuses. No blanket expertise in unobserved supernatural domains.
 
 ======================================================================
-SECTION: Rules
+SECTION: Rules / Historical notes
 ENTRY: Legacy migration
 ID: rules-legacy-migration
 Authority: Not a tiered effect

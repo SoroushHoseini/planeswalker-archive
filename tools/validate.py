@@ -42,9 +42,14 @@ for p in [sol/'reference/ai-text/Solomon_AI_01_Character_Rules_Lore.txt',sol/'re
 nix=root/'characters/nixie'; nd=json.loads((nix/'data/catalog.json').read_text()); nr=nd['records']; nm=json.loads((nix/'data/art-manifest.json').read_text())
 assert len(nr)==199 and len({r['id'] for r in nr})==len(nr)
 assert nd['character']['independent_spell_count']==0 and nd['character']['hp']==9228 and nd['character']['pp']==182
-assert sum(r['group']=='Engineering catalogue' for r in nr)==40
-assert sum(r['group']=='Modules' for r in nr)==20
-assert sum(r['group']=='Carry manifest' for r in nr)==28
+assert sum(r['group']=='Engineering' and r['section']=='Devices' for r in nr)==40
+assert sum(r['group']=='Gear' and r['section']=='Modules' for r in nr)==20
+assert sum(r['group']=='Gear' and r['section']=='Inventory' for r in nr)==28
+assert sum(r['group']=='Abilities' for r in nr)==35
+assert sum(r['group']=='Engineering' and r['section']=='Blueprints' for r in nr)==19
+assert sum(r['group']=='Estate' for r in nr)==27
+assert all(r['group'] in nd['navigation'] and r['section'] in nd['navigation'][r['group']] for r in nr)
+assert all(r['kind']==next(x['group'] for x in nr if x['id']==r['id']) for r in nm)
 assert len(nm)==len(nr) and {r['artwork'] for r in nm}=={r['artwork'] for r in nr}
 assert (nix/nd['body_map_preview']).is_file()
 assert json.loads((nix/'data/nixie-data.js').read_text().strip().removeprefix('window.NIXIE_DATA=').removesuffix(';'))==nd

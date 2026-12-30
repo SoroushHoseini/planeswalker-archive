@@ -1,9 +1,9 @@
-NIXIE KLINE — UNIVERSAL ARCHITECT / V1.0
+NIXIE KLINE — UNIVERSAL ARCHITECT / V1.1
 Canonical: data/catalog.json. Legacy records inactive. Working design values:
 {
   "name": "Nixie Kline",
   "title": "Universal Architect",
-  "version": "1.0",
+  "version": "1.1",
   "origin": "Feline humanoid home universe; native name and coordinates not yet established",
   "species": "Feline humanoid; congenital albinism",
   "class_levels": "Artificer 20 / Planeswalker 10",
@@ -57,56 +57,56 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
   "lesser_bonds": 12
 }
 
-SECTION: Gear
+SECTION: Gear / Equipped
 ENTRY: Softshell Coat
 ID: gear-softshell-coat
 Authority: T13
 White lab coat, flexible unarmored appearance, charcoal researchwear, tail slit and ear-friendly collar. Integrated Personal Exclusion Array; 42 equipped AC replaces 21 unassisted; 20,000 integrity before HP; repair at supplied bench with appropriate material (100 HP per 25 kg ordinary compatible stock for standard repairs, exotic layers require matching feedstock). Powered flight/hover 240 ft, environmental shielding, adjustable opacity, UV/brightness filters, temperature regulation, self-repair and utility storage. Three automatic intercepts per ordinary round, 4d10+15 reduction per eligible hit; no personal reaction. T13 spatial exclusion only for the actual field, no blanket T13 durability. Action 6 charges for one-minute exclusion mode: relevant T12 or below physical/spatial intrusion into personal 5-ft envelope denied, T13+ contest. Does not negate already-present effects or bypass original identity gates. Six fuses independently tracked. Ultimate (1/LR): Emergency Isolation, no action on qualifying hit; one-round T13 exclusion centered on self, prevents eligible intrusion, no outgoing attacks through envelope, relevant peer contests. Can lower field voluntarily. No free reset of integrity.
 
 ======================================================================
-SECTION: Gear
+SECTION: Gear / Equipped
 ENTRY: Vector Dial
 ID: gear-vector-dial
 Authority: T12/T13
 Compact elbow-mounted linear accelerator. Two strikes per Attack action; normal needle +27 (INT +15, PB +9, enhancement +3), 4d10+18 piercing, 600/1,200 ft, 1 charge and 0.2 kg tungsten needle per shot, 60 carried. Ordinary kinetic projectile not T13. Device AC23 HP120 legacy housing. T12 characterized penetration round: +36 operator attack, 20d12+18 piercing, 2 charges and one specialist cartridge; contest actual T12 material protection. T13 special ammunition only when independently stocked with genuine multiversal substrate, +36, max(40d12,10% pre-hit maximum HP) piercing, 4 charges per shot; domain spatial penetration, T13+ contest; no soul/spark attack. Proposed six T12 and two T13 cartridges in ordinary reserve; replenish by manufacture not rest. Ultimate 1/LR: synchronized burst, action, up to six carried compatible rounds at separate targets/one target, pay each ammunition and charge; no additional ordinary attacks during activation.
 
 ======================================================================
-SECTION: Gear
+SECTION: Gear / Equipped
 ENTRY: Nacre Probe
 ID: gear-nacre-probe
 Authority: T13
 Worn optical probe with spectacles and sensor overlay; continuous 30 W legacy low-power mode, integrated reactor. Unobstructed known EM/gravity/mana signatures 1 mile; scan exposed material up to 30 ft, composition precision 0.01% mass fraction in 1-cm sample, 10,000 tagged signals simultaneously. Active spatial tomography and comparison of observed universe signatures, T13 only for calibrated multiversal interface; no opaque superior concealment, automatic omniscience or reading sealed spark contents. +10 instrument assistance on applicable technical checks, no stacking full lab bonus. Action 2 charges: diagnostic of one accessible mechanism, resolve applicable authority and evidence; three successful distinct scans may identify characterized bypass category. Ultimate 1/LR: full-spectrum acquisition, 1 minute, six simultaneously observed channels with recorded data, not perfect precognition. Device AC18 HP80 legacy optical housing.
 
 ======================================================================
-SECTION: Gear
+SECTION: Gear / Equipped
 ENTRY: Pocket Foundry
 ID: gear-pocket-foundry
 Authority: T13
 Plain metal carried case with authorized access to independently anchored workshop. Legacy local transfer bins hold 2 metric tons, four assembly benches, 100 kg mundane parts per ten minutes, 0.1-mm or better known tolerances. 10 kW idle, 2 MW fabricating, site feed or 5 field charges/hour. Full archive workshop manufacture follows current material/time rules. T13 anchor/channel specifically applicable, no bypass of hard gates, no direct entry if disconnected. AC24 HP500 for deployed local housing. No infinite stock or instant new artifact. Ultimate 1/LR: emergency replacement, one action to retrieve one actually prefabricated compatible carried-size spare from registered accessible storage, consumes stock; does not manufacture on activation.
 
 ======================================================================
-SECTION: Gear
+SECTION: Gear / Equipped
 ENTRY: Magnetic Arc Cutter
 ID: gear-magnetic-arc-cutter
 Authority: T12
 Industrial precision plasma/field cutter, 5-ft reach, one charge and one of 30 cutting cartridges per cut. Slices 50 cm ordinary steel plate per action when accessible; 0.1-mm fine cut mode at bench. T12 characterized materials require eligible mechanism/contest, no arbitrary cutting of artifacts. Emergency melee +26 conventional (INT +15 PB9 enhancement2), 4d10+17 thermal/slashing proposed; not blanket T12 offense. AC22 HP100 device. Ultimate 1/LR: stabilized disassembly, one minute against one accessible characterized component, precision authority contest, never automatic destruction of distributed identity.
 
 ======================================================================
-SECTION: Gear
+SECTION: Gear / Equipped
 ENTRY: Emergency Medical Pallet
 ID: gear-emergency-medical-pallet
 Authority: T13
 Microfluidic stabilizer, biological reconstruction and nanomachines, three sterile kits; 4 charges + kit per activation. Legacy immediate stabilization and 60 HP restored, ends poisoned/paralyzed/stunned if actual biological cause accessible. Action on adjacent living ally or automatic on Nixie dropping to 0 HP before actual death, one kit; does not override soul/spark extinction. T13 reconstruction mode at registered station restores missing physical anatomy using actual template, material and accessible continuity, 10 minutes per major reconstruction. Separate contingency handles actual death. Device AC24 HP150. Ultimate 1/LR: critical repair, action, restore up to 25% permanent maximum HP of one accessible registered living target and one major reconstructible injury, consumes kit and 8 charges; no refill PP or max HP reduction bypass.
 
 ======================================================================
-SECTION: Gear
+SECTION: Gear / Equipped
 ENTRY: Experimental Data Vault
 ID: gear-experimental-data-vault
 Authority: T13
 10 PB local storage, 0.5 kW, encrypted local connection up to 1,000 miles; authenticated multiversal archive terminal through fixed T13 channel, independently stored backups. Complete verified designs, measurement logs, material inventories and daily memory records. Does not turn a stored mind into original soul or supply observations of unknown worlds. AC30 HP500 local secure housing. Ultimate 1/LR: archive restoration of one actually backed-up corrupted local dataset, one minute, no recovery of never-recorded information or secret identity contents.
 
 ======================================================================
-SECTION: Machines
+SECTION: Machines / Constructs
 ENTRY: B-4 Bulwark Frame
 ID: machines-b-4-bulwark-frame
 Authority: T12 interface
@@ -116,7 +116,7 @@ Legacy verified subsystem baseline: Reaction once/round: interpose adjacent ally
 Each unit has independent power, actual local access and orders; no ownership cap.
 
 ======================================================================
-SECTION: Machines
+SECTION: Machines / Constructs
 ENTRY: P-7 Survey & Intervention Frame
 ID: machines-p-7-survey-intervention-frame
 Authority: T12 interface
@@ -126,7 +126,7 @@ Legacy verified subsystem baseline: Action: field-repair a construct within 10 f
 Each unit has independent power, actual local access and orders; no ownership cap.
 
 ======================================================================
-SECTION: Machines
+SECTION: Machines / Constructs
 ENTRY: Six Needle Drones / Flight 09
 ID: machines-six-needle-drones-flight-09
 Authority: T12 interface
@@ -136,7 +136,7 @@ Legacy verified subsystem baseline: Action instead of volley: designate up to th
 Each unit has independent power, actual local access and orders; no ownership cap.
 
 ======================================================================
-SECTION: Machines
+SECTION: Machines / Constructs
 ENTRY: Assembly Colony R-12
 ID: machines-assembly-colony-r-12
 Authority: T12 interface
@@ -146,7 +146,7 @@ Legacy verified subsystem baseline: Repair structures or unattended machinery at
 Each unit has independent power, actual local access and orders; no ownership cap.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Enhanced Weapon II
 ID: modules-enhanced-weapon-ii
 Authority: T0–9
@@ -160,7 +160,7 @@ limits: Cannot combine with another item enhancement or an already magical weapo
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Enhanced Defense II
 ID: modules-enhanced-defense-ii
 Authority: T0–9
@@ -174,7 +174,7 @@ limits: Cannot enhance existing magic armor or Nixie's powered softshell.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Repulsion Shield
 ID: modules-repulsion-shield
 Authority: T0–9
@@ -188,7 +188,7 @@ limits: Requires an actively wielded shield and its holder's reaction; does not 
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Returning Weapon
 ID: modules-returning-weapon
 Authority: T0–9
@@ -202,7 +202,7 @@ limits: Must have thrown property. Does not create an attack or ammunition.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Repeating Shot
 ID: modules-repeating-shot
 Authority: T0–9
@@ -216,7 +216,7 @@ limits: Does not increase rate of fire, ammunition mass, or enable firing withou
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Cognition Lattice
 ID: modules-cognition-lattice
 Authority: T0–9
@@ -230,7 +230,7 @@ limits: Does not improve ability checks, spell DC, or Soul of Artifice fuse capa
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Precision Servo
 ID: modules-precision-servo
 Authority: T0–9
@@ -244,7 +244,7 @@ limits: No bonus to attack rolls or lifting; requires working fingertips.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Surveyor Monocle
 ID: modules-surveyor-monocle
 Authority: T0–9
@@ -258,7 +258,7 @@ limits: Does not penetrate solid walls or reveal soul signatures.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Vacuum-Seal Harness
 ID: modules-vacuum-seal-harness
 Authority: T0–9
@@ -272,7 +272,7 @@ limits: Does not grant immunity to deliberate attacks, radiant exposure, or magi
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Repair Thread
 ID: modules-repair-thread
 Authority: T0–9
@@ -286,7 +286,7 @@ limits: Cannot repair magical enchantments, supply lost mass, or mend living tis
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Packet Transmitter
 ID: modules-packet-transmitter
 Authority: T0–9
@@ -300,7 +300,7 @@ limits: Line-of-effect not required within a plane; thick radio shielding or pla
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Folded Storage Satchel
 ID: modules-folded-storage-satchel
 Authority: T0–9
@@ -314,7 +314,7 @@ limits: A dimensional seal blocks opening; no living occupants, no stacking insi
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Isolated Charge Cell
 ID: modules-isolated-charge-cell
 Authority: T0–9
@@ -328,7 +328,7 @@ limits: Stored charges cannot be converted back into spells or added to personal
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Anticorrosion Worksurface
 ID: modules-anticorrosion-worksurface
 Authority: T0–9
@@ -342,7 +342,7 @@ limits: Does not confer protection to living creatures or prevent metaphysical a
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Autonomous Tripod
 ID: modules-autonomous-tripod
 Authority: T0–9
@@ -356,7 +356,7 @@ limits: Cannot attack, carry creatures, climb vertical walls or operate independ
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Porter Frame
 ID: modules-porter-frame
 Authority: T0–9
@@ -370,7 +370,7 @@ limits: Not wearable as armor; has AC 16 and 100 HP; no flight or attacks.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Triage Cuff
 ID: modules-triage-cuff
 Authority: T0–9
@@ -384,7 +384,7 @@ limits: Requires an intact target body and cannot recover a departed soul.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Static Grounding
 ID: modules-static-grounding
 Authority: T0–9
@@ -398,7 +398,7 @@ limits: Does not protect from magical paralysis or physical strikes.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Thermal Sink
 ID: modules-thermal-sink
 Authority: T0–9
@@ -412,7 +412,7 @@ limits: Does not protect from lack of oxygen or pressure extremes.
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Modules
+SECTION: Gear / Modules
 ENTRY: Extended Spell Lens
 ID: modules-extended-spell-lens
 Authority: T0–9
@@ -426,7 +426,7 @@ limits: Does not extend self/touch spells, area radius, weapon range or ordinary
 Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Softshell and exclusion array
 ID: carry-manifest-softshell-and-exclusion-array
 Authority: Not a tiered effect
@@ -434,7 +434,7 @@ Worn white Softshell Coat with Personal Exclusion Array. Current AC42, 20,000 in
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Nacre spectacles and probe
 ID: carry-manifest-nacre-spectacles-and-probe
 Authority: Not a tiered effect
@@ -447,7 +447,7 @@ effect: Visible spectral data, target scans, optical overlay; not a separate inf
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Vector Dial rail accelerator
 ID: carry-manifest-vector-dial-rail-accelerator
 Authority: Not a tiered effect
@@ -455,7 +455,7 @@ Right-side compact accelerator; two +27 ordinary strikes per Attack action, 4d10
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Magnetic arc cutter
 ID: carry-manifest-magnetic-arc-cutter
 Authority: Not a tiered effect
@@ -468,7 +468,7 @@ effect: Cutting / emergency melee modes as listed in equipment chapter.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Pocket Foundry Index Case
 ID: carry-manifest-pocket-foundry-index-case
 Authority: Not a tiered effect
@@ -476,7 +476,7 @@ Back strap. Access actual independently anchored workshop; 100 kg ordinary parts
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Experimental data vault
 ID: carry-manifest-experimental-data-vault
 Authority: Not a tiered effect
@@ -489,7 +489,7 @@ effect: Encrypted designs, laboratory records, precise build logs and artifact b
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Emergency medical pallet
 ID: carry-manifest-emergency-medical-pallet
 Authority: Not a tiered effect
@@ -497,7 +497,7 @@ Coat inner pocket; 3 sterile kits, 4 charges each, 60 HP ordinary mode and curre
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Sterile medical kits
 ID: carry-manifest-sterile-medical-kits
 Authority: Not a tiered effect
@@ -510,7 +510,7 @@ effect: Sealed replacement injectors and bio-support matrices; no soul restorati
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Tungsten needle cartridges
 ID: carry-manifest-tungsten-needle-cartridges
 Authority: Not a tiered effect
@@ -523,7 +523,7 @@ effect: Ammunition reserve; accelerator spends a separate Charge each shot.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Arc-cutter consumables
 ID: carry-manifest-arc-cutter-consumables
 Authority: Not a tiered effect
@@ -536,7 +536,7 @@ effect: Field-ready cutting consumables; no free reload to full.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Protected fuse modules
 ID: carry-manifest-protected-fuse-modules
 Authority: Not a tiered effect
@@ -549,7 +549,7 @@ effect: Fuses power Soul of Artifice; cannot be used if corresponding circuitry 
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Encrypted heavy-frame transponders
 ID: carry-manifest-encrypted-heavy-frame-transponders
 Authority: Not a tiered effect
@@ -557,7 +557,7 @@ Encrypted transponders in cuff; actual connected units and separate controllers,
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Collective drone flight transponder
 ID: carry-manifest-collective-drone-flight-transponder
 Authority: Not a tiered effect
@@ -570,7 +570,7 @@ effect: Controls the flight as one unit; no six independent action turns.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Field satchel, left strap
 ID: carry-manifest-field-satchel-left-strap
 Authority: Not a tiered effect
@@ -583,7 +583,7 @@ effect: 500 kg / 2 cubic meters of nonliving goods. Pocket is not the same space
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Plain titanium backup knife
 ID: carry-manifest-plain-titanium-backup-knife
 Authority: Not a tiered effect
@@ -596,7 +596,7 @@ effect: +26 melee weapon attack (INT +15, proficiency +9, infusion +2); on hit 1
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Plain ceramic neural band
 ID: carry-manifest-plain-ceramic-neural-band
 Authority: Not a tiered effect
@@ -609,7 +609,7 @@ effect: +2 INT/WIS/CHA saves. Does not change Nixie's ordinary ability modifiers
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Left-hand inspection glove
 ID: carry-manifest-left-hand-inspection-glove
 Authority: Not a tiered effect
@@ -622,7 +622,7 @@ effect: Advantage on fine-tolerance INT tool checks; not a combat glove.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Folded guest pressure harness
 ID: carry-manifest-folded-guest-pressure-harness
 Authority: Not a tiered effect
@@ -635,7 +635,7 @@ effect: 8-hour hostile-environment support for one other creature.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Grey repair clamp
 ID: carry-manifest-grey-repair-clamp
 Authority: Not a tiered effect
@@ -648,7 +648,7 @@ effect: Repairs a mundane structural seam; five uses per long rest.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Spare metal transmitter
 ID: carry-manifest-spare-metal-transmitter
 Authority: Not a tiered effect
@@ -661,7 +661,7 @@ effect: Five-mile encrypted communications; three exchanges per long rest.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Square reserve cell
 ID: carry-manifest-square-reserve-cell
 Authority: Not a tiered effect
@@ -674,7 +674,7 @@ effect: Independent six-charge battery; does not increase central bus cap.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Folded instrument tray
 ID: carry-manifest-folded-instrument-tray
 Authority: Not a tiered effect
@@ -687,7 +687,7 @@ effect: Two-by-three-foot resistant test surface; does not protect the entire ro
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Collapsible survey tripod
 ID: carry-manifest-collapsible-survey-tripod
 Authority: Not a tiered effect
@@ -700,7 +700,7 @@ effect: Self-positions within 30 ft, supports 40 kg of instruments; AC 17, HP 30
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Common metal powder
 ID: carry-manifest-common-metal-powder
 Authority: Not a tiered effect
@@ -713,7 +713,7 @@ effect: Nonmagical common feedstock for ordinary mechanisms.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Exotic microcomponent stock
 ID: carry-manifest-exotic-microcomponent-stock
 Authority: Not a tiered effect
@@ -726,7 +726,7 @@ effect: Finite rare-element and precision-stock cache; cannot fabricate new exot
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Polymer feedstock
 ID: carry-manifest-polymer-feedstock
 Authority: Not a tiered effect
@@ -739,7 +739,7 @@ effect: Protective casings, medical polymer and optical housings.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Biological sample vials
 ID: carry-manifest-biological-sample-vials
 Authority: Not a tiered effect
@@ -752,7 +752,7 @@ effect: Sterile labeled specimens; do not independently repair souls or bodies.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
-SECTION: Carry manifest
+SECTION: Gear / Inventory
 ENTRY: Ceramic tea cup and hair tie
 ID: carry-manifest-ceramic-tea-cup-and-hair-tie
 Authority: Not a tiered effect
