@@ -18,5 +18,15 @@
     "theme": "violet",
     "icon": "shared/icons/alice.svg",
     "href": "characters/alice/index.html"
+  },
+  {
+    "id": "nixie",
+    "name": "Nixie Kline",
+    "title": "Universal Architect",
+    "version": "V1.0",
+    "className": "Artificer 20 / Planeswalker 10",
+    "theme": "teal",
+    "icon": "shared/icons/nixie.svg",
+    "href": "characters/nixie/index.html"
   }
 ]

@@ -1,0 +1,2657 @@
+{
+  "schema_version": 2,
+  "character": {
+    "name": "Nixie Kline",
+    "title": "Universal Architect",
+    "origin": "Independent multiversal research enclaves",
+    "class_levels": "Artificer 20 / Planeswalker 10",
+    "subclass": "Universal Architect",
+    "level": 30,
+    "appearance": "Short, thin woman; untidy jaw-length bob; plain slate shirt, loose charcoal coat, comfortable utility trousers and scuffed boots. No visible regalia.",
+    "personality": "Quiet and precise. Socially indifferent rather than hostile. Has no desire for romance, friendship, approval, authority or war. Experimental access is the only reliable incentive.",
+    "hp": 203,
+    "unprotected_ac": 12,
+    "protected_ac": 25,
+    "proficiency_bonus": 9,
+    "spell_attack": 24,
+    "spell_save_dc": 32,
+    "initiative_unassisted": 2,
+    "initiative_networked": 24,
+    "walking_speed": 30,
+    "flying_speed": 60,
+    "planeswalker_points": 10,
+    "arcane_charge": 36,
+    "buffer_hp": 320,
+    "autonomous_interceptions_per_round": 3,
+    "concentration_channels": 1,
+    "major_construct_limit": 2,
+    "support_swarm_limit": 1,
+    "prepared_limit": 18,
+    "quick_focus": "Intelligence +15; equipment attack +24 plus enhancement; equipment save DC 32; ordinary spell DC 32.",
+    "quick_feature": "Universal Artifact Interface: ignores standard attunement and user prerequisites; replaces an equipment-linked ability modifier with Intelligence.",
+    "quick_rule": "1 action, 1 bonus action, 1 reaction; machines have their own assigned actions and cannot multiply Nixie's action economy.",
+    "relationship": "Manufactured Solomon Amiri's Tarrasque Umbrella from supplied materials. Her retained schematics are not a remote-control system.",
+    "flash_of_genius": 15,
+    "soul_fuses": 6,
+    "spell_storing_uses": 30,
+    "infusion_capacity": 10
+  },
+  "attributes": [
+    {
+      "name": "STR",
+      "score": 8,
+      "modifier": -1,
+      "save": -1
+    },
+    {
+      "name": "DEX",
+      "score": 14,
+      "modifier": 2,
+      "save": 2
+    },
+    {
+      "name": "CON",
+      "score": 14,
+      "modifier": 2,
+      "save": 11
+    },
+    {
+      "name": "INT",
+      "score": 40,
+      "modifier": 15,
+      "save": 24
+    },
+    {
+      "name": "WIS",
+      "score": 18,
+      "modifier": 4,
+      "save": 4
+    },
+    {
+      "name": "CHA",
+      "score": 10,
+      "modifier": 0,
+      "save": 0
+    }
+  ],
+  "skills": [
+    {
+      "name": "Acrobatics",
+      "ability": "DEX",
+      "bonus": 2,
+      "expertise": false
+    },
+    {
+      "name": "Animal Handling",
+      "ability": "WIS",
+      "bonus": 4,
+      "expertise": false
+    },
+    {
+      "name": "Arcana",
+      "ability": "INT",
+      "bonus": 33,
+      "expertise": true
+    },
+    {
+      "name": "Athletics",
+      "ability": "STR",
+      "bonus": -1,
+      "expertise": false
+    },
+    {
+      "name": "Deception",
+      "ability": "CHA",
+      "bonus": 0,
+      "expertise": false
+    },
+    {
+      "name": "History",
+      "ability": "INT",
+      "bonus": 24,
+      "expertise": false
+    },
+    {
+      "name": "Insight",
+      "ability": "WIS",
+      "bonus": 4,
+      "expertise": false
+    },
+    {
+      "name": "Intimidation",
+      "ability": "CHA",
+      "bonus": 0,
+      "expertise": false
+    },
+    {
+      "name": "Investigation",
+      "ability": "INT",
+      "bonus": 33,
+      "expertise": true
+    },
+    {
+      "name": "Medicine",
+      "ability": "WIS",
+      "bonus": 4,
+      "expertise": false
+    },
+    {
+      "name": "Nature",
+      "ability": "INT",
+      "bonus": 24,
+      "expertise": false
+    },
+    {
+      "name": "Perception",
+      "ability": "WIS",
+      "bonus": 13,
+      "expertise": false
+    },
+    {
+      "name": "Performance",
+      "ability": "CHA",
+      "bonus": 0,
+      "expertise": false
+    },
+    {
+      "name": "Persuasion",
+      "ability": "CHA",
+      "bonus": 0,
+      "expertise": false
+    },
+    {
+      "name": "Religion",
+      "ability": "INT",
+      "bonus": 15,
+      "expertise": false
+    },
+    {
+      "name": "Sleight of Hand",
+      "ability": "DEX",
+      "bonus": 11,
+      "expertise": false
+    },
+    {
+      "name": "Stealth",
+      "ability": "DEX",
+      "bonus": 2,
+      "expertise": false
+    },
+    {
+      "name": "Survival",
+      "ability": "WIS",
+      "bonus": 4,
+      "expertise": false
+    }
+  ],
+  "spell_slots": {
+    "1": 4,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 2,
+    "6": 2,
+    "7": 1
+  },
+  "cantrips": [
+    {
+      "kind": "spell",
+      "name": "Precision Mending",
+      "tier": 0,
+      "availability": "AT WILL",
+      "casting_time": "1 action",
+      "range": "Touch",
+      "target": "One object; break <=3 ft",
+      "duration": "Instant",
+      "concentration": false,
+      "save": "None",
+      "damage": "No damage",
+      "cost": "None",
+      "effect": "Rejoins one crack, tear or failed nonliving component up to 3 ft long; can restore wiring and mechanical alignment but cannot replace missing material, refill charges or restore a destroyed magic item.",
+      "upcast": "",
+      "details": [
+        {
+          "name": "MICROSCALE",
+          "text": "Use ten minutes to restore a damaged mechanism containing at most 1,000 individual parts, provided at least 95% of its material remains."
+        }
+      ],
+      "keywords": [
+        "Repair"
+      ]
+    },
+    {
+      "kind": "spell",
+      "name": "Diagnostic Pulse",
+      "tier": 0,
+      "availability": "AT WILL",
+      "casting_time": "1 action",
+      "range": "60 ft",
+      "target": "One creature, object or 5-ft cube",
+      "duration": "Instant",
+      "concentration": false,
+      "save": "None",
+      "damage": "No damage",
+      "cost": "None",
+      "effect": "Reports physical temperature (to 0.1 K), local field strength, material composition and the presence of active spell signatures on exposed surfaces. Does not reveal hidden command words, soul anchors or the source of remote magic.",
+      "upcast": "",
+      "details": [
+        {
+          "name": "FOLLOW-UP",
+          "text": "Three consecutive pulses on the same target reveal one mechanical fault or the school of one exposed ordinary spell, if present."
+        }
+      ],
+      "keywords": [
+        "Analysis"
+      ]
+    },
+    {
+      "kind": "spell",
+      "name": "Telekinetic Fixture",
+      "tier": 0,
+      "availability": "AT WILL",
+      "casting_time": "1 action",
+      "range": "120 ft",
+      "target": "Up to three unattended objects; total 50 lb",
+      "duration": "1 min",
+      "concentration": true,
+      "save": "None",
+      "damage": "No damage",
+      "cost": "None",
+      "effect": "Creates three distinct force manipulators. While concentrating, one action can move or manipulate all three objects within range, using Intelligence (+15) for a single contested manipulation check. Cannot attack, restrain a creature or activate a magic item by remote hand.",
+      "upcast": "",
+      "details": [],
+      "keywords": [
+        "Utility"
+      ]
+    },
+    {
+      "kind": "spell",
+      "name": "Index Mark",
+      "tier": 0,
+      "availability": "AT WILL",
+      "casting_time": "1 action",
+      "range": "Touch",
+      "target": "One item <=10 cubic ft",
+      "duration": "30 days",
+      "concentration": false,
+      "save": "None",
+      "damage": "No damage",
+      "cost": "None",
+      "effect": "Imprints an unobtrusive detectable identifier and 4 KB of experiment notes in a personal magical signature. Up to 200 marks may exist. Nixie detects a mark within 300 ft; beyond that, readout requires her physical scanning equipment.",
+      "upcast": "",
+      "details": [],
+      "keywords": [
+        "Data"
+      ]
+    }
+  ],
+  "prepared_spells": {
+    "1": [
+      {
+        "kind": "spell",
+        "name": "Detect Magic",
+        "tier": 1,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "Self; 30-ft radius",
+        "target": "Magical auras",
+        "duration": "Concentration, 10 min",
+        "concentration": true,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-1+ slot",
+        "effect": "Sense the presence of ordinary magic within 30 ft; visible auras can disclose school. Barriers restrict detection under 2014 wording.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Research"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Identify",
+        "tier": 1,
+        "availability": "PREPARED",
+        "casting_time": "1 minute",
+        "range": "Touch",
+        "target": "One item or creature",
+        "duration": "Instant",
+        "concentration": false,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-1+ slot; normal material focus",
+        "effect": "Learn ordinary magic-item functions, charges and spells affecting a target. Hidden curses and exceptional artifacts can conceal properties.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Research"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Absorb Elements",
+        "tier": 1,
+        "availability": "PREPARED",
+        "casting_time": "1 reaction when taking qualifying damage",
+        "range": "Self",
+        "target": "Self",
+        "duration": "Until start of next turn",
+        "concentration": false,
+        "save": "None",
+        "damage": "Next melee hit +1d6 chosen element",
+        "cost": "1 tier-1+ slot",
+        "effect": "Gain resistance to the triggering acid, cold, fire, lightning or thunder damage type until the start of the next turn. The first qualifying melee hit adds that element.",
+        "upcast": "Slots 1/2/3/4/5/6/7: additional melee damage 1d6 / 2d6 / 3d6 / 4d6 / 5d6 / 6d6 / 7d6.",
+        "details": [],
+        "keywords": [
+          "Reaction"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Feather Fall",
+        "tier": 1,
+        "availability": "PREPARED",
+        "casting_time": "1 reaction when a creature falls",
+        "range": "60 ft",
+        "target": "Up to five falling creatures",
+        "duration": "1 min",
+        "concentration": false,
+        "save": "None",
+        "damage": "Prevent normal falling damage",
+        "cost": "1 tier-1+ slot",
+        "effect": "Targets descend at 60 ft per round and take no fall damage if the spell lasts through landing.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Safety"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "kind": "spell",
+        "name": "Enhance Ability",
+        "tier": 2,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "Touch",
+        "target": "One willing creature",
+        "duration": "Concentration, 1 hour",
+        "concentration": true,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-2+ slot",
+        "effect": "Give advantage on ability checks for one chosen ability; some options also grant secondary benefits according to 2014 wording.",
+        "upcast": "One extra willing creature for each slot tier above 2: tier 3 two, tier 4 three, tier 5 four, tier 6 five, tier 7 six.",
+        "details": [],
+        "keywords": [
+          "Utility"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Locate Object",
+        "tier": 2,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "Self; 1,000-ft sense",
+        "target": "One described or familiar object",
+        "duration": "Concentration, 10 min",
+        "concentration": true,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-2+ slot",
+        "effect": "Know direction of a qualifying object within 1,000 ft; blocking lead and alternate routes may defeat tracking.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Search"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Heat Metal",
+        "tier": 2,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "60 ft",
+        "target": "One manufactured metal object",
+        "duration": "Concentration, 1 min",
+        "concentration": true,
+        "save": "Constitution save DC 32 to retain grip",
+        "damage": "2d8 fire at cast and per BA pulse",
+        "cost": "1 tier-2+ slot",
+        "effect": "Heat a visible manufactured metal object. A creature holding or wearing it takes damage and may be forced to drop it; on later turns, bonus action repeats damage while concentrating.",
+        "upcast": "Each slot tier above 2 adds 1d8 to initial and repeated damage: tier 3 3d8, tier 4 4d8, tier 5 5d8, tier 6 6d8, tier 7 7d8.",
+        "details": [],
+        "keywords": [
+          "Control"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "kind": "spell",
+        "name": "Dispel Magic",
+        "tier": 3,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "120 ft",
+        "target": "Creature, object or magical effect",
+        "duration": "Instant",
+        "concentration": false,
+        "save": "INT ability check +15 if needed",
+        "damage": "No damage",
+        "cost": "1 tier-3+ slot",
+        "effect": "End each qualifying spell of at most the slot tier; for higher-tier spells make an Intelligence check +15 against DC 10 + spell tier. Nonspell technology is unaffected.",
+        "upcast": "At slot tier 3/4/5/6/7 automatically end spells of those same or lower tiers; a check is required only above that tier.",
+        "details": [],
+        "keywords": [
+          "Countermeasure"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Counterspell",
+        "tier": 3,
+        "availability": "PREPARED",
+        "casting_time": "1 reaction on seeing a cast",
+        "range": "60 ft",
+        "target": "Creature casting a spell",
+        "duration": "Instant",
+        "concentration": false,
+        "save": "INT check +15 vs DC 10 + spell tier",
+        "damage": "No damage",
+        "cost": "1 tier-3+ slot",
+        "effect": "Interrupt a spell of at most this casting tier automatically. Higher-tier spells require a successful Intelligence ability check; magical effects not involving a visible spell cast are not automatically eligible.",
+        "upcast": "Tier 3/4/5/6/7 automatically interrupt spells up to tier 3/4/5/6/7 respectively; only higher-tier spells require a check.",
+        "details": [],
+        "keywords": [
+          "Reaction"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Tiny Servant",
+        "tier": 3,
+        "availability": "PREPARED",
+        "casting_time": "1 minute",
+        "range": "Touch",
+        "target": "One Tiny inanimate object",
+        "duration": "8 hours",
+        "concentration": false,
+        "save": "None",
+        "damage": "By servant stat block",
+        "cost": "1 tier-3+ slot",
+        "effect": "Animate a Tiny object as a servant. It follows simple commands, has ordinary action economy and does not benefit from the major-construct command interface.",
+        "upcast": "Create 1/3/5/7/9 Tiny servants at slot tiers 3/4/5/6/7 respectively.",
+        "details": [],
+        "keywords": [
+          "Fabrication"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "kind": "spell",
+        "name": "Fabricate",
+        "tier": 4,
+        "availability": "PREPARED",
+        "casting_time": "10 minutes",
+        "range": "120 ft",
+        "target": "Qualifying raw materials in an area",
+        "duration": "Instant",
+        "concentration": false,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-4+ slot",
+        "effect": "Convert raw materials into finished items within the spell size restrictions. Fine workmanship requires appropriate tool proficiency; cannot create magical materials from nothing.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Fabrication"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Arcane Eye",
+        "tier": 4,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "30 ft to create",
+        "target": "Invisible mobile magical sensor",
+        "duration": "Concentration, 1 hour",
+        "concentration": true,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-4+ slot",
+        "effect": "Create an invisible remotely controlled eye capable of traversing ordinary openings; maintain one magical viewpoint independent of Nixie's technological sensors.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Recon"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Dimension Door",
+        "tier": 4,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "500 ft",
+        "target": "Self plus one willing nearby creature",
+        "duration": "Instant",
+        "concentration": false,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-4+ slot",
+        "effect": "Teleport to a visible or otherwise specified destination within 500 ft. Occupied destination causes standard mishap damage.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Escape"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "kind": "spell",
+        "name": "Wall of Force",
+        "tier": 5,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "120 ft",
+        "target": "Wall, hemisphere or sphere",
+        "duration": "Concentration, 10 min",
+        "concentration": true,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-5+ slot",
+        "effect": "Create an invisible force barrier resisting ordinary harm; Disintegrate destroys it. Explicit topology and placement follow 2014 spell rules.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Containment"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Creation",
+        "tier": 5,
+        "availability": "PREPARED",
+        "casting_time": "1 minute",
+        "range": "30 ft",
+        "target": "One temporary inanimate object",
+        "duration": "Duration by material",
+        "concentration": false,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-5+ slot",
+        "effect": "Conjure temporary nonliving matter; duration ranges from one day for vegetable matter to one minute for adamantine, and object constraints depend on substance.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Fabrication"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "kind": "spell",
+        "name": "True Seeing",
+        "tier": 6,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "Touch",
+        "target": "One willing creature",
+        "duration": "1 hour",
+        "concentration": false,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-6+ slot; ointment component",
+        "effect": "Grant truesight 120 ft; reveals illusion, invisibility and certain transformations without penetrating opaque ordinary walls.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Research"
+        ]
+      },
+      {
+        "kind": "spell",
+        "name": "Contingency",
+        "tier": 6,
+        "availability": "PREPARED",
+        "casting_time": "10 minutes",
+        "range": "Self",
+        "target": "One eligible prepared spell <=tier 5",
+        "duration": "10 days",
+        "concentration": false,
+        "save": "None",
+        "damage": "No damage",
+        "cost": "1 tier-6+ slot plus stored spell slot",
+        "effect": "Store a spell of tier 5 or lower that targets Nixie, to trigger automatically under stated conditions. Only one Contingency may be active.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Failsafe"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "kind": "spell",
+        "name": "Teleport",
+        "tier": 7,
+        "availability": "PREPARED",
+        "casting_time": "1 action",
+        "range": "Same plane",
+        "target": "Self plus up to eight willing creatures",
+        "duration": "Instant",
+        "concentration": false,
+        "save": "Destination familiarity governs mishap",
+        "damage": "No damage",
+        "cost": "1 tier-7 slot",
+        "effect": "Transport a willing party across the same plane to a studied destination; unfamiliar destinations retain standard teleport mishap risks.",
+        "upcast": "",
+        "details": [],
+        "keywords": [
+          "Transit"
+        ]
+      }
+    ]
+  },
+  "archive_spells": [
+    {
+      "kind": "spell",
+      "name": "Alarm",
+      "tier": 1,
+      "availability": "ARCHIVED",
+      "casting_time": "1 minute or ritual",
+      "range": "30 ft",
+      "target": "Door, window or 20-ft cube",
+      "duration": "8 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-1 slot or +10-min ritual",
+      "effect": "Sets a mental or audible alert when an eligible creature enters the ward.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Comprehend Languages",
+      "tier": 1,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action or ritual",
+      "range": "Self",
+      "target": "Spoken or written languages",
+      "duration": "1 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-1 slot or +10-min ritual",
+      "effect": "Understand literal meaning of languages; does not decipher a cipher.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Shield",
+      "tier": 1,
+      "availability": "ARCHIVED",
+      "casting_time": "1 reaction when attacked",
+      "range": "Self",
+      "target": "Self",
+      "duration": "Until next turn",
+      "concentration": false,
+      "save": "None",
+      "damage": "+5 AC",
+      "cost": "Tier-1 slot",
+      "effect": "Gain +5 AC until start of next turn, including triggering attack; negate Magic Missile.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Unseen Servant",
+      "tier": 1,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action or ritual",
+      "range": "60 ft",
+      "target": "Invisible servant",
+      "duration": "1 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-1 slot or +10-min ritual",
+      "effect": "Conjure an invisible force servant for mundane tasks.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Levitate",
+      "tier": 2,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "60 ft",
+      "target": "One creature or object",
+      "duration": "Concentration, 10 min",
+      "concentration": true,
+      "save": "Constitution save DC 32 if unwilling",
+      "damage": "None",
+      "cost": "Tier-2+ slot",
+      "effect": "Move eligible object or creature vertically; may remain suspended while concentrating.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "See Invisibility",
+      "tier": 2,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Self",
+      "target": "Self",
+      "duration": "1 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-2+ slot",
+      "effect": "See invisible creatures and into the Ethereal Plane within normal sight.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Magic Mouth",
+      "tier": 2,
+      "availability": "ARCHIVED",
+      "casting_time": "1 minute or ritual",
+      "range": "30 ft",
+      "target": "One object",
+      "duration": "Until dispelled",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-2 slot/ritual and components",
+      "effect": "Place a triggered spoken message in an object.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Fly",
+      "tier": 3,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Touch",
+      "target": "One willing creature",
+      "duration": "Concentration, 10 min",
+      "concentration": true,
+      "save": "None",
+      "damage": "60-ft fly speed",
+      "cost": "Tier-3+ slot",
+      "effect": "Grant flight. Upcast adds one willing creature per slot tier above 3.",
+      "upcast": "Targets at tiers 3/4/5/6/7 = 1/2/3/4/5.",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Sending",
+      "tier": 3,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Unlimited",
+      "target": "One familiar creature",
+      "duration": "Instant",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-3+ slot",
+      "effect": "Transmit up to 25 words and obtain a brief reply; cross-plane communication risks failure.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Nondetection",
+      "tier": 3,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Touch",
+      "target": "Creature, object or place",
+      "duration": "8 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-3+ slot and material component",
+      "effect": "Conceal a target against ordinary divinations.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Private Sanctum",
+      "tier": 4,
+      "availability": "ARCHIVED",
+      "casting_time": "10 minutes",
+      "range": "120 ft",
+      "target": "Up to 100-ft cube",
+      "duration": "24 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-4+ slot",
+      "effect": "Prevent selected forms of magical surveillance, communication and transit inside a warded region.",
+      "upcast": "Increase side length by 100 ft per slot tier above 4, up to 400 ft at tier 7.",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Stone Shape",
+      "tier": 4,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Touch",
+      "target": "Up to a 5-ft cube of stone",
+      "duration": "Instant",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-4+ slot",
+      "effect": "Reshape eligible stone into a tool, opening, support or seal.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Passwall",
+      "tier": 5,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "30 ft",
+      "target": "One qualifying wall",
+      "duration": "1 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-5+ slot",
+      "effect": "Open a temporary tunnel through nonmagical material.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Legend Lore",
+      "tier": 5,
+      "availability": "ARCHIVED",
+      "casting_time": "10 minutes",
+      "range": "Self",
+      "target": "Named person, place or object",
+      "duration": "Instant",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-5+ slot plus components",
+      "effect": "Receive lore about a sufficiently legendary subject.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Globe of Invulnerability",
+      "tier": 6,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Self",
+      "target": "10-ft-radius sphere",
+      "duration": "Concentration, 1 min",
+      "concentration": true,
+      "save": "None",
+      "damage": "Blocks qualifying outside spellcasting",
+      "cost": "Tier-6+ slot",
+      "effect": "Spells of tier 5 or below cast from outside cannot affect inside of the globe.",
+      "upcast": "At tier 7, blocks outside spells of tier 6 or lower.",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Programmed Illusion",
+      "tier": 6,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "120 ft",
+      "target": "Illusion up to 30-ft cube",
+      "duration": "Until dispelled",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-6+ slot",
+      "effect": "Store a triggered scripted multisensory illusion.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Etherealness",
+      "tier": 7,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Self",
+      "target": "Self",
+      "duration": "8 hr",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-7 slot",
+      "effect": "Enter Border Ethereal, subject to location and barrier rules.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    },
+    {
+      "kind": "spell",
+      "name": "Sequester",
+      "tier": 7,
+      "availability": "ARCHIVED",
+      "casting_time": "1 action",
+      "range": "Touch",
+      "target": "One willing creature or object",
+      "duration": "Until dispelled",
+      "concentration": false,
+      "save": "None",
+      "damage": "None",
+      "cost": "Tier-7 slot plus components",
+      "effect": "Suspend a willing target and shield it from ordinary detection until a specified trigger.",
+      "upcast": "",
+      "details": [],
+      "keywords": []
+    }
+  ],
+  "signature_spells": [],
+  "abilities": [
+    {
+      "kind": "ability",
+      "name": "Universal Artifact Interface",
+      "group": "ARCHITECT",
+      "activation": "Passive when directly operating equipment",
+      "target": "Self and item in hand, worn or directly piloted",
+      "duration": "Permanent",
+      "cost": "None",
+      "effect": "Ignore conventional attunement count, class, species, alignment, level, ability score, proficiency and spellcasting prerequisites for all magical and nonmagical equipment. When its attack roll, damage, device ability check or save DC would rely on a user ability score, substitute Intelligence +15. A device requiring a user save DC uses 32 instead of its fixed printed DC if the effect is controlled by the operator.",
+      "scaling": "",
+      "limits": "No stacking identical named magical bonuses; does not create extra hands, ignore physical reach, manufacture charges or bypass a sentient item actively refusing operation. For a sentient item that actively resists, win one INT (Arcana) check +33 vs its opposed Charisma check; repeat on each new attunement-like attempt. Does not substitute Intelligence for Nixie's personal saving throws or her unassisted body AC.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Perfect Operational Intelligence",
+      "group": "ARCHITECT",
+      "activation": "Passive",
+      "target": "Directly operated weapon, armor interface, tool or vehicle",
+      "duration": "While operated",
+      "cost": "None",
+      "effect": "Equipment-based STR, DEX, WIS or CHA check becomes an INT check +15 (or +24/+33 where proficient/expert in that activity); weapon attacks and damage use INT +15, and a +3 weapon therefore hits at +27. Her physical carrying capacity and ordinary unassisted movement remain STR 8 and DEX 14.",
+      "scaling": "",
+      "limits": "Independent constructs use their own attack and save modifiers unless Nixie uses a specified direct-control mode; no substitution on unrelated social checks or personal saves.",
+      "keywords": []
+    },
+    {
+      "name": "Tool Expertise & Instant Instruments",
+      "group": "ARCHITECT",
+      "activation": "Passive; 1 hour to fabricate a new tool set",
+      "target": "Any tool proficiency and one artisan tool kit",
+      "duration": "Permanent / until replaced",
+      "cost": "Raw material 5 kg for kit",
+      "effect": "Double proficiency on all proficient tool checks. A specialized tool check using Intelligence 40 totals +33 (+15 Intelligence +18 Expertise), provided a calibrated tool kit is present. During an uninterrupted hour, assemble one complete kit of artisan or scientific instruments from 5 kg ordinary feedstock.",
+      "scaling": "",
+      "limits": "Tools are physical instruments; Intelligence is not substituted for Strength during tasks that require actual lifting capacity. Only one special kit may be assembled during the hour.",
+      "keywords": [],
+      "kind": "ability"
+    },
+    {
+      "name": "Infusion Matrix",
+      "group": "ARCHITECT",
+      "activation": "At end of long rest; touch object",
+      "target": "Up to ten eligible nonmagical, non-artifact devices or pieces of equipment",
+      "duration": "Until replaced or Nixie dies",
+      "cost": "10 simultaneous infused items; 20 researched configurations",
+      "effect": "Maintain ten infused nonmagical host objects from the documented formula catalogue. Formula catalog specifies eligible host, exact benefits, trigger, recharge and limitations. Active hosts are identified in the Infusion Catalogue and Personal Carry Manifest; change the set at the end of a long rest. Each host retains one infusion until replaced or Nixie ends it.",
+      "scaling": "",
+      "limits": "Ten infused hosts maximum. No duplicate infusion on one host or infusion applied to an already magical item. Nonstacking named bonuses and usual hands/activation rules still apply. Formula effects use the printed numbers, not a generic choose-any-rare-item permission.",
+      "keywords": [],
+      "kind": "ability"
+    },
+    {
+      "kind": "ability",
+      "name": "Universal Scientific Mastery",
+      "group": "ARCHITECT",
+      "activation": "Passive for technical investigations",
+      "target": "Engineering, mathematics, physical sciences, arcane mechanisms",
+      "duration": "Permanent",
+      "cost": "None",
+      "effect": "Any technical Intelligence check with adequate observations receives Expertise: +15 INT +18 expertise = +33. Analyze one technical problem in one tenth of the ordinary study time if complete data and tools are available.",
+      "scaling": "",
+      "limits": "No information appears without evidence. Learning a wholly unknown law still requires experiment. Cannot substitute +33 for social influence, moral judgment or an unfamiliar creature's personal motives.",
+      "keywords": []
+    },
+    {
+      "name": "Flash of Genius Ascendant",
+      "group": "ARCHITECT",
+      "activation": "Reaction after visible creature rolls a check or save, before outcome",
+      "target": "Self or one creature within 30 ft",
+      "duration": "One roll",
+      "cost": "15 uses per long rest",
+      "effect": "Add +15 to one ability check or saving throw made by the target. Nixie must see the creature and be conscious. This is an application of her Artificer insight, not a reroll and not a retrospective alteration of an already resolved event.",
+      "scaling": "",
+      "limits": "Consumes her only personal reaction for the round. Cannot add to damage, AC, attack rolls or equipment manufacturing throughput.",
+      "keywords": [],
+      "kind": "ability"
+    },
+    {
+      "name": "Spell-Storing Instrument",
+      "group": "ARCHITECT",
+      "activation": "At end of long rest; holder activates as 1 action",
+      "target": "One handheld instrument",
+      "duration": "Until 30 charges spent or next long rest",
+      "cost": "One chosen prepared artificer spell of tier 1 or 2; 30 uses",
+      "effect": "Store one currently prepared tier-1 or tier-2 spell with a casting time of one action in a handheld tool. The holder can use an action to reproduce that effect 30 times before recharging, using Nixie's spell DC 32 and attack +24. The holder, not Nixie, must concentrate when necessary.",
+      "scaling": "",
+      "limits": "Only one active spell-storing instrument at a time; no tier 3+ spells, and the item cannot store Feather Fall, Shield, reactions or 10-minute castings. Uses do not refill from Arcane Charges.",
+      "keywords": [],
+      "kind": "ability"
+    },
+    {
+      "name": "Soul of Artifice: Six Protected Fuses",
+      "group": "ARCHITECT",
+      "activation": "Reaction when failing a personal saving throw or taking otherwise lethal damage",
+      "target": "Self",
+      "duration": "Instant",
+      "cost": "One of six protected fuse units; 6 max per long rest",
+      "effect": "Destroy one charged fuse module to reroll a failed saving throw and use the new result, or to drop to 1 HP instead of 0 HP when damage would knock Nixie unconscious. The fuses are physically installed in the softshell and recharge during a long rest if all six modules remain present.",
+      "scaling": "",
+      "limits": "Replacing the published save bonus based on attuned-item count prevents infinite saves with unrestricted attunement. The trigger cannot block a fatal effect if both the fuse network and coat are destroyed, nor can the same fuse be used twice. A reroll may still fail.",
+      "keywords": [],
+      "kind": "ability"
+    },
+    {
+      "kind": "ability",
+      "name": "Spellcasting as Instrumentation",
+      "group": "ARCHITECT",
+      "activation": "Cast using normal spell casting time",
+      "target": "Prepared spells only",
+      "duration": "Spell dependent",
+      "cost": "Spell slot",
+      "effect": "Cast eighteen currently prepared spells using INT 40: attack +24, save DC 32. Seven spell tiers have 4/3/3/3/2/2/1 slots, total eighteen. Four cantrips cost no slots. Magic is real but a secondary technique; Nixie does not gain ordinary eighth- or ninth-tier slots.",
+      "scaling": "",
+      "limits": "One concentration channel. One action, one bonus action, one reaction. Standard 2014 bonus-action spell restrictions apply.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Instrumental Rituals",
+      "group": "ARCHITECT",
+      "activation": "Spell normal ritual time +10 minutes",
+      "target": "Known spells with ritual tag",
+      "duration": "Spell dependent",
+      "cost": "No slot",
+      "effect": "Cast an archived ritual spell without preparing it when it is recorded in the blueprint archive; takes at least ten additional minutes. Does not permit one-shot casting of arbitrary nonritual archived spells.",
+      "scaling": "",
+      "limits": "Ordinary spell components and location restrictions still apply.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Integrated Generator",
+      "group": "ARCHITECT",
+      "activation": "Passive; BA to swap fuel",
+      "target": "36-charge personal power bus",
+      "duration": "Until depleted",
+      "cost": "36 Charge maximum; external recharge once between long rests",
+      "effect": "Her carried portable reactor starts with 36 Arcane Charges. Operating a field device consumes charges as specified. During a long rest it replenishes to 36. Once between long rests a 10-minute external-power connection restores 12 charges (without exceeding 36).",
+      "scaling": "",
+      "limits": "The bus does not power planetary installations, which have their own generators. No simultaneous second bus unless an explicitly specified device adds capacity.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Slot-to-Charge Inverter",
+      "group": "ARCHITECT",
+      "activation": "Bonus action",
+      "target": "Personal generator",
+      "duration": "Instant",
+      "cost": "Expend one spell slot",
+      "effect": "As a bonus action expend one AVAILABLE spell slot and generate twice that slot tier in Arcane Charges (tier 1 -> 2, tier 7 -> 14); never exceed the 36-charge bus maximum. The sacrificed slot becomes expended immediately.",
+      "scaling": "",
+      "limits": "Cannot recover a spent spell slot from Arcane Charges. Only one slot can be inverted with a bonus action.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Concurrent Machine Control",
+      "group": "ARCHITECT",
+      "activation": "Bonus action to change standing orders; otherwise automatic",
+      "target": "Up to 2 heavy frames and one 6-drone flight within 1 mile",
+      "duration": "Until new orders",
+      "cost": "None",
+      "effect": "Each active heavy frame takes one turn on its own initiative and each drone flight takes one shared turn; they can defend, move or attack under a standing mission. Nixie may issue new orders as one bonus action. Established orders persist while the encrypted command network is available.",
+      "scaling": "",
+      "limits": "This is not an extra turn for Nixie. A frame that loses connection executes its last instruction, never unlimited improvisational objectives. Six drones use one shared action, not six separate turns.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Modular Loadout",
+      "group": "ARCHITECT",
+      "activation": "10 minutes at bench; emergency 1 action",
+      "target": "One personal device or frame hardpoint",
+      "duration": "Until changed",
+      "cost": "Free at bench; emergency 2 Charges + 1 PP",
+      "effect": "Switch one compatible installed module between an item's listed modes. Emergency switch operates only on a module explicitly marked hot-swappable and lasts 10 minutes before thermal shutdown.",
+      "scaling": "",
+      "limits": "Cannot create a module that is not carried or compatible, nor redesign a weapon from nothing.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Precision Reverse Engineering",
+      "group": "ARCHITECT",
+      "activation": "Eight hours of scan and disassembly; then check",
+      "target": "One examined mechanism",
+      "duration": "Permanent design record",
+      "cost": "Samples and tools; may destroy sample",
+      "effect": "After a complete sample is analyzed, make INT Engineering +33 vs DC 20 uncommon, 25 rare, 30 very rare, 35 legendary or 40 artifact/unknown multiversal system. Success yields reproducible plans for observed properties; failure requires 24 more hours and a new sample or destructive test.",
+      "scaling": "",
+      "limits": "A successful check does not create components, bypass unknown physical principles or grant hidden features not observed. A unique planar phenomenon may require a new research campaign before the DC 40 check can be attempted.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Prototype Fabrication",
+      "group": "ARCHITECT",
+      "activation": "During workshop production",
+      "target": "Nonliving devices with full blueprints",
+      "duration": "As built",
+      "cost": "Raw material mass and power",
+      "effect": "The pocket foundry assembles up to 100 kg of mundane components per ten minutes; a full workshop produces 20 metric tons per day. Simple uncommon magic devices require at least 8 hours; rare 3 days; very rare 14 days; legendary 90 days; artifact 365 days with special multiversal materials.",
+      "scaling": "",
+      "limits": "Build times assume complete schematics and feedstock; simultaneous builds share throughput, and unique components may take longer. No free mass, charges or automatic multiplication of unique souls.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Technological Equivalence",
+      "group": "EPIC",
+      "activation": "30-day research program after successful model",
+      "target": "One chosen magical phenomenon tier 1-9",
+      "duration": "Permanent blueprint",
+      "cost": "Experiments, material samples, energy source",
+      "effect": "A fully observed magical effect can be approached as a technical reproduction. After at least 30 days, a DC 40 Intelligence Engineering check +33 yields a nonmagical design reproducing one explicitly measured effect if a nonmagical physical mechanism is demonstrated.",
+      "scaling": "",
+      "limits": "Failure adds 30 days of testing. No guarantee that every soul, divine or logical paradox has a nonmagical analogue. Equivalent outcome does not imply the original spell's casting rules, duration or scale.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Universal Synthesis",
+      "group": "EPIC",
+      "activation": "30-day dual-physics calibration",
+      "target": "One device combining two studied planar systems",
+      "duration": "Persistent while calibrated",
+      "cost": "Rare materials; one prototype per experiment",
+      "effect": "Combine energy, material or field principles from two studied planes into one engineered apparatus. The prototype gets two specified module functions which may operate together despite ordinary planar incompatibility; DC 40 INT Engineering +33 at completion.",
+      "scaling": "",
+      "limits": "Requires a viable model and contained test chamber. Failure destroys unstable interface components, not automatically a whole city. Further design modules take their own research and resources.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Predictive Instrument Network",
+      "group": "EPIC",
+      "activation": "Passive while sensor coat is powered",
+      "target": "Self",
+      "duration": "While equipment operates",
+      "cost": "1 Charge at beginning of each 10-minute operating period",
+      "effect": "Replace DEX +2 with INT +15 and proficiency +9 on initiative: +24. Networked perception identifies incoming trajectories and calls out a surprise event up to 1 second early.",
+      "scaling": "",
+      "limits": "Does not grant extra turns, immunity to surprise, extra reactions or increased movement; without sensors initiative returns to +2.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Autonomous Threat Intercepts",
+      "group": "EPIC",
+      "activation": "Automatic on qualifying incoming hit",
+      "target": "Nixie within personal-array field",
+      "duration": "Per attack; up to 3/round",
+      "cost": "2 Charges per interception",
+      "effect": "After a hit but before damage, reduce that attack's damage by 4d10+15 (average 37), up to three times each round. The system can also intercept a ranged magical attack if sensors detect it, but cannot affect nonattack saving-throw area spells.",
+      "scaling": "",
+      "limits": "No personal reaction required. Cannot intercept attacks while coat is disabled or if there are insufficient charges. Each attack is resolved once.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Contingent Body Reconstruction",
+      "group": "EPIC",
+      "activation": "Automatic when body is destroyed or Nixie dies",
+      "target": "Self",
+      "duration": "After 1 minute",
+      "cost": "Once / long rest; functioning remote backup and 250 kg medical feedstock",
+      "effect": "A secure off-plane lab restores a body with the last completed memory record (recorded at the end of each long rest). Nixie awakens at 101 HP in the prepared reconstruction vessel after 1 minute.",
+      "scaling": "",
+      "limits": "If remote link is sealed, backup destroyed, soul intercepted or a comparable epic continuity effect prevents transfer, reconstruction fails. Events since last backup are not recalled; not an instant combat resurrection.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Planeswalk",
+      "group": "PLANESWALKER",
+      "activation": "1 action",
+      "target": "Self and 10 willing creatures within 30 ft",
+      "duration": "Instant",
+      "cost": "3 PP",
+      "effect": "Traverse to a known plane/universe signature with carried gear and willing companions.",
+      "scaling": "",
+      "limits": "Epic dimensional seals may contest arrival. Does not move established factories or installations.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Dimensional Passage",
+      "group": "PLANESWALKER",
+      "activation": "1 action",
+      "target": "Self and willing companions within 30 ft",
+      "duration": "Instant",
+      "cost": "1 PP",
+      "effect": "Travel to a studied or identifiable destination on the same plane. No arbitrary unknown coordinates.",
+      "scaling": "",
+      "limits": "Interdiction fields can prevent travel.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Multiversal Adaptation",
+      "group": "PLANESWALKER",
+      "activation": "Passive",
+      "target": "Self",
+      "duration": "Permanent",
+      "cost": "None",
+      "effect": "Survive without air, food or water and tolerate vacuum, ordinary extreme temperature and pressure. No protection from directed attacks or epic environmental magic.",
+      "scaling": "",
+      "limits": "",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Spatial Metrology",
+      "group": "PLANESWALKER",
+      "activation": "1 action",
+      "target": "A 1-mile-radius region",
+      "duration": "10 min",
+      "cost": "1 PP",
+      "effect": "Sense locations of dimensional transitions, teleportation scars and active planar portals within 1 mile; know bearing and approximate range (within 5% uncertainty) of each qualifying anomaly.",
+      "scaling": "",
+      "limits": "Cannot see into sealed vaults, disclose the destination of unstudied portals or negate planar concealment above tier 9.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Cross-Plane Calibration",
+      "group": "PLANESWALKER",
+      "activation": "1 action",
+      "target": "One touched device",
+      "duration": "1 hour",
+      "cost": "1 PP",
+      "effect": "Allow a device built for a studied plane to operate normally in one incompatible planar environment, stabilizing its environmental assumptions. Applies to a device of up to 20 metric tons.",
+      "scaling": "",
+      "limits": "Does not provide power or missing fuel; larger installations require engineered stabilizers.",
+      "keywords": []
+    },
+    {
+      "kind": "ability",
+      "name": "Planar Power Coupler",
+      "group": "PLANESWALKER",
+      "activation": "1 minute",
+      "target": "One generator and one existing remote power station",
+      "duration": "Up to 1 hour",
+      "cost": "2 PP",
+      "effect": "Create a temporary extradimensional transmission link delivering up to 1 MW from an identified, consenting or owned power station to a touched device.",
+      "scaling": "",
+      "limits": "Transmission fails under planar sealing or if the remote station cannot supply the energy. A coupler cannot replace gigawatt planetary reactors.",
+      "keywords": []
+    }
+  ],
+  "devices": [
+    {
+      "kind": "device",
+      "name": "Kline Softshell / Personal Exclusion Array",
+      "group": "PERSONAL",
+      "tier": "ARTIFACT",
+      "technology": "HYBRID",
+      "activation": "Passive; field starts with equipment; no BA",
+      "range": "Self",
+      "target": "Worn suit",
+      "attack_bonus": "N/A",
+      "damage": "N/A",
+      "armor_class": "AC 25 while powered; AC 12 unprotected",
+      "hit_points": "320 integrity buffer separate from HP",
+      "charges": "Shared Arcane Charge bus",
+      "recharge": "Long rest: restore 320-point buffer using 5 kg repair stock; interception charges come from the central 36-charge bus",
+      "power": "Independent 120-kW compact reactor + charge reserve",
+      "effect": "Unremarkable loose charcoal coat and trousers woven around a multi-layer armored membrane. AC 25 replaces unprotected AC rather than stacking. A 320-point integrity buffer absorbs damage before Nixie's HP; each long rest repairs it to 320 with 5 kg stock material.",
+      "modes": [
+        {
+          "name": "FIELD ACTIVE",
+          "text": "AC 25; buffer 320; automatic interception 4d10+15 for 2 Charges, max 3/round."
+        },
+        {
+          "name": "FIELD OFF",
+          "text": "Normal AC 12; no buffer interception or protected initiative."
+        }
+      ],
+      "limits": "Buffer is an object-like defense, cannot be healed by creature healing spells. Its pool never stacks with temp HP. If reduced to 0, suit remains AC 21 until repaired (1 hour and 10 kg stock); complete destruction leaves AC 12.",
+      "dimensions": "Coat sized for 5-ft person / 7.5 kg",
+      "action_economy": "Automatic, reaction not consumed",
+      "prerequisites": "None"
+    },
+    {
+      "kind": "device",
+      "name": "Vector Dial / Rail Accelerator",
+      "group": "WEAPON",
+      "tier": "ARTIFACT +3",
+      "technology": "NONMAGICAL",
+      "activation": "1 Attack action for 2 shots",
+      "range": "600 ft normal; 1,200 ft long (disadvantage)",
+      "target": "One target per shot",
+      "attack_bonus": "+27 = INT +15 + PB +9 + hardware +3",
+      "damage": "4d10 + 18 kinetic piercing each hit",
+      "armor_class": "AC 23 device housing",
+      "hit_points": "120 device HP",
+      "charges": "60 tungsten needles carried",
+      "recharge": "10 min to print 60 needles with matter stock",
+      "power": "1 Charge per shot; 0.2 kg needle",
+      "effect": "A compact elbow-mounted linear accelerator; no magic is involved in projectile acceleration. Two attacks per Attack action, total 2 without extra actions. On a hit a target concentrates as normal for damage.",
+      "modes": [
+        {
+          "name": "PENETRATOR",
+          "text": "4d10+18 piercing. Ignores the first 10 points of nonmagical damage reduction from worn armor or structure per hit."
+        },
+        {
+          "name": "BOLA",
+          "text": "2d10+18 bludgeoning; creature Large or smaller makes STR save DC 32 or speed 0 until it uses an action to cut or break DC 25 restraints."
+        }
+      ],
+      "limits": "No attacks into an unknown coordinate; needs line of effect. Does not target through total cover, and weapon requires ammunition and charges.",
+      "dimensions": "65 cm forearm assembly; 6 kg",
+      "action_economy": "One action: two shots",
+      "prerequisites": "None"
+    },
+    {
+      "kind": "device",
+      "name": "Nacre Probe & Spectacles",
+      "group": "PERSONAL",
+      "tier": "LEGENDARY",
+      "technology": "HYBRID",
+      "activation": "Passive scan; 1 action to focus",
+      "range": "1 mile line of sight; 30 ft through exposed surface",
+      "target": "Objects, fields, moving signatures",
+      "attack_bonus": "N/A",
+      "damage": "N/A",
+      "armor_class": "AC 18 instruments",
+      "hit_points": "80 device HP",
+      "charges": "Continuous while reactor on",
+      "recharge": "1 Charge/hour focused recording",
+      "power": "30-W sensor power; microscope and spectroscope",
+      "effect": "Display material composition to 0.01% mass fraction in a 1-cm sample; detect known electromagnetic, gravitational and ordinary magical signatures to 1 mile if unobstructed. Can record 10,000 simultaneous tagged signals.",
+      "modes": [
+        {
+          "name": "SURVEY",
+          "text": "Within 30 ft, analyze one exposed cubic foot per action."
+        },
+        {
+          "name": "OBSERVATORY",
+          "text": "Within 1 mile line of sight, track objects of at least 1-meter dimension."
+        }
+      ],
+      "limits": "Cannot see through ordinary opaque walls or automatically reveal a hidden soul.",
+      "dimensions": "Ordinary-looking narrow glasses and wrist probe",
+      "action_economy": "1 action focused readout",
+      "prerequisites": "None"
+    },
+    {
+      "kind": "device",
+      "name": "Pocket Foundry / Index Case",
+      "group": "FABRICATION",
+      "tier": "LEGENDARY",
+      "technology": "HYBRID",
+      "activation": "1 minute unfold portal",
+      "range": "Touch to workbench",
+      "target": "Fabrication stock",
+      "attack_bonus": "N/A",
+      "damage": "N/A",
+      "armor_class": "AC 24 deployed",
+      "hit_points": "500 HP",
+      "charges": "Material input capacity 2 metric tons",
+      "recharge": "Refill from raw stored stock",
+      "power": "10 kW idle; 2 MW during fabrication, site feed or 5 Charges/hour",
+      "effect": "An extradimensional workshop accessed from a plain metal case. Prints 100 kg of mundane parts per ten minutes from supplied feedstock, machines 0.1-mm tolerances, and can run four independent assembly benches.",
+      "modes": [
+        {
+          "name": "FIELD",
+          "text": "100 kg per ten minutes; four benches; device maximum 3 m."
+        },
+        {
+          "name": "DOCKED",
+          "text": "With industrial-site power, processes 20 metric tons/day; device maximum 30 m."
+        }
+      ],
+      "limits": "Mass is conserved and special magical reagents cannot be synthesized without their source materials. Construction times for rare magic remain in Prototype Fabrication.",
+      "dimensions": "25-cm case; portal leads to 20 m x 12 m shop",
+      "action_economy": "10 minutes per 100 kg batch",
+      "prerequisites": "None"
+    },
+    {
+      "kind": "device",
+      "name": "Magnetic Arc Cutter",
+      "group": "WEAPON",
+      "tier": "VERY RARE +2",
+      "technology": "NONMAGICAL",
+      "activation": "1 action precision contact",
+      "range": "5 ft",
+      "target": "One object or creature",
+      "attack_bonus": "+26 = INT +15 + PB +9 + tool +2",
+      "damage": "2d8 + 17 fire to creature / 20d8 to unattended metal seam",
+      "armor_class": "AC 22 tool",
+      "hit_points": "100 device HP",
+      "charges": "30 cutting cartridges",
+      "recharge": "Refill 1 cartridge / 10 minutes at foundry",
+      "power": "1 Charge per cut",
+      "effect": "Industrial cutting wand capable of slicing 50 cm of ordinary steel plate per action in a controlled cut; contact mechanism uses plasma and field confinement rather than spell energy.",
+      "modes": [
+        {
+          "name": "CUT",
+          "text": "Industrial 20d8 damage to unattended engineered materials; 2d8+17 fire to creatures."
+        },
+        {
+          "name": "WELD",
+          "text": "Join up to 1 m metal seam per minute, requiring supply metal; repairs device HP 3d8+15 with one Charge per action, max 3 actions/item/short rest."
+        }
+      ],
+      "limits": "Artifacts, living tissue and unusual exotic materials require a calibrated profile. Does not automatically ignore magical material hardness.",
+      "dimensions": "35-cm handled tool",
+      "action_economy": "One action",
+      "prerequisites": "None"
+    },
+    {
+      "kind": "device",
+      "name": "Emergency Medical Pallet",
+      "group": "PERSONAL",
+      "tier": "ARTIFACT",
+      "technology": "NONMAGICAL",
+      "activation": "Automatic on owner at 0 HP or 1 action adjacent ally",
+      "range": "Touch / self",
+      "target": "One living body",
+      "attack_bonus": "N/A",
+      "damage": "N/A",
+      "armor_class": "AC 24 medical device",
+      "hit_points": "150 device HP",
+      "charges": "Three sterile kits",
+      "recharge": "1 kit after 8 hours lab resupply",
+      "power": "4 Charges + one kit per activation",
+      "effect": "Self-contained microfluidic stabilizer and rapid intervention nanomachines. When Nixie drops to 0 HP, she is stabilized, restored to 60 HP and three conditions (poisoned, paralyzed, stunned) end. May be applied as an action to adjacent ally for 60 HP and those same conditions.",
+      "modes": [],
+      "limits": "Three kits per long rest. Does not regrow a head, recreate an absent soul or bypass sealed body access. This effect happens before death saves, but not after disintegration of the pallet.",
+      "dimensions": "Two 20-cm thigh packets",
+      "action_economy": "Automatic on zero HP or action for ally",
+      "prerequisites": "None"
+    },
+    {
+      "kind": "device",
+      "name": "Experimental Data Vault",
+      "group": "PERSONAL",
+      "tier": "ARTIFACT",
+      "technology": "NONMAGICAL",
+      "activation": "Automatic transcription; 1 action query",
+      "range": "Self / encrypted 1,000-mile connection",
+      "target": "One query",
+      "attack_bonus": "N/A",
+      "damage": "N/A",
+      "armor_class": "AC 30 secure vault",
+      "hit_points": "500 device HP",
+      "charges": "10 petabytes local memory",
+      "recharge": "Continuous offsite snapshots every 24h",
+      "power": "0.5 kW",
+      "effect": "Stores measurement logs, complete blueprints, construction records and daily memory scans. Remote backups distributed across three research enclaves.",
+      "modes": [
+        {
+          "name": "OFFLINE",
+          "text": "Full local research archive with no interplanar network access."
+        },
+        {
+          "name": "NETWORKED",
+          "text": "Encrypted cross-site query if a Planar Power Coupler or existing transit link is available."
+        }
+      ],
+      "limits": "Information must first have been measured. Cannot answer unknown facts from absent data.",
+      "dimensions": "Small ceramic bead implanted in a cuff",
+      "action_economy": "1 action query",
+      "prerequisites": "None"
+    }
+  ],
+  "constructs": [
+    {
+      "name": "B-4 Bulwark Frame",
+      "tier": "LEGENDARY",
+      "technology": "NONMAGICAL",
+      "size": "Huge (5 m tall)",
+      "armor_class": 28,
+      "hit_points": 520,
+      "speed": "40 ft; 20 ft climb",
+      "attacks": "Two servo-hammer attacks +18, reach 15 ft; 6d10+12 bludgeoning each",
+      "saves": "STR +18, CON +15, INT +4; saves vs effects targeting minds not applicable",
+      "sensors": "360-degree radar + lidar 1 mile; line-of-sight limitations",
+      "command": "One normal turn on frame initiative; standing order or BA new orders",
+      "charges": "24 combat-minutes; 2-hour recharge at foundry",
+      "ability": "Reaction once/round: interpose adjacent ally within 15 ft; absorb up to 100 damage from triggering attack, frame loses equal HP. Can carry 40 metric tons within balance limits.",
+      "limits": "Counts as one of two deployed heavy frames. Construct takes its own damage and cannot use Nixie's +15 Intelligence unless she spends her action piloting it directly; direct pilot attacks +24 instead of +18."
+    },
+    {
+      "name": "P-7 Survey & Intervention Frame",
+      "tier": "LEGENDARY",
+      "technology": "HYBRID",
+      "size": "Large (2.6 m)",
+      "armor_class": 25,
+      "hit_points": 290,
+      "speed": "40 ft walk, 80 ft fly",
+      "attacks": "Two precision lances +17 at 300 ft; 4d10+10 lightning each",
+      "saves": "DEX +12, CON +14, INT +10",
+      "sensors": "Spectral resolution 1 mm at 500 ft, magic sensors 60 ft",
+      "command": "One normal turn on frame initiative; standing orders or BA new orders",
+      "charges": "30 mission-hours; 4-hour recharge at foundry",
+      "ability": "Action: field-repair a construct within 10 ft by 6d10+20 HP, 3 times/long rest. Can take 20-litre biological samples and isolate them under vacuum.",
+      "limits": "Counts as one of two deployed heavy frames. If damaged by antimagic, the electrical flight/weapon system remains functional but the arcane sensor portion is suppressed."
+    },
+    {
+      "name": "Six Needle Drones / Flight 09",
+      "tier": "VERY RARE",
+      "technology": "NONMAGICAL",
+      "size": "Six Tiny aircraft operating as one swarm",
+      "armor_class": 23,
+      "hit_points": 150,
+      "speed": "Fly 120 ft",
+      "attacks": "One combined volley +18 at 300 ft; 8d8+12 piercing (total across six drones)",
+      "saves": "DEX +15, CON +5",
+      "sensors": "Six multispectral cameras; radio relay range 20 miles",
+      "command": "One flight turn on swarm initiative; one action for all six drones combined",
+      "charges": "2 hours combat endurance; recharge 30 minutes",
+      "ability": "Action instead of volley: designate up to three enemies within 300 ft, each loses invisibility to Nixie's nonmagical optical tracker until end of next round if not behind total cover.",
+      "limits": "Counts as the single deployed support swarm. Destroyed drone removes 25 swarm HP; at zero swarm is destroyed. Each six-drone volley is one attack, not six."
+    },
+    {
+      "name": "Assembly Colony R-12",
+      "tier": "LEGENDARY",
+      "technology": "NONMAGICAL",
+      "size": "Hundreds of millimeter-scale repair robots",
+      "armor_class": 18,
+      "hit_points": 200,
+      "speed": "30 ft spread / 10 ft climb",
+      "attacks": "None",
+      "saves": "DEX +10",
+      "sensors": "Material integrity probes to 100 ft",
+      "command": "Autonomous industrial maintenance; not a combat heavy frame",
+      "charges": "8-hour maintenance cycle; recharge at station",
+      "ability": "Repair structures or unattended machinery at up to 500 HP per hour with raw materials, or assemble 100 kg precision components per hour.",
+      "limits": "Cannot operate as a combat action outside a fixed worksite, create materials from nothing or heal living HP."
+    }
+  ],
+  "installations": [
+    {
+      "name": "M-20 Mountain Rail Battery",
+      "tier": 11,
+      "technology": "NONMAGICAL",
+      "size": "20-km accelerator, 1,000-ton projectiles; embedded in a mountain",
+      "construction": "8 years at one world foundry; 20 million metric tons structural material, 1 million tonnes refined conductor",
+      "power": "200 TJ per firing + losses; on-site 10-GW reactor network charges for >=6 hours",
+      "activation": "Fire after 10-min alignment; one discharge every 6 hours at adequate power",
+      "range": "Orbital and interplanetary line of sight; not usable against a human-scale target in a room",
+      "effect": "A 1,000,000-kg projectile accelerated to 20 km/s carries 2 x 10^14 J (about 48 kilotons TNT). Direct hit: 300d20 bludgeoning to a colossal target/structure; a one-mile ground-impact region takes 100d20 bludgeoning, Dexterity DC 32 for half. Structures take x3 damage. The physical shock is not a spell.",
+      "limits": "Targeting requires an observed trajectory and unobstructed path. Atmosphere, interception, orbital geometry and ammunition supply matter. Cannot fire once per combat round."
+    },
+    {
+      "name": "Planetary Sentry Net",
+      "tier": 11,
+      "technology": "HYBRID",
+      "size": "96 orbital platforms + 12 deep-space sensor stations",
+      "construction": "6 years and 50 million metric tons production throughput",
+      "power": "Each platform 50 MW continuous plus capacitor banks; self-powered",
+      "activation": "Always monitoring; assign engagement in 1 minute",
+      "range": "Coverage of one planet out to 200,000 km",
+      "effect": "Track an object at least 20 meters across within 200,000 km, subject to occlusion; coordinate up to 12 simultaneous interceptors per minute. In tactical siege play, one battery salvo at a target within orbit inflicts 80d10 piercing (Dex save DC 32 half). Individual platforms have AC 24 and 2,000 HP.",
+      "limits": "Station count, ammunition and intercept geometry are real limits. Planar portals opening inside the net's coverage require separate ward emitters; orbit does not prevent teleportation."
+    },
+    {
+      "name": "Zero-Person Industrial Moon",
+      "tier": 12,
+      "technology": "NONMAGICAL",
+      "size": "Automated manufacturing facilities across one small moon",
+      "construction": "12 years, initial 100,000 metric tons seed machinery and habitable industrial orbit",
+      "power": "Local nuclear/fusion grid, 100 GW installed by year 12",
+      "activation": "Autonomous 24-hour cycles",
+      "range": "One moon and its orbital transfer network",
+      "effect": "After maturation mines and refines 100,000 metric tons per day of common engineering stock, producing 20 fully equipped heavy-frame units per day or equivalent structural work. 20% of throughput reserved for maintenance and power components.",
+      "limits": "Source ore, heat rejection, component fabrication and transport constrain output. Does not produce unique artifact components or bypass research requirements."
+    }
+  ],
+  "epic_systems": [
+    {
+      "kind": "system",
+      "name": "Causal Diagnostic Array",
+      "tier": 10,
+      "technology": "HYBRID",
+      "platform": "Portable 45-kg analysis tripod",
+      "activation": "1 action deploy; 1 action perform scan",
+      "range": "120 ft",
+      "target": "One object, creature or active phenomenon",
+      "duration": "1 min",
+      "energy": "8 Charges + 1 PP; once per long rest per device",
+      "effect": "Per scan, obtain one measurable fact: dominant energy source, active resistance mechanism, source location of a spell effect, or currently operating reaction trigger. Three successful consecutive scans on one target reveal one specific bypass condition the DM must state as an actionable category (e.g., remove external power, break focus, bypass with acid).",
+      "tests": "If target conceals its mechanisms, INT Investigation +33 against DC 20+target CR (maximum DC 45).",
+      "limits": "Cannot reveal hidden information that leaves no measurable effect; no guarantee bypass can be executed. Must remain within 120 ft and be exposed to instrument line of effect.",
+      "build": "40 hours assembly; 250 kg rare optical components",
+      "recharge": "Heat sink cools after long rest"
+    },
+    {
+      "kind": "system",
+      "name": "Matter Compiler: Field Unit",
+      "tier": 10,
+      "technology": "NONMAGICAL",
+      "platform": "Truck-sized portable fabrication cell",
+      "activation": "10 minutes deploy, then 1 minute per 100 kg output",
+      "range": "Self; transfer bins to 100 ft",
+      "target": "Nonliving matter with verified blueprints",
+      "duration": "Up to 1 hour operation",
+      "energy": "12 Charges + 20 MW external generator; 1/day per machine",
+      "effect": "Reconfigure up to 6,000 kg common nonliving feedstock per hour into engineering-grade components, maintaining exact mass and required elements. Repair up to 2,000 HP of unattended machines/structures per hour using materials.",
+      "tests": "",
+      "limits": "Cannot create exotic elements not present in feedstock or magical charges; no living creatures and no item above very-rare complexity during this field cycle.",
+      "build": "250 metric tons fixed cell or 40-ton deployable model",
+      "recharge": "One hour coolant purge"
+    },
+    {
+      "kind": "system",
+      "name": "Selective Disjunction Grid",
+      "tier": 10,
+      "technology": "HYBRID",
+      "platform": "Backpack node + 8 pylons",
+      "activation": "1 action activate after placing pylons (4 actions total or drones 1 min)",
+      "range": "500-ft radius around planted central node",
+      "target": "One selected category of active magical mechanism",
+      "duration": "Concentration-free 1 minute",
+      "energy": "10 Charges + 3 PP; 1/day per node",
+      "effect": "Suppress one chosen category: teleport arrivals, summoned-entity bindings, spell-generated barriers, or remote charm control, for tier-9-or-lower effects initiated inside the region. Qualifying effects already present may make one initial operator contest then cannot reactivate while inside.",
+      "tests": "A hostile epic operator may contest with its spellcasting check vs INT Engineering +33; on tie the grid holds.",
+      "limits": "Does not turn off unrelated magic, divine forces, passive creatures or nonmagical machines. Breaking any three of eight pylons ends the grid.",
+      "build": "Two days fabricate, 400 kg rare conductors",
+      "recharge": "Rebuild capacitors after a long rest"
+    },
+    {
+      "kind": "system",
+      "name": "Continuity Reconstruction Engine",
+      "tier": 11,
+      "technology": "HYBRID",
+      "platform": "Four fixed pylons within 200-ft radius",
+      "activation": "4 hours install; automatic start on registered damage",
+      "range": "200-ft-radius site",
+      "target": "Recorded structures and living bodies",
+      "duration": "24-hour active window",
+      "energy": "50 MWh site energy + 10 metric tons refined raw material per 24 h",
+      "effect": "At start of every round, reconstruct up to 400 HP of damaged registered structures or equipment and restore up to 100 HP across willing living creatures whose bodies remain present. Total restoration budget 20,000 HP per activation; each 100 HP of structures consumes 25 kg feedstock.",
+      "tests": "Original recorded state must have been scanned within preceding 24 hours.",
+      "limits": "Cannot return a departed soul, regrow a wholly missing living creature, reverse time or heal a metaphysical maximum-HP wound; no recharge without materials.",
+      "build": "Six months assembly at full foundry",
+      "recharge": "Needs 24 hours coolant maintenance after activation"
+    },
+    {
+      "kind": "system",
+      "name": "Planetary Sentry Charter",
+      "tier": 11,
+      "technology": "NONMAGICAL",
+      "platform": "Defensive command architecture governing an existing satellite net",
+      "activation": "24-hour calibration of complete network",
+      "range": "One planet plus 200,000-km near-space zone",
+      "target": "Orbital threats and launch vehicles",
+      "duration": "Persistent while platforms operational",
+      "energy": "Local orbital generators + ammunition; no Nixie PP",
+      "effect": "Creates an integrated defense protocol. The first 12 incoming qualifying large objects per minute (>=20 m across) receive an intercept attempt at +24 targeting; each successful interceptor deals 80d10 physical damage before atmospheric impact. Engage only preapproved signatures or assigned defense zones.",
+      "tests": "Target has effective evasion AC based on size/speed, minimum 20 maximum 35; no magical auto-targeting of unknown portals.",
+      "limits": "The protocol does not manufacture the 96 platforms or bypass sensor occlusion. Military engagement policy is an equipment setting, not Nixie's personal command each turn.",
+      "build": "Existing Planetary Sentry Net or equivalent must be constructed",
+      "recharge": "Rearm each platform from on-site stores"
+    },
+    {
+      "kind": "system",
+      "name": "Autonomous World Foundry",
+      "tier": 11,
+      "technology": "NONMAGICAL",
+      "platform": "Planetary seed industrial system",
+      "activation": "30 days deploy seed; autonomous thereafter",
+      "range": "One mineral-bearing planet or moon",
+      "target": "Mining, refinement, assembly",
+      "duration": "Permanent while supplied",
+      "energy": "100,000 tons seed stock + 1 GW sustained start power",
+      "effect": "After 90 days produces 500 tons/day of ordinary machines and structures; after 365 days 5,000 tons/day; after 10 years 100,000 tons/day if local ore and energy are available. Capable of reproducing its industrial subassemblies but not original epic artifacts without exotic materials.",
+      "tests": "Environmental surveys must find adequate ore, cooling and energy capacity.",
+      "limits": "Self-replication is constrained to the declared production schedule. Does not automatically replicate magical sites, souls or rare minerals.",
+      "build": "Requires a 30-day on-site commissioning team",
+      "recharge": "Maintenance consumes 20% output"
+    },
+    {
+      "kind": "system",
+      "name": "Axiom Forge",
+      "tier": 12,
+      "technology": "HYBRID",
+      "platform": "Subterranean cross-planar research foundry",
+      "activation": "365 days build; 8 hours to install one validated environment module",
+      "range": "10-mile-radius field anchored to fixed structure",
+      "target": "One selected environmental constant or magical interaction",
+      "duration": "Continuous while powered",
+      "energy": "1 TW site power; 8 PP to initialize; one year between wholesale module redesigns",
+      "effect": "Impose ONE measured operating condition within radius: gravity 0.1g to 3g, ambient pressure 0.1 to 10 atmospheres, or suppression of one specifically characterized tier-9-or-lower magical transport mechanism. Physical objects respond to the imposed local conditions; original plane is not rewritten.",
+      "tests": "Tier 10-12 counterengineering contests INT Engineering +33 vs opposition operator check on attempts to breach; winner suppresses other for 1 round.",
+      "limits": "No history rewrite, soul command or universal cancellation of magic. Destroying three of six foundations shuts the module down in 1 minute.",
+      "build": "One year plus 2 million tons structural material, cross-planar calibration elements",
+      "recharge": "Core overhaul 30 days after shutdown"
+    },
+    {
+      "kind": "system",
+      "name": "Cosmological Test Chamber",
+      "tier": 12,
+      "technology": "HYBRID",
+      "platform": "Artificial pocket laboratory, 500-m radius",
+      "activation": "180 days build; 10 days program test",
+      "range": "Pocket site isolated from host plane",
+      "target": "One studied physical or magical condition",
+      "duration": "Up to 72 hours/test",
+      "energy": "250 GW continuous and 5 PP per experiment",
+      "effect": "Run a contained volume at one programmed pressure (0-1e10 Pa), temperature (3-1e9 K), gravity (0-5g) or one measured tier-9-or-lower magical background. Internal sensors record changes at 10^12 samples/second; a successful INT Engineering DC 40 test yields one validated model and prototype specification.",
+      "tests": "Contested artifacts may resist simulated behavior, never automatically replicate conscious souls or gods.",
+      "limits": "Test matter cannot leave while chamber field active. Failure containment requires on-site shutoff; this is research, not an offensive ranged attack.",
+      "build": "180 days, 500,000-ton shell and instrumentation",
+      "recharge": "Seven-day cooldown and field realignment"
+    },
+    {
+      "kind": "system",
+      "name": "Interplanar Supply Constellation",
+      "tier": 12,
+      "technology": "HYBRID",
+      "platform": "Two fixed industrial transfer stations, one on each plane",
+      "activation": "One year build both sites; 24-hour synchronization",
+      "range": "Two known, consenting/owned planes",
+      "target": "Cargo, people and compatible machines",
+      "duration": "Continuous while powered",
+      "energy": "100 GW at each end; 8 PP activation; major rekey 30 days",
+      "effect": "Transfer up to 10,000 metric tons of nonliving cargo/hour or 2,000 willing creatures/hour through shielded industrial gates. A creature travels between station portals without using Nixie's personal Planeswalk action. Transit is logged and safety-rated for differing atmospheres.",
+      "tests": "Interference contest: opposing tier-10+ planar seal check vs Nixie INT Engineering +33.",
+      "limits": "No arbitrary plane targeting, forced transportation, free power or instantaneous construction. Destroying either station closes the connection; supply is physically constrained by rail yards and loading systems.",
+      "build": "One year and at least 100,000 tons rare alloys each end",
+      "recharge": "30-day realignment after forced shutdown"
+    }
+  ],
+  "inventory": [
+    {
+      "name": "Personal clothing",
+      "effect": "Oversized charcoal coat, soft black trousers, simple shirt, worn boots, 2 spare clean shirts and a faded rubber band for her hair. Clothing self-cleans when docked with foundry."
+    },
+    {
+      "name": "Tools and feedstock",
+      "effect": "Portable spectral probe, haptic gloves, 20 kg exotic microcomponents, 50 kg common metal powder, 5 kg polymer stock, 1 kg biological sample vials and a plain ceramic tea cup."
+    },
+    {
+      "name": "Blueprint index",
+      "effect": "180 verified common/rare mechanical designs; 26 legendary-grade mechanisms with complete prototype records; 7 artifact designs awaiting scarce materials. Known design does not mean the item is physically carried."
+    },
+    {
+      "name": "Umbrella commission",
+      "effect": "Production schematic for Solomon Amiri's Tarrasque Umbrella: five regenerated 20d12 acid injections; ninth-tier dispelling on injection; irreversible metaphysical injuries; defensive reflective carapace, magic resistance and +10 opened-umbrella AC. Built from authentic Tarrasque tissue and multiversal containment materials. No covert tracking, shutdown or remote override."
+    },
+    {
+      "name": "Field loadout reference",
+      "effect": "Exact worn, belt-carried, pocket-carried, extraplanar-stowed and currently infused equipment is specified in the Personal Carry Manifest. Industrial facilities are not personal possessions in combat. The Blueprint Register distinguishes VERIFIED built devices from stored plans and proposed experiments."
+    }
+  ],
+  "sites": [
+    {
+      "name": "Appearance",
+      "effect": "Approximately five feet tall, thin and usually underdressed for her own wealth; blunt dark-brown bob cut just to the jaw, uncombed because she considers hairstyling irrelevant. Loose charcoal coat, dark trousers, small spectacles and scuffed boots conceal equipment that would be recognized as priceless elsewhere."
+    },
+    {
+      "name": "Laboratory Rhythm",
+      "effect": "Works for weeks in silence on a single calibration problem; often sleeps beside the equipment instead of returning to quarters. Keeps experimental logs with exact tolerances, measured failure rates, component batches and timestamps. Delegates administration, defense and cleaning to machines."
+    },
+    {
+      "name": "Attitude to Consequences",
+      "effect": "Research value, reproducibility and avoiding disruptions are her decision criteria. She neither delights in suffering nor feels obliged to save strangers. Dangerous testing is conducted in contained facilities because compromised experiments are poor science, not because she seeks public approval."
+    },
+    {
+      "name": "Primary Research Enclave",
+      "effect": "Off-plane laboratory with 3 test halls, 2 million cubic meters of isolated experimental space, 18 industrial robots, 1 GW reserve power and three redundant data archives. Access by Nixie's known Planeswalker coordinates."
+    },
+    {
+      "name": "Distributed Production Capacity",
+      "effect": "Two active moon-scale automated factories; eight smaller planetary workshops; one experimental orbital observatory. These are places, not summonable personal items."
+    },
+    {
+      "name": "Commercial Practice",
+      "effect": "Contracts are accepted for rare materials, new phenomena, source data or access to an unstudied plane. Currency and prestige are secondary; she may refuse commissions solely for lack of research value."
+    },
+    {
+      "name": "Social Disposition",
+      "effect": "Nixie does not seek connection, validation or belonging. She may converse politely and offer precise answers without interest in friendship. Her apparent coldness is mostly disinterest rather than cultivated cruelty."
+    },
+    {
+      "name": "Solomon Amiri",
+      "effect": "Solomon commissioned the Tarrasque Umbrella using unusual materials. Nixie knows him chiefly as a reliable source of exotic specimens and a competent user of finished equipment; she does not track his relationships or past."
+    }
+  ],
+  "rules": [
+    {
+      "name": "Progression",
+      "effect": "Artificer 20 / Planeswalker 10; a unique Universal Architect subclass. Standard published level-20 Artificer spellcasting supplies tiers 1-5; tiers 6-7 and all revised engineering abilities are campaign epic features."
+    },
+    {
+      "name": "Core turn",
+      "effect": "One action, one bonus action, one reaction and one move. No blanket extra player action and only one active concentration. Autonomous units take separate turns within explicit deployment limits."
+    },
+    {
+      "name": "Raw and equipment statistics",
+      "effect": "Without coat: 203 HP, AC 12, initiative +2, STR -1, DEX +2, CON +2. With suit: AC 25 (or 21 if integrity is depleted), initiative +24, buffer 320, 3 automatic intercepts/round at 2 Charges each."
+    },
+    {
+      "name": "Intelligence interfaces",
+      "effect": "Any directly controlled equipment-related ability modifier uses Intelligence +15; trained equipment attacks add PB +9 and item enhancement, so +3 Vector Dial = +27. Items with an operator save DC use 32. This cannot substitute for innate Strength saves, personal initiative without equipment, or biological Constitution."
+    },
+    {
+      "name": "Unrestricted attunement",
+      "effect": "No maximum number of attuned devices and no ordinary class, species, level or casting prerequisites. Equip slots, hands, material supply, charge limits and rules against identical bonus stacking remain physical restrictions. Sentient resistance is resolved explicitly."
+    },
+    {
+      "name": "Power accounting",
+      "effect": "Arcane Charges 36 maximum; refill to 36 at long rest, plus one 12-charge external-power refill between long rests after 10 minutes. Converted spell slots yield 2 Charges/tier. Major industrial sites do not draw from the personal power bus."
+    },
+    {
+      "name": "Known vs prepared",
+      "effect": "Four at-will cantrips; 18 prepared spells in seven tiers; 18 archived alternatives, most needing re-preparation on a long rest. Archived ritual-tag spells can be cast as rituals without preparation. No tier 8-9 ordinary spells are known."
+    },
+    {
+      "name": "Spell slots",
+      "effect": "Tier 1=4, tier 2=3, tier 3=3, tier 4=3, tier 5=2, tier 6=2, tier 7=1; 18 total. Intelligence spell attack +24 and DC 32. A higher-slot entry appears only when effect changes."
+    },
+    {
+      "name": "Construct limit",
+      "effect": "At most 2 heavy frames + 1 coordinated six-drone support flight active under field command. Heavy frames each take one action on their own turns; a six-drone flight has one collective action. Nixie does not gain those actions herself."
+    },
+    {
+      "name": "Manufacturing limits",
+      "effect": "All construction requires feedstock and energy, with minimum calendar times by rarity. A blueprint learned by reverse engineering does not magically provide materials or enable instant artifact duplication."
+    },
+    {
+      "name": "Epic system tier",
+      "effect": "Tier 10 portable rare installations; tier 11 region/planetary infrastructure; tier 12 civilization-scale engineering requiring months to years. These are machines, not spells, and do not use ninth-level slots or a shared epic invocation unless a particular design says so."
+    },
+    {
+      "name": "Antimagic distinction",
+      "effect": "NONMAGICAL mechanisms remain operational in ordinary antimagic fields; MAGICAL functions are suppressed as the field says; HYBRID systems lose only their magical components unless the particular system requires them to operate at all."
+    },
+    {
+      "name": "Saves and environment",
+      "effect": "Tier 10-12 conflicts are resolved by written numerical checks only. Saving throws, ranges, material throughput, cooldowns and failure conditions in each record are binding; no universal auto-win against other epic Planeswalkers."
+    },
+    {
+      "name": "No hidden umbrella sabotage",
+      "effect": "Nixie retained design and construction records but the umbrella contains no hidden tracking, remote shutdown or nonconsensual override mechanism."
+    },
+    {
+      "name": "Core Artificer features",
+      "effect": "Tool Expertise, a ten-item Infusion Matrix, Flash of Genius (+15, 15/LR), a tier-1/2 Spell-Storing Instrument (30 uses) and a six-fuse replacement for Soul of Artifice are explicitly documented under Universal Architect."
+    },
+    {
+      "name": "Bounded Soul of Artifice",
+      "effect": "Unlimited attunement does not translate into unlimited saving-throw bonuses. The Soul of Artifice variant contains exactly six physical fuse uses that can force one save reroll or preserve 1 HP; fuses take Nixie's reaction."
+    },
+    {
+      "name": "Automated defense order",
+      "effect": "On lethal incoming damage, Nixie can use her reaction for one Soul of Artifice fuse before HP is applied. Otherwise coat buffer absorbs damage first; if damage reaches 0 body HP, the Medical Pallet triggers if available; if she actually dies, off-plane Contingent Body Reconstruction may begin. Each resource triggers once only at its stated stage."
+    },
+    {
+      "name": "Hit point construction",
+      "effect": "Biological HP 203 = 8 + 19x5 + 20x2 for Artificer levels 1-20 (143 HP), plus 10x4 + 10x2 for ten Planeswalker advances (60 HP). This is before equipment buffer 320 and before any temporary HP."
+    },
+    {
+      "name": "Effective saving throws with active infusion",
+      "effect": "Attribute cards display unaided saving throw bonuses. While Cognition Lattice is worn on the plain ceramic neural band, Nixie has INT save +26 (base +24), WIS save +6 (base +4), and CHA save +2 (base +0). STR -1, DEX +2, CON +11 are unchanged. Equipment suppression restores base numbers."
+    }
+  ],
+  "rest_trackers": [
+    "HP ____ / 203; coat buffer ____ / 320; personal AC 25 / backup AC 21 / unprotected AC 12.",
+    "Arcane Charge ____ / 36; single recharge +12 used? ____; Planeswalker Points ____ / 10.",
+    "Flash of Genius ____ / 15; Soul fuses ____ / 6; Spell Storing Instrument ____ / 30; Infusions ____ / 10.",
+    "Medical kits ____ / 3; emergency reconstruction used? ____; main concentration ________.",
+    "Heavy frames deployed ____ / 2; support flights ____ / 1; current mission ________.",
+    "Concentration ________; personal reaction used? ________; field interceptions this round ____ / 3.",
+    "Spell tier 1 ____ / 4",
+    "Spell tier 2 ____ / 3",
+    "Spell tier 3 ____ / 3",
+    "Spell tier 4 ____ / 3",
+    "Spell tier 5 ____ / 2",
+    "Spell tier 6 ____ / 2",
+    "Spell tier 7 ____ / 1",
+    "INFUSED HOSTS: 10 / 10 active. Reassign only at the end of a long rest.",
+    "SPARE CHARGE CELL: ____ / 6 (separate from 36-charge central bus).",
+    "MEDICAL KITS: ____ / 3  |  NEEDLES: ____ / 60  |  CUTTER CARTRIDGES: ____ / 30"
+  ],
+  "infusions": [
+    {
+      "name": "Enhanced Weapon II",
+      "tier": "Infusion",
+      "eligible_host": "One nonmagical weapon",
+      "activation": "Passive on hit",
+      "range": "Weapon reach/range",
+      "effect": "Weapon gains +2 to attack and damage rolls; attacks count as magical when needed. Does not alter number of attacks.",
+      "recharge": "Persistent until infusion ends",
+      "limits": "Cannot combine with another item enhancement or an already magical weapon.",
+      "active_host": "Plain titanium backup knife"
+    },
+    {
+      "name": "Enhanced Defense II",
+      "tier": "Infusion",
+      "eligible_host": "One nonmagical suit of armor or shield",
+      "activation": "Passive while worn/wielded",
+      "range": "Self",
+      "effect": "Grants +2 AC through that armor or shield. An armor infusion does not stack with a separately calculated armor base.",
+      "recharge": "Persistent until infusion ends",
+      "limits": "Cannot enhance existing magic armor or Nixie's powered softshell.",
+      "active_host": ""
+    },
+    {
+      "name": "Repulsion Shield",
+      "tier": "Infusion",
+      "eligible_host": "One nonmagical physical shield",
+      "activation": "Reaction when an attacker within 5 ft hits bearer",
+      "range": "5 ft",
+      "effect": "Shield grants +1 AC. When triggered, attacker must make STR save DC 32 or be pushed 15 ft straight away after the hit resolves.",
+      "recharge": "3 uses, refreshed on long rest",
+      "limits": "Requires an actively wielded shield and its holder's reaction; does not negate the triggering hit.",
+      "active_host": ""
+    },
+    {
+      "name": "Returning Weapon",
+      "tier": "Infusion",
+      "eligible_host": "One nonmagical thrown weapon",
+      "activation": "Passive; thrown attack",
+      "range": "Normal thrown range",
+      "effect": "Weapon gains +1 to hit/damage and returns to the wielder immediately after each thrown attack.",
+      "recharge": "Persistent until infusion ends",
+      "limits": "Must have thrown property. Does not create an attack or ammunition.",
+      "active_host": ""
+    },
+    {
+      "name": "Repeating Shot",
+      "tier": "Infusion",
+      "eligible_host": "One nonmagical ammunition weapon",
+      "activation": "Passive with each attack",
+      "range": "Weapon range",
+      "effect": "Grants +2 to hit/damage; after an attack, conjures exactly one mundane compatible round into the chamber if the weapon can hold it.",
+      "recharge": "Persistent until infusion ends",
+      "limits": "Does not increase rate of fire, ammunition mass, or enable firing without a working mechanism.",
+      "active_host": ""
+    },
+    {
+      "name": "Cognition Lattice",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical headband with neural contact",
+      "activation": "Passive while worn",
+      "range": "Self",
+      "effect": "Wearer gains +2 on INT, WIS and CHA saving throws.",
+      "recharge": "Persistent until infusion ends",
+      "limits": "Does not improve ability checks, spell DC, or Soul of Artifice fuse capacity.",
+      "active_host": "Plain ceramic neural band"
+    },
+    {
+      "name": "Precision Servo",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical instrument glove",
+      "activation": "Passive on manipulation",
+      "range": "Touch",
+      "effect": "Wearer gains advantage on Intelligence (tools) checks involving fine hand alignment and 0.1-mm-or-smaller tolerances.",
+      "recharge": "Persistent until infusion ends",
+      "limits": "No bonus to attack rolls or lifting; requires working fingertips.",
+      "active_host": "Left-hand inspection glove"
+    },
+    {
+      "name": "Surveyor Monocle",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical optical monocle",
+      "activation": "Bonus action; wearer",
+      "range": "60 ft",
+      "effect": "For 10 minutes wearer can see invisible creatures and objects within 60 ft if not otherwise behind opaque cover.",
+      "recharge": "3 activations per long rest",
+      "limits": "Does not penetrate solid walls or reveal soul signatures.",
+      "active_host": ""
+    },
+    {
+      "name": "Vacuum-Seal Harness",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical fitted personal harness",
+      "activation": "1 action to engage; passive thereafter",
+      "range": "Self",
+      "effect": "One wearer can survive vacuum, pressure up to 100 atmospheres, temperatures -100 to +150 C and lack of breathable air for 8 hours.",
+      "recharge": "1 activation per long rest",
+      "limits": "Does not grant immunity to deliberate attacks, radiant exposure, or magical hazards.",
+      "active_host": "Folded guest pressure harness"
+    },
+    {
+      "name": "Repair Thread",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical mechanical repair clamp",
+      "activation": "1 action; touch",
+      "range": "Touch",
+      "effect": "Joins a single nonmagical break up to 1 ft long in a rigid component, reestablishing its previous structural alignment; restores 10 object HP.",
+      "recharge": "5 uses per long rest",
+      "limits": "Cannot repair magical enchantments, supply lost mass, or mend living tissue.",
+      "active_host": "Grey repair clamp"
+    },
+    {
+      "name": "Packet Transmitter",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical handheld radio or signal tag",
+      "activation": "1 action",
+      "range": "5 miles",
+      "effect": "Transmit a 50-word encoded message to one registered receiver; receiver can send a 50-word reply immediately.",
+      "recharge": "3 messages per long rest",
+      "limits": "Line-of-effect not required within a plane; thick radio shielding or planar separation blocks.",
+      "active_host": "Spare metal transmitter"
+    },
+    {
+      "name": "Folded Storage Satchel",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical ordinary satchel",
+      "activation": "1 action to insert/remove",
+      "range": "Touch",
+      "effect": "Holds 500 kg and up to 2 cubic meters of nonliving goods without changing its carried mass beyond 2 kg.",
+      "recharge": "Continuous",
+      "limits": "A dimensional seal blocks opening; no living occupants, no stacking inside another extradimensional container.",
+      "active_host": "Field satchel, left strap"
+    },
+    {
+      "name": "Isolated Charge Cell",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical battery casing",
+      "activation": "1 action to transfer power",
+      "range": "Touching compatible device",
+      "effect": "Stores exactly 6 Arcane Charges independent of Nixie's 36-charge reactor; may supply a compatible device directly at its printed charge cost.",
+      "recharge": "Refill from external source during long rest",
+      "limits": "Stored charges cannot be converted back into spells or added to personal charge capacity; 6 maximum.",
+      "active_host": "Square reserve cell"
+    },
+    {
+      "name": "Anticorrosion Worksurface",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical metal tray",
+      "activation": "Passive",
+      "range": "Surface 2 ft x 3 ft",
+      "effect": "Tray and objects placed on it gain immunity to ordinary acid/corrosion damage and resistance to magical acid damage while remaining in contact.",
+      "recharge": "Continuous",
+      "limits": "Does not confer protection to living creatures or prevent metaphysical acid injuries.",
+      "active_host": "Folded instrument tray"
+    },
+    {
+      "name": "Autonomous Tripod",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical collapsible survey tripod (2.2 kg)",
+      "activation": "1 bonus action command",
+      "range": "Within 30 ft",
+      "effect": "Tripod walks 20 ft per round to a specified unobstructed position, anchors itself, and supports up to 40 kg of equipment; AC 17, 30 HP.",
+      "recharge": "Continuous while powered",
+      "limits": "Cannot attack, carry creatures, climb vertical walls or operate independently beyond 30 ft.",
+      "active_host": "Collapsible survey tripod"
+    },
+    {
+      "name": "Porter Frame",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical articulated lifting frame",
+      "activation": "1 action to engage",
+      "range": "Self",
+      "effect": "Frame can lift and carry up to 1,000 lb, move speed 20 ft, for 1 hour using its own powered actuators.",
+      "recharge": "2 activations per long rest",
+      "limits": "Not wearable as armor; has AC 16 and 100 HP; no flight or attacks.",
+      "active_host": ""
+    },
+    {
+      "name": "Triage Cuff",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical fabric medical wrist cuff",
+      "activation": "1 action; touch",
+      "range": "Touch",
+      "effect": "Restore 2d8+15 HP to one living creature and stabilize it; does not restore maximum HP reductions.",
+      "recharge": "2 uses per long rest",
+      "limits": "Requires an intact target body and cannot recover a departed soul.",
+      "active_host": ""
+    },
+    {
+      "name": "Static Grounding",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical ordinary boots",
+      "activation": "Passive",
+      "range": "Self",
+      "effect": "Wearer has resistance to lightning damage and is not disabled by ordinary electromagnetic pulses below 10 MV/m.",
+      "recharge": "Continuous",
+      "limits": "Does not protect from magical paralysis or physical strikes.",
+      "active_host": ""
+    },
+    {
+      "name": "Thermal Sink",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical copper belt clip",
+      "activation": "Bonus action",
+      "range": "Self",
+      "effect": "For 10 minutes wearer gains resistance to cold and fire damage.",
+      "recharge": "2 activations per long rest",
+      "limits": "Does not protect from lack of oxygen or pressure extremes.",
+      "active_host": ""
+    },
+    {
+      "name": "Extended Spell Lens",
+      "tier": "Infusion",
+      "eligible_host": "Nonmagical lens housing fitted to a device",
+      "activation": "Passive while fitted",
+      "range": "Item range",
+      "effect": "Add 30 ft to the range of a device-operated spell or ray whose original range is at least 30 ft.",
+      "recharge": "Continuous",
+      "limits": "Does not extend self/touch spells, area radius, weapon range or ordinary personal spells.",
+      "active_host": ""
+    }
+  ],
+  "personal_carry": [
+    {
+      "name": "Softshell and exclusion array",
+      "location": "WORN",
+      "quantity": "1 integrated set",
+      "access": "Always operational",
+      "mass": "7.5 kg (suit sized for 5-ft wearer)",
+      "resource": "36-charge central bus",
+      "effect": "AC 25; 320 integrity buffer; up to three auto interceptions per round. Full rules in Personal Systems."
+    },
+    {
+      "name": "Nacre spectacles and probe",
+      "location": "WORN",
+      "quantity": "1 pair and probe",
+      "access": "Always available",
+      "mass": "0.35 kg",
+      "resource": "Shared central bus",
+      "effect": "Visible spectral data, target scans, optical overlay; not a separate infusion host."
+    },
+    {
+      "name": "Vector Dial rail accelerator",
+      "location": "RIGHT HIP",
+      "quantity": "1",
+      "access": "Object interaction to draw",
+      "mass": "1.8 kg",
+      "resource": "60 needles; 1 Charge per shot",
+      "effect": "Two +27 attacks per Attack action, 4d10+18 piercing per hit; details in weapon entry."
+    },
+    {
+      "name": "Magnetic arc cutter",
+      "location": "LEFT HIP",
+      "quantity": "1",
+      "access": "Object interaction to draw",
+      "mass": "1.3 kg",
+      "resource": "30 cartridges",
+      "effect": "Cutting / emergency melee modes as listed in equipment chapter."
+    },
+    {
+      "name": "Pocket Foundry Index Case",
+      "location": "BACK STRAP",
+      "quantity": "1",
+      "access": "1 action deploy",
+      "mass": "2.2 kg folded",
+      "resource": "2,000 kg feedstock volume stored in its separate pocket space",
+      "effect": "Manufactures 100 kg of ordinary components per ten minutes. No instant artifact manufacture."
+    },
+    {
+      "name": "Experimental data vault",
+      "location": "COAT INNER POCKET",
+      "quantity": "1",
+      "access": "One action access",
+      "mass": "0.45 kg",
+      "resource": "10 PB local storage",
+      "effect": "Encrypted designs, laboratory records, precise build logs and artifact blueprints."
+    },
+    {
+      "name": "Emergency medical pallet",
+      "location": "COAT INNER POCKET",
+      "quantity": "1 package",
+      "access": "Automatic at 0 HP if active",
+      "mass": "0.8 kg",
+      "resource": "3 sterile kits; 4 Charges per intervention",
+      "effect": "Each activation restores 60 living HP under its exact triggering rules."
+    },
+    {
+      "name": "Sterile medical kits",
+      "location": "PALLET CASSETTE",
+      "quantity": "3",
+      "access": "Automatic by medical pallet",
+      "mass": "0.12 kg each",
+      "resource": "One kit consumed per activation",
+      "effect": "Sealed replacement injectors and bio-support matrices; no soul restoration."
+    },
+    {
+      "name": "Tungsten needle cartridges",
+      "location": "UTILITY POUCH",
+      "quantity": "60 rounds",
+      "access": "Loaded by accelerator",
+      "mass": "0.7 kg total",
+      "resource": "One consumed per rail shot",
+      "effect": "Ammunition reserve; accelerator spends a separate Charge each shot."
+    },
+    {
+      "name": "Arc-cutter consumables",
+      "location": "LEFT HIP POUCH",
+      "quantity": "30 cartridges",
+      "access": "Feed by cutter",
+      "mass": "0.5 kg total",
+      "resource": "One per specified cutter shot",
+      "effect": "Field-ready cutting consumables; no free reload to full."
+    },
+    {
+      "name": "Protected fuse modules",
+      "location": "SOFTSHELL SEAMS",
+      "quantity": "6 installed",
+      "access": "1 reaction per activation",
+      "mass": "0.03 kg each",
+      "resource": "6 uses per long rest if intact",
+      "effect": "Fuses power Soul of Artifice; cannot be used if corresponding circuitry destroyed."
+    },
+    {
+      "name": "Encrypted heavy-frame transponders",
+      "location": "COAT CUFF",
+      "quantity": "2",
+      "access": "Bonus action to update orders",
+      "mass": "0.10 kg total",
+      "resource": "Control link, no extra turns",
+      "effect": "Individual orders for two active heavy constructs at once."
+    },
+    {
+      "name": "Collective drone flight transponder",
+      "location": "COAT CUFF",
+      "quantity": "1",
+      "access": "Bonus action to update flight orders",
+      "mass": "0.05 kg",
+      "resource": "One flight of six drones",
+      "effect": "Controls the flight as one unit; no six independent action turns."
+    },
+    {
+      "name": "Field satchel, left strap",
+      "location": "LEFT SHOULDER",
+      "quantity": "1",
+      "access": "One action access",
+      "mass": "2 kg external",
+      "resource": "Active infusion: Folded Storage Satchel",
+      "effect": "500 kg / 2 cubic meters of nonliving goods. Pocket is not the same space as pocket foundry."
+    },
+    {
+      "name": "Plain titanium backup knife",
+      "location": "SATCHEL FRONT SLOT",
+      "quantity": "1",
+      "access": "Object interaction",
+      "mass": "0.2 kg",
+      "resource": "Active infusion: Enhanced Weapon II",
+      "effect": "+26 melee weapon attack (INT +15, proficiency +9, infusion +2); on hit 1d4+17 piercing (INT +15, infusion +2), reach 5 ft, thrown range 20/60 ft. Drawing uses object interaction; does not create extra attacks."
+    },
+    {
+      "name": "Plain ceramic neural band",
+      "location": "UNDER HAIR",
+      "quantity": "1",
+      "access": "Passive when worn",
+      "mass": "0.08 kg",
+      "resource": "Active infusion: Cognition Lattice",
+      "effect": "+2 INT/WIS/CHA saves. Does not change Nixie's ordinary ability modifiers."
+    },
+    {
+      "name": "Left-hand inspection glove",
+      "location": "LEFT HAND",
+      "quantity": "1",
+      "access": "Passive on technical work",
+      "mass": "0.09 kg",
+      "resource": "Active infusion: Precision Servo",
+      "effect": "Advantage on fine-tolerance INT tool checks; not a combat glove."
+    },
+    {
+      "name": "Folded guest pressure harness",
+      "location": "SATCHEL MAIN POCKET",
+      "quantity": "1",
+      "access": "1 action fit and engage",
+      "mass": "1.4 kg",
+      "resource": "Active infusion: Vacuum-Seal Harness",
+      "effect": "8-hour hostile-environment support for one other creature."
+    },
+    {
+      "name": "Grey repair clamp",
+      "location": "POCKET FOUNDRY TOOL BAY",
+      "quantity": "1",
+      "access": "1 action touch target",
+      "mass": "0.4 kg",
+      "resource": "Active infusion: Repair Thread",
+      "effect": "Repairs a mundane structural seam; five uses per long rest."
+    },
+    {
+      "name": "Spare metal transmitter",
+      "location": "COAT LEFT POCKET",
+      "quantity": "1",
+      "access": "1 action message",
+      "mass": "0.15 kg",
+      "resource": "Active infusion: Packet Transmitter",
+      "effect": "Five-mile encrypted communications; three exchanges per long rest."
+    },
+    {
+      "name": "Square reserve cell",
+      "location": "BELT BACK",
+      "quantity": "1",
+      "access": "1 action link to device",
+      "mass": "0.32 kg",
+      "resource": "Active infusion: Isolated Charge Cell; 6/6 charges",
+      "effect": "Independent six-charge battery; does not increase central bus cap."
+    },
+    {
+      "name": "Folded instrument tray",
+      "location": "FIELD SATCHEL",
+      "quantity": "1",
+      "access": "One action unfold",
+      "mass": "0.9 kg",
+      "resource": "Active infusion: Anticorrosion Worksurface",
+      "effect": "Two-by-three-foot resistant test surface; does not protect the entire room."
+    },
+    {
+      "name": "Collapsible survey tripod",
+      "location": "FIELD SATCHEL",
+      "quantity": "1",
+      "access": "Bonus action place/order",
+      "mass": "2.2 kg",
+      "resource": "Active infusion: Autonomous Tripod",
+      "effect": "Self-positions within 30 ft, supports 40 kg of instruments; AC 17, HP 30."
+    },
+    {
+      "name": "Common metal powder",
+      "location": "POCKET FOUNDRY STORAGE",
+      "quantity": "50 kg",
+      "access": "Ten-minute processing cycles",
+      "mass": "50 kg payload; not carried on body",
+      "resource": "Not a personal power resource",
+      "effect": "Nonmagical common feedstock for ordinary mechanisms."
+    },
+    {
+      "name": "Exotic microcomponent stock",
+      "location": "POCKET FOUNDRY STORAGE",
+      "quantity": "20 kg",
+      "access": "Ten-minute processing cycles",
+      "mass": "20 kg payload; not carried on body",
+      "resource": "Finite exotic supply",
+      "effect": "Finite rare-element and precision-stock cache; cannot fabricate new exotic elements."
+    },
+    {
+      "name": "Polymer feedstock",
+      "location": "POCKET FOUNDRY STORAGE",
+      "quantity": "5 kg",
+      "access": "Ten-minute processing cycles",
+      "mass": "5 kg payload; not carried on body",
+      "resource": "Finite stock",
+      "effect": "Protective casings, medical polymer and optical housings."
+    },
+    {
+      "name": "Biological sample vials",
+      "location": "FIELD SATCHEL",
+      "quantity": "24 sealed vials",
+      "access": "One action remove",
+      "mass": "1 kg total",
+      "resource": "Finite sample containers",
+      "effect": "Sterile labeled specimens; do not independently repair souls or bodies."
+    },
+    {
+      "name": "Ceramic tea cup and hair tie",
+      "location": "COAT RIGHT POCKET",
+      "quantity": "1 cup + 1 tie",
+      "access": "Object interaction",
+      "mass": "0.18 kg",
+      "resource": "Mundane",
+      "effect": "Personal possessions, no magical bonus."
+    }
+  ],
+  "blueprints": [
+    {
+      "name": "Vector Dial: Standard Needle Assembly",
+      "category": "WEAPON",
+      "design_tier": "Rare",
+      "status": "VERIFIED / CARRIED",
+      "construction": "1 day in workshop",
+      "components": "2 kg titanium/tungsten, 1 targeting crystal",
+      "output": "Build replacement accelerator that uses the installed weapon record.",
+      "limits": "Requires its own ammunition and power source."
+    },
+    {
+      "name": "Softshell Intercept Laminate",
+      "category": "PERSONAL",
+      "design_tier": "Legendary",
+      "status": "VERIFIED / CARRIED",
+      "construction": "14 days, workshop",
+      "components": "12 kg lattice mesh, calibrated shield substrate",
+      "output": "Rebuild protected coat: AC 25, 320 buffer with Nixie's generator and electronics.",
+      "limits": "Coat without its linked reactor cannot intercept attacks."
+    },
+    {
+      "name": "Nacre Multispectral Scanner",
+      "category": "SCIENTIFIC",
+      "design_tier": "Very rare",
+      "status": "VERIFIED / CARRIED",
+      "construction": "4 days",
+      "components": "Optical glass and calibrated arcane sensor arrays",
+      "output": "Manufacture probe/spectacles with printed scanner capabilities.",
+      "limits": "Cannot infer unknown soul or magical information without measurements."
+    },
+    {
+      "name": "Pocket Foundry Folded Core",
+      "category": "FABRICATION",
+      "design_tier": "Artifact",
+      "status": "VERIFIED / CARRIED",
+      "construction": "365 days; specialist components",
+      "components": "2 t rated extradimensional anchor, ten exotic coils",
+      "output": "Rebuild portable component foundry and its dimensional storage.",
+      "limits": "Space, feedstock and energy limits remain in force."
+    },
+    {
+      "name": "D-90 Interception Frame",
+      "category": "CONSTRUCT",
+      "design_tier": "Legendary",
+      "status": "VERIFIED / PRODUCTION",
+      "construction": "90 days / full workshop",
+      "components": "Heavy actuator steel, control chip, reactor",
+      "output": "Produce one heavy frame using its complete stat block in the constructs chapter.",
+      "limits": "Active field coordination remains limited to two heavy frames."
+    },
+    {
+      "name": "R-12 Assembly Colony",
+      "category": "FABRICATION",
+      "design_tier": "Rare",
+      "status": "VERIFIED / PRODUCTION",
+      "construction": "3 days / workshop",
+      "components": "12 micro-fabrication chassis, circuit wafers",
+      "output": "Construct one autonomous assembly colony with the printed output limits.",
+      "limits": "Needs raw materials and fixed worksite."
+    },
+    {
+      "name": "Six-Drone Collective Flight",
+      "category": "CONSTRUCT",
+      "design_tier": "Very rare",
+      "status": "VERIFIED / PRODUCTION",
+      "construction": "14 days / workshop",
+      "components": "Six airframes, shielded group controller",
+      "output": "Produce one coordinated flight with the printed swarm stat block.",
+      "limits": "Flight has one group turn, not six individual turns."
+    },
+    {
+      "name": "Medical Pallet Cassette",
+      "category": "MEDICAL",
+      "design_tier": "Very rare",
+      "status": "VERIFIED / CARRIED",
+      "construction": "7 days / workshop",
+      "components": "Sterile micro-injectors and biopolymer stock",
+      "output": "Fabricate an emergency medical pallet with three one-use kits.",
+      "limits": "No reincarnation, soul restoration or maximum-HP repair."
+    },
+    {
+      "name": "M-20 Rail Battery Design",
+      "category": "INSTALLATION",
+      "design_tier": "Tier 11",
+      "status": "VERIFIED / SITE ONLY",
+      "construction": "5 years and full industrial workforce",
+      "components": "20 km accelerator, 1,000,000-kg slugs, cooling system",
+      "output": "One orbital/planetary fixed battery, ballistic 2e14 J per shot.",
+      "limits": "Requires physical site, target lock, power and six-hour recovery."
+    },
+    {
+      "name": "Planetary Sentry Net Protocol",
+      "category": "INSTALLATION",
+      "design_tier": "Tier 11",
+      "status": "VERIFIED / SITE ONLY",
+      "construction": "3 years, 96 satellites plus control",
+      "components": "Independent orbital sensors and missile platforms",
+      "output": "Operational orbital defensive network at printed detection and engagement limits.",
+      "limits": "Requires satellites and cannot stop unspecified interior portals."
+    },
+    {
+      "name": "Zero-Person Foundry Seed",
+      "category": "INSTALLATION",
+      "design_tier": "Tier 11",
+      "status": "VERIFIED / SITE ONLY",
+      "construction": "9 years plus onsite ore",
+      "components": "Reactor, mining automata and refining infrastructure",
+      "output": "Launch an autonomous industrial moon using printed throughput.",
+      "limits": "Cannot make unique exotic materials from ordinary ore."
+    },
+    {
+      "name": "Selective Disjunction Pylon Set",
+      "category": "EPIC SYSTEM",
+      "design_tier": "Tier 10",
+      "status": "VERIFIED / PACKED AT SITE",
+      "construction": "14 days and eight pylons",
+      "components": "Eight frequency-matched pylon structures",
+      "output": "Generate the specific tier-10 disjunction-grid effect after deployment.",
+      "limits": "Not present in personal carry; 4 actions placement or drones 1 minute."
+    },
+    {
+      "name": "Blueprint: Continuity Reconstruction Engine",
+      "category": "EPIC SYSTEM",
+      "design_tier": "Tier 11",
+      "status": "VERIFIED / SITE ONLY",
+      "construction": "120 days; stationary materials depot",
+      "components": "Reconstruction vats, material feed, registration markers",
+      "output": "Construct the printed local repair-and-living-heal engine.",
+      "limits": "Cannot resurrect a departed soul or erase metaphysical wounds."
+    },
+    {
+      "name": "Axiom Forge Foundation Ring",
+      "category": "EPIC SYSTEM",
+      "design_tier": "Tier 12",
+      "status": "VERIFIED / SITE ONLY",
+      "construction": "365 days",
+      "components": "Six planar foundations and variable-control modules",
+      "output": "Produce one bounded physical-law regulator at a prepared site.",
+      "limits": "No historical rewriting and no mobile version."
+    },
+    {
+      "name": "Blueprint: Cosmological Test Chamber",
+      "category": "SCIENTIFIC",
+      "design_tier": "Tier 12",
+      "status": "VERIFIED / SITE ONLY",
+      "construction": "180 days; isolated structure",
+      "components": "Containment vessel, sensor bus and remote shutoff",
+      "output": "Build a chamber with the printed measurement envelope.",
+      "limits": "A research site, not a handheld attack."
+    },
+    {
+      "name": "Tarrasque Digestive Umbrella",
+      "category": "COMMISSION",
+      "design_tier": "Artifact",
+      "status": "VERIFIED / EXTERNAL OWNERSHIP",
+      "construction": "365+ days, multiversal worksite",
+      "components": "Authentic living Tarrasque tissue, carapace, exotic containment",
+      "output": "Reproduce Solomon's umbrella functions using verified custom engineering, provided all materials exist.",
+      "limits": "Nixie does not carry Solomon's artifact or retain a remote override."
+    },
+    {
+      "name": "Artificial Planar Gate Pair",
+      "category": "TRANSPORT",
+      "design_tier": "Tier 12",
+      "status": "VERIFIED / SITE ONLY",
+      "construction": "1 year at each station",
+      "components": "Two bound fixed gate terminals, stable power and freight access",
+      "output": "Transfers cargo/creatures only between the paired stations within specified throughput.",
+      "limits": "Not a handheld Planeswalk replacement."
+    },
+    {
+      "name": "Nonmagical Parity Field Prototype",
+      "category": "RESEARCH",
+      "design_tier": "Experimental",
+      "status": "UNVERIFIED / RESEARCH",
+      "construction": "Not yet determined",
+      "components": "Unknown exotic field substrate",
+      "output": "Proposed mechanical replacement for one measured magical protection type.",
+      "limits": "No usable item or effect exists until Technological Equivalence research succeeds."
+    }
+  ],
+  "tools_proficiencies": [
+    {
+      "name": "Tinker, smith, jeweler and glassblower tools",
+      "bonus": "+33",
+      "scope": "Proficient technical work using Intelligence 40; ordinary labor still uses physical capabilities."
+    },
+    {
+      "name": "Alchemist, chemist and surgeon tools",
+      "bonus": "+33",
+      "scope": "Laboratory analysis, materials processing and instrument-guided surgical operations."
+    },
+    {
+      "name": "Machinist, precision measurement and survey tools",
+      "bonus": "+33",
+      "scope": "Calibrated instruments, construction drawings, mapping and metrology."
+    },
+    {
+      "name": "Programming, data analysis and electronic design",
+      "bonus": "+33",
+      "scope": "Engineering proficiency in compatible computing systems; unfamiliar operating logic must first be studied."
+    },
+    {
+      "name": "Arcane circuit design and artifact assay",
+      "bonus": "+33",
+      "scope": "Intelligence-based measured enchantment systems, not unrestricted innate spell knowledge."
+    }
+  ]
+}

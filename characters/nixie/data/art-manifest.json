@@ -1,0 +1,1196 @@
+[
+  {
+    "id": "lore-origin-and-chronology",
+    "name": "Origin and chronology",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-origin-and-chronology.svg"
+  },
+  {
+    "id": "lore-appearance-and-physical-measurements",
+    "name": "Appearance and physical measurements",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-appearance-and-physical-measurements.svg"
+  },
+  {
+    "id": "lore-sensory-anatomy",
+    "name": "Sensory anatomy",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-sensory-anatomy.svg"
+  },
+  {
+    "id": "lore-childhood-and-ignition",
+    "name": "Childhood and ignition",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-childhood-and-ignition.svg"
+  },
+  {
+    "id": "lore-personality-and-social-behavior",
+    "name": "Personality and social behavior",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-personality-and-social-behavior.svg"
+  },
+  {
+    "id": "lore-speech-and-everyday-habits",
+    "name": "Speech and everyday habits",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-speech-and-everyday-habits.svg"
+  },
+  {
+    "id": "lore-solomon-amiri",
+    "name": "Solomon Amiri",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-solomon-amiri.svg"
+  },
+  {
+    "id": "lore-alice-mortimer-and-paradox",
+    "name": "Alice Mortimer and Paradox",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-alice-mortimer-and-paradox.svg"
+  },
+  {
+    "id": "lore-commercial-and-scientific-practice",
+    "name": "Commercial and scientific practice",
+    "kind": "Lore",
+    "artwork": "assets/art/lore/lore-commercial-and-scientific-practice.svg"
+  },
+  {
+    "id": "rules-native-attributes-and-progression",
+    "name": "Native attributes and progression",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-native-attributes-and-progression.svg"
+  },
+  {
+    "id": "rules-recovery-and-power-accounting",
+    "name": "Recovery and power accounting",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-recovery-and-power-accounting.svg"
+  },
+  {
+    "id": "rules-authority-and-materials",
+    "name": "Authority and materials",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-authority-and-materials.svg"
+  },
+  {
+    "id": "rules-manufacturing-and-research",
+    "name": "Manufacturing and research",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-manufacturing-and-research.svg"
+  },
+  {
+    "id": "rules-artifact-interface-and-attunement",
+    "name": "Artifact interface and attunement",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-artifact-interface-and-attunement.svg"
+  },
+  {
+    "id": "rules-machine-command-and-autonomy",
+    "name": "Machine command and autonomy",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-machine-command-and-autonomy.svg"
+  },
+  {
+    "id": "rules-mana-drainage",
+    "name": "Mana drainage",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-mana-drainage.svg"
+  },
+  {
+    "id": "rules-turn-defense-and-death",
+    "name": "Turn, defense and death",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-turn-defense-and-death.svg"
+  },
+  {
+    "id": "faculties-evasion",
+    "name": "Evasion",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-evasion.svg"
+  },
+  {
+    "id": "faculties-uncanny-dodge",
+    "name": "Uncanny Dodge",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-uncanny-dodge.svg"
+  },
+  {
+    "id": "faculties-feline-agility",
+    "name": "Feline Agility",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-feline-agility.svg"
+  },
+  {
+    "id": "faculties-cunning-action",
+    "name": "Cunning Action",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-cunning-action.svg"
+  },
+  {
+    "id": "faculties-balance-and-locomotion",
+    "name": "Balance and locomotion",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-balance-and-locomotion.svg"
+  },
+  {
+    "id": "faculties-feline-perception",
+    "name": "Feline perception",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-feline-perception.svg"
+  },
+  {
+    "id": "faculties-retractable-claws",
+    "name": "Retractable claws",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-retractable-claws.svg"
+  },
+  {
+    "id": "faculties-ageless-spark",
+    "name": "Ageless spark",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-ageless-spark.svg"
+  },
+  {
+    "id": "faculties-planeswalk",
+    "name": "Planeswalk",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-planeswalk.svg"
+  },
+  {
+    "id": "faculties-dimensional-passage",
+    "name": "Dimensional Passage",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-dimensional-passage.svg"
+  },
+  {
+    "id": "faculties-spatial-metrology",
+    "name": "Spatial metrology",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-spatial-metrology.svg"
+  },
+  {
+    "id": "faculties-cross-plane-calibration",
+    "name": "Cross-Plane Calibration",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-cross-plane-calibration.svg"
+  },
+  {
+    "id": "faculties-planar-power-coupler",
+    "name": "Planar Power Coupler",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-planar-power-coupler.svg"
+  },
+  {
+    "id": "faculties-universal-scientific-mastery",
+    "name": "Universal Scientific Mastery",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-universal-scientific-mastery.svg"
+  },
+  {
+    "id": "faculties-perfect-operational-intelligence",
+    "name": "Perfect Operational Intelligence",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-perfect-operational-intelligence.svg"
+  },
+  {
+    "id": "faculties-universal-artifact-interface",
+    "name": "Universal Artifact Interface",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-universal-artifact-interface.svg"
+  },
+  {
+    "id": "faculties-tool-expertise-instant-instruments",
+    "name": "Tool Expertise & Instant Instruments",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-tool-expertise-instant-instruments.svg"
+  },
+  {
+    "id": "faculties-flash-of-genius-ascendant",
+    "name": "Flash of Genius Ascendant",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-flash-of-genius-ascendant.svg"
+  },
+  {
+    "id": "faculties-six-protected-fuses",
+    "name": "Six Protected Fuses",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-six-protected-fuses.svg"
+  },
+  {
+    "id": "faculties-modular-loadout",
+    "name": "Modular Loadout",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-modular-loadout.svg"
+  },
+  {
+    "id": "faculties-precision-reverse-engineering",
+    "name": "Precision Reverse Engineering",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-precision-reverse-engineering.svg"
+  },
+  {
+    "id": "faculties-prototype-fabrication",
+    "name": "Prototype Fabrication",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-prototype-fabrication.svg"
+  },
+  {
+    "id": "faculties-technological-equivalence",
+    "name": "Technological Equivalence",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-technological-equivalence.svg"
+  },
+  {
+    "id": "faculties-universal-synthesis",
+    "name": "Universal Synthesis",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-universal-synthesis.svg"
+  },
+  {
+    "id": "faculties-capstone-engineering",
+    "name": "Capstone Engineering",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-capstone-engineering.svg"
+  },
+  {
+    "id": "faculties-predictive-instrument-network",
+    "name": "Predictive Instrument Network",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-predictive-instrument-network.svg"
+  },
+  {
+    "id": "faculties-autonomous-threat-intercepts",
+    "name": "Autonomous Threat Intercepts",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-autonomous-threat-intercepts.svg"
+  },
+  {
+    "id": "faculties-contingent-body-reconstruction",
+    "name": "Contingent Body Reconstruction",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-contingent-body-reconstruction.svg"
+  },
+  {
+    "id": "faculties-integrated-generator-and-spark-interface",
+    "name": "Integrated Generator and Spark Interface",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-integrated-generator-and-spark-interface.svg"
+  },
+  {
+    "id": "faculties-programmable-instrument-matrix",
+    "name": "Programmable Instrument Matrix",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-programmable-instrument-matrix.svg"
+  },
+  {
+    "id": "gear-softshell-coat",
+    "name": "Softshell Coat",
+    "kind": "Gear",
+    "artwork": "assets/art/gear/gear-softshell-coat.svg"
+  },
+  {
+    "id": "gear-vector-dial",
+    "name": "Vector Dial",
+    "kind": "Gear",
+    "artwork": "assets/art/gear/gear-vector-dial.svg"
+  },
+  {
+    "id": "gear-nacre-probe",
+    "name": "Nacre Probe",
+    "kind": "Gear",
+    "artwork": "assets/art/gear/gear-nacre-probe.svg"
+  },
+  {
+    "id": "gear-pocket-foundry",
+    "name": "Pocket Foundry",
+    "kind": "Gear",
+    "artwork": "assets/art/gear/gear-pocket-foundry.svg"
+  },
+  {
+    "id": "gear-magnetic-arc-cutter",
+    "name": "Magnetic Arc Cutter",
+    "kind": "Gear",
+    "artwork": "assets/art/gear/gear-magnetic-arc-cutter.svg"
+  },
+  {
+    "id": "gear-emergency-medical-pallet",
+    "name": "Emergency Medical Pallet",
+    "kind": "Gear",
+    "artwork": "assets/art/gear/gear-emergency-medical-pallet.svg"
+  },
+  {
+    "id": "gear-experimental-data-vault",
+    "name": "Experimental Data Vault",
+    "kind": "Gear",
+    "artwork": "assets/art/gear/gear-experimental-data-vault.svg"
+  },
+  {
+    "id": "machines-b-4-bulwark-frame",
+    "name": "B-4 Bulwark Frame",
+    "kind": "Machines",
+    "artwork": "assets/art/machines/machines-b-4-bulwark-frame.svg"
+  },
+  {
+    "id": "machines-p-7-survey-intervention-frame",
+    "name": "P-7 Survey & Intervention Frame",
+    "kind": "Machines",
+    "artwork": "assets/art/machines/machines-p-7-survey-intervention-frame.svg"
+  },
+  {
+    "id": "machines-six-needle-drones-flight-09",
+    "name": "Six Needle Drones / Flight 09",
+    "kind": "Machines",
+    "artwork": "assets/art/machines/machines-six-needle-drones-flight-09.svg"
+  },
+  {
+    "id": "machines-assembly-colony-r-12",
+    "name": "Assembly Colony R-12",
+    "kind": "Machines",
+    "artwork": "assets/art/machines/machines-assembly-colony-r-12.svg"
+  },
+  {
+    "id": "workshop-systems-causal-diagnostic-array",
+    "name": "Causal Diagnostic Array",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-causal-diagnostic-array.svg"
+  },
+  {
+    "id": "workshop-systems-matter-compiler-field-unit",
+    "name": "Matter Compiler: Field Unit",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-matter-compiler-field-unit.svg"
+  },
+  {
+    "id": "workshop-systems-selective-disjunction-grid",
+    "name": "Selective Disjunction Grid",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-selective-disjunction-grid.svg"
+  },
+  {
+    "id": "workshop-systems-continuity-reconstruction-engine",
+    "name": "Continuity Reconstruction Engine",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-continuity-reconstruction-engine.svg"
+  },
+  {
+    "id": "workshop-systems-planetary-sentry-charter",
+    "name": "Planetary Sentry Charter",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-planetary-sentry-charter.svg"
+  },
+  {
+    "id": "workshop-systems-autonomous-world-foundry",
+    "name": "Autonomous World Foundry",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-autonomous-world-foundry.svg"
+  },
+  {
+    "id": "workshop-systems-axiom-forge",
+    "name": "Axiom Forge",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-axiom-forge.svg"
+  },
+  {
+    "id": "workshop-systems-cosmological-test-chamber",
+    "name": "Cosmological Test Chamber",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-cosmological-test-chamber.svg"
+  },
+  {
+    "id": "workshop-systems-interplanar-supply-constellation",
+    "name": "Interplanar Supply Constellation",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-interplanar-supply-constellation.svg"
+  },
+  {
+    "id": "workshop-systems-m-20-mountain-rail-battery",
+    "name": "M-20 Mountain Rail Battery",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-m-20-mountain-rail-battery.svg"
+  },
+  {
+    "id": "workshop-systems-planetary-sentry-net",
+    "name": "Planetary Sentry Net",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-planetary-sentry-net.svg"
+  },
+  {
+    "id": "workshop-systems-zero-person-industrial-moon",
+    "name": "Zero-Person Industrial Moon",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-zero-person-industrial-moon.svg"
+  },
+  {
+    "id": "workshop-the-workshop",
+    "name": "The Workshop",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-the-workshop.svg"
+  },
+  {
+    "id": "workshop-physical-constants-and-experiments",
+    "name": "Physical constants and experiments",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-physical-constants-and-experiments.svg"
+  },
+  {
+    "id": "workshop-astronomical-inventory",
+    "name": "Astronomical inventory",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-astronomical-inventory.svg"
+  },
+  {
+    "id": "workshop-energy-economy",
+    "name": "Energy economy",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-energy-economy.svg"
+  },
+  {
+    "id": "workshop-mana-extraction-and-storage",
+    "name": "Mana extraction and storage",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-mana-extraction-and-storage.svg"
+  },
+  {
+    "id": "workshop-universe-construction-apparatus",
+    "name": "Universe construction apparatus",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-universe-construction-apparatus.svg"
+  },
+  {
+    "id": "workshop-primary-research-enclave",
+    "name": "Primary research enclave",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-primary-research-enclave.svg"
+  },
+  {
+    "id": "workshop-research-archives-and-logistics",
+    "name": "Research archives and logistics",
+    "kind": "Workshop",
+    "artwork": "assets/art/workshop/workshop-research-archives-and-logistics.svg"
+  },
+  {
+    "id": "engineering-catalogue-precision-mending-fixture",
+    "name": "Precision Mending Fixture",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-precision-mending-fixture.svg"
+  },
+  {
+    "id": "engineering-catalogue-diagnostic-pulse-scanner",
+    "name": "Diagnostic Pulse Scanner",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-diagnostic-pulse-scanner.svg"
+  },
+  {
+    "id": "engineering-catalogue-telekinetic-fixture",
+    "name": "Telekinetic Fixture",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-telekinetic-fixture.svg"
+  },
+  {
+    "id": "engineering-catalogue-index-mark-tagger",
+    "name": "Index Mark Tagger",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-index-mark-tagger.svg"
+  },
+  {
+    "id": "engineering-catalogue-mana-spectrum-detector",
+    "name": "Mana Spectrum Detector",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-mana-spectrum-detector.svg"
+  },
+  {
+    "id": "engineering-catalogue-artifact-assay",
+    "name": "Artifact Assay",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-artifact-assay.svg"
+  },
+  {
+    "id": "engineering-catalogue-elemental-absorption-module",
+    "name": "Elemental Absorption Module",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-elemental-absorption-module.svg"
+  },
+  {
+    "id": "engineering-catalogue-descent-regulator",
+    "name": "Descent Regulator",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-descent-regulator.svg"
+  },
+  {
+    "id": "engineering-catalogue-performance-assist-module",
+    "name": "Performance Assist Module",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-performance-assist-module.svg"
+  },
+  {
+    "id": "engineering-catalogue-object-locator",
+    "name": "Object Locator",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-object-locator.svg"
+  },
+  {
+    "id": "engineering-catalogue-induction-heater",
+    "name": "Induction Heater",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-induction-heater.svg"
+  },
+  {
+    "id": "engineering-catalogue-enchantment-disassembly-unit",
+    "name": "Enchantment Disassembly Unit",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-enchantment-disassembly-unit.svg"
+  },
+  {
+    "id": "engineering-catalogue-construction-interference-emitter",
+    "name": "Construction Interference Emitter",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-construction-interference-emitter.svg"
+  },
+  {
+    "id": "engineering-catalogue-miniature-service-unit",
+    "name": "Miniature Service Unit",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-miniature-service-unit.svg"
+  },
+  {
+    "id": "engineering-catalogue-matter-fabricator",
+    "name": "Matter Fabricator",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-matter-fabricator.svg"
+  },
+  {
+    "id": "engineering-catalogue-reconnaissance-eye",
+    "name": "Reconnaissance Eye",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-reconnaissance-eye.svg"
+  },
+  {
+    "id": "engineering-catalogue-short-range-translation-gate",
+    "name": "Short-Range Translation Gate",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-short-range-translation-gate.svg"
+  },
+  {
+    "id": "engineering-catalogue-force-wall-projector",
+    "name": "Force Wall Projector",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-force-wall-projector.svg"
+  },
+  {
+    "id": "engineering-catalogue-temporary-matter-assembly",
+    "name": "Temporary Matter Assembly",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-temporary-matter-assembly.svg"
+  },
+  {
+    "id": "engineering-catalogue-reality-imaging-module",
+    "name": "Reality Imaging Module",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-reality-imaging-module.svg"
+  },
+  {
+    "id": "engineering-catalogue-conditional-trigger-circuit",
+    "name": "Conditional Trigger Circuit",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-conditional-trigger-circuit.svg"
+  },
+  {
+    "id": "engineering-catalogue-long-range-translation-gate",
+    "name": "Long-Range Translation Gate",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-long-range-translation-gate.svg"
+  },
+  {
+    "id": "engineering-catalogue-intrusion-alarm",
+    "name": "Intrusion Alarm",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-intrusion-alarm.svg"
+  },
+  {
+    "id": "engineering-catalogue-language-decoder",
+    "name": "Language Decoder",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-language-decoder.svg"
+  },
+  {
+    "id": "engineering-catalogue-impulse-shield",
+    "name": "Impulse Shield",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-impulse-shield.svg"
+  },
+  {
+    "id": "engineering-catalogue-unseen-service-manipulator",
+    "name": "Unseen Service Manipulator",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-unseen-service-manipulator.svg"
+  },
+  {
+    "id": "engineering-catalogue-levitation-platform",
+    "name": "Levitation Platform",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-levitation-platform.svg"
+  },
+  {
+    "id": "engineering-catalogue-invisible-spectrum-imager",
+    "name": "Invisible Spectrum Imager",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-invisible-spectrum-imager.svg"
+  },
+  {
+    "id": "engineering-catalogue-recorded-message-emitter",
+    "name": "Recorded Message Emitter",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-recorded-message-emitter.svg"
+  },
+  {
+    "id": "engineering-catalogue-flight-harness",
+    "name": "Flight Harness",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-flight-harness.svg"
+  },
+  {
+    "id": "engineering-catalogue-remote-message-transmitter",
+    "name": "Remote Message Transmitter",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-remote-message-transmitter.svg"
+  },
+  {
+    "id": "engineering-catalogue-signature-suppression-module",
+    "name": "Signature Suppression Module",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-signature-suppression-module.svg"
+  },
+  {
+    "id": "engineering-catalogue-isolated-room-field",
+    "name": "Isolated Room Field",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-isolated-room-field.svg"
+  },
+  {
+    "id": "engineering-catalogue-stone-restructuring-tool",
+    "name": "Stone Restructuring Tool",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-stone-restructuring-tool.svg"
+  },
+  {
+    "id": "engineering-catalogue-temporary-passage-cutter",
+    "name": "Temporary Passage Cutter",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-temporary-passage-cutter.svg"
+  },
+  {
+    "id": "engineering-catalogue-archive-query-terminal",
+    "name": "Archive Query Terminal",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-archive-query-terminal.svg"
+  },
+  {
+    "id": "engineering-catalogue-interference-dome",
+    "name": "Interference Dome",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-interference-dome.svg"
+  },
+  {
+    "id": "engineering-catalogue-programmed-image-projector",
+    "name": "Programmed Image Projector",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-programmed-image-projector.svg"
+  },
+  {
+    "id": "engineering-catalogue-phase-traversal-harness",
+    "name": "Phase Traversal Harness",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-phase-traversal-harness.svg"
+  },
+  {
+    "id": "engineering-catalogue-preservation-and-concealment-pod",
+    "name": "Preservation and Concealment Pod",
+    "kind": "Engineering catalogue",
+    "artwork": "assets/art/engineering-catalogue/engineering-catalogue-preservation-and-concealment-pod.svg"
+  },
+  {
+    "id": "modules-enhanced-weapon-ii",
+    "name": "Enhanced Weapon II",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-enhanced-weapon-ii.svg"
+  },
+  {
+    "id": "modules-enhanced-defense-ii",
+    "name": "Enhanced Defense II",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-enhanced-defense-ii.svg"
+  },
+  {
+    "id": "modules-repulsion-shield",
+    "name": "Repulsion Shield",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-repulsion-shield.svg"
+  },
+  {
+    "id": "modules-returning-weapon",
+    "name": "Returning Weapon",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-returning-weapon.svg"
+  },
+  {
+    "id": "modules-repeating-shot",
+    "name": "Repeating Shot",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-repeating-shot.svg"
+  },
+  {
+    "id": "modules-cognition-lattice",
+    "name": "Cognition Lattice",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-cognition-lattice.svg"
+  },
+  {
+    "id": "modules-precision-servo",
+    "name": "Precision Servo",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-precision-servo.svg"
+  },
+  {
+    "id": "modules-surveyor-monocle",
+    "name": "Surveyor Monocle",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-surveyor-monocle.svg"
+  },
+  {
+    "id": "modules-vacuum-seal-harness",
+    "name": "Vacuum-Seal Harness",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-vacuum-seal-harness.svg"
+  },
+  {
+    "id": "modules-repair-thread",
+    "name": "Repair Thread",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-repair-thread.svg"
+  },
+  {
+    "id": "modules-packet-transmitter",
+    "name": "Packet Transmitter",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-packet-transmitter.svg"
+  },
+  {
+    "id": "modules-folded-storage-satchel",
+    "name": "Folded Storage Satchel",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-folded-storage-satchel.svg"
+  },
+  {
+    "id": "modules-isolated-charge-cell",
+    "name": "Isolated Charge Cell",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-isolated-charge-cell.svg"
+  },
+  {
+    "id": "modules-anticorrosion-worksurface",
+    "name": "Anticorrosion Worksurface",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-anticorrosion-worksurface.svg"
+  },
+  {
+    "id": "modules-autonomous-tripod",
+    "name": "Autonomous Tripod",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-autonomous-tripod.svg"
+  },
+  {
+    "id": "modules-porter-frame",
+    "name": "Porter Frame",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-porter-frame.svg"
+  },
+  {
+    "id": "modules-triage-cuff",
+    "name": "Triage Cuff",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-triage-cuff.svg"
+  },
+  {
+    "id": "modules-static-grounding",
+    "name": "Static Grounding",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-static-grounding.svg"
+  },
+  {
+    "id": "modules-thermal-sink",
+    "name": "Thermal Sink",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-thermal-sink.svg"
+  },
+  {
+    "id": "modules-extended-spell-lens",
+    "name": "Extended Spell Lens",
+    "kind": "Modules",
+    "artwork": "assets/art/modules/modules-extended-spell-lens.svg"
+  },
+  {
+    "id": "blueprint-register-vector-dial-standard-needle-assembly",
+    "name": "Vector Dial: Standard Needle Assembly",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-vector-dial-standard-needle-assembly.svg"
+  },
+  {
+    "id": "blueprint-register-softshell-intercept-laminate",
+    "name": "Softshell Intercept Laminate",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-softshell-intercept-laminate.svg"
+  },
+  {
+    "id": "blueprint-register-nacre-multispectral-scanner",
+    "name": "Nacre Multispectral Scanner",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-nacre-multispectral-scanner.svg"
+  },
+  {
+    "id": "blueprint-register-pocket-foundry-folded-core",
+    "name": "Pocket Foundry Folded Core",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-pocket-foundry-folded-core.svg"
+  },
+  {
+    "id": "blueprint-register-d-90-interception-frame",
+    "name": "D-90 Interception Frame",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-d-90-interception-frame.svg"
+  },
+  {
+    "id": "blueprint-register-r-12-assembly-colony",
+    "name": "R-12 Assembly Colony",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-r-12-assembly-colony.svg"
+  },
+  {
+    "id": "blueprint-register-six-drone-collective-flight",
+    "name": "Six-Drone Collective Flight",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-six-drone-collective-flight.svg"
+  },
+  {
+    "id": "blueprint-register-medical-pallet-cassette",
+    "name": "Medical Pallet Cassette",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-medical-pallet-cassette.svg"
+  },
+  {
+    "id": "blueprint-register-m-20-rail-battery-design",
+    "name": "M-20 Rail Battery Design",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-m-20-rail-battery-design.svg"
+  },
+  {
+    "id": "blueprint-register-planetary-sentry-net-protocol",
+    "name": "Planetary Sentry Net Protocol",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-planetary-sentry-net-protocol.svg"
+  },
+  {
+    "id": "blueprint-register-zero-person-foundry-seed",
+    "name": "Zero-Person Foundry Seed",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-zero-person-foundry-seed.svg"
+  },
+  {
+    "id": "blueprint-register-selective-disjunction-pylon-set",
+    "name": "Selective Disjunction Pylon Set",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-selective-disjunction-pylon-set.svg"
+  },
+  {
+    "id": "blueprint-register-blueprint-continuity-reconstruction-engine",
+    "name": "Blueprint: Continuity Reconstruction Engine",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-blueprint-continuity-reconstruction-engine.svg"
+  },
+  {
+    "id": "blueprint-register-axiom-forge-foundation-ring",
+    "name": "Axiom Forge Foundation Ring",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-axiom-forge-foundation-ring.svg"
+  },
+  {
+    "id": "blueprint-register-blueprint-cosmological-test-chamber",
+    "name": "Blueprint: Cosmological Test Chamber",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-blueprint-cosmological-test-chamber.svg"
+  },
+  {
+    "id": "blueprint-register-tarrasque-digestive-umbrella",
+    "name": "Tarrasque Digestive Umbrella",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-tarrasque-digestive-umbrella.svg"
+  },
+  {
+    "id": "blueprint-register-artificial-planar-gate-pair",
+    "name": "Artificial Planar Gate Pair",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-artificial-planar-gate-pair.svg"
+  },
+  {
+    "id": "blueprint-register-nonmagical-parity-field-prototype",
+    "name": "Nonmagical Parity Field Prototype",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-nonmagical-parity-field-prototype.svg"
+  },
+  {
+    "id": "carry-manifest-softshell-and-exclusion-array",
+    "name": "Softshell and exclusion array",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-softshell-and-exclusion-array.svg"
+  },
+  {
+    "id": "carry-manifest-nacre-spectacles-and-probe",
+    "name": "Nacre spectacles and probe",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-nacre-spectacles-and-probe.svg"
+  },
+  {
+    "id": "carry-manifest-vector-dial-rail-accelerator",
+    "name": "Vector Dial rail accelerator",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-vector-dial-rail-accelerator.svg"
+  },
+  {
+    "id": "carry-manifest-magnetic-arc-cutter",
+    "name": "Magnetic arc cutter",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-magnetic-arc-cutter.svg"
+  },
+  {
+    "id": "carry-manifest-pocket-foundry-index-case",
+    "name": "Pocket Foundry Index Case",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-pocket-foundry-index-case.svg"
+  },
+  {
+    "id": "carry-manifest-experimental-data-vault",
+    "name": "Experimental data vault",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-experimental-data-vault.svg"
+  },
+  {
+    "id": "carry-manifest-emergency-medical-pallet",
+    "name": "Emergency medical pallet",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-emergency-medical-pallet.svg"
+  },
+  {
+    "id": "carry-manifest-sterile-medical-kits",
+    "name": "Sterile medical kits",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-sterile-medical-kits.svg"
+  },
+  {
+    "id": "carry-manifest-tungsten-needle-cartridges",
+    "name": "Tungsten needle cartridges",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-tungsten-needle-cartridges.svg"
+  },
+  {
+    "id": "carry-manifest-arc-cutter-consumables",
+    "name": "Arc-cutter consumables",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-arc-cutter-consumables.svg"
+  },
+  {
+    "id": "carry-manifest-protected-fuse-modules",
+    "name": "Protected fuse modules",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-protected-fuse-modules.svg"
+  },
+  {
+    "id": "carry-manifest-encrypted-heavy-frame-transponders",
+    "name": "Encrypted heavy-frame transponders",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-encrypted-heavy-frame-transponders.svg"
+  },
+  {
+    "id": "carry-manifest-collective-drone-flight-transponder",
+    "name": "Collective drone flight transponder",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-collective-drone-flight-transponder.svg"
+  },
+  {
+    "id": "carry-manifest-field-satchel-left-strap",
+    "name": "Field satchel, left strap",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-field-satchel-left-strap.svg"
+  },
+  {
+    "id": "carry-manifest-plain-titanium-backup-knife",
+    "name": "Plain titanium backup knife",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-plain-titanium-backup-knife.svg"
+  },
+  {
+    "id": "carry-manifest-plain-ceramic-neural-band",
+    "name": "Plain ceramic neural band",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-plain-ceramic-neural-band.svg"
+  },
+  {
+    "id": "carry-manifest-left-hand-inspection-glove",
+    "name": "Left-hand inspection glove",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-left-hand-inspection-glove.svg"
+  },
+  {
+    "id": "carry-manifest-folded-guest-pressure-harness",
+    "name": "Folded guest pressure harness",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-folded-guest-pressure-harness.svg"
+  },
+  {
+    "id": "carry-manifest-grey-repair-clamp",
+    "name": "Grey repair clamp",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-grey-repair-clamp.svg"
+  },
+  {
+    "id": "carry-manifest-spare-metal-transmitter",
+    "name": "Spare metal transmitter",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-spare-metal-transmitter.svg"
+  },
+  {
+    "id": "carry-manifest-square-reserve-cell",
+    "name": "Square reserve cell",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-square-reserve-cell.svg"
+  },
+  {
+    "id": "carry-manifest-folded-instrument-tray",
+    "name": "Folded instrument tray",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-folded-instrument-tray.svg"
+  },
+  {
+    "id": "carry-manifest-collapsible-survey-tripod",
+    "name": "Collapsible survey tripod",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-collapsible-survey-tripod.svg"
+  },
+  {
+    "id": "carry-manifest-common-metal-powder",
+    "name": "Common metal powder",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-common-metal-powder.svg"
+  },
+  {
+    "id": "carry-manifest-exotic-microcomponent-stock",
+    "name": "Exotic microcomponent stock",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-exotic-microcomponent-stock.svg"
+  },
+  {
+    "id": "carry-manifest-polymer-feedstock",
+    "name": "Polymer feedstock",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-polymer-feedstock.svg"
+  },
+  {
+    "id": "carry-manifest-biological-sample-vials",
+    "name": "Biological sample vials",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-biological-sample-vials.svg"
+  },
+  {
+    "id": "carry-manifest-ceramic-tea-cup-and-hair-tie",
+    "name": "Ceramic tea cup and hair tie",
+    "kind": "Carry manifest",
+    "artwork": "assets/art/carry-manifest/carry-manifest-ceramic-tea-cup-and-hair-tie.svg"
+  },
+  {
+    "id": "faculties-tinker-smith-jeweler-and-glassblower-tools",
+    "name": "Tinker, smith, jeweler and glassblower tools",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-tinker-smith-jeweler-and-glassblower-tools.svg"
+  },
+  {
+    "id": "faculties-alchemist-chemist-and-surgeon-tools",
+    "name": "Alchemist, chemist and surgeon tools",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-alchemist-chemist-and-surgeon-tools.svg"
+  },
+  {
+    "id": "faculties-machinist-precision-measurement-and-survey-tools",
+    "name": "Machinist, precision measurement and survey tools",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-machinist-precision-measurement-and-survey-tools.svg"
+  },
+  {
+    "id": "faculties-programming-data-analysis-and-electronic-design",
+    "name": "Programming, data analysis and electronic design",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-programming-data-analysis-and-electronic-design.svg"
+  },
+  {
+    "id": "faculties-arcane-circuit-design-and-artifact-assay",
+    "name": "Arcane circuit design and artifact assay",
+    "kind": "Faculties",
+    "artwork": "assets/art/faculties/faculties-arcane-circuit-design-and-artifact-assay.svg"
+  },
+  {
+    "id": "rules-skills-and-expertise",
+    "name": "Skills and expertise",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-skills-and-expertise.svg"
+  },
+  {
+    "id": "rules-legacy-migration",
+    "name": "Legacy migration",
+    "kind": "Rules",
+    "artwork": "assets/art/rules/rules-legacy-migration.svg"
+  },
+  {
+    "id": "workshop-systems-phase-caliper",
+    "name": "Phase Caliper",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-phase-caliper.svg"
+  },
+  {
+    "id": "workshop-systems-boundary-jig",
+    "name": "Boundary Jig",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-boundary-jig.svg"
+  },
+  {
+    "id": "workshop-systems-parallax-relay",
+    "name": "Parallax Relay",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-parallax-relay.svg"
+  },
+  {
+    "id": "workshop-systems-sample-casket",
+    "name": "Sample Casket",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-sample-casket.svg"
+  },
+  {
+    "id": "workshop-systems-closed-loop-reservoir",
+    "name": "Closed-Loop Reservoir",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-closed-loop-reservoir.svg"
+  },
+  {
+    "id": "workshop-systems-adaptive-tissue-vat",
+    "name": "Adaptive Tissue Vat",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-adaptive-tissue-vat.svg"
+  },
+  {
+    "id": "workshop-systems-capstone-testing-bays",
+    "name": "Capstone testing bays",
+    "kind": "Workshop systems",
+    "artwork": "assets/art/workshop-systems/workshop-systems-capstone-testing-bays.svg"
+  },
+  {
+    "id": "blueprint-register-workshop-cosmological-specification",
+    "name": "Workshop cosmological specification",
+    "kind": "Blueprint register",
+    "artwork": "assets/art/blueprint-register/blueprint-register-workshop-cosmological-specification.svg"
+  }
+]

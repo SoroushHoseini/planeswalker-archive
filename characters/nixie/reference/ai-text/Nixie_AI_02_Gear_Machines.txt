@@ -1,0 +1,765 @@
+NIXIE KLINE — UNIVERSAL ARCHITECT / V1.0
+Canonical: data/catalog.json. Legacy records inactive. Working design values:
+{
+  "name": "Nixie Kline",
+  "title": "Universal Architect",
+  "version": "1.0",
+  "origin": "Feline humanoid home universe; native name and coordinates not yet established",
+  "species": "Feline humanoid; congenital albinism",
+  "class_levels": "Artificer 20 / Planeswalker 10",
+  "level": 30,
+  "age": 18000,
+  "ignition_age": 30,
+  "spark_age": 17970,
+  "personal_experience_years": 17970,
+  "height_cm": 259.08,
+  "weight_kg": 125,
+  "body_fat_percent": [
+    10,
+    12
+  ],
+  "tail_cm": 305,
+  "ear_cm": 25.4,
+  "attributes": {
+    "STR": 20,
+    "DEX": 32,
+    "CON": 24,
+    "INT": 40,
+    "WIS": 26,
+    "CHA": 18
+  },
+  "proficiency": 9,
+  "base_hp": 243,
+  "spark_hp": 8985,
+  "hp": 9228,
+  "base_mana": 0,
+  "spark_mana": 8985,
+  "mana": 8985,
+  "usual_accessible_mana": 0,
+  "pp": 182,
+  "independent_spell_count": 0,
+  "operator_attack": 33,
+  "operator_dc": 41,
+  "unassisted_ac": 21,
+  "coat_ac": 42,
+  "integrity": 20000,
+  "initiative": 20,
+  "networked_initiative": 24,
+  "walking_ft": 90,
+  "climbing_ft": 90,
+  "actions": 1,
+  "bonus_actions": 1,
+  "reactions": 1,
+  "personal_concentration": 0,
+  "legendary_resilience": 3,
+  "death_contingency": 1,
+  "major_attunements": 6,
+  "lesser_bonds": 12
+}
+
+SECTION: Gear
+ENTRY: Softshell Coat
+ID: gear-softshell-coat
+Authority: T13
+White lab coat, flexible unarmored appearance, charcoal researchwear, tail slit and ear-friendly collar. Integrated Personal Exclusion Array; 42 equipped AC replaces 21 unassisted; 20,000 integrity before HP; repair at supplied bench with appropriate material (100 HP per 25 kg ordinary compatible stock for standard repairs, exotic layers require matching feedstock). Powered flight/hover 240 ft, environmental shielding, adjustable opacity, UV/brightness filters, temperature regulation, self-repair and utility storage. Three automatic intercepts per ordinary round, 4d10+15 reduction per eligible hit; no personal reaction. T13 spatial exclusion only for the actual field, no blanket T13 durability. Action 6 charges for one-minute exclusion mode: relevant T12 or below physical/spatial intrusion into personal 5-ft envelope denied, T13+ contest. Does not negate already-present effects or bypass original identity gates. Six fuses independently tracked. Ultimate (1/LR): Emergency Isolation, no action on qualifying hit; one-round T13 exclusion centered on self, prevents eligible intrusion, no outgoing attacks through envelope, relevant peer contests. Can lower field voluntarily. No free reset of integrity.
+
+======================================================================
+SECTION: Gear
+ENTRY: Vector Dial
+ID: gear-vector-dial
+Authority: T12/T13
+Compact elbow-mounted linear accelerator. Two strikes per Attack action; normal needle +27 (INT +15, PB +9, enhancement +3), 4d10+18 piercing, 600/1,200 ft, 1 charge and 0.2 kg tungsten needle per shot, 60 carried. Ordinary kinetic projectile not T13. Device AC23 HP120 legacy housing. T12 characterized penetration round: +36 operator attack, 20d12+18 piercing, 2 charges and one specialist cartridge; contest actual T12 material protection. T13 special ammunition only when independently stocked with genuine multiversal substrate, +36, max(40d12,10% pre-hit maximum HP) piercing, 4 charges per shot; domain spatial penetration, T13+ contest; no soul/spark attack. Proposed six T12 and two T13 cartridges in ordinary reserve; replenish by manufacture not rest. Ultimate 1/LR: synchronized burst, action, up to six carried compatible rounds at separate targets/one target, pay each ammunition and charge; no additional ordinary attacks during activation.
+
+======================================================================
+SECTION: Gear
+ENTRY: Nacre Probe
+ID: gear-nacre-probe
+Authority: T13
+Worn optical probe with spectacles and sensor overlay; continuous 30 W legacy low-power mode, integrated reactor. Unobstructed known EM/gravity/mana signatures 1 mile; scan exposed material up to 30 ft, composition precision 0.01% mass fraction in 1-cm sample, 10,000 tagged signals simultaneously. Active spatial tomography and comparison of observed universe signatures, T13 only for calibrated multiversal interface; no opaque superior concealment, automatic omniscience or reading sealed spark contents. +10 instrument assistance on applicable technical checks, no stacking full lab bonus. Action 2 charges: diagnostic of one accessible mechanism, resolve applicable authority and evidence; three successful distinct scans may identify characterized bypass category. Ultimate 1/LR: full-spectrum acquisition, 1 minute, six simultaneously observed channels with recorded data, not perfect precognition. Device AC18 HP80 legacy optical housing.
+
+======================================================================
+SECTION: Gear
+ENTRY: Pocket Foundry
+ID: gear-pocket-foundry
+Authority: T13
+Plain metal carried case with authorized access to independently anchored workshop. Legacy local transfer bins hold 2 metric tons, four assembly benches, 100 kg mundane parts per ten minutes, 0.1-mm or better known tolerances. 10 kW idle, 2 MW fabricating, site feed or 5 field charges/hour. Full archive workshop manufacture follows current material/time rules. T13 anchor/channel specifically applicable, no bypass of hard gates, no direct entry if disconnected. AC24 HP500 for deployed local housing. No infinite stock or instant new artifact. Ultimate 1/LR: emergency replacement, one action to retrieve one actually prefabricated compatible carried-size spare from registered accessible storage, consumes stock; does not manufacture on activation.
+
+======================================================================
+SECTION: Gear
+ENTRY: Magnetic Arc Cutter
+ID: gear-magnetic-arc-cutter
+Authority: T12
+Industrial precision plasma/field cutter, 5-ft reach, one charge and one of 30 cutting cartridges per cut. Slices 50 cm ordinary steel plate per action when accessible; 0.1-mm fine cut mode at bench. T12 characterized materials require eligible mechanism/contest, no arbitrary cutting of artifacts. Emergency melee +26 conventional (INT +15 PB9 enhancement2), 4d10+17 thermal/slashing proposed; not blanket T12 offense. AC22 HP100 device. Ultimate 1/LR: stabilized disassembly, one minute against one accessible characterized component, precision authority contest, never automatic destruction of distributed identity.
+
+======================================================================
+SECTION: Gear
+ENTRY: Emergency Medical Pallet
+ID: gear-emergency-medical-pallet
+Authority: T13
+Microfluidic stabilizer, biological reconstruction and nanomachines, three sterile kits; 4 charges + kit per activation. Legacy immediate stabilization and 60 HP restored, ends poisoned/paralyzed/stunned if actual biological cause accessible. Action on adjacent living ally or automatic on Nixie dropping to 0 HP before actual death, one kit; does not override soul/spark extinction. T13 reconstruction mode at registered station restores missing physical anatomy using actual template, material and accessible continuity, 10 minutes per major reconstruction. Separate contingency handles actual death. Device AC24 HP150. Ultimate 1/LR: critical repair, action, restore up to 25% permanent maximum HP of one accessible registered living target and one major reconstructible injury, consumes kit and 8 charges; no refill PP or max HP reduction bypass.
+
+======================================================================
+SECTION: Gear
+ENTRY: Experimental Data Vault
+ID: gear-experimental-data-vault
+Authority: T13
+10 PB local storage, 0.5 kW, encrypted local connection up to 1,000 miles; authenticated multiversal archive terminal through fixed T13 channel, independently stored backups. Complete verified designs, measurement logs, material inventories and daily memory records. Does not turn a stored mind into original soul or supply observations of unknown worlds. AC30 HP500 local secure housing. Ultimate 1/LR: archive restoration of one actually backed-up corrupted local dataset, one minute, no recovery of never-recorded information or secret identity contents.
+
+======================================================================
+SECTION: Machines
+ENTRY: B-4 Bulwark Frame
+ID: machines-b-4-bulwark-frame
+Authority: T12 interface
+Current field lineage: 5,200 HP, AC38, STR32 DEX14 CON34 INT10 WIS16 CHA4, PB+9; movement 90 ft, +25 two 12d12+11 strikes/action, 24 combat-minutes. Reaction interpose within 15 ft and absorb up to 1,000 damage, equal HP loss; 40-ton carry baseline. T12 armor interface only. 2-hour powered recharge, repairs with materials.
+
+Legacy verified subsystem baseline: Reaction once/round: interpose adjacent ally within 15 ft; absorb up to 100 damage from triggering attack, frame loses equal HP. Can carry 40 metric tons within balance limits.
+Each unit has independent power, actual local access and orders; no ownership cap.
+
+======================================================================
+SECTION: Machines
+ENTRY: P-7 Survey & Intervention Frame
+ID: machines-p-7-survey-intervention-frame
+Authority: T12 interface
+Current field lineage: 2,900 HP, AC35, STR24 DEX26 CON28 INT18 WIS22 CHA4, PB+9; walk/climb90 ft, flight120 ft, +17 two 8d12+8 strikes/action; 30 mission-hours, 4-hour recharge. Action repair nearby construct within10 ft 6d10+20 legacy or 300 HP with compatible modern kit, 3 uses per service; isolate 20 L sample. T12 analytical/repair interface only.
+
+Legacy verified subsystem baseline: Action: field-repair a construct within 10 ft by 6d10+20 HP, 3 times/long rest. Can take 20-litre biological samples and isolate them under vacuum.
+Each unit has independent power, actual local access and orders; no ownership cap.
+
+======================================================================
+SECTION: Machines
+ENTRY: Six Needle Drones / Flight 09
+ID: machines-six-needle-drones-flight-09
+Authority: T12 interface
+Six physically separate drones, shared controller one turn, 150 HP each, AC30, fly180 ft, total six +18 needle attacks 3d10+6 each per flight action; 2 combat hours, 30-minute recharge. Instead designate three observed enemies within300 ft for optical tracking until next round, no opaque/superior concealment. Loss of a drone removes its attack; no free replacements.
+
+Legacy verified subsystem baseline: Action instead of volley: designate up to three enemies within 300 ft, each loses invisibility to Nixie's nonmagical optical tracker until end of next round if not behind total cover.
+Each unit has independent power, actual local access and orders; no ownership cap.
+
+======================================================================
+SECTION: Machines
+ENTRY: Assembly Colony R-12
+ID: machines-assembly-colony-r-12
+Authority: T12 interface
+Colony treated as one autonomous mobile assembly platform, 2,000 HP AC30 speed60 ft, no offensive role; 8-hour service cycle, station recharge. Repairs 500 HP/hour with actual feedstock, assembles 100 kg precision components/hour. T12 material alignment on compatible components, not universal regeneration or independent artifact research.
+
+Legacy verified subsystem baseline: Repair structures or unattended machinery at up to 500 HP per hour with raw materials, or assemble 100 kg precision components per hour.
+Each unit has independent power, actual local access and orders; no ownership cap.
+
+======================================================================
+SECTION: Modules
+ENTRY: Enhanced Weapon II
+ID: modules-enhanced-weapon-ii
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Weapon gains +2 to attack and damage rolls; attacks count as magical when needed. Does not alter number of attacks.
+tier: Infusion
+eligible host: One nonmagical weapon
+activation: Passive on hit
+range: Weapon reach/range
+recharge: Persistent until infusion ends
+limits: Cannot combine with another item enhancement or an already magical weapon.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Enhanced Defense II
+ID: modules-enhanced-defense-ii
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Grants +2 AC through that armor or shield. An armor infusion does not stack with a separately calculated armor base.
+tier: Infusion
+eligible host: One nonmagical suit of armor or shield
+activation: Passive while worn/wielded
+range: Self
+recharge: Persistent until infusion ends
+limits: Cannot enhance existing magic armor or Nixie's powered softshell.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Repulsion Shield
+ID: modules-repulsion-shield
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Shield grants +1 AC. When triggered, attacker must make STR save DC 41 or be pushed 15 ft straight away after the hit resolves.
+tier: Infusion
+eligible host: One nonmagical physical shield
+activation: Reaction when an attacker within 5 ft hits bearer
+range: 5 ft
+recharge: 3 uses, refreshed on long rest
+limits: Requires an actively wielded shield and its holder's reaction; does not negate the triggering hit.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Returning Weapon
+ID: modules-returning-weapon
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Weapon gains +1 to hit/damage and returns to the wielder immediately after each thrown attack.
+tier: Infusion
+eligible host: One nonmagical thrown weapon
+activation: Passive; thrown attack
+range: Normal thrown range
+recharge: Persistent until infusion ends
+limits: Must have thrown property. Does not create an attack or ammunition.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Repeating Shot
+ID: modules-repeating-shot
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Grants +2 to hit/damage; after an attack, feeds exactly one compatible round from a finite magazine into the chamber if the weapon can hold it.
+tier: Infusion
+eligible host: One nonmagical ammunition weapon
+activation: Passive with each attack
+range: Weapon range
+recharge: Persistent until infusion ends
+limits: Does not increase rate of fire, ammunition mass, or enable firing without a working mechanism.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Cognition Lattice
+ID: modules-cognition-lattice
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Wearer gains +2 on INT, WIS and CHA saving throws.
+tier: Infusion
+eligible host: Nonmagical headband with neural contact
+activation: Passive while worn
+range: Self
+recharge: Persistent until infusion ends
+limits: Does not improve ability checks, spell DC, or Soul of Artifice fuse capacity.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Precision Servo
+ID: modules-precision-servo
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Wearer gains advantage on Intelligence (tools) checks involving fine hand alignment and 0.1-mm-or-smaller tolerances.
+tier: Infusion
+eligible host: Nonmagical instrument glove
+activation: Passive on manipulation
+range: Touch
+recharge: Persistent until infusion ends
+limits: No bonus to attack rolls or lifting; requires working fingertips.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Surveyor Monocle
+ID: modules-surveyor-monocle
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. For 10 minutes wearer can see invisible creatures and objects within 60 ft if not otherwise behind opaque cover.
+tier: Infusion
+eligible host: Nonmagical optical monocle
+activation: Bonus action; wearer
+range: 60 ft
+recharge: 3 activations per long rest
+limits: Does not penetrate solid walls or reveal soul signatures.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Vacuum-Seal Harness
+ID: modules-vacuum-seal-harness
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. One wearer can survive vacuum, pressure up to 100 atmospheres, temperatures -100 to +150 C and lack of breathable air for 8 hours.
+tier: Infusion
+eligible host: Nonmagical fitted personal harness
+activation: 1 action to engage; passive thereafter
+range: Self
+recharge: 1 activation per long rest
+limits: Does not grant immunity to deliberate attacks, radiant exposure, or magical hazards.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Repair Thread
+ID: modules-repair-thread
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Joins a single nonmagical break up to 1 ft long in a rigid component, reestablishing its previous structural alignment; restores 10 object HP.
+tier: Infusion
+eligible host: Nonmagical mechanical repair clamp
+activation: 1 action; touch
+range: Touch
+recharge: 5 uses per long rest
+limits: Cannot repair magical enchantments, supply lost mass, or mend living tissue.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Packet Transmitter
+ID: modules-packet-transmitter
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Transmit a 50-word encoded message to one registered receiver; receiver can send a 50-word reply immediately.
+tier: Infusion
+eligible host: Nonmagical handheld radio or signal tag
+activation: 1 action
+range: 5 miles
+recharge: 3 messages per long rest
+limits: Line-of-effect not required within a plane; thick radio shielding or planar separation blocks.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Folded Storage Satchel
+ID: modules-folded-storage-satchel
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Holds 500 kg and up to 2 cubic meters of nonliving goods without changing its carried mass beyond 2 kg.
+tier: Infusion
+eligible host: Nonmagical ordinary satchel
+activation: 1 action to insert/remove
+range: Touch
+recharge: Continuous
+limits: A dimensional seal blocks opening; no living occupants, no stacking inside another extradimensional container.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Isolated Charge Cell
+ID: modules-isolated-charge-cell
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Stores exactly 6 Arcane Charges independent of the 36-charge field bus; may supply a compatible device directly at its printed charge cost.
+tier: Infusion
+eligible host: Nonmagical battery casing
+activation: 1 action to transfer power
+range: Touching compatible device
+recharge: Refill from external source during long rest
+limits: Stored charges cannot be converted back into spells or added to personal charge capacity; 6 maximum.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Anticorrosion Worksurface
+ID: modules-anticorrosion-worksurface
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Tray and objects placed on it gain immunity to ordinary acid/corrosion damage and resistance to magical acid damage while remaining in contact.
+tier: Infusion
+eligible host: Nonmagical metal tray
+activation: Passive
+range: Surface 2 ft x 3 ft
+recharge: Continuous
+limits: Does not confer protection to living creatures or prevent metaphysical acid injuries.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Autonomous Tripod
+ID: modules-autonomous-tripod
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Tripod walks 20 ft per round to a specified unobstructed position, anchors itself, and supports up to 40 kg of equipment; AC 17, 30 HP.
+tier: Infusion
+eligible host: Nonmagical collapsible survey tripod (2.2 kg)
+activation: 1 bonus action command
+range: Within 30 ft
+recharge: Continuous while powered
+limits: Cannot attack, carry creatures, climb vertical walls or operate independently beyond 30 ft.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Porter Frame
+ID: modules-porter-frame
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Frame can lift and carry up to 1,000 lb, move speed 20 ft, for 1 hour using its own powered actuators.
+tier: Infusion
+eligible host: Nonmagical articulated lifting frame
+activation: 1 action to engage
+range: Self
+recharge: 2 activations per long rest
+limits: Not wearable as armor; has AC 16 and 100 HP; no flight or attacks.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Triage Cuff
+ID: modules-triage-cuff
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Restore 2d8+15 HP to one living creature and stabilize it; does not restore maximum HP reductions.
+tier: Infusion
+eligible host: Nonmagical fabric medical wrist cuff
+activation: 1 action; touch
+range: Touch
+recharge: 2 uses per long rest
+limits: Requires an intact target body and cannot recover a departed soul.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Static Grounding
+ID: modules-static-grounding
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Wearer has resistance to lightning damage and is not disabled by ordinary electromagnetic pulses below 10 MV/m.
+tier: Infusion
+eligible host: Nonmagical ordinary boots
+activation: Passive
+range: Self
+recharge: Continuous
+limits: Does not protect from magical paralysis or physical strikes.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Thermal Sink
+ID: modules-thermal-sink
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. For 10 minutes wearer gains resistance to cold and fire damage.
+tier: Infusion
+eligible host: Nonmagical copper belt clip
+activation: Bonus action
+range: Self
+recharge: 2 activations per long rest
+limits: Does not protect from lack of oxygen or pressure extremes.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Modules
+ENTRY: Extended Spell Lens
+ID: modules-extended-spell-lens
+Authority: T0–9
+Permanent compatible physical module, manufactured from actual stock; not a personal infusion or magical slot. Add 30 ft to the range of a device-operated spell or ray whose original range is at least 30 ft.
+tier: Infusion
+eligible host: Nonmagical lens housing fitted to a device
+activation: Passive while fitted
+range: Item range
+recharge: Continuous
+limits: Does not extend self/touch spells, area radius, weapon range or ordinary personal spells.
+Actual compatible host and finite charges; no ten-host global limit, no stacking identical bonuses. Active legacy host is retained as inventory history; current usage requires installed hardware.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Softshell and exclusion array
+ID: carry-manifest-softshell-and-exclusion-array
+Authority: Not a tiered effect
+Worn white Softshell Coat with Personal Exclusion Array. Current AC42, 20,000 integrity and three automatic interceptions; see Gear.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Nacre spectacles and probe
+ID: carry-manifest-nacre-spectacles-and-probe
+Authority: Not a tiered effect
+location: WORN
+quantity: 1 pair and probe
+access: Always available
+mass: 0.35 kg
+resource: Shared central bus
+effect: Visible spectral data, target scans, optical overlay; not a separate infusion host.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Vector Dial rail accelerator
+ID: carry-manifest-vector-dial-rail-accelerator
+Authority: Not a tiered effect
+Right-side compact accelerator; two +27 ordinary strikes per Attack action, 4d10+18, 60 tungsten needles and separately stocked specialist cartridges; see Gear.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Magnetic arc cutter
+ID: carry-manifest-magnetic-arc-cutter
+Authority: Not a tiered effect
+location: LEFT HIP
+quantity: 1
+access: Object interaction to draw
+mass: 1.3 kg
+resource: 30 cartridges
+effect: Cutting / emergency melee modes as listed in equipment chapter.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Pocket Foundry Index Case
+ID: carry-manifest-pocket-foundry-index-case
+Authority: Not a tiered effect
+Back strap. Access actual independently anchored workshop; 100 kg ordinary parts/10 minutes, no instant artifact manufacture.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Experimental data vault
+ID: carry-manifest-experimental-data-vault
+Authority: Not a tiered effect
+location: COAT INNER POCKET
+quantity: 1
+access: One action access
+mass: 0.45 kg
+resource: 10 PB local storage
+effect: Encrypted designs, laboratory records, precise build logs and artifact blueprints.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Emergency medical pallet
+ID: carry-manifest-emergency-medical-pallet
+Authority: Not a tiered effect
+Coat inner pocket; 3 sterile kits, 4 charges each, 60 HP ordinary mode and current Gear reconstruction modes.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Sterile medical kits
+ID: carry-manifest-sterile-medical-kits
+Authority: Not a tiered effect
+location: PALLET CASSETTE
+quantity: 3
+access: Automatic by medical pallet
+mass: 0.12 kg each
+resource: One kit consumed per activation
+effect: Sealed replacement injectors and bio-support matrices; no soul restoration.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Tungsten needle cartridges
+ID: carry-manifest-tungsten-needle-cartridges
+Authority: Not a tiered effect
+location: UTILITY POUCH
+quantity: 60 rounds
+access: Loaded by accelerator
+mass: 0.7 kg total
+resource: One consumed per rail shot
+effect: Ammunition reserve; accelerator spends a separate Charge each shot.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Arc-cutter consumables
+ID: carry-manifest-arc-cutter-consumables
+Authority: Not a tiered effect
+location: LEFT HIP POUCH
+quantity: 30 cartridges
+access: Feed by cutter
+mass: 0.5 kg total
+resource: One per specified cutter shot
+effect: Field-ready cutting consumables; no free reload to full.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Protected fuse modules
+ID: carry-manifest-protected-fuse-modules
+Authority: Not a tiered effect
+location: SOFTSHELL SEAMS
+quantity: 6 installed
+access: 1 reaction per activation
+mass: 0.03 kg each
+resource: 6 uses per long rest if intact
+effect: Fuses power Soul of Artifice; cannot be used if corresponding circuitry destroyed.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Encrypted heavy-frame transponders
+ID: carry-manifest-encrypted-heavy-frame-transponders
+Authority: Not a tiered effect
+Encrypted transponders in cuff; actual connected units and separate controllers, no global two-frame cap.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Collective drone flight transponder
+ID: carry-manifest-collective-drone-flight-transponder
+Authority: Not a tiered effect
+location: COAT CUFF
+quantity: 1
+access: Bonus action to update flight orders
+mass: 0.05 kg
+resource: One flight of six drones
+effect: Controls the flight as one unit; no six independent action turns.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Field satchel, left strap
+ID: carry-manifest-field-satchel-left-strap
+Authority: Not a tiered effect
+location: LEFT SHOULDER
+quantity: 1
+access: One action access
+mass: 2 kg external
+resource: Active infusion: Folded Storage Satchel
+effect: 500 kg / 2 cubic meters of nonliving goods. Pocket is not the same space as pocket foundry.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Plain titanium backup knife
+ID: carry-manifest-plain-titanium-backup-knife
+Authority: Not a tiered effect
+location: SATCHEL FRONT SLOT
+quantity: 1
+access: Object interaction
+mass: 0.2 kg
+resource: Active infusion: Enhanced Weapon II
+effect: +26 melee weapon attack (INT +15, proficiency +9, infusion +2); on hit 1d4+17 piercing (INT +15, infusion +2), reach 5 ft, thrown range 20/60 ft. Drawing uses object interaction; does not create extra attacks.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Plain ceramic neural band
+ID: carry-manifest-plain-ceramic-neural-band
+Authority: Not a tiered effect
+location: UNDER HAIR
+quantity: 1
+access: Passive when worn
+mass: 0.08 kg
+resource: Active infusion: Cognition Lattice
+effect: +2 INT/WIS/CHA saves. Does not change Nixie's ordinary ability modifiers.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Left-hand inspection glove
+ID: carry-manifest-left-hand-inspection-glove
+Authority: Not a tiered effect
+location: LEFT HAND
+quantity: 1
+access: Passive on technical work
+mass: 0.09 kg
+resource: Active infusion: Precision Servo
+effect: Advantage on fine-tolerance INT tool checks; not a combat glove.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Folded guest pressure harness
+ID: carry-manifest-folded-guest-pressure-harness
+Authority: Not a tiered effect
+location: SATCHEL MAIN POCKET
+quantity: 1
+access: 1 action fit and engage
+mass: 1.4 kg
+resource: Active infusion: Vacuum-Seal Harness
+effect: 8-hour hostile-environment support for one other creature.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Grey repair clamp
+ID: carry-manifest-grey-repair-clamp
+Authority: Not a tiered effect
+location: POCKET FOUNDRY TOOL BAY
+quantity: 1
+access: 1 action touch target
+mass: 0.4 kg
+resource: Active infusion: Repair Thread
+effect: Repairs a mundane structural seam; five uses per long rest.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Spare metal transmitter
+ID: carry-manifest-spare-metal-transmitter
+Authority: Not a tiered effect
+location: COAT LEFT POCKET
+quantity: 1
+access: 1 action message
+mass: 0.15 kg
+resource: Active infusion: Packet Transmitter
+effect: Five-mile encrypted communications; three exchanges per long rest.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Square reserve cell
+ID: carry-manifest-square-reserve-cell
+Authority: Not a tiered effect
+location: BELT BACK
+quantity: 1
+access: 1 action link to device
+mass: 0.32 kg
+resource: Active infusion: Isolated Charge Cell; 6/6 charges
+effect: Independent six-charge battery; does not increase central bus cap.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Folded instrument tray
+ID: carry-manifest-folded-instrument-tray
+Authority: Not a tiered effect
+location: FIELD SATCHEL
+quantity: 1
+access: One action unfold
+mass: 0.9 kg
+resource: Active infusion: Anticorrosion Worksurface
+effect: Two-by-three-foot resistant test surface; does not protect the entire room.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Collapsible survey tripod
+ID: carry-manifest-collapsible-survey-tripod
+Authority: Not a tiered effect
+location: FIELD SATCHEL
+quantity: 1
+access: Bonus action place/order
+mass: 2.2 kg
+resource: Active infusion: Autonomous Tripod
+effect: Self-positions within 30 ft, supports 40 kg of instruments; AC 17, HP 30.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Common metal powder
+ID: carry-manifest-common-metal-powder
+Authority: Not a tiered effect
+location: POCKET FOUNDRY STORAGE
+quantity: 50 kg
+access: Ten-minute processing cycles
+mass: 50 kg payload; not carried on body
+resource: Not a personal power resource
+effect: Nonmagical common feedstock for ordinary mechanisms.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Exotic microcomponent stock
+ID: carry-manifest-exotic-microcomponent-stock
+Authority: Not a tiered effect
+location: POCKET FOUNDRY STORAGE
+quantity: 20 kg
+access: Ten-minute processing cycles
+mass: 20 kg payload; not carried on body
+resource: Finite exotic supply
+effect: Finite rare-element and precision-stock cache; cannot fabricate new exotic elements.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Polymer feedstock
+ID: carry-manifest-polymer-feedstock
+Authority: Not a tiered effect
+location: POCKET FOUNDRY STORAGE
+quantity: 5 kg
+access: Ten-minute processing cycles
+mass: 5 kg payload; not carried on body
+resource: Finite stock
+effect: Protective casings, medical polymer and optical housings.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Biological sample vials
+ID: carry-manifest-biological-sample-vials
+Authority: Not a tiered effect
+location: FIELD SATCHEL
+quantity: 24 sealed vials
+access: One action remove
+mass: 1 kg total
+resource: Finite sample containers
+effect: Sterile labeled specimens; do not independently repair souls or bodies.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Carry manifest
+ENTRY: Ceramic tea cup and hair tie
+ID: carry-manifest-ceramic-tea-cup-and-hair-tie
+Authority: Not a tiered effect
+location: COAT RIGHT POCKET
+quantity: 1 cup + 1 tie
+access: Object interaction
+mass: 0.18 kg
+resource: Mundane
+effect: Personal possessions, no magical bonus.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.

@@ -39,6 +39,15 @@ r=next(x for x in records if x['id']=='ability-temporal-interdiction');assert r[
 js=(sol/'data/solomon-data.js').read_text().strip();assert json.loads(js.removeprefix('window.SOLOMON_DATA=').removesuffix(';'))==records
 for p in [sol/'reference/ai-text/Solomon_AI_01_Character_Rules_Lore.txt',sol/'reference/ai-text/Solomon_AI_04_Crossverse_Register.txt',sol/'data/crossverse.js']:
     s=p.read_text();assert not any(x in s for x in ['2 PP and one reaction','2 PP and reaction','2 PP and 1 available reaction','third hostile time effect after reactions are spent']),p
+nix=root/'characters/nixie'; nd=json.loads((nix/'data/catalog.json').read_text()); nr=nd['records']; nm=json.loads((nix/'data/art-manifest.json').read_text())
+assert len(nr)==199 and len({r['id'] for r in nr})==len(nr)
+assert nd['character']['independent_spell_count']==0 and nd['character']['hp']==9228 and nd['character']['pp']==182
+assert sum(r['group']=='Engineering catalogue' for r in nr)==40
+assert sum(r['group']=='Modules' for r in nr)==20
+assert sum(r['group']=='Carry manifest' for r in nr)==28
+assert len(nm)==len(nr) and {r['artwork'] for r in nm}=={r['artwork'] for r in nr}
+assert (nix/nd['body_map_preview']).is_file()
+assert json.loads((nix/'data/nixie-data.js').read_text().strip().removeprefix('window.NIXIE_DATA=').removesuffix(';'))==nd
 if shutil.which('node'):
     for p in files:
         if p.suffix=='.js':subprocess.run(['node','--check',str(p)],check=True,stdout=subprocess.DEVNULL)

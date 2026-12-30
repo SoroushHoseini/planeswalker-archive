@@ -1,0 +1,9 @@
+# Nixie Kline — Universal Architect / V1.0
+
+Third Planeswalker dossier, revised from the legacy complete data. No spellcasting. Artificer 20 / Planeswalker 10. Age 18,000, spark age 17,970. Albino feline humanoid. Independently created manaless universe age 17,000; installed T13 mana extraction.
+
+199 active records and 199 original SVG record illustrations. All 40 legacy spell effects are instrument templates; 20 infusions become physical modules. Seven main devices, four machine lineages, all 12 original installations/epic systems, 18 legacy blueprints and 28 carried-item entries are retained or revised. Inactive original JSON is preserved at reference/revision-history/legacy-data.json. Four AI reference volumes. New design values not explicitly fixed by the user are working defaults; no CR assigned. Shared PP recovery revision remains pending and this sheet uses current published PP rule.
+
+Approved body map: the actual revised image is included as a low-resolution WebP preview. The full-size 1055 × 1491 PNG may be added at assets/art/portrait/nixie-body-map.png; the page loads it automatically when available. The repository connector did not provide a direct full-resolution binary transfer. No preview is claimed to be the full original.
+
+Edit data/catalog.json, then run python tools/sync_data.py. All record artwork is editable SVG. Open the index via GitHub Pages or a local HTTP server. See ../../shared/rules/authority-scale.md for common rules.

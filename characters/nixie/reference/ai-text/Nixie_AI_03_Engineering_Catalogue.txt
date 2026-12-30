@@ -1,0 +1,670 @@
+NIXIE KLINE — UNIVERSAL ARCHITECT / V1.0
+Canonical: data/catalog.json. Legacy records inactive. Working design values:
+{
+  "name": "Nixie Kline",
+  "title": "Universal Architect",
+  "version": "1.0",
+  "origin": "Feline humanoid home universe; native name and coordinates not yet established",
+  "species": "Feline humanoid; congenital albinism",
+  "class_levels": "Artificer 20 / Planeswalker 10",
+  "level": 30,
+  "age": 18000,
+  "ignition_age": 30,
+  "spark_age": 17970,
+  "personal_experience_years": 17970,
+  "height_cm": 259.08,
+  "weight_kg": 125,
+  "body_fat_percent": [
+    10,
+    12
+  ],
+  "tail_cm": 305,
+  "ear_cm": 25.4,
+  "attributes": {
+    "STR": 20,
+    "DEX": 32,
+    "CON": 24,
+    "INT": 40,
+    "WIS": 26,
+    "CHA": 18
+  },
+  "proficiency": 9,
+  "base_hp": 243,
+  "spark_hp": 8985,
+  "hp": 9228,
+  "base_mana": 0,
+  "spark_mana": 8985,
+  "mana": 8985,
+  "usual_accessible_mana": 0,
+  "pp": 182,
+  "independent_spell_count": 0,
+  "operator_attack": 33,
+  "operator_dc": 41,
+  "unassisted_ac": 21,
+  "coat_ac": 42,
+  "integrity": 20000,
+  "initiative": 20,
+  "networked_initiative": 24,
+  "walking_ft": 90,
+  "climbing_ft": 90,
+  "actions": 1,
+  "bonus_actions": 1,
+  "reactions": 1,
+  "personal_concentration": 0,
+  "legendary_resilience": 3,
+  "death_contingency": 1,
+  "major_attunements": 6,
+  "lesser_bonds": 12
+}
+
+SECTION: Engineering catalogue
+ENTRY: Precision Mending Fixture
+ID: engineering-catalogue-precision-mending-fixture
+Authority: T0
+Verified application derived from the legacy Precision Mending effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: One object; break <=3 ft; duration: Instant. Cost: 0 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Rejoins one crack, tear or failed nonliving component up to 3 ft long; can restore wiring and mechanical alignment but cannot replace missing material, refill charges or restore a destroyed magic item.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Diagnostic Pulse Scanner
+ID: engineering-catalogue-diagnostic-pulse-scanner
+Authority: T0
+Verified application derived from the legacy Diagnostic Pulse effect; not a learned spell or personal cast. Activation: 1 action; range: 60 ft; target: One creature, object or 5-ft cube; duration: Instant. Cost: 0 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Reports physical temperature (to 0.1 K), local field strength, material composition and the presence of active spell signatures on exposed surfaces. Does not reveal hidden command words, soul anchors or the source of remote magic.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Telekinetic Fixture
+ID: engineering-catalogue-telekinetic-fixture
+Authority: T0
+Verified application derived from the legacy Telekinetic Fixture effect; not a learned spell or personal cast. Activation: 1 action; range: 120 ft; target: Up to three unattended objects; total 50 lb; duration: 1 min. Cost: 0 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Creates three distinct force manipulators. While concentrating, one action can move or manipulate all three objects within range, using Intelligence (+15) for a single contested manipulation check. Cannot attack, restrain a creature or activate a magic item by remote hand.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Index Mark Tagger
+ID: engineering-catalogue-index-mark-tagger
+Authority: T0
+Verified application derived from the legacy Index Mark effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: One item <=10 cubic ft; duration: 30 days. Cost: 0 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Imprints an unobtrusive detectable identifier and 4 KB of experiment notes in a personal magical signature. Up to 200 marks may exist. the operator detects a mark within 300 ft; beyond that, readout requires her physical scanning equipment.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Mana Spectrum Detector
+ID: engineering-catalogue-mana-spectrum-detector
+Authority: T1
+Verified application derived from the legacy Detect Magic effect; not a learned spell or personal cast. Activation: 1 action; range: Self; 30-ft radius; target: Magical auras; duration: sustained device field 10 min. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Sense the presence of ordinary magic within 30 ft; visible auras can disclose school. Barriers restrict detection under 2014 wording.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Artifact Assay
+ID: engineering-catalogue-artifact-assay
+Authority: T1
+Verified application derived from the legacy Identify effect; not a learned spell or personal cast. Activation: 1 minute; range: Touch; target: One item or creature; duration: Instant. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Learn ordinary magic-item functions, charges and spells affecting a target. Hidden curses and exceptional artifacts can conceal properties.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Elemental Absorption Module
+ID: engineering-catalogue-elemental-absorption-module
+Authority: T1
+Verified application derived from the legacy Absorb Elements effect; not a learned spell or personal cast. Activation: 1 reaction when taking qualifying damage; range: Self; target: Self; duration: Until start of next turn. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: Next melee hit +1d6 chosen element. Gain resistance to the triggering acid, cold, fire, lightning or thunder damage type until the start of the next turn. The first qualifying melee hit adds that element.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Descent Regulator
+ID: engineering-catalogue-descent-regulator
+Authority: T1
+Verified application derived from the legacy Feather Fall effect; not a learned spell or personal cast. Activation: 1 reaction when a creature falls; range: 60 ft; target: Up to five falling creatures; duration: 1 min. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: Prevent normal falling damage. Targets descend at 60 ft per round and take no fall damage if the spell lasts through landing.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Performance Assist Module
+ID: engineering-catalogue-performance-assist-module
+Authority: T2
+Verified application derived from the legacy Enhance Ability effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: One willing creature; duration: sustained device field 1 hour. Cost: 2 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Give advantage on ability checks for one chosen ability; some options also grant secondary benefits according to 2014 wording.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Object Locator
+ID: engineering-catalogue-object-locator
+Authority: T2
+Verified application derived from the legacy Locate Object effect; not a learned spell or personal cast. Activation: 1 action; range: Self; 1,000-ft sense; target: One described or familiar object; duration: sustained device field 10 min. Cost: 2 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Know direction of a qualifying object within 1,000 ft; blocking lead and alternate routes may defeat tracking.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Induction Heater
+ID: engineering-catalogue-induction-heater
+Authority: T2
+Verified application derived from the legacy Heat Metal effect; not a learned spell or personal cast. Activation: 1 action; range: 60 ft; target: One manufactured metal object; duration: sustained device field 1 min. Cost: 2 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: 2d8 fire at cast and per BA pulse. Heat a visible manufactured metal object. A creature holding or wearing it takes damage and may be forced to drop it; on later turns, bonus action repeats damage while concentrating.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Enchantment Disassembly Unit
+ID: engineering-catalogue-enchantment-disassembly-unit
+Authority: T3
+Verified application derived from the legacy Dispel Magic effect; not a learned spell or personal cast. Activation: 1 action; range: 120 ft; target: Creature, object or magical effect; duration: Instant. Cost: 3 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Interfere with the specifically characterized visible conventional spell construction or exposed enchantment through eligible instrument authority; same or lower compatible tier may be suppressed, higher applicable mechanisms use shared authority rules. Cannot interrupt T10+ construction merely through an ordinary counterspell template.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Construction Interference Emitter
+ID: engineering-catalogue-construction-interference-emitter
+Authority: T3
+Verified application derived from the legacy Counterspell effect; not a learned spell or personal cast. Activation: 1 reaction on seeing a cast; range: 60 ft; target: Creature casting a spell; duration: Instant. Cost: 3 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Interfere with the specifically characterized visible conventional spell construction or exposed enchantment through eligible instrument authority; same or lower compatible tier may be suppressed, higher applicable mechanisms use shared authority rules. Cannot interrupt T10+ construction merely through an ordinary counterspell template.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Miniature Service Unit
+ID: engineering-catalogue-miniature-service-unit
+Authority: T3
+Verified application derived from the legacy Tiny Servant effect; not a learned spell or personal cast. Activation: 1 minute; range: Touch; target: One Tiny inanimate object; duration: 8 hours. Cost: 3 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: By servant stat block. Deploy one actually stocked Tiny service machine for an eight-hour mission; independent simple orders and power, no animation by Nixie.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Matter Fabricator
+ID: engineering-catalogue-matter-fabricator
+Authority: T4
+Verified application derived from the legacy Fabricate effect; not a learned spell or personal cast. Activation: 10 minutes; range: 120 ft; target: Qualifying raw materials in an area; duration: Instant. Cost: 4 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Convert raw materials into finished items within the spell size restrictions. Fine workmanship requires appropriate tool proficiency; cannot create magical materials from nothing.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Reconnaissance Eye
+ID: engineering-catalogue-reconnaissance-eye
+Authority: T4
+Verified application derived from the legacy Arcane Eye effect; not a learned spell or personal cast. Activation: 1 action; range: 30 ft to create; target: Invisible mobile magical sensor; duration: sustained device field 1 hour. Cost: 4 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Create an invisible remotely controlled eye capable of traversing ordinary openings; maintain one magical viewpoint independent of the operator's technological sensors.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Short-Range Translation Gate
+ID: engineering-catalogue-short-range-translation-gate
+Authority: T4
+Verified application derived from the legacy Dimension Door effect; not a learned spell or personal cast. Activation: 1 action; range: 500 ft; target: Self plus one willing nearby creature; duration: Instant. Cost: 4 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Teleport to a visible or otherwise specified destination within 500 ft. Occupied destination causes standard mishap damage.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Force Wall Projector
+ID: engineering-catalogue-force-wall-projector
+Authority: T5
+Verified application derived from the legacy Wall of Force effect; not a learned spell or personal cast. Activation: 1 action; range: 120 ft; target: Wall, hemisphere or sphere; duration: sustained device field 10 min. Cost: 5 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Create an invisible force barrier resisting ordinary harm; Disintegrate destroys it. Explicit topology and placement follow 2014 spell rules.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Temporary Matter Assembly
+ID: engineering-catalogue-temporary-matter-assembly
+Authority: T5
+Verified application derived from the legacy Creation effect; not a learned spell or personal cast. Activation: 1 minute; range: 30 ft; target: One temporary inanimate object; duration: Duration by material. Cost: 5 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Assemble temporary material structure from actual feedstock using a powered field; duration by material profile, no creation of mass or exotic elements from nothing.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Reality Imaging Module
+ID: engineering-catalogue-reality-imaging-module
+Authority: T6
+Verified application derived from the legacy True Seeing effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: One willing creature; duration: 1 hour. Cost: 6 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Grant truesight 120 ft; reveals illusion, invisibility and certain transformations without penetrating opaque ordinary walls.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Conditional Trigger Circuit
+ID: engineering-catalogue-conditional-trigger-circuit
+Authority: T6
+Verified application derived from the legacy Contingency effect; not a learned spell or personal cast. Activation: 10 minutes; range: Self; target: One eligible prepared spell <=tier 5; duration: 10 days. Cost: 6 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Program one carried compatible low-tier device with a measurable trigger; remains active up to ten days or trigger, consumes actual stored charge on execution; only one conditional circuit per module.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Long-Range Translation Gate
+ID: engineering-catalogue-long-range-translation-gate
+Authority: T7
+Verified application derived from the legacy Teleport effect; not a learned spell or personal cast. Activation: 1 action; range: Same plane; target: Self plus up to eight willing creatures; duration: Instant. Cost: 7 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: No damage. Transport a willing party across the same plane to a studied destination; unfamiliar destinations retain standard teleport mishap risks.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Intrusion Alarm
+ID: engineering-catalogue-intrusion-alarm
+Authority: T1
+Verified application derived from the legacy Alarm effect; not a learned spell or personal cast. Activation: 1 minute or ritual; range: 30 ft; target: Door, window or 20-ft cube; duration: 8 hr. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Sets a mental or audible alert when an eligible creature enters the ward.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Language Decoder
+ID: engineering-catalogue-language-decoder
+Authority: T1
+Verified application derived from the legacy Comprehend Languages effect; not a learned spell or personal cast. Activation: 1 action or ritual; range: Self; target: Spoken or written languages; duration: 1 hr. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Decode observed spoken/written language from available linguistic models and samples; literal meaning only, no hidden code or unknown unobserved language.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Impulse Shield
+ID: engineering-catalogue-impulse-shield
+Authority: T1
+Verified application derived from the legacy Shield effect; not a learned spell or personal cast. Activation: 1 reaction when attacked; range: Self; target: Self; duration: Until next turn. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: +5 AC. Gain +5 AC until start of next turn, including triggering attack; negate Magic Missile.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Unseen Service Manipulator
+ID: engineering-catalogue-unseen-service-manipulator
+Authority: T1
+Verified application derived from the legacy Unseen Servant effect; not a learned spell or personal cast. Activation: 1 action or ritual; range: 60 ft; target: Invisible servant; duration: 1 hr. Cost: 1 field charge per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Conjure an invisible force servant for mundane tasks.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Levitation Platform
+ID: engineering-catalogue-levitation-platform
+Authority: T2
+Verified application derived from the legacy Levitate effect; not a learned spell or personal cast. Activation: 1 action; range: 60 ft; target: One creature or object; duration: sustained device field 10 min. Cost: 2 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Move eligible object or creature vertically; may remain suspended while concentrating.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Invisible Spectrum Imager
+ID: engineering-catalogue-invisible-spectrum-imager
+Authority: T2
+Verified application derived from the legacy See Invisibility effect; not a learned spell or personal cast. Activation: 1 action; range: Self; target: Self; duration: 1 hr. Cost: 2 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. See invisible creatures and into the Ethereal Plane within normal sight.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Recorded Message Emitter
+ID: engineering-catalogue-recorded-message-emitter
+Authority: T2
+Verified application derived from the legacy Magic Mouth effect; not a learned spell or personal cast. Activation: 1 minute or ritual; range: 30 ft; target: One object; duration: Until dispelled. Cost: 2 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Place a triggered spoken message in an object.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Flight Harness
+ID: engineering-catalogue-flight-harness
+Authority: T3
+Verified application derived from the legacy Fly effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: One willing creature; duration: sustained device field 10 min. Cost: 3 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: 60-ft fly speed. Grant flight. Upcast adds one willing creature per slot tier above 3.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Remote Message Transmitter
+ID: engineering-catalogue-remote-message-transmitter
+Authority: T3
+Verified application derived from the legacy Sending effect; not a learned spell or personal cast. Activation: 1 action; range: Unlimited; target: One familiar creature; duration: Instant. Cost: 3 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Transmit up to 25 words and obtain a brief reply; cross-plane communication risks failure.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Signature Suppression Module
+ID: engineering-catalogue-signature-suppression-module
+Authority: T3
+Verified application derived from the legacy Nondetection effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: Creature, object or place; duration: 8 hr. Cost: 3 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Conceal a target against ordinary divinations.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Isolated Room Field
+ID: engineering-catalogue-isolated-room-field
+Authority: T4
+Verified application derived from the legacy Private Sanctum effect; not a learned spell or personal cast. Activation: 10 minutes; range: 120 ft; target: Up to 100-ft cube; duration: 24 hr. Cost: 4 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Prevent selected forms of magical surveillance, communication and transit inside a warded region.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Stone Restructuring Tool
+ID: engineering-catalogue-stone-restructuring-tool
+Authority: T4
+Verified application derived from the legacy Stone Shape effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: Up to a 5-ft cube of stone; duration: Instant. Cost: 4 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Reshape eligible stone into a tool, opening, support or seal.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Temporary Passage Cutter
+ID: engineering-catalogue-temporary-passage-cutter
+Authority: T5
+Verified application derived from the legacy Passwall effect; not a learned spell or personal cast. Activation: 1 action; range: 30 ft; target: One qualifying wall; duration: 1 hr. Cost: 5 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Open a temporary tunnel through nonmagical material.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Archive Query Terminal
+ID: engineering-catalogue-archive-query-terminal
+Authority: T5
+Verified application derived from the legacy Legend Lore effect; not a learned spell or personal cast. Activation: 10 minutes; range: Self; target: Named person, place or object; duration: Instant. Cost: 5 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Query existing archive and observed sources for historically recorded information. Cannot generate unknown facts or unobserved secrets.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Interference Dome
+ID: engineering-catalogue-interference-dome
+Authority: T6
+Verified application derived from the legacy Globe of Invulnerability effect; not a learned spell or personal cast. Activation: 1 action; range: Self; target: 10-ft-radius sphere; duration: sustained device field 1 min. Cost: 6 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: Blocks qualifying outside spellcasting. Spells of tier 5 or below cast from outside cannot affect inside of the globe.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Programmed Image Projector
+ID: engineering-catalogue-programmed-image-projector
+Authority: T6
+Verified application derived from the legacy Programmed Illusion effect; not a learned spell or personal cast. Activation: 1 action; range: 120 ft; target: Illusion up to 30-ft cube; duration: Until dispelled. Cost: 6 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Store a triggered scripted multisensory illusion.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Phase Traversal Harness
+ID: engineering-catalogue-phase-traversal-harness
+Authority: T7
+Verified application derived from the legacy Etherealness effect; not a learned spell or personal cast. Activation: 1 action; range: Self; target: Self; duration: 8 hr. Cost: 7 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Enter Border Ethereal, subject to location and barrier rules.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Engineering catalogue
+ENTRY: Preservation and Concealment Pod
+ID: engineering-catalogue-preservation-and-concealment-pod
+Authority: T7
+Verified application derived from the legacy Sequester effect; not a learned spell or personal cast. Activation: 1 action; range: Touch; target: One willing creature or object; duration: Until dispelled. Cost: 7 field charges per activation (T0 passive low-power instrument); any matter, ammunition or sustained energy must also be supplied. Controller: physical instrument; one sustained field per module, not Nixie's concentration. Operator DC 41 if controlled by her epic interface; ordinary fixed device DC and actual native tier apply. Damage: None. Suspend a willing target and shield it from ordinary detection until a specified trigger.
+
+No spell slots, upcasting, personal casting or automatic manufacture on demand. A template must be installed in a compatible instrument; not all 40 are carried. Relevant physical, material, sensor and authority gates apply. Legacy upcast variants remain research history, not free adjustable tier.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Vector Dial: Standard Needle Assembly
+ID: blueprint-register-vector-dial-standard-needle-assembly
+Authority: Not a tiered effect
+Documented engineering lineage. category: WEAPON
+design tier: Rare
+status: VERIFIED / CARRIED
+construction: 1 day in workshop
+components: 2 kg titanium/tungsten, 1 targeting crystal
+output: Build replacement accelerator that uses the installed weapon record.
+limits: Requires its own ammunition and power source.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Softshell Intercept Laminate
+ID: blueprint-register-softshell-intercept-laminate
+Authority: Not a tiered effect
+Documented engineering lineage. category: PERSONAL
+design tier: Legendary
+status: VERIFIED / CARRIED
+construction: 14 days, workshop
+components: 12 kg lattice mesh, calibrated shield substrate
+output: Rebuild protected coat: AC 25, 320 buffer with Nixie's generator and electronics.
+limits: Coat without its linked reactor cannot intercept attacks.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Nacre Multispectral Scanner
+ID: blueprint-register-nacre-multispectral-scanner
+Authority: Not a tiered effect
+Documented engineering lineage. category: SCIENTIFIC
+design tier: Very rare
+status: VERIFIED / CARRIED
+construction: 4 days
+components: Optical glass and calibrated arcane sensor arrays
+output: Manufacture probe/spectacles with printed scanner capabilities.
+limits: Cannot infer unknown soul or magical information without measurements.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Pocket Foundry Folded Core
+ID: blueprint-register-pocket-foundry-folded-core
+Authority: Not a tiered effect
+Documented engineering lineage. category: FABRICATION
+design tier: Artifact
+status: VERIFIED / CARRIED
+construction: 365 days; specialist components
+components: 2 t rated extradimensional anchor, ten exotic coils
+output: Rebuild portable component foundry and its dimensional storage.
+limits: Space, feedstock and energy limits remain in force.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: D-90 Interception Frame
+ID: blueprint-register-d-90-interception-frame
+Authority: Not a tiered effect
+Documented engineering lineage. category: CONSTRUCT
+design tier: Legendary
+status: VERIFIED / PRODUCTION
+construction: 90 days / full workshop
+components: Heavy actuator steel, control chip, reactor
+output: Produce one heavy frame using its complete stat block in the constructs chapter.
+limits: Active field coordination remains limited to two heavy frames.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: R-12 Assembly Colony
+ID: blueprint-register-r-12-assembly-colony
+Authority: Not a tiered effect
+Documented engineering lineage. category: FABRICATION
+design tier: Rare
+status: VERIFIED / PRODUCTION
+construction: 3 days / workshop
+components: 12 micro-fabrication chassis, circuit wafers
+output: Construct one autonomous assembly colony with the printed output limits.
+limits: Needs raw materials and fixed worksite.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Six-Drone Collective Flight
+ID: blueprint-register-six-drone-collective-flight
+Authority: Not a tiered effect
+Documented engineering lineage. category: CONSTRUCT
+design tier: Very rare
+status: VERIFIED / PRODUCTION
+construction: 14 days / workshop
+components: Six airframes, shielded group controller
+output: Produce one coordinated flight with the printed swarm stat block.
+limits: Flight has one group turn, not six individual turns.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Medical Pallet Cassette
+ID: blueprint-register-medical-pallet-cassette
+Authority: Not a tiered effect
+Documented engineering lineage. category: MEDICAL
+design tier: Very rare
+status: VERIFIED / CARRIED
+construction: 7 days / workshop
+components: Sterile micro-injectors and biopolymer stock
+output: Fabricate an emergency medical pallet with three one-use kits.
+limits: No reincarnation, soul restoration or maximum-HP repair.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: M-20 Rail Battery Design
+ID: blueprint-register-m-20-rail-battery-design
+Authority: Not a tiered effect
+Documented engineering lineage. category: INSTALLATION
+design tier: Tier 11
+status: VERIFIED / SITE ONLY
+construction: 5 years and full industrial workforce
+components: 20 km accelerator, 1,000,000-kg slugs, cooling system
+output: One orbital/planetary fixed battery, ballistic 2e14 J per shot.
+limits: Requires physical site, target lock, power and six-hour recovery.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Planetary Sentry Net Protocol
+ID: blueprint-register-planetary-sentry-net-protocol
+Authority: Not a tiered effect
+Documented engineering lineage. category: INSTALLATION
+design tier: Tier 11
+status: VERIFIED / SITE ONLY
+construction: 3 years, 96 satellites plus control
+components: Independent orbital sensors and missile platforms
+output: Operational orbital defensive network at printed detection and engagement limits.
+limits: Requires satellites and cannot stop unspecified interior portals.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Zero-Person Foundry Seed
+ID: blueprint-register-zero-person-foundry-seed
+Authority: Not a tiered effect
+Documented engineering lineage. category: INSTALLATION
+design tier: Tier 11
+status: VERIFIED / SITE ONLY
+construction: 9 years plus onsite ore
+components: Reactor, mining automata and refining infrastructure
+output: Launch an autonomous industrial moon using printed throughput.
+limits: Cannot make unique exotic materials from ordinary ore.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Selective Disjunction Pylon Set
+ID: blueprint-register-selective-disjunction-pylon-set
+Authority: Not a tiered effect
+Documented engineering lineage. category: EPIC SYSTEM
+design tier: Tier 10
+status: VERIFIED / PACKED AT SITE
+construction: 14 days and eight pylons
+components: Eight frequency-matched pylon structures
+output: Generate the specific tier-10 disjunction-grid effect after deployment.
+limits: Not present in personal carry; 4 actions placement or drones 1 minute.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Blueprint: Continuity Reconstruction Engine
+ID: blueprint-register-blueprint-continuity-reconstruction-engine
+Authority: Not a tiered effect
+Documented engineering lineage. category: EPIC SYSTEM
+design tier: Tier 11
+status: VERIFIED / SITE ONLY
+construction: 120 days; stationary materials depot
+components: Reconstruction vats, material feed, registration markers
+output: Construct the printed local repair-and-living-heal engine.
+limits: Cannot resurrect a departed soul or erase metaphysical wounds.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Axiom Forge Foundation Ring
+ID: blueprint-register-axiom-forge-foundation-ring
+Authority: Not a tiered effect
+Documented engineering lineage. category: EPIC SYSTEM
+design tier: Tier 12
+status: VERIFIED / SITE ONLY
+construction: 365 days
+components: Six planar foundations and variable-control modules
+output: Produce one bounded physical-law regulator at a prepared site.
+limits: No historical rewriting and no mobile version.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Blueprint: Cosmological Test Chamber
+ID: blueprint-register-blueprint-cosmological-test-chamber
+Authority: Not a tiered effect
+Documented engineering lineage. category: SCIENTIFIC
+design tier: Tier 12
+status: VERIFIED / SITE ONLY
+construction: 180 days; isolated structure
+components: Containment vessel, sensor bus and remote shutoff
+output: Build a chamber with the printed measurement envelope.
+limits: A research site, not a handheld attack.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Tarrasque Digestive Umbrella
+ID: blueprint-register-tarrasque-digestive-umbrella
+Authority: Not a tiered effect
+Documented engineering lineage. Established external ownership: Solomon's current T12 umbrella with specific T14 adaptive mechanisms. Preserve current Solomon card; old acid and interception numbers obsolete. Nixie holds construction schematic only; no ownership, remote tracking or sabotage. Requires elder tarrasque tissue and characterized adaptation; not a mass-production blueprint.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Artificial Planar Gate Pair
+ID: blueprint-register-artificial-planar-gate-pair
+Authority: Not a tiered effect
+Documented engineering lineage. category: TRANSPORT
+design tier: Tier 12
+status: VERIFIED / SITE ONLY
+construction: 1 year at each station
+components: Two bound fixed gate terminals, stable power and freight access
+output: Transfers cargo/creatures only between the paired stations within specified throughput.
+limits: Not a handheld Planeswalk replacement.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Nonmagical Parity Field Prototype
+ID: blueprint-register-nonmagical-parity-field-prototype
+Authority: Not a tiered effect
+Documented engineering lineage. category: RESEARCH
+design tier: Experimental
+status: UNVERIFIED / RESEARCH
+construction: Not yet determined
+components: Unknown exotic field substrate
+output: Proposed mechanical replacement for one measured magical protection type.
+limits: No usable item or effect exists until Technological Equivalence research succeeds.
+Verified legacy construction data is a starting specification; new T12–14 manufacture requires current eligible materials, exact design, power and access. Unverified prototypes remain unverified; no automatic combat activation.
+
+======================================================================
+SECTION: Blueprint register
+ENTRY: Workshop cosmological specification
+ID: blueprint-register-workshop-cosmological-specification
+Authority: T13
+Working fictional parameters: three spatial and one temporal dimensions, approximately flat periodic 3-torus of comoving side 100 million light-years; no native mana field; age 17,000 years. Dimensionless low-energy fine-structure constant α=1/140, stable reference baryon/electron mass ratio 1,900, gravitational coupling for two reference baryons αG=5.5×10^-39. Seeded galaxy-scale initial matter distribution; expansion scale H≈2.0×10^-18 s^-1. Background expansion is a selected solution, not an ongoing spell. Remaining nuclear-sector and particle-spectrum parameters intentionally open pending coherent fictional microphysics. No claim of real-world physical realizability. No naturally evolved complex life. Universe independently existent.

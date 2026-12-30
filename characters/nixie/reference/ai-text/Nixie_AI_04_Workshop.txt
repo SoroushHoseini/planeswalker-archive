@@ -1,0 +1,381 @@
+NIXIE KLINE — UNIVERSAL ARCHITECT / V1.0
+Canonical: data/catalog.json. Legacy records inactive. Working design values:
+{
+  "name": "Nixie Kline",
+  "title": "Universal Architect",
+  "version": "1.0",
+  "origin": "Feline humanoid home universe; native name and coordinates not yet established",
+  "species": "Feline humanoid; congenital albinism",
+  "class_levels": "Artificer 20 / Planeswalker 10",
+  "level": 30,
+  "age": 18000,
+  "ignition_age": 30,
+  "spark_age": 17970,
+  "personal_experience_years": 17970,
+  "height_cm": 259.08,
+  "weight_kg": 125,
+  "body_fat_percent": [
+    10,
+    12
+  ],
+  "tail_cm": 305,
+  "ear_cm": 25.4,
+  "attributes": {
+    "STR": 20,
+    "DEX": 32,
+    "CON": 24,
+    "INT": 40,
+    "WIS": 26,
+    "CHA": 18
+  },
+  "proficiency": 9,
+  "base_hp": 243,
+  "spark_hp": 8985,
+  "hp": 9228,
+  "base_mana": 0,
+  "spark_mana": 8985,
+  "mana": 8985,
+  "usual_accessible_mana": 0,
+  "pp": 182,
+  "independent_spell_count": 0,
+  "operator_attack": 33,
+  "operator_dc": 41,
+  "unassisted_ac": 21,
+  "coat_ac": 42,
+  "integrity": 20000,
+  "initiative": 20,
+  "networked_initiative": 24,
+  "walking_ft": 90,
+  "climbing_ft": 90,
+  "actions": 1,
+  "bonus_actions": 1,
+  "reactions": 1,
+  "personal_concentration": 0,
+  "legendary_resilience": 3,
+  "death_contingency": 1,
+  "major_attunements": 6,
+  "lesser_bonds": 12
+}
+
+SECTION: Workshop systems
+ENTRY: Causal Diagnostic Array
+ID: workshop-systems-causal-diagnostic-array
+Authority: T10
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: HYBRID
+platform: Portable 45-kg analysis tripod
+activation: 1 action deploy; 1 action perform scan
+range: 120 ft
+target: One object, creature or active phenomenon
+duration: 1 min
+energy: 8 Charges + 1 PP; once per long rest per device
+effect: Per scan, obtain one measurable fact: dominant energy source, active resistance mechanism, source location of a spell effect, or currently operating reaction trigger. Three successful consecutive scans on one target reveal one specific bypass condition the DM must state as an actionable category (e.g., remove external power, break focus, bypass with acid).
+limits: Cannot reveal hidden information that leaves no measurable effect; no guarantee bypass can be executed. Must remain within 120 ft and be exposed to instrument line of effect.
+build: 40 hours assembly; 250 kg rare optical components
+recharge: Heat sink cools after long rest
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Matter Compiler: Field Unit
+ID: workshop-systems-matter-compiler-field-unit
+Authority: T10
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: NONMAGICAL
+platform: Truck-sized portable fabrication cell
+activation: 10 minutes deploy, then 1 minute per 100 kg output
+range: Self; transfer bins to 100 ft
+target: Nonliving matter with verified blueprints
+duration: Up to 1 hour operation
+energy: 12 Charges + 20 MW external generator; 1/day per machine
+effect: Reconfigure up to 6,000 kg common nonliving feedstock per hour into engineering-grade components, maintaining exact mass and required elements. Repair up to 2,000 HP of unattended machines/structures per hour using materials.
+limits: Cannot create exotic elements not present in feedstock or magical charges; no living creatures and no item above very-rare complexity during this field cycle.
+build: 250 metric tons fixed cell or 40-ton deployable model
+recharge: One hour coolant purge
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Selective Disjunction Grid
+ID: workshop-systems-selective-disjunction-grid
+Authority: T10
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: HYBRID
+platform: Backpack node + 8 pylons
+activation: 1 action activate after placing pylons (4 actions total or drones 1 min)
+range: 500-ft radius around planted central node
+target: One selected category of active magical mechanism
+duration: Concentration-free 1 minute
+energy: 10 Charges + 3 PP; 1/day per node
+effect: Suppress one chosen category: teleport arrivals, summoned-entity bindings, spell-generated barriers, or remote charm control, for tier-9-or-lower effects initiated inside the region. Qualifying effects already present may make one initial operator contest then cannot reactivate while inside.
+limits: Does not turn off unrelated magic, divine forces, passive creatures or nonmagical machines. Breaking any three of eight pylons ends the grid.
+build: Two days fabricate, 400 kg rare conductors
+recharge: Rebuild capacitors after a long rest
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Continuity Reconstruction Engine
+ID: workshop-systems-continuity-reconstruction-engine
+Authority: T11
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: HYBRID
+platform: Four fixed pylons within 200-ft radius
+activation: 4 hours install; automatic start on registered damage
+range: 200-ft-radius site
+target: Recorded structures and living bodies
+duration: 24-hour active window
+energy: 50 MWh site energy + 10 metric tons refined raw material per 24 h
+effect: At start of every round, reconstruct up to 400 HP of damaged registered structures or equipment and restore up to 100 HP across willing living creatures whose bodies remain present. Total restoration budget 20,000 HP per activation; each 100 HP of structures consumes 25 kg feedstock.
+limits: Cannot return a departed soul, regrow a wholly missing living creature, reverse time or heal a metaphysical maximum-HP wound; no recharge without materials.
+build: Six months assembly at full foundry
+recharge: Needs 24 hours coolant maintenance after activation
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Planetary Sentry Charter
+ID: workshop-systems-planetary-sentry-charter
+Authority: T11
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: NONMAGICAL
+platform: Defensive command architecture governing an existing satellite net
+activation: 24-hour calibration of complete network
+range: One planet plus 200,000-km near-space zone
+target: Orbital threats and launch vehicles
+duration: Persistent while platforms operational
+energy: Local orbital generators + ammunition; no Nixie PP
+effect: Creates an integrated defense protocol. The first 12 incoming qualifying large objects per minute (>=20 m across) receive an intercept attempt at +24 targeting; each successful interceptor deals 80d10 physical damage before atmospheric impact. Engage only preapproved signatures or assigned defense zones.
+limits: The protocol does not manufacture the 96 platforms or bypass sensor occlusion. Military engagement policy is an equipment setting, not Nixie's personal command each turn.
+build: Existing Planetary Sentry Net or equivalent must be constructed
+recharge: Rearm each platform from on-site stores
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Autonomous World Foundry
+ID: workshop-systems-autonomous-world-foundry
+Authority: T11
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: NONMAGICAL
+platform: Planetary seed industrial system
+activation: 30 days deploy seed; autonomous thereafter
+range: One mineral-bearing planet or moon
+target: Mining, refinement, assembly
+duration: Permanent while supplied
+energy: 100,000 tons seed stock + 1 GW sustained start power
+effect: After 90 days produces 500 tons/day of ordinary machines and structures; after 365 days 5,000 tons/day; after 10 years 100,000 tons/day if local ore and energy are available. Capable of reproducing its industrial subassemblies but not original epic artifacts without exotic materials.
+limits: Self-replication is constrained to the declared production schedule. Does not automatically replicate magical sites, souls or rare minerals.
+build: Requires a 30-day on-site commissioning team
+recharge: Maintenance consumes 20% output
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Axiom Forge
+ID: workshop-systems-axiom-forge
+Authority: T12
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: HYBRID
+platform: Subterranean cross-planar research foundry
+activation: 365 days build; 8 hours to install one validated environment module
+range: 10-mile-radius field anchored to fixed structure
+target: One selected environmental constant or magical interaction
+duration: Continuous while powered
+energy: 1 TW site power; 8 PP to initialize; one year between wholesale module redesigns
+effect: Impose ONE measured operating condition within radius: gravity 0.1g to 3g, ambient pressure 0.1 to 10 atmospheres, or suppression of one specifically characterized tier-9-or-lower magical transport mechanism. Physical objects respond to the imposed local conditions; original plane is not rewritten.
+limits: No history rewrite, soul command or universal cancellation of magic. Destroying three of six foundations shuts the module down in 1 minute.
+build: One year plus 2 million tons structural material, cross-planar calibration elements
+recharge: Core overhaul 30 days after shutdown
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Cosmological Test Chamber
+ID: workshop-systems-cosmological-test-chamber
+Authority: T12
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: HYBRID
+platform: Artificial pocket laboratory, 500-m radius
+activation: 180 days build; 10 days program test
+range: Pocket site isolated from host plane
+target: One studied physical or magical condition
+duration: Up to 72 hours/test
+energy: 250 GW continuous and 5 PP per experiment
+effect: Run a contained volume at one programmed pressure (0-1e10 Pa), temperature (3-1e9 K), gravity (0-5g) or one measured tier-9-or-lower magical background. Internal sensors record changes at 10^12 samples/second; a successful INT Engineering DC 40 test yields one validated model and prototype specification.
+limits: Test matter cannot leave while chamber field active. Failure containment requires on-site shutoff; this is research, not an offensive ranged attack.
+build: 180 days, 500,000-ton shell and instrumentation
+recharge: Seven-day cooldown and field realignment
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Interplanar Supply Constellation
+ID: workshop-systems-interplanar-supply-constellation
+Authority: T12
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: HYBRID
+platform: Two fixed industrial transfer stations, one on each plane
+activation: One year build both sites; 24-hour synchronization
+range: Two known, consenting/owned planes
+target: Cargo, people and compatible machines
+duration: Continuous while powered
+energy: 100 GW at each end; 8 PP activation; major rekey 30 days
+effect: Transfer up to 10,000 metric tons of nonliving cargo/hour or 2,000 willing creatures/hour through shielded industrial gates. A creature travels between station portals without using Nixie's personal Planeswalk action. Transit is logged and safety-rated for differing atmospheres.
+limits: No arbitrary plane targeting, forced transportation, free power or instantaneous construction. Destroying either station closes the connection; supply is physically constrained by rail yards and loading systems.
+build: One year and at least 100,000 tons rare alloys each end
+recharge: 30-day realignment after forced shutdown
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: M-20 Mountain Rail Battery
+ID: workshop-systems-m-20-mountain-rail-battery
+Authority: T11
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: NONMAGICAL
+size: 20-km accelerator, 1,000-ton projectiles; embedded in a mountain
+construction: 8 years at one world foundry; 20 million metric tons structural material, 1 million tonnes refined conductor
+power: 200 TJ per firing + losses; on-site 10-GW reactor network charges for >=6 hours
+activation: Fire after 10-min alignment; one discharge every 6 hours at adequate power
+range: Orbital and interplanetary line of sight; not usable against a human-scale target in a room
+effect: A 1,000,000-kg projectile accelerated to 20 km/s carries 2 x 10^14 J (about 48 kilotons TNT). Direct hit: 300d20 bludgeoning to a colossal target/structure; a one-mile ground-impact region takes 100d20 bludgeoning, Dexterity DC 32 for half. Structures take x3 damage. The physical shock is not a spell.
+limits: Targeting requires an observed trajectory and unobstructed path. Atmosphere, interception, orbital geometry and ammunition supply matter. Cannot fire once per combat round.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Planetary Sentry Net
+ID: workshop-systems-planetary-sentry-net
+Authority: T11
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: HYBRID
+size: 96 orbital platforms + 12 deep-space sensor stations
+construction: 6 years and 50 million metric tons production throughput
+power: Each platform 50 MW continuous plus capacitor banks; self-powered
+activation: Always monitoring; assign engagement in 1 minute
+range: Coverage of one planet out to 200,000 km
+effect: Track an object at least 20 meters across within 200,000 km, subject to occlusion; coordinate up to 12 simultaneous interceptors per minute. In tactical siege play, one battery salvo at a target within orbit inflicts 80d10 piercing (Dex save DC 32 half). Individual platforms have AC 24 and 2,000 HP.
+limits: Station count, ammunition and intercept geometry are real limits. Planar portals opening inside the net's coverage require separate ward emitters; orbit does not prevent teleportation.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Zero-Person Industrial Moon
+ID: workshop-systems-zero-person-industrial-moon
+Authority: T12
+Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
+
+technology: NONMAGICAL
+size: Automated manufacturing facilities across one small moon
+construction: 12 years, initial 100,000 metric tons seed machinery and habitable industrial orbit
+power: Local nuclear/fusion grid, 100 GW installed by year 12
+activation: Autonomous 24-hour cycles
+range: One moon and its orbital transfer network
+effect: After maturation mines and refines 100,000 metric tons per day of common engineering stock, producing 20 fully equipped heavy-frame units per day or equivalent structural work. 20% of throughput reserved for maintenance and power components.
+limits: Source ore, heat rejection, component fabrication and transport constrain output. Does not produce unique artifact components or bypass research requirements.
+
+======================================================================
+SECTION: Workshop
+ENTRY: The Workshop
+ID: workshop-the-workshop
+Authority: T13 creation
+An actual independent universe created 17,000 years ago when Nixie was age 1,000, after 970 years of spark research. It has real spacetime, galaxies, stars, black holes, nebulae, planets, fields, and a custom cosmological specification. Not a pocket plane, folded estate, simulation or ongoing spell; it survives her departure/desparking/death. Its finite periodic approximately flat space has three macroscopic spatial and one time dimension, proposed comoving side length 100 million light-years; no edge. Spatially extended initial matter distributions allow young real galaxies without falsely claiming 17,000 years of standard big-bang structure formation. Expansion is deliberately selected; native field content contains no mana. Stable custom laws and conservation, no free infinite energy. Nixie did not populate it with a civilization. Vast majority untouched, no naturally evolved complex life, Nixie sole permanent biological resident (visitors and controlled samples possible).
+
+======================================================================
+SECTION: Workshop
+ENTRY: Physical constants and experiments
+ID: workshop-physical-constants-and-experiments
+Authority: T13
+Engineered dimensionless constants and particle spectrum, not mere rescaling of dimensionful units. Her chosen values are stored in the actual cosmological specification; selected working values are listed in Workshop cosmological specification; remaining nuclear-sector details are not yet specified. Controlled stable chemistry, nuclear stability, gravitational coupling, vacuum energy, information storage, and topology are distinct adjustable research subjects. Local test chambers can impose alternative characterized conditions without rewriting the host universe. This is a design decision, not claimed real-world cosmology. No universal access to foreign laws, no arbitrary T14 by being creator.
+
+======================================================================
+SECTION: Workshop
+ENTRY: Astronomical inventory
+ID: workshop-astronomical-inventory
+Authority: Not a tiered effect
+Working baseline: 50,000 galaxies; 2,400 directly developed stellar systems, of which 240 dedicated industrial systems; 12,000 artificial research planets, 96,000 industrial moons, 600 stellar collection networks, 180 active black-hole research facilities, approximately 10^13 autonomous machines. 4,096 independent experimental districts, 128 multiversal chambers, 64 specialist artifact facilities and 6 T14-capable specialized facilities as a subset of developed regions. No naturally evolved complex biosphere. Counts refer to current working infrastructure; not every body is inhabited or armed. A whole system may be abandoned after one experiment.
+
+======================================================================
+SECTION: Workshop
+ENTRY: Energy economy
+ID: workshop-energy-economy
+Authority: Not a tiered effect
+Stellar radiation, fusion, matter-antimatter conversion, black-hole accretion and rotational energy, engineered microscopic black-hole Hawking reactors, gravitational reservoirs, stored mana and eligible exotic substrates are distinct energy/authority channels. No perpetual motion or arbitrary vacuum energy. Physical joules do not substitute for multiversal authority. Most industry is not mana powered. Track installed generator capacity, heat rejection, feedstock, storage, and actual transport separately; no fictitious joule-to-mana conversion.
+
+======================================================================
+SECTION: Workshop
+ENTRY: Mana extraction and storage
+ID: workshop-mana-extraction-and-storage
+Authority: T13
+Permanent universe-wide extraction network, 10% of accessible maximum mana per ordinary second; current reserve reaches zero in ten seconds from full absent sufficient generation/resistance. Applies to creatures, imported artifacts and batteries including Nixie. Captured mana goes to isolated industrial storage and loads; protected delivery/storage circuitry exempt from re-extraction. No ambient native mana. Specifically applicable T13+ preservation contests; no HP, PP or spark drain. Nixie's spark contributes 26,955 mana/day while active. All her generation is routed to machines, both in Workshop and normally in field. See Rules: Mana drainage for formula.
+
+======================================================================
+SECTION: Workshop
+ENTRY: Universe construction apparatus
+ID: workshop-universe-construction-apparatus
+Authority: T13
+Historical fixed engineering project using genuine spark-dependent external geometry and prepared multiversal substrates. At age 1,000 created a new independently existing universe with custom initial conditions and laws; finished universe does not consume PP or mana for existence. This is not a personal spell, repeatable at will, or permission to destroy any universe. Exact original design, resource bill, and current reactivation status remain unestablished; no instantaneous second universe creation in combat.
+
+======================================================================
+SECTION: Workshop
+ENTRY: Primary research enclave
+ID: workshop-primary-research-enclave
+Authority: Not a tiered effect
+Legacy enclave: three test halls, 2 million m³ isolated experimental volume, 18 industrial robots, 1 GW reserve power. Preserved as one historical working site within a much larger universe. Two moon-scale factories, eight planetary workshops, and one orbital observatory are founding infrastructure, not present totals. She has a personal laboratory with guest facilities; reminders and automated visitor life-support exist, but she routinely ignores them.
+
+======================================================================
+SECTION: Workshop
+ENTRY: Research archives and logistics
+ID: workshop-research-archives-and-logistics
+Authority: T13
+Distributed authenticated data vaults, freight stations, matter compilers and registered fabrication lines maintain measurement histories, samples, stock and tested blueprints. Rare multiversal materials remain finite and cannot be fabricated by ordinary matter conversion. Solomon's expeditions and commissions provide particularly valuable samples. Uncharacterized universes need actual observations. No universal remote access to forbidden domains.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Phase Caliper
+ID: workshop-systems-phase-caliper
+Authority: T12
+Standard portable universal-law metrology. Touch/30-ft exposed component, action or ten-minute calibrated scan. Compares observed distances, material fields, boundary response and measured phase to known standards. T12 metrology only. 30 W idle, 1 kW scan, six-hour cell or station power. Manufacture two hours with verified stock. +43 instrument-assisted checks when applicable, not cumulative with Nacre.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Boundary Jig
+ID: workshop-systems-boundary-jig
+Authority: T13
+Reusable fabrication fixture for verified multiversal reference elements. Two independently surveyed external geometrical references and a characterized multiversal substrate align the exposed component to a fixed interuniversal relationship, not a spark. 10 m³ envelope; 100 MW electrical feed plus 1,000 stored mana per calibration cycle when mana-shaped controls used. Seven days per established element with stock; new substrates need research. T13 alignment only, no teleportation or hard gate bypass. Underlying family for Pocket Foundry, Nacre Probe and Exclusion Array. No true spark or exotic substance made from ordinary matter.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Parallax Relay
+ID: workshop-systems-parallax-relay
+Authority: T13
+Authenticated two-endpoint data and metrology relay. Requires two installed surveyed stations with eligible Boundary Jig reference elements, 10 MW per active link; up to 10^12 bits/sec under synchronized load. Cross-universe communication only; no automatic observation through walls or protected domains. A new pair takes weeks and actual endpoint installation.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Sample Casket
+ID: workshop-systems-sample-casket
+Authority: T13
+Portable multiversal specimen containment, 1 m³ working volume, 1 metric ton load, four field charges per active hour or authorized station power. Characterized spatial/chemical/environmental isolation through T12; applicable T13+ contest. Eligible reference lattice, actual specimen, appropriate capture method. Not a universal prison or spark binding; no automatic containment of superior entities.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Closed-Loop Reservoir
+ID: workshop-systems-closed-loop-reservoir
+Authority: T12/T13
+Standard protected industrial storage 1,000,000 mana maximum, metered inlet and outlet each 100,000 mana/sec. Network actual modules and pipes or authorized links. T13 isolation for authenticated closed delivery channels, ordinary T12 storage creates no mana. Extraction grid directs excess to other live reservoirs or approved loads. No infinite storage or arbitrary mana-to-joules conversion. Nixie's spark contributes 0.311979 mana/sec.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Adaptive Tissue Vat
+ID: workshop-systems-adaptive-tissue-vat
+Authority: T14 specialized
+Capstone method from elder tarrasque commission. Actual eligible tissue, nutrients/matter, characterization and long controlled development required. Preserve existing adaptation and install specific T14 ceiling; cannot elevate ordinary tissue to T14. Confirmed finished external commission is Solomon's umbrella. No assumed retained spare elder tissue or duplicate umbrella. Capstone facility requires stock; new project years to centuries.
+
+======================================================================
+SECTION: Workshop systems
+ENTRY: Capstone testing bays
+ID: workshop-systems-capstone-testing-bays
+Authority: T14 conditional
+Six specialist facilities capable of hosting measured T14 experiments, not six active T14 weapons. Separate isolation chambers, handling, metrology and manufacturing lines. Active authority requires installed eligible mechanism. No T15 construction demonstrated. Solomon may provide rare specimens and measurements; unverified prototypes remain unverified.
