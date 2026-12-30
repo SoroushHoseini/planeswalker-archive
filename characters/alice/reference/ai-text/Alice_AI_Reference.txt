@@ -1,4 +1,4 @@
-ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.12 — AI REFERENCE 01_Character_Rules_Lore
+ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.14 — AI REFERENCE 01_Character_Rules_Lore
 Canonical source: master.json. Current state is separate. Use all four current sheets or the combined reference. Sheet 01 contains the complete expanded narrative; the standalone lore TXT is optional. Historical archives are inactive.
 
 ========================================================================
@@ -64,12 +64,12 @@ Spell tier ceiling: 13
 Estimated cr: CR-C 100–120; CR-F 120–145 (provisional, low confidence; personal only)
 Prepared spell limit: 215
 Signature count: 23
-Mastery counts: Prepared: 215; Signature: 23; Mastered: 119; At will: 57; Archived: 201
+Mastery counts: Prepared: 215; Signature: 23; Mastered: 120; At will: 57; Archived: 201
 Mastery progression: age_basis: personal experienced years; base_signature: 21; signature_interval_years: 500; signature_per_interval: 1; base_prepared: 165; prepared_interval_years: 100; prepared_per_interval: 5; constitution_sensitive_hit_dice: 20
 Resource progression: age_field: spark_age; hp: base: 42; years_per_increment: 2; increment: 1; mana: base: 571; years_per_increment: 2; increment: 1; pp: base: 3; years_per_increment: 100; increment: 1
-Total spell count: 615
-Epic spell count: 133
-Spark spell count: 8
+Total spell count: 616
+Epic spell count: 134
+Spark spell count: 9
 Ability count: 98
 Summon count: 87
 Equipment count: 33
@@ -13800,6 +13800,40 @@ Effect: Retrieve any identified deceased souls or recoverable dead of one design
 ========================================================================
 SECTION: DEFENSE & COUNTERMAGIC
 ========================================================================
+ENTRY: Existential Reinforcement II
+Id: spell-existential-reinforcement-ii
+Kind: spell
+Tier: 13
+Valid tiers: 13
+Mastery: Mastered
+Availability: EPIC
+Access key: epic
+Power class: Epic
+Mana cost: 75
+Pp cost: 3
+Bi cost: 2
+Cost: 75 mana + 3 PP + 2 BI
+Categories: Defense & countermagic; Soul & identity
+Primary category: Defense & countermagic
+Epic capable: No
+Casting time: Bonus action
+Range: Self
+Target: Self
+Duration: 60 seconds
+Concentration: No
+Save: None; eligible authority contests govern later interference
+Damage: 
+Effect: Independent attachment and continuity reinforcement structures. Total defensive bonus = 4 + floor(first 2d12/2) + floor(second 2d12/2). Roll each structure at casting; bonuses fixed for duration. Minimum +6, mean +16.5, maximum +28. Applies to direct spark isolation, binding and direct coupled soul annihilation; ends if spark becomes completely isolated. No stacking with original or successive overlapping versions. Separate generic BI (2d12 once per roll) remains available for eligible actual authority contests as a separate expenditure. Solomon's research example under Self Actualization used base authority defense46, maximum reinforced defense74 and maximum contest total118; these are not Alice's statistics. No general defense or functional tier increase, no replacement of hard gates or 3 PP rejection. Distinct from Reinforced Spell. Joint research with Alice, Paradox and Naught; learned approximately 11h43m into final extension. Original single-structure formula remains research history, not a separate added spell.
+
+Alice knows this formulation but has no native Bardic Inspiration pool. The handoff specifies 2 BI and does not establish her payment method. Retain exact cost; no automatic BI pool, free dice, mana/PP substitution or assumption a normally granted BI die is valid construction fuel. Require explicitly established compatible source or player-approved adaptation before casting.
+Upcast: Fixed T13; no upcasting or authority elevation.
+Source: Joint spark research (campaign handoff sections 64–66)
+Authority: T13 genuine spark; soul–spark coupling reinforcement
+Dependency: Active original genuine spark, fixed learned formulation, payable resources. Alice knows this formulation but has no native Bardic Inspiration pool. The handoff specifies 2 BI and does not establish her payment method. Retain exact cost; no automatic BI pool, free dice, mana/PP substitution or assumption a normally granted BI die is valid construction fuel. Require explicitly established compatible source or player-approved adaptation before casting.
+Manifestation: 
+Authority scope: Specific direct spark isolation, binding and direct coupled soul annihilation only; no generic tier increase.
+Artwork: assets/art/spells/05/spell-existential-reinforcement-ii.svg
+
 ENTRY: Absorb Elements
 Id: spell-absorb-elements
 Kind: spell
@@ -26229,3 +26263,11 @@ Outcome: local defeat / escape / containment / bodily death / persistent identit
 Revision log: original ruling, new evidence, prospective change, scope:
 
 END OF REVISION 3
+
+
+Reactive T15 preservation and conditional casting: genuine spark functional authority T13; intact coupled soul T15 destruction threshold distinct. Reactive preservation independent of current mana/PP, remains during dormant transit. Naturally repelling applicable T15 existential operation can briefly mobilize T15 preservation (observed peak 0.037 seconds, not guaranteed duration). Fixed researched receiving construction redirects that response by simultaneous mana expenditure and all remaining accessible PP discharge. Whether 3 PP rejection alone supplies usable response is untested. Only Absolute Epoch learned and demonstrated; no permanent T15 access.
+
+Spark Fracture: every successful T15 manifestation by this method fractures original spark immediately for exactly 30 genuinely experienced days. Already manifested spell remains functional. Functional spark T13; integrity T11; permanent PP maximum unchanged, recovery ceiling floor(normal maximum/2), Solomon11 of23. Minimum eligible forced dormancy T11, binding/extraction T12, permanent extinction T13, direct coupled soul annihilation T13. Actual gates, stages, contests remain. Additional -10 relevant existential defense contests; automatic 3 PP rejection disabled. No effect on unrelated AC, attacks, saves or tiers. Further T15 manifestation locked; forced repeat extinguishes spark permanently and triggers applicable Last Inscription. No repeat test. Healing, resurrection, resource restoration and self-reversal cannot remove fracture. Exactly30 genuine days restore thresholds and ceiling, no automatic refill. Ordinary PP recovery unchanged.
+
+Intrinsic spark–soul repair: surviving coupled original spark and soul can endogenously repair nonterminal damage over genuine experienced time; Solomon recovered fully during Paradox's acceleration, not rewind. Other injury severities, walkers, damaged souls and severed sparks unmeasured; permanent extinction/annihilation not shown reversible. No automatic resurrection, identity replacement, resource increase or independent repair spell.
+Alice has learned Existential Reinforcement II but not Absolute Epoch.

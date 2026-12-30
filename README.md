@@ -1,6 +1,6 @@
 # Planeswalker Archive
 
-One static GitHub Pages site. Alice V2.13, Solomon V8.11 and Nixie V1.1 share the archive; the existing dossiers retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
+One static GitHub Pages site. Alice V2.14, Solomon V8.11 and Nixie V1.1 share the archive; the existing dossiers retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
 
 ## First publication
 
@@ -34,6 +34,10 @@ The Universal Architect is the third dossier: 18,000-year-old albino feline huma
 ## Solomon V8.11 — conditional T15 casting
 
 Existential Reinforcement II and Absolute Epoch are fixed learned formulations. Absolute Epoch requires a successful preservation response and all remaining PP, with Spark Fracture. No permanent T15 authority. Spellbook tier filter derives available tiers from actual records.
+
+## Alice V2.14 — Existential Reinforcement II
+
+Alice learns the revised fixed T13 formula (75 mana + 3 PP + 2 BI). Payment of BI remains unestablished; no native BI pool is granted. 616 learned spells, 134 epic, nine T13. Shared T15 research does not grant Alice Absolute Epoch.
 
 ## State and maintenance
 

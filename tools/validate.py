@@ -36,6 +36,8 @@ for r in registry:
 sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1036,len(records)
 assert next(x for x in records if x['id']=='spell-absolute-epoch')['tier']=='15'
 assert next(x for x in records if x['id']=='spell-existential-reinforcement-ii')['tier']=='13'
+alice=json.loads((root/'characters/alice/data/master.json').read_text()); assert len(alice['spells'])==616
+assert next(x for x in alice['spells'] if x['id']=='spell-existential-reinforcement-ii')['bi_cost']==2
 void=next(x for x in records if x['id']=='spell-create-void'); assert void['tier']=='13' and '150 mana + 5 PP' in void['body'] and 'Mastery: Mastered' in void['body']; assert (sol/void['artwork']).is_file()
 r=next(x for x in records if x['id']=='ability-temporal-interdiction');assert r['tier']=='T13';assert 'no action, bonus action or reaction' in r['body'];assert 'eleven attempts leave 1 PP' in r['body'];assert 'no free reaction' not in r['body']
 js=(sol/'data/solomon-data.js').read_text().strip();assert json.loads(js.removeprefix('window.SOLOMON_DATA=').removesuffix(';'))==records

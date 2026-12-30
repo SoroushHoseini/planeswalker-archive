@@ -7306,5 +7306,11 @@
     "name": "Material disposal",
     "kind": "creature faculty",
     "artwork": "assets/art/faculties/04/summons-ossuary-world-eater-special-features-1.svg"
+  },
+  {
+    "id": "spell-existential-reinforcement-ii",
+    "name": "Existential Reinforcement II",
+    "kind": "spell",
+    "artwork": "assets/art/spells/05/spell-existential-reinforcement-ii.svg"
   }
 ]

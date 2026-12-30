@@ -1,4 +1,4 @@
-ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.12 — AI REFERENCE 01_Character_Rules_Lore
+ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.14 — AI REFERENCE 01_Character_Rules_Lore
 Canonical source: master.json. Current state is separate. Use all four current sheets or the combined reference. Sheet 01 contains the complete expanded narrative; the standalone lore TXT is optional. Historical archives are inactive.
 
 ========================================================================
@@ -64,12 +64,12 @@ Spell tier ceiling: 13
 Estimated cr: CR-C 100–120; CR-F 120–145 (provisional, low confidence; personal only)
 Prepared spell limit: 215
 Signature count: 23
-Mastery counts: Prepared: 215; Signature: 23; Mastered: 119; At will: 57; Archived: 201
+Mastery counts: Prepared: 215; Signature: 23; Mastered: 120; At will: 57; Archived: 201
 Mastery progression: age_basis: personal experienced years; base_signature: 21; signature_interval_years: 500; signature_per_interval: 1; base_prepared: 165; prepared_interval_years: 100; prepared_per_interval: 5; constitution_sensitive_hit_dice: 20
 Resource progression: age_field: spark_age; hp: base: 42; years_per_increment: 2; increment: 1; mana: base: 571; years_per_increment: 2; increment: 1; pp: base: 3; years_per_increment: 100; increment: 1
-Total spell count: 615
-Epic spell count: 133
-Spark spell count: 8
+Total spell count: 616
+Epic spell count: 134
+Spark spell count: 9
 Ability count: 98
 Summon count: 87
 Equipment count: 33
@@ -6293,3 +6293,11 @@ id: heavy-summons-nacre-01; template_id: summons-nacre; name: Nacre; reserve: he
 id: named-summons-firstborn-01; template_id: summons-firstborn; name: Firstborn; reserve: named; default_location: Neris / availability must be established; base_hp: 6000; max_hp: 7500; mana_max: 1800; regeneration: 300; reinforced: Yes; physical_damage_reduction_percent: 25; actions: 2; bonus_actions: 2; reactions: 2; cr: 85–105 (provisional, low confidence); cr_note: Template band; reinforcement variant not independently calibrated.
 id: named-summons-bell-01; template_id: summons-bell; name: Bell; reserve: named; default_location: Neris / availability must be established; base_hp: 4800; max_hp: 6000; mana_max: 1600; regeneration: 240; reinforced: Yes; physical_damage_reduction_percent: 25; actions: 2; bonus_actions: 2; reactions: 3; cr: 80–95 (provisional, low confidence); cr_note: Template band; reinforcement variant not independently calibrated.
 id: named-summons-moth-01; template_id: summons-moth; name: Moth; reserve: named; default_location: Normally accompanying Alice; actual location must be established; base_hp: 2400; max_hp: 3000; mana_max: 800; regeneration: 160; reinforced: Yes; physical_damage_reduction_percent: 25; actions: 2; bonus_actions: 2; reactions: 3; cr: 65–85 (provisional, low confidence); cr_note: Template band; reinforcement variant not independently calibrated.
+
+
+Reactive T15 preservation and conditional casting: genuine spark functional authority T13; intact coupled soul T15 destruction threshold distinct. Reactive preservation independent of current mana/PP, remains during dormant transit. Naturally repelling applicable T15 existential operation can briefly mobilize T15 preservation (observed peak 0.037 seconds, not guaranteed duration). Fixed researched receiving construction redirects that response by simultaneous mana expenditure and all remaining accessible PP discharge. Whether 3 PP rejection alone supplies usable response is untested. Only Absolute Epoch learned and demonstrated; no permanent T15 access.
+
+Spark Fracture: every successful T15 manifestation by this method fractures original spark immediately for exactly 30 genuinely experienced days. Already manifested spell remains functional. Functional spark T13; integrity T11; permanent PP maximum unchanged, recovery ceiling floor(normal maximum/2), Solomon11 of23. Minimum eligible forced dormancy T11, binding/extraction T12, permanent extinction T13, direct coupled soul annihilation T13. Actual gates, stages, contests remain. Additional -10 relevant existential defense contests; automatic 3 PP rejection disabled. No effect on unrelated AC, attacks, saves or tiers. Further T15 manifestation locked; forced repeat extinguishes spark permanently and triggers applicable Last Inscription. No repeat test. Healing, resurrection, resource restoration and self-reversal cannot remove fracture. Exactly30 genuine days restore thresholds and ceiling, no automatic refill. Ordinary PP recovery unchanged.
+
+Intrinsic spark–soul repair: surviving coupled original spark and soul can endogenously repair nonterminal damage over genuine experienced time; Solomon recovered fully during Paradox's acceleration, not rewind. Other injury severities, walkers, damaged souls and severed sparks unmeasured; permanent extinction/annihilation not shown reversible. No automatic resurrection, identity replacement, resource increase or independent repair spell.
+Alice has learned Existential Reinforcement II but not Absolute Epoch.

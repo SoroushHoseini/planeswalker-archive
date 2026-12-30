@@ -1,4 +1,4 @@
-ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.12 — AI REFERENCE 03_Grimoire
+ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.14 — AI REFERENCE 03_Grimoire
 Canonical source: master.json. Current state is separate. Use all four current sheets or the combined reference. Sheet 01 contains the complete expanded narrative; the standalone lore TXT is optional. Historical archives are inactive.
 
 ========================================================================
@@ -6621,6 +6621,40 @@ Effect: Retrieve any identified deceased souls or recoverable dead of one design
 ========================================================================
 SECTION: DEFENSE & COUNTERMAGIC
 ========================================================================
+ENTRY: Existential Reinforcement II
+Id: spell-existential-reinforcement-ii
+Kind: spell
+Tier: 13
+Valid tiers: 13
+Mastery: Mastered
+Availability: EPIC
+Access key: epic
+Power class: Epic
+Mana cost: 75
+Pp cost: 3
+Bi cost: 2
+Cost: 75 mana + 3 PP + 2 BI
+Categories: Defense & countermagic; Soul & identity
+Primary category: Defense & countermagic
+Epic capable: No
+Casting time: Bonus action
+Range: Self
+Target: Self
+Duration: 60 seconds
+Concentration: No
+Save: None; eligible authority contests govern later interference
+Damage: 
+Effect: Independent attachment and continuity reinforcement structures. Total defensive bonus = 4 + floor(first 2d12/2) + floor(second 2d12/2). Roll each structure at casting; bonuses fixed for duration. Minimum +6, mean +16.5, maximum +28. Applies to direct spark isolation, binding and direct coupled soul annihilation; ends if spark becomes completely isolated. No stacking with original or successive overlapping versions. Separate generic BI (2d12 once per roll) remains available for eligible actual authority contests as a separate expenditure. Solomon's research example under Self Actualization used base authority defense46, maximum reinforced defense74 and maximum contest total118; these are not Alice's statistics. No general defense or functional tier increase, no replacement of hard gates or 3 PP rejection. Distinct from Reinforced Spell. Joint research with Alice, Paradox and Naught; learned approximately 11h43m into final extension. Original single-structure formula remains research history, not a separate added spell.
+
+Alice knows this formulation but has no native Bardic Inspiration pool. The handoff specifies 2 BI and does not establish her payment method. Retain exact cost; no automatic BI pool, free dice, mana/PP substitution or assumption a normally granted BI die is valid construction fuel. Require explicitly established compatible source or player-approved adaptation before casting.
+Upcast: Fixed T13; no upcasting or authority elevation.
+Source: Joint spark research (campaign handoff sections 64–66)
+Authority: T13 genuine spark; soul–spark coupling reinforcement
+Dependency: Active original genuine spark, fixed learned formulation, payable resources. Alice knows this formulation but has no native Bardic Inspiration pool. The handoff specifies 2 BI and does not establish her payment method. Retain exact cost; no automatic BI pool, free dice, mana/PP substitution or assumption a normally granted BI die is valid construction fuel. Require explicitly established compatible source or player-approved adaptation before casting.
+Manifestation: 
+Authority scope: Specific direct spark isolation, binding and direct coupled soul annihilation only; no generic tier increase.
+Artwork: assets/art/spells/05/spell-existential-reinforcement-ii.svg
+
 ENTRY: Absorb Elements
 Id: spell-absorb-elements
 Kind: spell

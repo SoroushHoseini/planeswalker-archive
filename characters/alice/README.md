@@ -1,4 +1,4 @@
-# Alice Mortimer — V2.12
+# Alice Mortimer — V2.14
 
 This directory is a self-contained, static, GitHub Pages-ready campaign site. The prior V2.11 character and authority data is preserved. No character statistics, spell mechanics, or creature statistics were intentionally changed.
 
@@ -40,3 +40,5 @@ Edit `data/master.json`, then run `python tools/sync_data.py` to update the site
 Existing Alice portraits and other original raster images are preserved byte-for-byte. New art is not raster-generated. Legacy printable PDF exports are retained under `reference/legacy-pdfs/`; they are not restyled in this release. The existing resource ledger, simulator, bestiary and spell-to-summon links are retained.
 
 Validation: all artwork references resolve, all SVGs are valid XML, and record generation and selected navigation flows were tested using the actual JavaScript renderers in Node. Full browser visual QA could not be completed because the environment blocks navigation.
+
+V2.14: Existential Reinforcement II, shared conditional T15 research. Alice has no established BI payment source. No Absolute Epoch.
