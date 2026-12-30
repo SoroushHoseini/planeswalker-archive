@@ -1,9 +1,40 @@
-SOLOMON AMIRI — V8.10 AI REFERENCE 03_Grimoire
+SOLOMON AMIRI — V8.11 AI REFERENCE 03_Grimoire
 
 Canonical supplied text reference (V8.8); original master.json was not included in the upload. For shared authority/character rules load 01; gear, estate and attunement load 02; spells load 03; full crossverse register load 04. Current campaign state is separate. {spellDC}, {spellAttack}, {dexSave} are derived variables.
 
 
 SECTION: TIME
+
+ENTRY: Absolute Epoch
+ID: spell-absolute-epoch
+Tier: 15
+Authority scope: Conditional T15 temporal and causal authority in current universe only.
+Casting time: Reaction during successful applicable T15 preservation response
+Range: Current universe; identified targets/regions/events/epochs
+Target: Original caster and eligible selected temporal targets
+Duration: 24 genuinely elapsed subjective hours of original spark
+Concentration: No
+Save: Applicable T15+ temporal/causal authority contests
+Cost: 150 mana + ALL remaining accessible PP
+Upcast: Fixed T15; no upcasting, self-extension or cost refund.
+Keywords: EPIC SPELL; TIME; DEFENSE; SUPPORT
+Mana cost: 150
+Categories: Time; Defense & countermagic; Buffs & support
+Valid tiers: 15
+Authority: Conditional T15 temporal and causal
+Dependency: Intact original genuine spark, prepared receiver, successful applicable preservation response, entire remaining PP, no Spark Fracture. No SVG or simulacrum.
+Power class: Transcendent
+Mastery: Mastered
+Pp cost: All remaining accessible PP; minimum viable reserve untested
+Source: Joint spark research (campaign handoff sections 64–66).
+Effect: Activation: reaction precisely during successful applicable T15 existential preservation response of intact original genuine spark, receiving construction prepared in advance. Natural repulsion of an eligible T15 attack demonstrated; whether the guaranteed 3 PP rejection alone yields a usable response is UNTESTED. No ordinary casting, upcasting, artificial spark, SVG or simulacrum. Cost 150 mana + entire remaining accessible PP reserve, simultaneous discharge; tested with20 PP following Reinforcement. Minimum viable positive reserve untested; zero PP casting not established. No continuing expenditure during window. Duration 24 genuinely elapsed subjective hours of original spark; no self-extension, refund or reversal of own fracture. No concentration. Current universe, sufficiently identified targets/regions/events/epochs. T15 temporal/causal authority and T15 integrity for spell interface and personal chronology. Eligible T15+ temporal/causal mechanisms contest; lower authority cannot override intact operation. No blanket T15 HP, damage, existential offense, unrelated authority, or automatic superiority over Paradox. No extra actions except genuinely separate intervals under normal accounting.
+Temporal Dominion: arrest, accelerate, decelerate or resume time of selected creatures, objects, regions, phenomena or throughout current universe. Assign independent rates, freely admit/suspend subjects, interact directly without ending spell.
+Sovereign Revision: reverse completed events; restore selected entity to identifiable earlier state, including injuries, physical destruction, aging, magical modifications and biological adaptations independently of surrounding history. Causal consequences follow actual scope. No annihilated identity restoration, fracture repair or refund.
+Concurrent Eternities: establish independent/nested intervals with chosen participants and durations, defer events or transfer between intervals, assign subjective time without advancing external universe. Original-spark window still elapses.
+Passage of Ages: temporal passages to sufficiently identified past/future epochs of current universe; observe history, retrieve accessible objects, intervene physically; eligible opposing authority contests.
+Immutable Existence: preserve personal chronology and governing construction at T15 against temporal/causal alteration; restore earlier viable bodily state even after physical death if original identity survives and spell active. No immunity to unrelated soul annihilation or identity-survival bypass.
+Unique consequence: every successful T15 manifestation by this method immediately causes Spark Fracture for 30 genuinely experienced days, without interrupting manifested spell. No repeat while fractured; forcing repeat permanently extinguishes original spark. Only Absolute Epoch learned/demonstrated; no permanent tier increase or generic T15 access. Time Stop and Unwritten Moment independent.
+Research validation (historical): Naught calibrated T15 isolation offense +75, tier bonus +4, disadvantaged roll10 ->89; Solomon naturally repelled with reinforced defense64, best d20=20 and generic BI14 ->98. Emergency rejection unused. Response peak approx0.037sec; 150 mana and all20 remaining PP spent. Ordinary and T14 rings arrested; T15 ring resisted first contest57 vs80. Local six-second forward/reverse demonstrated; Paradox retained continuity, Alice/Naught rewound without memory, Private Line did not preserve erased memories. Fracture repaired after30 genuinely experienced days under Paradox acceleration; spell expired after24h. Other listed functions learned, not individually tested.
 
 ENTRY: Foresight
 ID: spell-foresight
@@ -6262,6 +6293,31 @@ Effect: guests share translated speech, clean air, safe temperature; hostile act
 
 
 SECTION: DEFENSE & COUNTERMAGIC
+
+ENTRY: Existential Reinforcement II
+ID: spell-existential-reinforcement-ii
+Tier: 13
+Authority scope: Original soul–spark coupling; specific direct interference only.
+Casting time: 1 bonus action
+Range: Self
+Target: Self
+Duration: 60 seconds
+Concentration: No
+Save: None; eligible authority contests govern later interference
+Cost: 75 mana + 3 PP + 2 BI
+Upcast: Fixed T13; no upcasting or authority elevation.
+Keywords: EPIC SPELL; DEFENSE; SUPPORT
+Mana cost: 75
+Categories: Defense & countermagic; Buffs & support
+Valid tiers: 13
+Authority: T13 soul–spark coupling reinforcement
+Dependency: Active original genuine spark, fixed learned formulation, payable resources; no ordinary simulacrum or artificial spark substitute.
+Power class: Multiversal
+Mastery: Mastered
+Pp cost: 3
+Bi cost: 2
+Source: Joint spark research (campaign handoff sections 64–66).
+Effect: Independent attachment and continuity reinforcement structures. Total defensive bonus = 4 + floor(first 2d12/2) + floor(second 2d12/2). Roll each structure at casting; bonuses fixed for duration. Minimum +6, mean +16.5, maximum +28. Applies to direct spark isolation, binding and direct coupled soul annihilation; ends if spark becomes completely isolated. No stacking with original or successive overlapping versions. Separate generic BI (2d12 once per roll) remains available for eligible actual authority contests as a separate expenditure. With Self Actualization, Solomon's base authority defense46, maximum reinforced defense74, maximum actual contest total118 including d20=20 and BI24. No general defense or functional tier increase, no replacement of hard gates or 3 PP rejection. Distinct from Reinforced Spell. Joint research with Alice, Paradox and Naught; learned approximately 11h43m into final extension. Original single-structure formula remains research history, not a separate added spell.
 
 ENTRY: Counterspell
 ID: spell-counterspell

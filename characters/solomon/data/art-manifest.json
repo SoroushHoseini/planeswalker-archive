@@ -6976,5 +6976,17 @@
     "name": "Create Void",
     "kind": "Grimoire",
     "artwork": "assets/art/spells/03/spell-create-void.svg"
+  },
+  {
+    "id": "spell-absolute-epoch",
+    "name": "Absolute Epoch",
+    "kind": "Grimoire",
+    "artwork": "assets/art/spells/09/spell-absolute-epoch.svg"
+  },
+  {
+    "id": "spell-existential-reinforcement-ii",
+    "name": "Existential Reinforcement II",
+    "kind": "Grimoire",
+    "artwork": "assets/art/spells/03/spell-existential-reinforcement-ii.svg"
   }
 ]

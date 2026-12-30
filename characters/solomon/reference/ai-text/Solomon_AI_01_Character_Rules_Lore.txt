@@ -1,4 +1,4 @@
-SOLOMON AMIRI — V8.10 AI REFERENCE 01_Character_Rules_Lore
+SOLOMON AMIRI — V8.11 AI REFERENCE 01_Character_Rules_Lore
 
 Canonical supplied text reference (V8.8); original master.json was not included in the upload. For shared authority/character rules load 01; gear, estate and attunement load 02; spells load 03; full crossverse register load 04. Current campaign state is separate. {spellDC}, {spellAttack}, {dexSave} are derived variables.
 
@@ -58,17 +58,17 @@ Mana short rest: 0
 Mana short rest uses: 0
 Independent authority: 12
 Spark authority: 13
-Spell tier ceiling: 13
+Spell tier ceiling: 15 (conditional Absolute Epoch only; ordinary spark T13)
 Signature count: 20
 Prepared spell limit: 220
-Total spell count: 643
-Epic spell count: 77
+Total spell count: 645
+Epic spell count: 79
 Epic capable count: 77
 Cantrip count: 30
 Archive spell count: 301
 Ability count: 82
 Whispers feature count: 27
-Mastery counts: At will: 30; Prepared: 220; Signature: 20; Archived: 301; Mastered: 72
+Mastery counts: At will: 30; Prepared: 220; Signature: 20; Archived: 301; Mastered: 74
 Mastery progression: age_basis: completed genuinely experienced years since first ignition, independent of current spark age; base_signature: 16; signature_interval_years: 500; signature_per_interval: 1; base_prepared: 120; prepared_interval_years: 100; prepared_per_interval: 5; constitution_sensitive_hit_dice: 20; current_signature_capacity: 20; current_prepared_capacity: 220
 Resource progression: age_field: spark_age; hp: base: 243; years_per_increment: 2; increment: 1; mana: base: 218; years_per_increment: 2; increment: 1; pp: base: 3; years_per_increment: 100; increment: 1; bi: base: 12; years_per_increment: 200; increment: 1; age_field: personal_experience_years
 Reserve artifact count: 39
@@ -3469,3 +3469,10 @@ Juveniles actively pursue isolated spark bearers, close with rifts, capture prey
 Track ordinary and reserve HP, RP, Legendary Resistance, each damage-type adaptation, retained prey and each spark digestion interval. Elder purge at the beginning of the turn precedes start-of-turn regeneration. All body and interior attacks use the same vitality pool. Range is measured to the nearest eligible body segment except where the head or other origin is specified. Area attacks do not multiply damage by the number of body segments caught unless expressly providing independent hits. Authority applies to the stated faculty, not every effect the organism produces.
 
 END OF CHARACTER SHEET
+
+
+Reactive T15 preservation and conditional casting: genuine spark functional authority T13; intact coupled soul T15 destruction threshold distinct. Reactive preservation independent of current mana/PP, remains during dormant transit. Naturally repelling applicable T15 existential operation can briefly mobilize T15 preservation (observed peak 0.037 seconds, not guaranteed duration). Fixed researched receiving construction redirects that response by simultaneous mana expenditure and all remaining accessible PP discharge. Whether 3 PP rejection alone supplies usable response is untested. Only Absolute Epoch learned and demonstrated; no permanent T15 access.
+
+Spark Fracture: every successful T15 manifestation by this method fractures original spark immediately for exactly 30 genuinely experienced days. Already manifested spell remains functional. Functional spark T13; integrity T11; permanent PP maximum unchanged, recovery ceiling floor(normal maximum/2), Solomon11 of23. Minimum eligible forced dormancy T11, binding/extraction T12, permanent extinction T13, direct coupled soul annihilation T13. Actual gates, stages, contests remain. Additional -10 relevant existential defense contests; automatic 3 PP rejection disabled. No effect on unrelated AC, attacks, saves or tiers. Further T15 manifestation locked; forced repeat extinguishes spark permanently and triggers applicable Last Inscription. No repeat test. Healing, resurrection, resource restoration and self-reversal cannot remove fracture. Exactly30 genuine days restore thresholds and ceiling, no automatic refill. Ordinary PP recovery unchanged.
+
+Intrinsic spark–soul repair: surviving coupled original spark and soul can endogenously repair nonterminal damage over genuine experienced time; Solomon recovered fully during Paradox's acceleration, not rewind. Other injury severities, walkers, damaged souls and severed sparks unmeasured; permanent extinction/annihilation not shown reversible. No automatic resurrection, identity replacement, resource increase or independent repair spell.

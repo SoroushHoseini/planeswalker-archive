@@ -1,4 +1,4 @@
-# Solomon Amiri — V8.10
+# Solomon Amiri — V8.11
 
 This directory is a self-contained, static, GitHub Pages-ready campaign site. V8.10 adds Create Void, Solomon’s second fixed T13 spell, and preserves V8.9 Temporal Interdiction and earlier blade mechanics. Create Void is Mastered at 150 mana + 5 PP. Native character and companion ability scores are unchanged.
 
@@ -37,3 +37,5 @@ Edit `data/catalog.json`, then run `python tools/sync_data.py` to update the sit
 All illustrations in this site are SVG. The Fourteen Paths is one artifact with fourteen nested blade entries and a separate expandable shared-mechanics section. Use Gear → Weapons, search by a blade name or secondary technique, or link to `index.html#path-dragon` (change the suffix for other blades). Complete companion sheets remain available under the companion entries; Vehrek life-stage sheets remain independent records. New secondary techniques are proposed campaign mechanics, not playtested.
 
 Validation: all artwork references resolve, all SVGs are valid XML, and record generation and selected navigation flows were tested using the actual JavaScript renderers in Node. Full browser visual QA could not be completed because the environment blocks navigation.
+
+V8.11 adds Existential Reinforcement II and conditional T15 Absolute Epoch. See shared rules for Spark Fracture. No permanent tier gain.

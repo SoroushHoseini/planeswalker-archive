@@ -1,6 +1,6 @@
 # Planeswalker Archive
 
-One static GitHub Pages site. Alice V2.13, Solomon V8.10 and Nixie V1.1 share the archive; the existing dossiers retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
+One static GitHub Pages site. Alice V2.13, Solomon V8.11 and Nixie V1.1 share the archive; the existing dossiers retain their original character sheet applications and references. The homepage and all asset paths work beneath a repository prefix. No external dependencies, build server, API keys or generated raster art are required.
 
 ## First publication
 
@@ -30,6 +30,10 @@ Second fixed T13 spell, Mastered: 150 mana + 5 PP, one action, range 10 miles, c
 ## Nixie Kline — V1.1
 
 The Universal Architect is the third dossier: 18,000-year-old albino feline humanoid, no learned spells, active genuine spark, 17,000-year-old independently constructed manaless universe. 199 active engineering, character and lore records and 199 SVG record illustrations. Current and legacy sources are explicitly separated. V1.1 aligns navigation with the existing characters and nests related records under shared sections; no mechanical changes. See characters/nixie/README.md for image and validation notes.
+
+## Solomon V8.11 — conditional T15 casting
+
+Existential Reinforcement II and Absolute Epoch are fixed learned formulations. Absolute Epoch requires a successful preservation response and all remaining PP, with Spark Fracture. No permanent T15 authority. Spellbook tier filter derives available tiers from actual records.
 
 ## State and maintenance
 
