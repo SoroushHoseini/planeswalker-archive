@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict');require('../shared/app/campaign-display.js');const D=globalThis.CampaignDisplay;
+assert.equal(D.baseTier({tier:0,valid_tiers:[0,9]}),0);
+assert.equal(D.baseTier({tier:1,valid_tiers:[1,9]}),1);
+assert.deepEqual(D.baseTiers([{tier:0,valid_tiers:[0,9]},{tier:1,valid_tiers:[1,9]},{tier:15}]),[0,1,15]);
+assert.equal(D.recoverPP(0,23,28800),23);
+assert.equal(D.recoverPP(0,13,3600),1.625);
+assert.equal(D.recoverPP(0,182,3600),22.75);
+assert.equal(D.recoverPP(0,23,28800,{fractured:true}),11);
+assert.equal(D.recoverPP(0,23,28800,{active:false}),0);
+const text='Effect text.\nACTIVE: Mode one | Reaction | 1 charge\nMechanics.\nULTIMATE: Mode two | Once\nMore.\nPOOL: Uses | 1 | Long rest';
+const blocks=D.parseBody(text);
+assert.equal(blocks.filter(b=>b.kind==='active').length,1);
+assert.equal(blocks.filter(b=>b.kind==='ultimate').length,1);
+assert.equal(blocks.find(b=>b.kind==='pools').pools[0].name,'Uses');
+assert.ok(D.renderStructured({id:'test',modes:[{name:'Outer',text:'One',children:[{name:'Inner',text:'Two'}]}]}).includes('Inner'));
+console.log('shared native-tier, PP and record-block tests passed');
+
+const grouped=D.parseBody('Effect.\nFirst mode | Cost: 1 BI\nText.\nCategory\nExpand to read individual techniques.\n  First mode | Cost: 1 BI\n  Text.',[],true);
+assert.equal(grouped.filter(b=>b.kind==='group').length,1);
+assert.equal(grouped.filter(b=>b.name==='First mode').length,0);
+assert.ok(D.renderText('Activation: 1 action; range: Touch; target: Self.',{technical:true}).includes('archive-tech-specs'));
+console.log('grouped modes and engineering specifications passed');

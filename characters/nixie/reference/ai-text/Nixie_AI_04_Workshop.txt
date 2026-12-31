@@ -379,3 +379,7 @@ ENTRY: Capstone testing bays
 ID: workshop-systems-capstone-testing-bays
 Authority: T14 conditional
 Six specialist facilities capable of hosting measured T14 experiments, not six active T14 weapons. Separate isolation chambers, handling, metrology and manufacturing lines. Active authority requires installed eligible mechanism. No T15 construction demonstrated. Solomon may provide rare specimens and measurements; unverified prototypes remain unverified.
+
+
+CURRENT SHARED PASSIVE PP RECOVERY
+Passive Planeswalker Point recovery (shared): an active integrated genuine spark continuously regenerates PP at 300% of its permanent maximum per 24 genuinely experienced hours (maximum/8 per hour, maximum/480 per minute, maximum/4800 per ordinary six-second round). Accumulate fractional PP, spend only whole PP for ordinary integer costs, discard overflow at the applicable recovery ceiling. Recovery continues during activity and genuine elapsed time; rests grant only their elapsed recovery, never an independent PP refill. Extra action slots and accelerated spell rounds do not add elapsed recovery. Dormant, desparked, suppressed or locked PP cannot regenerate; ordinary simulacra and artificial analogues receive no new PP recovery. Spark Fracture limits recovery to floor(normal permanent PP maximum/2), without reducing the permanent maximum or increasing the rate; lifting the ceiling does not refill the pool. Other explicit resource restrictions remain. At 182 permanent PP: 22.75 PP/hour, 0.0379166667 PP/ordinary round.

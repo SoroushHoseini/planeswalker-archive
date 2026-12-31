@@ -58,6 +58,7 @@ assert len(nm)==len(nr) and {r['artwork'] for r in nm}=={r['artwork'] for r in n
 assert (nix/nd['body_map_preview']).is_file()
 assert json.loads((nix/'data/nixie-data.js').read_text().strip().removeprefix('window.NIXIE_DATA=').removesuffix(';'))==nd
 if shutil.which('node'):
+    subprocess.run(['node',str(root/'tools/test_shared_display.js')],check=True)
     for p in files:
         if p.suffix=='.js':subprocess.run(['node','--check',str(p)],check=True,stdout=subprocess.DEVNULL)
 print(f'{len(files)} files, {len(dirs)} directories, {len(svgs)} unique valid SVGs, maximum {max_entries} immediate directory entries')

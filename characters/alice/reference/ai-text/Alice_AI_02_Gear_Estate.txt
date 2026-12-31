@@ -1,4 +1,4 @@
-ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.12 — AI REFERENCE 02_Gear_Estate
+ALICE MORTIMER — THE PRIVATE NECROPOLIS / V2.14 — AI REFERENCE 02_Gear_Estate
 Canonical source: master.json. Current state is separate. Use all four current sheets or the combined reference. Sheet 01 contains the complete expanded narrative; the standalone lore TXT is optional. Historical archives are inactive.
 
 ========================================================================

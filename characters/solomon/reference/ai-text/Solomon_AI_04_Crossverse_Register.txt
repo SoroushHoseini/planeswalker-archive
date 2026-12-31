@@ -1,3 +1,6 @@
+CURRENT RULE PRECEDENCE: Solomon's updated Temporal Interdiction uses 2 PP per eligible unauthorized temporal initiation without action, bonus action or reaction; historical scenario wording does not override the current card. Alice's own faculty remains unchanged.
+Passive Planeswalker Point recovery (shared): an active integrated genuine spark continuously regenerates PP at 300% of its permanent maximum per 24 genuinely experienced hours (maximum/8 per hour, maximum/480 per minute, maximum/4800 per ordinary six-second round). Accumulate fractional PP, spend only whole PP for ordinary integer costs, discard overflow at the applicable recovery ceiling. Recovery continues during activity and genuine elapsed time; rests grant only their elapsed recovery, never an independent PP refill. Extra action slots and accelerated spell rounds do not add elapsed recovery. Dormant, desparked, suppressed or locked PP cannot regenerate; ordinary simulacra and artificial analogues receive no new PP recovery. Spark Fracture limits recovery to floor(normal permanent PP maximum/2), without reducing the permanent maximum or increasing the rate; lifting the ceiling does not refill the pool. Other explicit resource restrictions remain.
+
 CURRENT V2.11 / V8.8 ADDENDUM
 SHARED AUTHORITY & ABILITY SCALE — campaign revision 1.0
 

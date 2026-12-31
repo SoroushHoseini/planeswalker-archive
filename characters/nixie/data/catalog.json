@@ -54,7 +54,12 @@
     "legendary_resilience": 3,
     "death_contingency": 1,
     "major_attunements": 6,
-    "lesser_bonds": 12
+    "lesser_bonds": 12,
+    "passive_recovery": {
+      "percent_per_24h": 300,
+      "pp_per_hour": 22.75,
+      "pp_per_round": 0.03791666666666667
+    }
   },
   "records": [
     {
@@ -152,7 +157,7 @@
       "name": "Recovery and power accounting",
       "group": "Rules",
       "tier": "",
-      "body": "HP and mana recover at 300% of accessible permanent maximum per 24 genuinely elapsed hours, fractional carry. Active spark: HP 1,153.5/hour or 1.9225/round; generated mana 1,123.125/hour, 0.311979/second, 1.871875/round. In 24 hours the spark produces 26,955 mana if continuously drained. Nixie routes all generation to machines; the internal pool is ordinarily zero. In the Workshop all unprotected mana drains; no ambient mana exists. Active spark generation is independent of environment; desparked or dormant Nixie cannot generate mana there. Dormancy locks endowment and PP; no refill on reactivation. Current archive PP recharge is eligible genuine long rest; the agreed future shared passive PP revision would give 22.75 PP/hour, 0.0379167/round, about 158.24 seconds per PP, but is not applied as a Nixie-only exception. No extra recovery ticks for extra actions or accelerated spell rounds. HP recovery stops after actual death. Device charge, electrical energy, stored mana and PP are separate; no arbitrary conversion from joules to mana, no spell slots or slot inverter.",
+      "body": "HP and mana recover at 300% of accessible permanent maximum per 24 genuinely elapsed hours, fractional carry. Active spark: HP 1,153.5/hour or 1.9225/round; generated mana 1,123.125/hour, 0.311979/second, 1.871875/round. In 24 hours the spark produces 26,955 mana if continuously drained. Nixie routes all generation to machines; the internal pool is ordinarily zero. In the Workshop all unprotected mana drains; no ambient mana exists. Active spark generation is independent of environment; desparked or dormant Nixie cannot generate mana there. Dormancy locks endowment and PP; no refill on reactivation. PP regenerates passively under the shared 300%-per-day genuine elapsed-time rule; long rests provide no separate PP refill. At 182 permanent PP: 22.75 PP/hour, 0.0379166667 PP/ordinary round. No extra recovery ticks for extra actions or accelerated spell rounds. HP recovery stops after actual death. Device charge, electrical energy, stored mana and PP are separate; no arbitrary conversion from joules to mana, no spell slots or slot inverter.\n\nPassive Planeswalker Point recovery (shared): an active integrated genuine spark continuously regenerates PP at 300% of its permanent maximum per 24 genuinely experienced hours (maximum/8 per hour, maximum/480 per minute, maximum/4800 per ordinary six-second round). Accumulate fractional PP, spend only whole PP for ordinary integer costs, discard overflow at the applicable recovery ceiling. Recovery continues during activity and genuine elapsed time; rests grant only their elapsed recovery, never an independent PP refill. Extra action slots and accelerated spell rounds do not add elapsed recovery. Dormant, desparked, suppressed or locked PP cannot regenerate; ordinary simulacra and artificial analogues receive no new PP recovery. Spark Fracture limits recovery to floor(normal permanent PP maximum/2), without reducing the permanent maximum or increasing the rate; lifting the ceiling does not refill the pool. Other explicit resource restrictions remain. At 182 permanent PP: 22.75 PP/hour, 0.0379166667 PP/ordinary round.",
       "artwork": "assets/art/rules/rules-recovery-and-power-accounting.svg",
       "section": "Core rules"
     },
