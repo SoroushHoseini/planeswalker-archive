@@ -7312,5 +7312,23 @@
     "name": "Existential Reinforcement II",
     "kind": "spell",
     "artwork": "assets/art/spells/05/spell-existential-reinforcement-ii.svg"
+  },
+  {
+    "id": "item-black-reliquary-gown-ultimate-2",
+    "name": "Continuity Shroud",
+    "kind": "ultimate",
+    "artwork": "assets/art/faculties/01/item-black-reliquary-gown-ultimates-1.svg"
+  },
+  {
+    "id": "item-blackglass-ultimate-2",
+    "name": "Archive Lockdown",
+    "kind": "ultimate",
+    "artwork": "assets/art/faculties/01/item-blackglass-ultimates-1.svg"
+  },
+  {
+    "id": "item-grimoire-of-ten-thousand-names-ultimate-2",
+    "name": "Concordance",
+    "kind": "ultimate",
+    "artwork": "assets/art/faculties/01/item-grimoire-of-ten-thousand-names-ultimates-1.svg"
   }
 ]

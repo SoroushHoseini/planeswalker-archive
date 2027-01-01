@@ -14,7 +14,7 @@ ENTRY: World-equivalent protection
 Effect: One functioning carried bonded T11+ artifact provides nonstacking protection against lower direct world-authority overwrites; not immunity to damage.
 
 ENTRY: Use and recharge
-Effect: Every T11+ artifact has an ultimate and explicit independent use pool. Refill after eligible genuine long rest, not reattunement, transfer, destruction or temporary acceleration. Passives only if worn/operated; reserve not equipped. Vespera shared pool and held recall permission unchanged.
+Effect: Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates. Each has an independent use pool unless an explicit covenant states otherwise. Refill after eligible genuine long rest, not reattunement, transfer, destruction or temporary acceleration. Passives only if worn/operated; reserve not equipped. Vespera shared pool and held recall permission unchanged.
 
 
 ========================================================================
@@ -878,3 +878,20 @@ Kind: inventory
 Category: Personal
 Effect: Table for two, safe atmosphere, preserved wine and tea, curated music, reserved guest suite.
 
+
+
+ADDITIONAL CURRENT T13 ULTIMATES
+ENTRY: Black Reliquary Gown — Continuity Shroud
+ULTIMATE: Continuity Shroud | No action on eligible damage | 1 minute | 1 / Long rest
+Preserve the wearer's accessible original bodily pattern against eligible T12 or lower forced anatomical alteration for 1 minute; T13+ contest. Once during the duration reconstruct one actually lost ordinary limb or organ around the surviving original soul. No additional life or resource refill.
+POOL: Continuity Shroud | 1 | Long rest
+
+ENTRY: Blackglass — Archive Lockdown
+ULTIMATE: Archive Lockdown | Action | 1 minute | 1 / Long rest
+Isolate up to 20 existing indexed archive compartments from unauthorized retrieval, transfer or alteration via eligible T12 or lower spiritual interfaces for 1 minute; T13+ contest. Authorized release remains possible. No new capture, soul creation, spark binding or external jurisdiction.
+POOL: Archive Lockdown | 1 | Long rest
+
+ENTRY: Grimoire of Ten Thousand Names — Concordance
+ULTIMATE: Concordance | Action | 10 minutes | 1 / Long rest
+Compare up to 12 already recorded learned formulas and verified experimental records in parallel for 10 minutes. Gain advantage on one relevant research check in addition to the existing applicable instrument bonus; identify actual evidenced incompatibilities. No new spells, skipped research, PP reduction or unrecorded knowledge.
+POOL: Concordance | 1 | Long rest

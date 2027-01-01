@@ -131,6 +131,9 @@ effect: At start of every round, reconstruct up to 400 HP of damaged registered 
 limits: Cannot return a departed soul, regrow a wholly missing living creature, reverse time or heal a metaphysical maximum-HP wound; no recharge without materials.
 build: Six months assembly at full foundry
 recharge: Needs 24 hours coolant maintenance after activation
+ULTIMATE: Recovery Surge | 1 / Long rest
+Site action; one minute redistribute up to 4,000 HP from remaining restoration budget to eligible registered structures and living bodies at normal material cost.
+POOL: Recovery Surge | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -150,6 +153,9 @@ effect: Creates an integrated defense protocol. The first 12 incoming qualifying
 limits: The protocol does not manufacture the 96 platforms or bypass sensor occlusion. Military engagement policy is an equipment setting, not Nixie's personal command each turn.
 build: Existing Planetary Sentry Net or equivalent must be constructed
 recharge: Rearm each platform from on-site stores
+ULTIMATE: Emergency Coordination | 1 / Long rest
+Site action; ten minutes coordinate functioning platforms on one observed incident, +4 applicable local detection and coordination contests.
+POOL: Emergency Coordination | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -169,6 +175,9 @@ effect: After 90 days produces 500 tons/day of ordinary machines and structures;
 limits: Self-replication is constrained to the declared production schedule. Does not automatically replicate magical sites, souls or rare minerals.
 build: Requires a 30-day on-site commissioning team
 recharge: Maintenance consumes 20% output
+ULTIMATE: Priority Assembly | 1 / Long rest
+Site action; one hour double one verified production queue's throughput at twice energy and stock cost.
+POOL: Priority Assembly | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -188,6 +197,9 @@ effect: Impose ONE measured operating condition within radius: gravity 0.1g to 3
 limits: No history rewrite, soul command or universal cancellation of magic. Destroying three of six foundations shuts the module down in 1 minute.
 build: One year plus 2 million tons structural material, cross-planar calibration elements
 recharge: Core overhaul 30 days after shutdown
+ULTIMATE: Invariant Calibration | 1 / Long rest
+Site action; one hour test one characterized accessible material invariant, +4 applicable contest; no elevation.
+POOL: Invariant Calibration | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -207,6 +219,9 @@ effect: Run a contained volume at one programmed pressure (0-1e10 Pa), temperatu
 limits: Test matter cannot leave while chamber field active. Failure containment requires on-site shutoff; this is research, not an offensive ranged attack.
 build: 180 days, 500,000-ton shell and instrumentation
 recharge: Seven-day cooldown and field realignment
+ULTIMATE: Isolated Trial | 1 / Long rest
+Site action; ten minutes hold one authorized test volume under existing containment with +4 relevant contest.
+POOL: Isolated Trial | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -226,6 +241,9 @@ effect: Transfer up to 10,000 metric tons of nonliving cargo/hour or 2,000 willi
 limits: No arbitrary plane targeting, forced transportation, free power or instantaneous construction. Destroying either station closes the connection; supply is physically constrained by rail yards and loading systems.
 build: One year and at least 100,000 tons rare alloys each end
 recharge: 30-day realignment after forced shutdown
+ULTIMATE: Priority Routing | 1 / Long rest
+Site action; one hour reserve existing authorized channels for one registered shipment, ordinary capacity and topology apply.
+POOL: Priority Routing | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -242,6 +260,9 @@ activation: Fire after 10-min alignment; one discharge every 6 hours at adequate
 range: Orbital and interplanetary line of sight; not usable against a human-scale target in a room
 effect: A 1,000,000-kg projectile accelerated to 20 km/s carries 2 x 10^14 J (about 48 kilotons TNT). Direct hit: 300d20 bludgeoning to a colossal target/structure; a one-mile ground-impact region takes 100d20 bludgeoning, Dexterity DC 32 for half. Structures take x3 damage. The physical shock is not a spell.
 limits: Targeting requires an observed trajectory and unobstructed path. Atmosphere, interception, orbital geometry and ammunition supply matter. Cannot fire once per combat round.
+ULTIMATE: Emergency Service | 1 / Long rest
+Site action; one minute restore one accessible disabled control interface with matching spare and power.
+POOL: Emergency Service | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -258,6 +279,9 @@ activation: Always monitoring; assign engagement in 1 minute
 range: Coverage of one planet out to 200,000 km
 effect: Track an object at least 20 meters across within 200,000 km, subject to occlusion; coordinate up to 12 simultaneous interceptors per minute. In tactical siege play, one battery salvo at a target within orbit inflicts 80d10 piercing (Dex save DC 32 half). Individual platforms have AC 24 and 2,000 HP.
 limits: Station count, ammunition and intercept geometry are real limits. Planar portals opening inside the net's coverage require separate ward emitters; orbit does not prevent teleportation.
+ULTIMATE: Coordinated Watch | 1 / Long rest
+Site action; one hour prioritize one observed planetary sector, +4 applicable sensor contests.
+POOL: Coordinated Watch | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -274,6 +298,9 @@ activation: Autonomous 24-hour cycles
 range: One moon and its orbital transfer network
 effect: After maturation mines and refines 100,000 metric tons per day of common engineering stock, producing 20 fully equipped heavy-frame units per day or equivalent structural work. 20% of throughput reserved for maintenance and power components.
 limits: Source ore, heat rejection, component fabrication and transport constrain output. Does not produce unique artifact components or bypass research requirements.
+ULTIMATE: Reserve Shift | 1 / Long rest
+Site action; one hour double verified repair-line output with twice feedstock and energy.
+POOL: Reserve Shift | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / The Workshop
@@ -309,6 +336,12 @@ ENTRY: Mana extraction and storage
 ID: workshop-mana-extraction-and-storage
 Authority: T13
 Permanent universe-wide extraction network, 10% of accessible maximum mana per ordinary second; current reserve reaches zero in ten seconds from full absent sufficient generation/resistance. Applies to creatures, imported artifacts and batteries including Nixie. Captured mana goes to isolated industrial storage and loads; protected delivery/storage circuitry exempt from re-extraction. No ambient native mana. Specifically applicable T13+ preservation contests; no HP, PP or spark drain. Nixie's spark contributes 26,955 mana/day while active. All her generation is routed to machines, both in Workshop and normally in field. See Rules: Mana drainage for formula.
+ULTIMATE: Protected Distribution | 1 / Long rest
+Site action; one hour redirect up to 10% of actual protected reserves among functioning rated connected reservoirs; no extra mana, no drain increase.
+POOL: Protected Distribution | 1 | Long rest
+ULTIMATE: Industrial Isolation | 1 / Long rest
+Site action; one hour isolate one existing protected storage district against eligible unauthorized T12 or lower interference; T13+ relevant contest. Extraction continues according to normal limits.
+POOL: Industrial Isolation | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / The Workshop
@@ -316,6 +349,12 @@ ENTRY: Universe construction apparatus
 ID: workshop-universe-construction-apparatus
 Authority: T13
 Historical fixed engineering project using genuine spark-dependent external geometry and prepared multiversal substrates. At age 1,000 created a new independently existing universe with custom initial conditions and laws; finished universe does not consume PP or mana for existence. This is not a personal spell, repeatable at will, or permission to destroy any universe. Exact original design, resource bill, and current reactivation status remain unestablished; no instantaneous second universe creation in combat.
+ULTIMATE: Geometry Diagnostics | 1 / Long rest
+Site action; one hour compare one accessible apparatus subsystem against actually recorded construction geometry; +4 applicable diagnostic contest. No universe creation or restart.
+POOL: Geometry Diagnostics | 1 | Long rest
+ULTIMATE: Controlled Shutdown | 1 / Long rest
+Site action; one minute isolate one accessible surviving historical subsystem from eligible T12 or lower interference for one hour; T13+ contest. No effect on the already independent universe or its laws.
+POOL: Controlled Shutdown | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / The Workshop
@@ -330,6 +369,12 @@ ENTRY: Research archives and logistics
 ID: workshop-research-archives-and-logistics
 Authority: T13
 Distributed authenticated data vaults, freight stations, matter compilers and registered fabrication lines maintain measurement histories, samples, stock and tested blueprints. Rare multiversal materials remain finite and cannot be fabricated by ordinary matter conversion. Solomon's expeditions and commissions provide particularly valuable samples. Uncharacterized universes need actual observations. No universal remote access to forbidden domains.
+ULTIMATE: Archive Reconciliation | 1 / Long rest
+Site action; one hour compare up to 12 reachable recorded datasets against verified backups, recover only actual stored data.
+POOL: Archive Reconciliation | 1 | Long rest
+ULTIMATE: Priority Logistics | 1 / Long rest
+Site action; one hour prioritize one registered shipment through functioning authorized channels; no new route, stock or capacity.
+POOL: Priority Logistics | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -337,6 +382,9 @@ ENTRY: Phase Caliper
 ID: workshop-systems-phase-caliper
 Authority: T12
 Standard portable universal-law metrology. Touch/30-ft exposed component, action or ten-minute calibrated scan. Compares observed distances, material fields, boundary response and measured phase to known standards. T12 metrology only. 30 W idle, 1 kW scan, six-hour cell or station power. Manufacture two hours with verified stock. +43 instrument-assisted checks when applicable, not cumulative with Nacre.
+ULTIMATE: Reference Lock | 1 / Long rest
+Action; one minute preserve one measured local calibration against eligible T11 or lower distortion, T12+ contest.
+POOL: Reference Lock | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -344,6 +392,12 @@ ENTRY: Boundary Jig
 ID: workshop-systems-boundary-jig
 Authority: T13
 Reusable fabrication fixture for verified multiversal reference elements. Two independently surveyed external geometrical references and a characterized multiversal substrate align the exposed component to a fixed interuniversal relationship, not a spark. 10 m³ envelope; 100 MW electrical feed plus 1,000 stored mana per calibration cycle when mana-shaped controls used. Seven days per established element with stock; new substrates need research. T13 alignment only, no teleportation or hard gate bypass. Underlying family for Pocket Foundry, Nacre Probe and Exclusion Array. No true spark or exotic substance made from ordinary matter.
+ULTIMATE: Boundary Stabilization | 1 / Long rest
+Site action; ten minutes brace one accessible characterized boundary segment, +4 applicable stability contests; no forced opening.
+POOL: Boundary Stabilization | 1 | Long rest
+ULTIMATE: Reference Transfer | 1 / Long rest
+Site action; one hour reproduce an already measured calibration at a second connected compatible jig using calibration stock.
+POOL: Reference Transfer | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -351,6 +405,12 @@ ENTRY: Parallax Relay
 ID: workshop-systems-parallax-relay
 Authority: T13
 Authenticated two-endpoint data and metrology relay. Requires two installed surveyed stations with eligible Boundary Jig reference elements, 10 MW per active link; up to 10^12 bits/sec under synchronized load. Cross-universe communication only; no automatic observation through walls or protected domains. A new pair takes weeks and actual endpoint installation.
+ULTIMATE: Signal Recovery | 1 / Long rest
+Site action; ten minutes restore one registered reachable channel with surviving endpoint and spare.
+POOL: Signal Recovery | 1 | Long rest
+ULTIMATE: Redundant Route | 1 / Long rest
+Site action; one hour switch six registered signals to surviving authorized alternate endpoints; no topology bypass.
+POOL: Redundant Route | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -358,6 +418,12 @@ ENTRY: Sample Casket
 ID: workshop-systems-sample-casket
 Authority: T13
 Portable multiversal specimen containment, 1 m³ working volume, 1 metric ton load, four field charges per active hour or authorized station power. Characterized spatial/chemical/environmental isolation through T12; applicable T13+ contest. Eligible reference lattice, actual specimen, appropriate capture method. Not a universal prison or spark binding; no automatic containment of superior entities.
+ULTIMATE: Absolute Sample Hold | 1 / Long rest
+Action; one hour isolate one actually stored compatible sample from relevant T12 or lower environmental change; T13+ contest.
+POOL: Absolute Sample Hold | 1 | Long rest
+ULTIMATE: Sample Reconciliation | 1 / Long rest
+Action; one minute identify corruption in two recorded sample states and restore recoverable material using stored spare; no rewind.
+POOL: Sample Reconciliation | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -365,6 +431,12 @@ ENTRY: Closed-Loop Reservoir
 ID: workshop-systems-closed-loop-reservoir
 Authority: T12/T13
 Standard protected industrial storage 1,000,000 mana maximum, metered inlet and outlet each 100,000 mana/sec. Network actual modules and pipes or authorized links. T13 isolation for authenticated closed delivery channels, ordinary T12 storage creates no mana. Extraction grid directs excess to other live reservoirs or approved loads. No infinite storage or arbitrary mana-to-joules conversion. Nixie's spark contributes 0.311979 mana/sec.
+ULTIMATE: Reserve Isolation | 1 / Long rest
+Site action; one hour isolate one existing reservoir from eligible unauthorized drain.
+POOL: Reserve Isolation | 1 | Long rest
+ULTIMATE: Controlled Redistribution | 1 / Long rest
+Site action; ten minutes transfer up to 10% of actual stored contents to compatible connected protected tank.
+POOL: Controlled Redistribution | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -372,6 +444,9 @@ ENTRY: Adaptive Tissue Vat
 ID: workshop-systems-adaptive-tissue-vat
 Authority: T14 specialized
 Capstone method from elder tarrasque commission. Actual eligible tissue, nutrients/matter, characterization and long controlled development required. Preserve existing adaptation and install specific T14 ceiling; cannot elevate ordinary tissue to T14. Confirmed finished external commission is Solomon's umbrella. No assumed retained spare elder tissue or duplicate umbrella. Capstone facility requires stock; new project years to centuries.
+ULTIMATE: Controlled Regrowth | 1 / Long rest
+Site action; one hour double one verified tissue culture's production with twice substrate; no novel adaptation.
+POOL: Controlled Regrowth | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -379,7 +454,193 @@ ENTRY: Capstone testing bays
 ID: workshop-systems-capstone-testing-bays
 Authority: T14 conditional
 Six specialist facilities capable of hosting measured T14 experiments, not six active T14 weapons. Separate isolation chambers, handling, metrology and manufacturing lines. Active authority requires installed eligible mechanism. No T15 construction demonstrated. Solomon may provide rare specimens and measurements; unverified prototypes remain unverified.
+ULTIMATE: Emergency Containment | 1 / Long rest
+Site action; ten minutes activate all existing containment redundancies around one authorized test; normal applicable contests.
+POOL: Emergency Containment | 1 | Long rest
 
 
 CURRENT SHARED PASSIVE PP RECOVERY
 Passive Planeswalker Point recovery (shared): an active integrated genuine spark continuously regenerates PP at 300% of its permanent maximum per 24 genuinely experienced hours (maximum/8 per hour, maximum/480 per minute, maximum/4800 per ordinary six-second round). Accumulate fractional PP, spend only whole PP for ordinary integer costs, discard overflow at the applicable recovery ceiling. Recovery continues during activity and genuine elapsed time; rests grant only their elapsed recovery, never an independent PP refill. Extra action slots and accelerated spell rounds do not add elapsed recovery. Dormant, desparked, suppressed or locked PP cannot regenerate; ordinary simulacra and artificial analogues receive no new PP recovery. Spark Fracture limits recovery to floor(normal permanent PP maximum/2), without reducing the permanent maximum or increasing the rate; lifting the ceiling does not refill the pool. Other explicit resource restrictions remain. At 182 permanent PP: 22.75 PP/hour, 0.0379166667 PP/ordinary round.
+
+
+Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates, with separate use pools unless an explicit shared covenant applies. T14+ require at least one. Ordinary resource, service, domain and access restrictions remain.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Keystone Orbital Service Ring
+ID: expansion-keystone-orbital-service-ring
+Authority: T12
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 3 rings; 4 km diameter; AC40 HP240000; 40 berths; 5000 MW site feed.
+Operation: Site: repair 10000 compatible docked HP/hour using actual material.
+Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Priority Dock | 1 / Long rest
+Site action; one hour dedicate four berths to one queue at twice throughput and stock cost.
+POOL: Priority Dock | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Tern Planetary Climate Observatory
+ID: expansion-tern-planetary-climate-observatory
+Authority: T11
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 12 sites; 2 km campus; AC34 HP70000; 240 sensors; 30 MW feed.
+Operation: Site: model observed planetary weather from measurements, no weather control.
+Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Sensor Ensemble | 1 / Long rest
+Site action; six hours integrate functioning nodes to refine forecast.
+POOL: Sensor Ensemble | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Palisade Habitat Foundry
+ID: expansion-palisade-habitat-foundry
+Authority: T12
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 8 sites; 10 km²; AC38 HP300000; 80 lines; 2 GW feed.
+Operation: Site: produce up to 1000 tonnes/day verified habitat parts with stock.
+Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Emergency Habitat Line | 1 / Long rest
+Site action; one day double one verified line's output with twice energy and materials.
+POOL: Emergency Habitat Line | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Helix Sterile Reconstruction Hospital
+ID: expansion-helix-sterile-reconstruction-hospital
+Authority: T13
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 4 campuses; 600 beds; 24 bays; AC39 HP150000.
+Operation: Site: one eligible major living anatomy repair per 10 min per bay using actual templates and stock.
+Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Continuity Ward | 1 / Long rest
+Site action; one hour protect 12 occupied bays against relevant T12 or lower template corruption.
+POOL: Continuity Ward | 1 | Long rest
+ULTIMATE: Emergency Triage | 1 / Long rest
+Site action; ten minutes restore up to 50% surviving maximum HP of 12 registered living patients with adequate kits.
+POOL: Emergency Triage | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Fathom Subsurface Materials Institute
+ID: expansion-fathom-subsurface-materials-institute
+Authority: T11
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 6 sites; 1 km shaft/lab; AC34 HP80000; 60 MW feed.
+Operation: Site: assay 100 tonnes/day of accessible characterized stock.
+Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Sample Priority | 1 / Long rest
+Site action; one hour devote all working assays to one 10-tonne batch.
+POOL: Sample Priority | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Penumbral Deep-Space Array
+ID: expansion-penumbral-deep-space-array
+Authority: T12
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 5 arrays; 1000 km baseline; AC36 HP120000 hub; 120 receivers.
+Operation: Site: observe exposed signals subject to actual light delay.
+Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Phase Correlation | 1 / Long rest
+Site action; one hour correlate operating receivers against one observed target, +4 relevant checks.
+POOL: Phase Correlation | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Lattice Gate Maintenance Yard
+ID: expansion-lattice-gate-maintenance-yard
+Authority: T13
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 5 yards; 20 km²; AC42 HP500000; 12 service bays; 10 GW feed.
+Operation: Site: maintain registered authorized interfaces with actual parts and commissioning.
+Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Boundary Hold | 1 / Long rest
+Site action; one hour stabilize one accessible known gate boundary against relevant T12 or lower disruption.
+POOL: Boundary Hold | 1 | Long rest
+ULTIMATE: Spare Interface Exchange | 1 / Long rest
+Site action; one hour install compatible prefabricated interface from stocked spares; no new gateway.
+POOL: Spare Interface Exchange | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Quartz Standardization Institute
+ID: expansion-quartz-standardization-institute
+Authority: T12
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 9 sites; 4 km²; AC35 HP90000; 100 rooms; 100 MW feed.
+Operation: Site: calibrate 200 compatible instruments/day using physical standards.
+Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Reference Quarantine | 1 / Long rest
+Site action; 24 hours isolate reference vault against eligible T11 or lower unauthorized alteration.
+POOL: Reference Quarantine | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Cobalt Protected Reservoir Complex
+ID: expansion-cobalt-protected-reservoir-complex
+Authority: T13
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 3 complexes; 40 km²; AC40 HP400000; 12 protected reservoirs.
+Operation: Site: route actual captured mana through rated channels.
+Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Reservoir Lockdown | 1 / Long rest
+Site action; one hour isolate six connected reservoirs from eligible unauthorized drain; T13+ contest.
+POOL: Reservoir Lockdown | 1 | Long rest
+ULTIMATE: Supply Rebalance | 1 / Long rest
+Site action; one hour redistribute up to 10% actual contents among rated connected tanks.
+POOL: Supply Rebalance | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Cairn Automated Recycling Moonlet
+ID: expansion-cairn-automated-recycling-moonlet
+Authority: T12
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 4 installations; 30 km diameter; AC38 HP250000 plant; 80 GW feed.
+Operation: Site: separate 5000 tonnes/day of characterized scrap with actual processing lines.
+Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Priority Salvage | 1 / Long rest
+Site action; one day double one verified line's output with twice energy.
+POOL: Priority Salvage | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Nimbus Emergency Habitat Depot
+ID: expansion-nimbus-emergency-habitat-depot
+Authority: T11
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 10 depots; 5 km²; AC35 HP95000; 200 stocked shelters; 200 MW feed.
+Operation: Site: supply actual prefabricated shelter per functioning berth per hour.
+Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Reserve Release | 1 / Long rest
+Site action; one hour ready 20 stocked shelters for actual transport.
+POOL: Reserve Release | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Parallax Cosmology Laboratory
+ID: expansion-parallax-cosmology-laboratory
+Authority: T13
+Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 2 complexes; 100 km²; AC43 HP600000; 16 bays; 20 GW feed.
+Operation: Site: measured experiments in authorized isolated volumes using characterized interfaces.
+Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
+ULTIMATE: Test Isolation | 1 / Long rest
+Site action; one hour isolate active bay against eligible T12 or lower external perturbation.
+POOL: Test Isolation | 1 | Long rest
+ULTIMATE: Reference Comparison | 1 / Long rest
+Site action; one hour compare four actually observed compatible cosmological datasets.
+POOL: Reference Comparison | 1 | Long rest
+Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.

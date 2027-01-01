@@ -516,7 +516,7 @@
       "name": "Softshell Coat",
       "group": "Gear",
       "tier": "T13",
-      "body": "White lab coat, flexible unarmored appearance, charcoal researchwear, tail slit and ear-friendly collar. Integrated Personal Exclusion Array; 42 equipped AC replaces 21 unassisted; 20,000 integrity before HP; repair at supplied bench with appropriate material (100 HP per 25 kg ordinary compatible stock for standard repairs, exotic layers require matching feedstock). Powered flight/hover 240 ft, environmental shielding, adjustable opacity, UV/brightness filters, temperature regulation, self-repair and utility storage. Three automatic intercepts per ordinary round, 4d10+15 reduction per eligible hit; no personal reaction. T13 spatial exclusion only for the actual field, no blanket T13 durability. Action 6 charges for one-minute exclusion mode: relevant T12 or below physical/spatial intrusion into personal 5-ft envelope denied, T13+ contest. Does not negate already-present effects or bypass original identity gates. Six fuses independently tracked. Ultimate (1/LR): Emergency Isolation, no action on qualifying hit; one-round T13 exclusion centered on self, prevents eligible intrusion, no outgoing attacks through envelope, relevant peer contests. Can lower field voluntarily. No free reset of integrity.",
+      "body": "White lab coat, flexible unarmored appearance, charcoal researchwear, tail slit and ear-friendly collar. Integrated Personal Exclusion Array; 42 equipped AC replaces 21 unassisted; 20,000 integrity before HP; repair at supplied bench with appropriate material (100 HP per 25 kg ordinary compatible stock for standard repairs, exotic layers require matching feedstock). Powered flight/hover 240 ft, environmental shielding, adjustable opacity, UV/brightness filters, temperature regulation, self-repair and utility storage. Three automatic intercepts per ordinary round, 4d10+15 reduction per eligible hit; no personal reaction. T13 spatial exclusion only for the actual field, no blanket T13 durability. Action 6 charges for one-minute exclusion mode: relevant T12 or below physical/spatial intrusion into personal 5-ft envelope denied, T13+ contest. Does not negate already-present effects or bypass original identity gates. Six fuses independently tracked.\nULTIMATE: Emergency Isolation | No action on qualifying hit | 1 round | 1 / Long rest\nOne-round T13 exclusion centered on self, prevents eligible intrusion, no outgoing attacks through envelope, relevant peer contests. Can lower field voluntarily. No free reset of integrity.\nPOOL: Emergency Isolation | 1 | Long rest\nULTIMATE: Emergency Evacuation | 1 / Long rest\nReaction; move through up to 120 ft of connected free local space with one adjacent willing creature; existing T13 exclusion protects the actual path for one round. No sealed topology or solid barrier bypass.\nPOOL: Emergency Evacuation | 1 | Long rest",
       "artwork": "assets/art/gear/gear-softshell-coat.svg",
       "legacy_name": "Kline Softshell / Personal Exclusion Array",
       "section": "Equipped"
@@ -526,7 +526,7 @@
       "name": "Vector Dial",
       "group": "Gear",
       "tier": "T12/T13",
-      "body": "Compact elbow-mounted linear accelerator. Two strikes per Attack action; normal needle +27 (INT +15, PB +9, enhancement +3), 4d10+18 piercing, 600/1,200 ft, 1 charge and 0.2 kg tungsten needle per shot, 60 carried. Ordinary kinetic projectile not T13. Device AC23 HP120 legacy housing. T12 characterized penetration round: +36 operator attack, 20d12+18 piercing, 2 charges and one specialist cartridge; contest actual T12 material protection. T13 special ammunition only when independently stocked with genuine multiversal substrate, +36, max(40d12,10% pre-hit maximum HP) piercing, 4 charges per shot; domain spatial penetration, T13+ contest; no soul/spark attack. Proposed six T12 and two T13 cartridges in ordinary reserve; replenish by manufacture not rest. Ultimate 1/LR: synchronized burst, action, up to six carried compatible rounds at separate targets/one target, pay each ammunition and charge; no additional ordinary attacks during activation.",
+      "body": "Compact elbow-mounted linear accelerator. Two strikes per Attack action; normal needle +27 (INT +15, PB +9, enhancement +3), 4d10+18 piercing, 600/1,200 ft, 1 charge and 0.2 kg tungsten needle per shot, 60 carried. Ordinary kinetic projectile not T13. Device AC23 HP120 legacy housing. T12 characterized penetration round: +36 operator attack, 20d12+18 piercing, 2 charges and one specialist cartridge; contest actual T12 material protection. T13 special ammunition only when independently stocked with genuine multiversal substrate, +36, max(40d12,10% pre-hit maximum HP) piercing, 4 charges per shot; domain spatial penetration, T13+ contest; no soul/spark attack. Proposed six T12 and two T13 cartridges in ordinary reserve; replenish by manufacture not rest.\nULTIMATE: Synchronized Burst | Action | Instant | 1 / Long rest\nUp to six carried compatible rounds at separate targets or one target; pay each ammunition and charge; no additional ordinary attacks during activation.\nPOOL: Synchronized Burst | 1 | Long rest\nULTIMATE: Phase Calibration | 1 / Long rest\nAction; for one minute gain +4 to applicable spatial penetration contests against one actually observed material protection. Ordinary range, ammunition, charges and attacks unchanged.\nPOOL: Phase Calibration | 1 | Long rest",
       "artwork": "assets/art/gear/gear-vector-dial.svg",
       "legacy_name": "Vector Dial / Rail Accelerator",
       "section": "Equipped"
@@ -536,7 +536,7 @@
       "name": "Nacre Probe",
       "group": "Gear",
       "tier": "T13",
-      "body": "Worn optical probe with spectacles and sensor overlay; continuous 30 W legacy low-power mode, integrated reactor. Unobstructed known EM/gravity/mana signatures 1 mile; scan exposed material up to 30 ft, composition precision 0.01% mass fraction in 1-cm sample, 10,000 tagged signals simultaneously. Active spatial tomography and comparison of observed universe signatures, T13 only for calibrated multiversal interface; no opaque superior concealment, automatic omniscience or reading sealed spark contents. +10 instrument assistance on applicable technical checks, no stacking full lab bonus. Action 2 charges: diagnostic of one accessible mechanism, resolve applicable authority and evidence; three successful distinct scans may identify characterized bypass category. Ultimate 1/LR: full-spectrum acquisition, 1 minute, six simultaneously observed channels with recorded data, not perfect precognition. Device AC18 HP80 legacy optical housing.",
+      "body": "Worn optical probe with spectacles and sensor overlay; continuous 30 W legacy low-power mode, integrated reactor. Unobstructed known EM/gravity/mana signatures 1 mile; scan exposed material up to 30 ft, composition precision 0.01% mass fraction in 1-cm sample, 10,000 tagged signals simultaneously. Active spatial tomography and comparison of observed universe signatures, T13 only for calibrated multiversal interface; no opaque superior concealment, automatic omniscience or reading sealed spark contents. +10 instrument assistance on applicable technical checks, no stacking full lab bonus. Action 2 charges: diagnostic of one accessible mechanism, resolve applicable authority and evidence; three successful distinct scans may identify characterized bypass category.\nULTIMATE: Full-Spectrum Acquisition | 1 minute | 1 minute | 1 / Long rest\nSix simultaneously observed channels with recorded data, not perfect precognition. Device AC18 HP80 legacy optical housing.\nPOOL: Full-Spectrum Acquisition | 1 | Long rest\nULTIMATE: Cross-Frame Correlation | 1 / Long rest\nAction; compare up to six previously recorded signatures with one currently accessible signature for one minute; +4 relevant identification contest. No unseen signature acquisition.\nPOOL: Cross-Frame Correlation | 1 | Long rest",
       "artwork": "assets/art/gear/gear-nacre-probe.svg",
       "legacy_name": "Nacre Probe & Spectacles",
       "section": "Equipped"
@@ -546,7 +546,7 @@
       "name": "Pocket Foundry",
       "group": "Gear",
       "tier": "T13",
-      "body": "Plain metal carried case with authorized access to independently anchored workshop. Legacy local transfer bins hold 2 metric tons, four assembly benches, 100 kg mundane parts per ten minutes, 0.1-mm or better known tolerances. 10 kW idle, 2 MW fabricating, site feed or 5 field charges/hour. Full archive workshop manufacture follows current material/time rules. T13 anchor/channel specifically applicable, no bypass of hard gates, no direct entry if disconnected. AC24 HP500 for deployed local housing. No infinite stock or instant new artifact. Ultimate 1/LR: emergency replacement, one action to retrieve one actually prefabricated compatible carried-size spare from registered accessible storage, consumes stock; does not manufacture on activation.",
+      "body": "Plain metal carried case with authorized access to independently anchored workshop. Legacy local transfer bins hold 2 metric tons, four assembly benches, 100 kg mundane parts per ten minutes, 0.1-mm or better known tolerances. 10 kW idle, 2 MW fabricating, site feed or 5 field charges/hour. Full archive workshop manufacture follows current material/time rules. T13 anchor/channel specifically applicable, no bypass of hard gates, no direct entry if disconnected. AC24 HP500 for deployed local housing. No infinite stock or instant new artifact.\nULTIMATE: Emergency Replacement | Action | Instant | 1 / Long rest\nRetrieve one actually prefabricated compatible carried-size spare from registered accessible storage; consumes stock; does not manufacture on activation.\nPOOL: Emergency Replacement | 1 | Long rest\nULTIMATE: Field Service Bay | 1 / Long rest\nAction; deploy one actually prefabricated service bay from accessible stock within 30 ft. Operates for one hour on its own power and parts, repairing up to 2,000 compatible HP over the hour. No stock creation.\nPOOL: Field Service Bay | 1 | Long rest",
       "artwork": "assets/art/gear/gear-pocket-foundry.svg",
       "legacy_name": "Pocket Foundry / Index Case",
       "section": "Equipped"
@@ -556,7 +556,7 @@
       "name": "Magnetic Arc Cutter",
       "group": "Gear",
       "tier": "T12",
-      "body": "Industrial precision plasma/field cutter, 5-ft reach, one charge and one of 30 cutting cartridges per cut. Slices 50 cm ordinary steel plate per action when accessible; 0.1-mm fine cut mode at bench. T12 characterized materials require eligible mechanism/contest, no arbitrary cutting of artifacts. Emergency melee +26 conventional (INT +15 PB9 enhancement2), 4d10+17 thermal/slashing proposed; not blanket T12 offense. AC22 HP100 device. Ultimate 1/LR: stabilized disassembly, one minute against one accessible characterized component, precision authority contest, never automatic destruction of distributed identity.",
+      "body": "Industrial precision plasma/field cutter, 5-ft reach, one charge and one of 30 cutting cartridges per cut. Slices 50 cm ordinary steel plate per action when accessible; 0.1-mm fine cut mode at bench. T12 characterized materials require eligible mechanism/contest, no arbitrary cutting of artifacts. Emergency melee +26 conventional (INT +15 PB9 enhancement2), 4d10+17 thermal/slashing proposed; not blanket T12 offense. AC22 HP100 device.\nULTIMATE: Stabilized Disassembly | 1 minute | 1 minute | 1 / Long rest\nAgainst one accessible characterized component, precision authority contest, never automatic destruction of distributed identity.\nPOOL: Stabilized Disassembly | 1 | Long rest",
       "artwork": "assets/art/gear/gear-magnetic-arc-cutter.svg",
       "legacy_name": "Magnetic Arc Cutter",
       "section": "Equipped"
@@ -566,7 +566,7 @@
       "name": "Emergency Medical Pallet",
       "group": "Gear",
       "tier": "T13",
-      "body": "Microfluidic stabilizer, biological reconstruction and nanomachines, three sterile kits; 4 charges + kit per activation. Legacy immediate stabilization and 60 HP restored, ends poisoned/paralyzed/stunned if actual biological cause accessible. Action on adjacent living ally or automatic on Nixie dropping to 0 HP before actual death, one kit; does not override soul/spark extinction. T13 reconstruction mode at registered station restores missing physical anatomy using actual template, material and accessible continuity, 10 minutes per major reconstruction. Separate contingency handles actual death. Device AC24 HP150. Ultimate 1/LR: critical repair, action, restore up to 25% permanent maximum HP of one accessible registered living target and one major reconstructible injury, consumes kit and 8 charges; no refill PP or max HP reduction bypass.",
+      "body": "Microfluidic stabilizer, biological reconstruction and nanomachines, three sterile kits; 4 charges + kit per activation. Legacy immediate stabilization and 60 HP restored, ends poisoned/paralyzed/stunned if actual biological cause accessible. Action on adjacent living ally or automatic on Nixie dropping to 0 HP before actual death, one kit; does not override soul/spark extinction. T13 reconstruction mode at registered station restores missing physical anatomy using actual template, material and accessible continuity, 10 minutes per major reconstruction. Separate contingency handles actual death. Device AC24 HP150.\nULTIMATE: Critical Repair | Action | Instant | 1 / Long rest\nRestore up to 25% permanent maximum HP of one accessible registered living target and one major reconstructible injury, consumes kit and 8 charges; no refill PP or max HP reduction bypass.\nPOOL: Critical Repair | 1 | Long rest\nULTIMATE: Continuity Triage | 1 / Long rest\nAction; ten minutes, two sterile kits and 12 charges; restore up to 50% surviving maximum HP and two major ordinary injuries of one registered accessible living patient. No dead soul retrieval or resource refill.\nPOOL: Continuity Triage | 1 | Long rest",
       "artwork": "assets/art/gear/gear-emergency-medical-pallet.svg",
       "legacy_name": "Emergency Medical Pallet",
       "section": "Equipped"
@@ -576,7 +576,7 @@
       "name": "Experimental Data Vault",
       "group": "Gear",
       "tier": "T13",
-      "body": "10 PB local storage, 0.5 kW, encrypted local connection up to 1,000 miles; authenticated multiversal archive terminal through fixed T13 channel, independently stored backups. Complete verified designs, measurement logs, material inventories and daily memory records. Does not turn a stored mind into original soul or supply observations of unknown worlds. AC30 HP500 local secure housing. Ultimate 1/LR: archive restoration of one actually backed-up corrupted local dataset, one minute, no recovery of never-recorded information or secret identity contents.",
+      "body": "10 PB local storage, 0.5 kW, encrypted local connection up to 1,000 miles; authenticated multiversal archive terminal through fixed T13 channel, independently stored backups. Complete verified designs, measurement logs, material inventories and daily memory records. Does not turn a stored mind into original soul or supply observations of unknown worlds. AC30 HP500 local secure housing.\nULTIMATE: Archive Restoration | 1 minute | Instant | 1 / Long rest\nRestore one actually backed-up corrupted local dataset, no recovery of never-recorded information or secret identity contents.\nPOOL: Archive Restoration | 1 | Long rest\nULTIMATE: Distributed Quarantine | 1 / Long rest\nAction; one hour isolate up to 12 reachable registered datasets and archive links from eligible T12 or lower unauthorized alteration; T13+ contest.\nPOOL: Distributed Quarantine | 1 | Long rest",
       "artwork": "assets/art/gear/gear-experimental-data-vault.svg",
       "legacy_name": "Experimental Data Vault",
       "section": "Equipped"
@@ -586,7 +586,7 @@
       "name": "B-4 Bulwark Frame",
       "group": "Machines",
       "tier": "T12 interface",
-      "body": "Current field lineage: 5,200 HP, AC38, STR32 DEX14 CON34 INT10 WIS16 CHA4, PB+9; movement 90 ft, +25 two 12d12+11 strikes/action, 24 combat-minutes. Reaction interpose within 15 ft and absorb up to 1,000 damage, equal HP loss; 40-ton carry baseline. T12 armor interface only. 2-hour powered recharge, repairs with materials.\n\nLegacy verified subsystem baseline: Reaction once/round: interpose adjacent ally within 15 ft; absorb up to 100 damage from triggering attack, frame loses equal HP. Can carry 40 metric tons within balance limits.\nEach unit has independent power, actual local access and orders; no ownership cap.",
+      "body": "Current field lineage: 5,200 HP, AC38, STR32 DEX14 CON34 INT10 WIS16 CHA4, PB+9; movement 90 ft, +25 two 12d12+11 strikes/action, 24 combat-minutes. Reaction interpose within 15 ft and absorb up to 1,000 damage, equal HP loss; 40-ton carry baseline. T12 armor interface only. 2-hour powered recharge, repairs with materials.\n\nLegacy verified subsystem baseline: Reaction once/round: interpose adjacent ally within 15 ft; absorb up to 100 damage from triggering attack, frame loses equal HP. Can carry 40 metric tons within balance limits.\nEach unit has independent power, actual local access and orders; no ownership cap.\nULTIMATE: Emergency Bulwark | 1 / Long rest\nMachine action; for one minute interpose for an accessible ally up to twice per round within existing 15-ft reach, absorbing up to 1,000 actual HP loss per intercept. No extra personal actions.\nPOOL: Emergency Bulwark | 1 | Long rest",
       "artwork": "assets/art/machines/machines-b-4-bulwark-frame.svg",
       "legacy_name": "B-4 Bulwark Frame",
       "section": "Constructs"
@@ -596,7 +596,7 @@
       "name": "P-7 Survey & Intervention Frame",
       "group": "Machines",
       "tier": "T12 interface",
-      "body": "Current field lineage: 2,900 HP, AC35, STR24 DEX26 CON28 INT18 WIS22 CHA4, PB+9; walk/climb90 ft, flight120 ft, +17 two 8d12+8 strikes/action; 30 mission-hours, 4-hour recharge. Action repair nearby construct within10 ft 6d10+20 legacy or 300 HP with compatible modern kit, 3 uses per service; isolate 20 L sample. T12 analytical/repair interface only.\n\nLegacy verified subsystem baseline: Action: field-repair a construct within 10 ft by 6d10+20 HP, 3 times/long rest. Can take 20-litre biological samples and isolate them under vacuum.\nEach unit has independent power, actual local access and orders; no ownership cap.",
+      "body": "Current field lineage: 2,900 HP, AC35, STR24 DEX26 CON28 INT18 WIS22 CHA4, PB+9; walk/climb90 ft, flight120 ft, +17 two 8d12+8 strikes/action; 30 mission-hours, 4-hour recharge. Action repair nearby construct within10 ft 6d10+20 legacy or 300 HP with compatible modern kit, 3 uses per service; isolate 20 L sample. T12 analytical/repair interface only.\n\nLegacy verified subsystem baseline: Action: field-repair a construct within 10 ft by 6d10+20 HP, 3 times/long rest. Can take 20-litre biological samples and isolate them under vacuum.\nEach unit has independent power, actual local access and orders; no ownership cap.\nULTIMATE: Deep Service | 1 / Long rest\nMachine action; one minute, two repair kits, restore 900 HP to one compatible construct within 10 ft. No unavailable components.\nPOOL: Deep Service | 1 | Long rest",
       "artwork": "assets/art/machines/machines-p-7-survey-intervention-frame.svg",
       "legacy_name": "P-7 Survey & Intervention Frame",
       "section": "Constructs"
@@ -606,7 +606,7 @@
       "name": "Six Needle Drones / Flight 09",
       "group": "Machines",
       "tier": "T12 interface",
-      "body": "Six physically separate drones, shared controller one turn, 150 HP each, AC30, fly180 ft, total six +18 needle attacks 3d10+6 each per flight action; 2 combat hours, 30-minute recharge. Instead designate three observed enemies within300 ft for optical tracking until next round, no opaque/superior concealment. Loss of a drone removes its attack; no free replacements.\n\nLegacy verified subsystem baseline: Action instead of volley: designate up to three enemies within 300 ft, each loses invisibility to Nixie's nonmagical optical tracker until end of next round if not behind total cover.\nEach unit has independent power, actual local access and orders; no ownership cap.",
+      "body": "Six physically separate drones, shared controller one turn, 150 HP each, AC30, fly180 ft, total six +18 needle attacks 3d10+6 each per flight action; 2 combat hours, 30-minute recharge. Instead designate three observed enemies within300 ft for optical tracking until next round, no opaque/superior concealment. Loss of a drone removes its attack; no free replacements.\n\nLegacy verified subsystem baseline: Action instead of volley: designate up to three enemies within 300 ft, each loses invisibility to Nixie's nonmagical optical tracker until end of next round if not behind total cover.\nEach unit has independent power, actual local access and orders; no ownership cap.\nULTIMATE: Survey Mesh | 1 / Long rest\nFlight action; one minute maintain six actual optical viewpoints; +4 qualifying local observation checks, no opaque concealment bypass.\nPOOL: Survey Mesh | 1 | Long rest",
       "artwork": "assets/art/machines/machines-six-needle-drones-flight-09.svg",
       "legacy_name": "Six Needle Drones / Flight 09",
       "section": "Constructs"
@@ -616,7 +616,7 @@
       "name": "Assembly Colony R-12",
       "group": "Machines",
       "tier": "T12 interface",
-      "body": "Colony treated as one autonomous mobile assembly platform, 2,000 HP AC30 speed60 ft, no offensive role; 8-hour service cycle, station recharge. Repairs 500 HP/hour with actual feedstock, assembles 100 kg precision components/hour. T12 material alignment on compatible components, not universal regeneration or independent artifact research.\n\nLegacy verified subsystem baseline: Repair structures or unattended machinery at up to 500 HP per hour with raw materials, or assemble 100 kg precision components per hour.\nEach unit has independent power, actual local access and orders; no ownership cap.",
+      "body": "Colony treated as one autonomous mobile assembly platform, 2,000 HP AC30 speed60 ft, no offensive role; 8-hour service cycle, station recharge. Repairs 500 HP/hour with actual feedstock, assembles 100 kg precision components/hour. T12 material alignment on compatible components, not universal regeneration or independent artifact research.\n\nLegacy verified subsystem baseline: Repair structures or unattended machinery at up to 500 HP per hour with raw materials, or assemble 100 kg precision components per hour.\nEach unit has independent power, actual local access and orders; no ownership cap.\nULTIMATE: Emergency Fabrication | 1 / Long rest\nMachine action; ten minutes assemble up to 100 kg of characterized replacement components using actual feedstock and half remaining service energy.\nPOOL: Emergency Fabrication | 1 | Long rest",
       "artwork": "assets/art/machines/machines-assembly-colony-r-12.svg",
       "legacy_name": "Assembly Colony R-12",
       "section": "Constructs"
@@ -656,7 +656,7 @@
       "name": "Continuity Reconstruction Engine",
       "group": "Estate",
       "tier": "T11",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Four fixed pylons within 200-ft radius\nactivation: 4 hours install; automatic start on registered damage\nrange: 200-ft-radius site\ntarget: Recorded structures and living bodies\nduration: 24-hour active window\nenergy: 50 MWh site energy + 10 metric tons refined raw material per 24 h\neffect: At start of every round, reconstruct up to 400 HP of damaged registered structures or equipment and restore up to 100 HP across willing living creatures whose bodies remain present. Total restoration budget 20,000 HP per activation; each 100 HP of structures consumes 25 kg feedstock.\nlimits: Cannot return a departed soul, regrow a wholly missing living creature, reverse time or heal a metaphysical maximum-HP wound; no recharge without materials.\nbuild: Six months assembly at full foundry\nrecharge: Needs 24 hours coolant maintenance after activation",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Four fixed pylons within 200-ft radius\nactivation: 4 hours install; automatic start on registered damage\nrange: 200-ft-radius site\ntarget: Recorded structures and living bodies\nduration: 24-hour active window\nenergy: 50 MWh site energy + 10 metric tons refined raw material per 24 h\neffect: At start of every round, reconstruct up to 400 HP of damaged registered structures or equipment and restore up to 100 HP across willing living creatures whose bodies remain present. Total restoration budget 20,000 HP per activation; each 100 HP of structures consumes 25 kg feedstock.\nlimits: Cannot return a departed soul, regrow a wholly missing living creature, reverse time or heal a metaphysical maximum-HP wound; no recharge without materials.\nbuild: Six months assembly at full foundry\nrecharge: Needs 24 hours coolant maintenance after activation\nULTIMATE: Recovery Surge | 1 / Long rest\nSite action; one minute redistribute up to 4,000 HP from remaining restoration budget to eligible registered structures and living bodies at normal material cost.\nPOOL: Recovery Surge | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-continuity-reconstruction-engine.svg",
       "legacy_name": "Continuity Reconstruction Engine",
       "section": "Installations"
@@ -666,7 +666,7 @@
       "name": "Planetary Sentry Charter",
       "group": "Estate",
       "tier": "T11",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nplatform: Defensive command architecture governing an existing satellite net\nactivation: 24-hour calibration of complete network\nrange: One planet plus 200,000-km near-space zone\ntarget: Orbital threats and launch vehicles\nduration: Persistent while platforms operational\nenergy: Local orbital generators + ammunition; no Nixie PP\neffect: Creates an integrated defense protocol. The first 12 incoming qualifying large objects per minute (>=20 m across) receive an intercept attempt at +24 targeting; each successful interceptor deals 80d10 physical damage before atmospheric impact. Engage only preapproved signatures or assigned defense zones.\nlimits: The protocol does not manufacture the 96 platforms or bypass sensor occlusion. Military engagement policy is an equipment setting, not Nixie's personal command each turn.\nbuild: Existing Planetary Sentry Net or equivalent must be constructed\nrecharge: Rearm each platform from on-site stores",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nplatform: Defensive command architecture governing an existing satellite net\nactivation: 24-hour calibration of complete network\nrange: One planet plus 200,000-km near-space zone\ntarget: Orbital threats and launch vehicles\nduration: Persistent while platforms operational\nenergy: Local orbital generators + ammunition; no Nixie PP\neffect: Creates an integrated defense protocol. The first 12 incoming qualifying large objects per minute (>=20 m across) receive an intercept attempt at +24 targeting; each successful interceptor deals 80d10 physical damage before atmospheric impact. Engage only preapproved signatures or assigned defense zones.\nlimits: The protocol does not manufacture the 96 platforms or bypass sensor occlusion. Military engagement policy is an equipment setting, not Nixie's personal command each turn.\nbuild: Existing Planetary Sentry Net or equivalent must be constructed\nrecharge: Rearm each platform from on-site stores\nULTIMATE: Emergency Coordination | 1 / Long rest\nSite action; ten minutes coordinate functioning platforms on one observed incident, +4 applicable local detection and coordination contests.\nPOOL: Emergency Coordination | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-planetary-sentry-charter.svg",
       "legacy_name": "Planetary Sentry Charter",
       "section": "Installations"
@@ -676,7 +676,7 @@
       "name": "Autonomous World Foundry",
       "group": "Estate",
       "tier": "T11",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nplatform: Planetary seed industrial system\nactivation: 30 days deploy seed; autonomous thereafter\nrange: One mineral-bearing planet or moon\ntarget: Mining, refinement, assembly\nduration: Permanent while supplied\nenergy: 100,000 tons seed stock + 1 GW sustained start power\neffect: After 90 days produces 500 tons/day of ordinary machines and structures; after 365 days 5,000 tons/day; after 10 years 100,000 tons/day if local ore and energy are available. Capable of reproducing its industrial subassemblies but not original epic artifacts without exotic materials.\nlimits: Self-replication is constrained to the declared production schedule. Does not automatically replicate magical sites, souls or rare minerals.\nbuild: Requires a 30-day on-site commissioning team\nrecharge: Maintenance consumes 20% output",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nplatform: Planetary seed industrial system\nactivation: 30 days deploy seed; autonomous thereafter\nrange: One mineral-bearing planet or moon\ntarget: Mining, refinement, assembly\nduration: Permanent while supplied\nenergy: 100,000 tons seed stock + 1 GW sustained start power\neffect: After 90 days produces 500 tons/day of ordinary machines and structures; after 365 days 5,000 tons/day; after 10 years 100,000 tons/day if local ore and energy are available. Capable of reproducing its industrial subassemblies but not original epic artifacts without exotic materials.\nlimits: Self-replication is constrained to the declared production schedule. Does not automatically replicate magical sites, souls or rare minerals.\nbuild: Requires a 30-day on-site commissioning team\nrecharge: Maintenance consumes 20% output\nULTIMATE: Priority Assembly | 1 / Long rest\nSite action; one hour double one verified production queue's throughput at twice energy and stock cost.\nPOOL: Priority Assembly | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-autonomous-world-foundry.svg",
       "legacy_name": "Autonomous World Foundry",
       "section": "Installations"
@@ -686,7 +686,7 @@
       "name": "Axiom Forge",
       "group": "Estate",
       "tier": "T12",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Subterranean cross-planar research foundry\nactivation: 365 days build; 8 hours to install one validated environment module\nrange: 10-mile-radius field anchored to fixed structure\ntarget: One selected environmental constant or magical interaction\nduration: Continuous while powered\nenergy: 1 TW site power; 8 PP to initialize; one year between wholesale module redesigns\neffect: Impose ONE measured operating condition within radius: gravity 0.1g to 3g, ambient pressure 0.1 to 10 atmospheres, or suppression of one specifically characterized tier-9-or-lower magical transport mechanism. Physical objects respond to the imposed local conditions; original plane is not rewritten.\nlimits: No history rewrite, soul command or universal cancellation of magic. Destroying three of six foundations shuts the module down in 1 minute.\nbuild: One year plus 2 million tons structural material, cross-planar calibration elements\nrecharge: Core overhaul 30 days after shutdown",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Subterranean cross-planar research foundry\nactivation: 365 days build; 8 hours to install one validated environment module\nrange: 10-mile-radius field anchored to fixed structure\ntarget: One selected environmental constant or magical interaction\nduration: Continuous while powered\nenergy: 1 TW site power; 8 PP to initialize; one year between wholesale module redesigns\neffect: Impose ONE measured operating condition within radius: gravity 0.1g to 3g, ambient pressure 0.1 to 10 atmospheres, or suppression of one specifically characterized tier-9-or-lower magical transport mechanism. Physical objects respond to the imposed local conditions; original plane is not rewritten.\nlimits: No history rewrite, soul command or universal cancellation of magic. Destroying three of six foundations shuts the module down in 1 minute.\nbuild: One year plus 2 million tons structural material, cross-planar calibration elements\nrecharge: Core overhaul 30 days after shutdown\nULTIMATE: Invariant Calibration | 1 / Long rest\nSite action; one hour test one characterized accessible material invariant, +4 applicable contest; no elevation.\nPOOL: Invariant Calibration | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-axiom-forge.svg",
       "legacy_name": "Axiom Forge",
       "section": "Installations"
@@ -696,7 +696,7 @@
       "name": "Cosmological Test Chamber",
       "group": "Estate",
       "tier": "T12",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Artificial pocket laboratory, 500-m radius\nactivation: 180 days build; 10 days program test\nrange: Pocket site isolated from host plane\ntarget: One studied physical or magical condition\nduration: Up to 72 hours/test\nenergy: 250 GW continuous and 5 PP per experiment\neffect: Run a contained volume at one programmed pressure (0-1e10 Pa), temperature (3-1e9 K), gravity (0-5g) or one measured tier-9-or-lower magical background. Internal sensors record changes at 10^12 samples/second; a successful INT Engineering DC 40 test yields one validated model and prototype specification.\nlimits: Test matter cannot leave while chamber field active. Failure containment requires on-site shutoff; this is research, not an offensive ranged attack.\nbuild: 180 days, 500,000-ton shell and instrumentation\nrecharge: Seven-day cooldown and field realignment",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Artificial pocket laboratory, 500-m radius\nactivation: 180 days build; 10 days program test\nrange: Pocket site isolated from host plane\ntarget: One studied physical or magical condition\nduration: Up to 72 hours/test\nenergy: 250 GW continuous and 5 PP per experiment\neffect: Run a contained volume at one programmed pressure (0-1e10 Pa), temperature (3-1e9 K), gravity (0-5g) or one measured tier-9-or-lower magical background. Internal sensors record changes at 10^12 samples/second; a successful INT Engineering DC 40 test yields one validated model and prototype specification.\nlimits: Test matter cannot leave while chamber field active. Failure containment requires on-site shutoff; this is research, not an offensive ranged attack.\nbuild: 180 days, 500,000-ton shell and instrumentation\nrecharge: Seven-day cooldown and field realignment\nULTIMATE: Isolated Trial | 1 / Long rest\nSite action; ten minutes hold one authorized test volume under existing containment with +4 relevant contest.\nPOOL: Isolated Trial | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-cosmological-test-chamber.svg",
       "legacy_name": "Cosmological Test Chamber",
       "section": "Installations"
@@ -706,7 +706,7 @@
       "name": "Interplanar Supply Constellation",
       "group": "Estate",
       "tier": "T12",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Two fixed industrial transfer stations, one on each plane\nactivation: One year build both sites; 24-hour synchronization\nrange: Two known, consenting/owned planes\ntarget: Cargo, people and compatible machines\nduration: Continuous while powered\nenergy: 100 GW at each end; 8 PP activation; major rekey 30 days\neffect: Transfer up to 10,000 metric tons of nonliving cargo/hour or 2,000 willing creatures/hour through shielded industrial gates. A creature travels between station portals without using Nixie's personal Planeswalk action. Transit is logged and safety-rated for differing atmospheres.\nlimits: No arbitrary plane targeting, forced transportation, free power or instantaneous construction. Destroying either station closes the connection; supply is physically constrained by rail yards and loading systems.\nbuild: One year and at least 100,000 tons rare alloys each end\nrecharge: 30-day realignment after forced shutdown",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nplatform: Two fixed industrial transfer stations, one on each plane\nactivation: One year build both sites; 24-hour synchronization\nrange: Two known, consenting/owned planes\ntarget: Cargo, people and compatible machines\nduration: Continuous while powered\nenergy: 100 GW at each end; 8 PP activation; major rekey 30 days\neffect: Transfer up to 10,000 metric tons of nonliving cargo/hour or 2,000 willing creatures/hour through shielded industrial gates. A creature travels between station portals without using Nixie's personal Planeswalk action. Transit is logged and safety-rated for differing atmospheres.\nlimits: No arbitrary plane targeting, forced transportation, free power or instantaneous construction. Destroying either station closes the connection; supply is physically constrained by rail yards and loading systems.\nbuild: One year and at least 100,000 tons rare alloys each end\nrecharge: 30-day realignment after forced shutdown\nULTIMATE: Priority Routing | 1 / Long rest\nSite action; one hour reserve existing authorized channels for one registered shipment, ordinary capacity and topology apply.\nPOOL: Priority Routing | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-interplanar-supply-constellation.svg",
       "legacy_name": "Interplanar Supply Constellation",
       "section": "Installations"
@@ -716,7 +716,7 @@
       "name": "M-20 Mountain Rail Battery",
       "group": "Estate",
       "tier": "T11",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nsize: 20-km accelerator, 1,000-ton projectiles; embedded in a mountain\nconstruction: 8 years at one world foundry; 20 million metric tons structural material, 1 million tonnes refined conductor\npower: 200 TJ per firing + losses; on-site 10-GW reactor network charges for >=6 hours\nactivation: Fire after 10-min alignment; one discharge every 6 hours at adequate power\nrange: Orbital and interplanetary line of sight; not usable against a human-scale target in a room\neffect: A 1,000,000-kg projectile accelerated to 20 km/s carries 2 x 10^14 J (about 48 kilotons TNT). Direct hit: 300d20 bludgeoning to a colossal target/structure; a one-mile ground-impact region takes 100d20 bludgeoning, Dexterity DC 32 for half. Structures take x3 damage. The physical shock is not a spell.\nlimits: Targeting requires an observed trajectory and unobstructed path. Atmosphere, interception, orbital geometry and ammunition supply matter. Cannot fire once per combat round.",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nsize: 20-km accelerator, 1,000-ton projectiles; embedded in a mountain\nconstruction: 8 years at one world foundry; 20 million metric tons structural material, 1 million tonnes refined conductor\npower: 200 TJ per firing + losses; on-site 10-GW reactor network charges for >=6 hours\nactivation: Fire after 10-min alignment; one discharge every 6 hours at adequate power\nrange: Orbital and interplanetary line of sight; not usable against a human-scale target in a room\neffect: A 1,000,000-kg projectile accelerated to 20 km/s carries 2 x 10^14 J (about 48 kilotons TNT). Direct hit: 300d20 bludgeoning to a colossal target/structure; a one-mile ground-impact region takes 100d20 bludgeoning, Dexterity DC 32 for half. Structures take x3 damage. The physical shock is not a spell.\nlimits: Targeting requires an observed trajectory and unobstructed path. Atmosphere, interception, orbital geometry and ammunition supply matter. Cannot fire once per combat round.\nULTIMATE: Emergency Service | 1 / Long rest\nSite action; one minute restore one accessible disabled control interface with matching spare and power.\nPOOL: Emergency Service | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-m-20-mountain-rail-battery.svg",
       "legacy_name": "M-20 Mountain Rail Battery",
       "section": "Installations"
@@ -726,7 +726,7 @@
       "name": "Planetary Sentry Net",
       "group": "Estate",
       "tier": "T11",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nsize: 96 orbital platforms + 12 deep-space sensor stations\nconstruction: 6 years and 50 million metric tons production throughput\npower: Each platform 50 MW continuous plus capacitor banks; self-powered\nactivation: Always monitoring; assign engagement in 1 minute\nrange: Coverage of one planet out to 200,000 km\neffect: Track an object at least 20 meters across within 200,000 km, subject to occlusion; coordinate up to 12 simultaneous interceptors per minute. In tactical siege play, one battery salvo at a target within orbit inflicts 80d10 piercing (Dex save DC 32 half). Individual platforms have AC 24 and 2,000 HP.\nlimits: Station count, ammunition and intercept geometry are real limits. Planar portals opening inside the net's coverage require separate ward emitters; orbit does not prevent teleportation.",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: HYBRID\nsize: 96 orbital platforms + 12 deep-space sensor stations\nconstruction: 6 years and 50 million metric tons production throughput\npower: Each platform 50 MW continuous plus capacitor banks; self-powered\nactivation: Always monitoring; assign engagement in 1 minute\nrange: Coverage of one planet out to 200,000 km\neffect: Track an object at least 20 meters across within 200,000 km, subject to occlusion; coordinate up to 12 simultaneous interceptors per minute. In tactical siege play, one battery salvo at a target within orbit inflicts 80d10 piercing (Dex save DC 32 half). Individual platforms have AC 24 and 2,000 HP.\nlimits: Station count, ammunition and intercept geometry are real limits. Planar portals opening inside the net's coverage require separate ward emitters; orbit does not prevent teleportation.\nULTIMATE: Coordinated Watch | 1 / Long rest\nSite action; one hour prioritize one observed planetary sector, +4 applicable sensor contests.\nPOOL: Coordinated Watch | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-planetary-sentry-net.svg",
       "legacy_name": "Planetary Sentry Net",
       "section": "Installations"
@@ -736,7 +736,7 @@
       "name": "Zero-Person Industrial Moon",
       "group": "Estate",
       "tier": "T12",
-      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nsize: Automated manufacturing facilities across one small moon\nconstruction: 12 years, initial 100,000 metric tons seed machinery and habitable industrial orbit\npower: Local nuclear/fusion grid, 100 GW installed by year 12\nactivation: Autonomous 24-hour cycles\nrange: One moon and its orbital transfer network\neffect: After maturation mines and refines 100,000 metric tons per day of common engineering stock, producing 20 fully equipped heavy-frame units per day or equivalent structural work. 20% of throughput reserved for maintenance and power components.\nlimits: Source ore, heat rejection, component fabrication and transport constrain output. Does not produce unique artifact components or bypass research requirements.",
+      "body": "Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.\n\ntechnology: NONMAGICAL\nsize: Automated manufacturing facilities across one small moon\nconstruction: 12 years, initial 100,000 metric tons seed machinery and habitable industrial orbit\npower: Local nuclear/fusion grid, 100 GW installed by year 12\nactivation: Autonomous 24-hour cycles\nrange: One moon and its orbital transfer network\neffect: After maturation mines and refines 100,000 metric tons per day of common engineering stock, producing 20 fully equipped heavy-frame units per day or equivalent structural work. 20% of throughput reserved for maintenance and power components.\nlimits: Source ore, heat rejection, component fabrication and transport constrain output. Does not produce unique artifact components or bypass research requirements.\nULTIMATE: Reserve Shift | 1 / Long rest\nSite action; one hour double verified repair-line output with twice feedstock and energy.\nPOOL: Reserve Shift | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-zero-person-industrial-moon.svg",
       "legacy_name": "Zero-Person Industrial Moon",
       "section": "Installations"
@@ -782,7 +782,7 @@
       "name": "Mana extraction and storage",
       "group": "Estate",
       "tier": "T13",
-      "body": "Permanent universe-wide extraction network, 10% of accessible maximum mana per ordinary second; current reserve reaches zero in ten seconds from full absent sufficient generation/resistance. Applies to creatures, imported artifacts and batteries including Nixie. Captured mana goes to isolated industrial storage and loads; protected delivery/storage circuitry exempt from re-extraction. No ambient native mana. Specifically applicable T13+ preservation contests; no HP, PP or spark drain. Nixie's spark contributes 26,955 mana/day while active. All her generation is routed to machines, both in Workshop and normally in field. See Rules: Mana drainage for formula.",
+      "body": "Permanent universe-wide extraction network, 10% of accessible maximum mana per ordinary second; current reserve reaches zero in ten seconds from full absent sufficient generation/resistance. Applies to creatures, imported artifacts and batteries including Nixie. Captured mana goes to isolated industrial storage and loads; protected delivery/storage circuitry exempt from re-extraction. No ambient native mana. Specifically applicable T13+ preservation contests; no HP, PP or spark drain. Nixie's spark contributes 26,955 mana/day while active. All her generation is routed to machines, both in Workshop and normally in field. See Rules: Mana drainage for formula.\nULTIMATE: Protected Distribution | 1 / Long rest\nSite action; one hour redirect up to 10% of actual protected reserves among functioning rated connected reservoirs; no extra mana, no drain increase.\nPOOL: Protected Distribution | 1 | Long rest\nULTIMATE: Industrial Isolation | 1 / Long rest\nSite action; one hour isolate one existing protected storage district against eligible unauthorized T12 or lower interference; T13+ relevant contest. Extraction continues according to normal limits.\nPOOL: Industrial Isolation | 1 | Long rest",
       "artwork": "assets/art/workshop/workshop-mana-extraction-and-storage.svg",
       "section": "The Workshop"
     },
@@ -791,7 +791,7 @@
       "name": "Universe construction apparatus",
       "group": "Estate",
       "tier": "T13",
-      "body": "Historical fixed engineering project using genuine spark-dependent external geometry and prepared multiversal substrates. At age 1,000 created a new independently existing universe with custom initial conditions and laws; finished universe does not consume PP or mana for existence. This is not a personal spell, repeatable at will, or permission to destroy any universe. Exact original design, resource bill, and current reactivation status remain unestablished; no instantaneous second universe creation in combat.",
+      "body": "Historical fixed engineering project using genuine spark-dependent external geometry and prepared multiversal substrates. At age 1,000 created a new independently existing universe with custom initial conditions and laws; finished universe does not consume PP or mana for existence. This is not a personal spell, repeatable at will, or permission to destroy any universe. Exact original design, resource bill, and current reactivation status remain unestablished; no instantaneous second universe creation in combat.\nULTIMATE: Geometry Diagnostics | 1 / Long rest\nSite action; one hour compare one accessible apparatus subsystem against actually recorded construction geometry; +4 applicable diagnostic contest. No universe creation or restart.\nPOOL: Geometry Diagnostics | 1 | Long rest\nULTIMATE: Controlled Shutdown | 1 / Long rest\nSite action; one minute isolate one accessible surviving historical subsystem from eligible T12 or lower interference for one hour; T13+ contest. No effect on the already independent universe or its laws.\nPOOL: Controlled Shutdown | 1 | Long rest",
       "artwork": "assets/art/workshop/workshop-universe-construction-apparatus.svg",
       "section": "The Workshop"
     },
@@ -809,7 +809,7 @@
       "name": "Research archives and logistics",
       "group": "Estate",
       "tier": "T13",
-      "body": "Distributed authenticated data vaults, freight stations, matter compilers and registered fabrication lines maintain measurement histories, samples, stock and tested blueprints. Rare multiversal materials remain finite and cannot be fabricated by ordinary matter conversion. Solomon's expeditions and commissions provide particularly valuable samples. Uncharacterized universes need actual observations. No universal remote access to forbidden domains.",
+      "body": "Distributed authenticated data vaults, freight stations, matter compilers and registered fabrication lines maintain measurement histories, samples, stock and tested blueprints. Rare multiversal materials remain finite and cannot be fabricated by ordinary matter conversion. Solomon's expeditions and commissions provide particularly valuable samples. Uncharacterized universes need actual observations. No universal remote access to forbidden domains.\nULTIMATE: Archive Reconciliation | 1 / Long rest\nSite action; one hour compare up to 12 reachable recorded datasets against verified backups, recover only actual stored data.\nPOOL: Archive Reconciliation | 1 | Long rest\nULTIMATE: Priority Logistics | 1 / Long rest\nSite action; one hour prioritize one registered shipment through functioning authorized channels; no new route, stock or capacity.\nPOOL: Priority Logistics | 1 | Long rest",
       "artwork": "assets/art/workshop/workshop-research-archives-and-logistics.svg",
       "section": "The Workshop"
     },
@@ -1941,7 +1941,7 @@
       "name": "Phase Caliper",
       "group": "Estate",
       "tier": "T12",
-      "body": "Standard portable universal-law metrology. Touch/30-ft exposed component, action or ten-minute calibrated scan. Compares observed distances, material fields, boundary response and measured phase to known standards. T12 metrology only. 30 W idle, 1 kW scan, six-hour cell or station power. Manufacture two hours with verified stock. +43 instrument-assisted checks when applicable, not cumulative with Nacre.",
+      "body": "Standard portable universal-law metrology. Touch/30-ft exposed component, action or ten-minute calibrated scan. Compares observed distances, material fields, boundary response and measured phase to known standards. T12 metrology only. 30 W idle, 1 kW scan, six-hour cell or station power. Manufacture two hours with verified stock. +43 instrument-assisted checks when applicable, not cumulative with Nacre.\nULTIMATE: Reference Lock | 1 / Long rest\nAction; one minute preserve one measured local calibration against eligible T11 or lower distortion, T12+ contest.\nPOOL: Reference Lock | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-phase-caliper.svg",
       "section": "Installations"
     },
@@ -1950,7 +1950,7 @@
       "name": "Boundary Jig",
       "group": "Estate",
       "tier": "T13",
-      "body": "Reusable fabrication fixture for verified multiversal reference elements. Two independently surveyed external geometrical references and a characterized multiversal substrate align the exposed component to a fixed interuniversal relationship, not a spark. 10 m³ envelope; 100 MW electrical feed plus 1,000 stored mana per calibration cycle when mana-shaped controls used. Seven days per established element with stock; new substrates need research. T13 alignment only, no teleportation or hard gate bypass. Underlying family for Pocket Foundry, Nacre Probe and Exclusion Array. No true spark or exotic substance made from ordinary matter.",
+      "body": "Reusable fabrication fixture for verified multiversal reference elements. Two independently surveyed external geometrical references and a characterized multiversal substrate align the exposed component to a fixed interuniversal relationship, not a spark. 10 m³ envelope; 100 MW electrical feed plus 1,000 stored mana per calibration cycle when mana-shaped controls used. Seven days per established element with stock; new substrates need research. T13 alignment only, no teleportation or hard gate bypass. Underlying family for Pocket Foundry, Nacre Probe and Exclusion Array. No true spark or exotic substance made from ordinary matter.\nULTIMATE: Boundary Stabilization | 1 / Long rest\nSite action; ten minutes brace one accessible characterized boundary segment, +4 applicable stability contests; no forced opening.\nPOOL: Boundary Stabilization | 1 | Long rest\nULTIMATE: Reference Transfer | 1 / Long rest\nSite action; one hour reproduce an already measured calibration at a second connected compatible jig using calibration stock.\nPOOL: Reference Transfer | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-boundary-jig.svg",
       "section": "Installations"
     },
@@ -1959,7 +1959,7 @@
       "name": "Parallax Relay",
       "group": "Estate",
       "tier": "T13",
-      "body": "Authenticated two-endpoint data and metrology relay. Requires two installed surveyed stations with eligible Boundary Jig reference elements, 10 MW per active link; up to 10^12 bits/sec under synchronized load. Cross-universe communication only; no automatic observation through walls or protected domains. A new pair takes weeks and actual endpoint installation.",
+      "body": "Authenticated two-endpoint data and metrology relay. Requires two installed surveyed stations with eligible Boundary Jig reference elements, 10 MW per active link; up to 10^12 bits/sec under synchronized load. Cross-universe communication only; no automatic observation through walls or protected domains. A new pair takes weeks and actual endpoint installation.\nULTIMATE: Signal Recovery | 1 / Long rest\nSite action; ten minutes restore one registered reachable channel with surviving endpoint and spare.\nPOOL: Signal Recovery | 1 | Long rest\nULTIMATE: Redundant Route | 1 / Long rest\nSite action; one hour switch six registered signals to surviving authorized alternate endpoints; no topology bypass.\nPOOL: Redundant Route | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-parallax-relay.svg",
       "section": "Installations"
     },
@@ -1968,7 +1968,7 @@
       "name": "Sample Casket",
       "group": "Estate",
       "tier": "T13",
-      "body": "Portable multiversal specimen containment, 1 m³ working volume, 1 metric ton load, four field charges per active hour or authorized station power. Characterized spatial/chemical/environmental isolation through T12; applicable T13+ contest. Eligible reference lattice, actual specimen, appropriate capture method. Not a universal prison or spark binding; no automatic containment of superior entities.",
+      "body": "Portable multiversal specimen containment, 1 m³ working volume, 1 metric ton load, four field charges per active hour or authorized station power. Characterized spatial/chemical/environmental isolation through T12; applicable T13+ contest. Eligible reference lattice, actual specimen, appropriate capture method. Not a universal prison or spark binding; no automatic containment of superior entities.\nULTIMATE: Absolute Sample Hold | 1 / Long rest\nAction; one hour isolate one actually stored compatible sample from relevant T12 or lower environmental change; T13+ contest.\nPOOL: Absolute Sample Hold | 1 | Long rest\nULTIMATE: Sample Reconciliation | 1 / Long rest\nAction; one minute identify corruption in two recorded sample states and restore recoverable material using stored spare; no rewind.\nPOOL: Sample Reconciliation | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-sample-casket.svg",
       "section": "Installations"
     },
@@ -1977,7 +1977,7 @@
       "name": "Closed-Loop Reservoir",
       "group": "Estate",
       "tier": "T12/T13",
-      "body": "Standard protected industrial storage 1,000,000 mana maximum, metered inlet and outlet each 100,000 mana/sec. Network actual modules and pipes or authorized links. T13 isolation for authenticated closed delivery channels, ordinary T12 storage creates no mana. Extraction grid directs excess to other live reservoirs or approved loads. No infinite storage or arbitrary mana-to-joules conversion. Nixie's spark contributes 0.311979 mana/sec.",
+      "body": "Standard protected industrial storage 1,000,000 mana maximum, metered inlet and outlet each 100,000 mana/sec. Network actual modules and pipes or authorized links. T13 isolation for authenticated closed delivery channels, ordinary T12 storage creates no mana. Extraction grid directs excess to other live reservoirs or approved loads. No infinite storage or arbitrary mana-to-joules conversion. Nixie's spark contributes 0.311979 mana/sec.\nULTIMATE: Reserve Isolation | 1 / Long rest\nSite action; one hour isolate one existing reservoir from eligible unauthorized drain.\nPOOL: Reserve Isolation | 1 | Long rest\nULTIMATE: Controlled Redistribution | 1 / Long rest\nSite action; ten minutes transfer up to 10% of actual stored contents to compatible connected protected tank.\nPOOL: Controlled Redistribution | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-closed-loop-reservoir.svg",
       "section": "Installations"
     },
@@ -1986,7 +1986,7 @@
       "name": "Adaptive Tissue Vat",
       "group": "Estate",
       "tier": "T14 specialized",
-      "body": "Capstone method from elder tarrasque commission. Actual eligible tissue, nutrients/matter, characterization and long controlled development required. Preserve existing adaptation and install specific T14 ceiling; cannot elevate ordinary tissue to T14. Confirmed finished external commission is Solomon's umbrella. No assumed retained spare elder tissue or duplicate umbrella. Capstone facility requires stock; new project years to centuries.",
+      "body": "Capstone method from elder tarrasque commission. Actual eligible tissue, nutrients/matter, characterization and long controlled development required. Preserve existing adaptation and install specific T14 ceiling; cannot elevate ordinary tissue to T14. Confirmed finished external commission is Solomon's umbrella. No assumed retained spare elder tissue or duplicate umbrella. Capstone facility requires stock; new project years to centuries.\nULTIMATE: Controlled Regrowth | 1 / Long rest\nSite action; one hour double one verified tissue culture's production with twice substrate; no novel adaptation.\nPOOL: Controlled Regrowth | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-adaptive-tissue-vat.svg",
       "section": "Installations"
     },
@@ -1995,7 +1995,7 @@
       "name": "Capstone testing bays",
       "group": "Estate",
       "tier": "T14 conditional",
-      "body": "Six specialist facilities capable of hosting measured T14 experiments, not six active T14 weapons. Separate isolation chambers, handling, metrology and manufacturing lines. Active authority requires installed eligible mechanism. No T15 construction demonstrated. Solomon may provide rare specimens and measurements; unverified prototypes remain unverified.",
+      "body": "Six specialist facilities capable of hosting measured T14 experiments, not six active T14 weapons. Separate isolation chambers, handling, metrology and manufacturing lines. Active authority requires installed eligible mechanism. No T15 construction demonstrated. Solomon may provide rare specimens and measurements; unverified prototypes remain unverified.\nULTIMATE: Emergency Containment | 1 / Long rest\nSite action; ten minutes activate all existing containment redundancies around one authorized test; normal applicable contests.\nPOOL: Emergency Containment | 1 | Long rest",
       "artwork": "assets/art/workshop-systems/workshop-systems-capstone-testing-bays.svg",
       "section": "Installations"
     },
@@ -2007,6 +2007,438 @@
       "body": "Working fictional parameters: three spatial and one temporal dimensions, approximately flat periodic 3-torus of comoving side 100 million light-years; no native mana field; age 17,000 years. Dimensionless low-energy fine-structure constant α=1/140, stable reference baryon/electron mass ratio 1,900, gravitational coupling for two reference baryons αG=5.5×10^-39. Seeded galaxy-scale initial matter distribution; expansion scale H≈2.0×10^-18 s^-1. Background expansion is a selected solution, not an ongoing spell. Remaining nuclear-sector and particle-spectrum parameters intentionally open pending coherent fictional microphysics. No claim of real-world physical realizability. No naturally evolved complex life. Universe independently existent.",
       "artwork": "assets/art/blueprint-register/blueprint-register-workshop-cosmological-specification.svg",
       "section": "Blueprints"
+    },
+    {
+      "id": "expansion-continuity-caliper",
+      "name": "Continuity Caliper",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-continuity-caliper.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 2 kg; AC28 HP180; 12 charges.\nOperation: Action, 2 charges: compare one accessible original continuity within 30 ft against an actual recorded reference; +4 diagnostic contest.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Anchor Recall | 1 / Long rest\nAction; one minute restore one verified damaged local calibration from reachable backup.\nPOOL: Anchor Recall | 1 | Long rest\nULTIMATE: Cross-Frame Check | 1 / Long rest\nAction; ten minutes compare four recorded frames with one accessible target; no sealed observations.\nPOOL: Cross-Frame Check | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-horizon-survey-lens",
+      "name": "Horizon Survey Lens",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-horizon-survey-lens.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. AC24 HP100; 20 charges.\nOperation: Action, 1 charge: map exposed geometry within 1 mile, +10 nonstacking technical assistance.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Survey Mosaic | 1 / Long rest\nAction; ten minutes integrate 12 actually observed viewpoints.\nPOOL: Survey Mosaic | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-inertial-workbench",
+      "name": "Inertial Workbench",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-inertial-workbench.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 180 kg; AC27 HP700; 8-hour battery.\nOperation: Action: stabilize supported assembly up to 10 tonnes within 15 ft.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Precision Lock | 1 / Long rest\nAction; one minute hold characterized load against eligible T10 or lower displacement; T11+ contest.\nPOOL: Precision Lock | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-aperture-index",
+      "name": "Aperture Index",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-aperture-index.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. Wrist terminal; AC25 HP120; 16 charges.\nOperation: Action, 2 charges: identify one registered reachable authorized threshold within 300 ft.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Route Audit | 1 / Long rest\nAction; one minute compare six registered authorized routes.\nPOOL: Route Audit | 1 | Long rest\nULTIMATE: Emergency Closure | 1 / Long rest\nReaction; close one directly controlled authorized threshold for one round; T13+ relevant contest.\nPOOL: Emergency Closure | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-spectral-sample-archive",
+      "name": "Spectral Sample Archive",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-spectral-sample-archive.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 40 kg; AC30 HP600; 40 indexed 1 L cells.\nOperation: Action: seal compatible sample in available cell, maintain measured conditions while powered.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Archive Isolation | 1 / Long rest\nAction; 24 hours isolate 10 occupied cells against eligible T11 or lower contamination; T12+ contest.\nPOOL: Archive Isolation | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-gravitic-cradle",
+      "name": "Gravitic Cradle",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-gravitic-cradle.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 320 kg; AC30 HP900; 20 MWh battery.\nOperation: Action: support up to 100 tonnes within 30 ft on calibrated interface.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Catch | 1 / Long rest\nReaction; arrest one falling eligible load within rated mass and reach.\nPOOL: Emergency Catch | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-exotic-feedstock-assayer",
+      "name": "Exotic Feedstock Assayer",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-exotic-feedstock-assayer.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 9 kg; AC24 HP120; 12 charges.\nOperation: Action, 1 charge: classify exposed 100 g sample against verified records.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Batch Concordance | 1 / Long rest\nAction; one hour analyze 100 compatible samples, flag discrepancies.\nPOOL: Batch Concordance | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-sealed-transit-case",
+      "name": "Sealed Transit Case",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-sealed-transit-case.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 25 kg; AC32 HP800; 2 m³ cargo; 10 charges.\nOperation: Action, 2 charges: secure actual compatible cargo inside authorized boundary.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Cargo Isolation | 1 / Long rest\nAction; one hour protect contents against eligible T12 or lower unauthorized access; T13+ contest.\nPOOL: Cargo Isolation | 1 | Long rest\nULTIMATE: Authorized Transfer | 1 / Long rest\nAction, 4 charges: transfer one indexed case-sized cargo lot to registered reachable endpoint.\nPOOL: Authorized Transfer | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-vacuum-habitat-capsule",
+      "name": "Vacuum Habitat Capsule",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-vacuum-habitat-capsule.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 120 kg; AC25 HP500; 12-hour battery, four-person consumables.\nOperation: Action: deploy 20-ft pressure shelter on compatible surface using stored atmosphere.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Seal | 1 / Long rest\nReaction; maintain pressure for one minute after eligible breach using reserve gas.\nPOOL: Emergency Seal | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-axiom-reference-tablet",
+      "name": "Axiom Reference Tablet",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-axiom-reference-tablet.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 8 kg; AC26 HP160; 10 charges.\nOperation: Action, 1 charge: compare one observed rule with measured reference; +4 relevant contest.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Invariant Snapshot | 1 / Long rest\nAction; ten minutes record one exposed characterized rule; cannot change it.\nPOOL: Invariant Snapshot | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-reservoir-manifold",
+      "name": "Reservoir Manifold",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-reservoir-manifold.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 80 kg; AC31 HP900; 8 tank ports.\nOperation: Action: route actual stored supply between rated connected tanks at 100 mana/minute.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Isolation Cascade | 1 / Long rest\nAction; ten minutes isolate four connected tanks against eligible unauthorized drainage.\nPOOL: Isolation Cascade | 1 | Long rest\nULTIMATE: Balanced Distribution | 1 / Long rest\nAction; one minute transfer up to 400 stored mana into rated connected tanks; no generation.\nPOOL: Balanced Distribution | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-optical-silence-canopy",
+      "name": "Optical Silence Canopy",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-optical-silence-canopy.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 35 kg; AC24 HP350; 8-hour service.\nOperation: Action: 20-ft-radius shielding against characterized optical/radio channels.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Quiet Laboratory | 1 / Long rest\nAction; one hour isolate 40-ft-diameter site from eligible T11 or lower observation; T12+ contest.\nPOOL: Quiet Laboratory | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-chronometric-comparator",
+      "name": "Chronometric Comparator",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-chronometric-comparator.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 3 kg; AC26 HP100; 14 charges.\nOperation: Action, 1 charge: compare two accessible clocks over 60 seconds.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Reference Ensemble | 1 / Long rest\nAction; ten minutes synchronize six test clocks to valid reference; no temporal alteration.\nPOOL: Reference Ensemble | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-biological-pattern-loom",
+      "name": "Biological Pattern Loom",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-biological-pattern-loom.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 400 kg; AC31 HP1100; 10 sterile cartridges.\nOperation: Ten minutes: rebuild eligible major ordinary tissue defect using actual template and stock.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Tissue Reserve | 1 / Long rest\nAction; ten minutes reconstruct one major living patient's eligible injury using three cartridges.\nPOOL: Tissue Reserve | 1 | Long rest\nULTIMATE: Pattern Firewall | 1 / Long rest\nAction; one minute protect verified template against eligible T12 or lower corruption; T13+ contest.\nPOOL: Pattern Firewall | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-field-translation-lattice",
+      "name": "Field Translation Lattice",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-field-translation-lattice.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 18 kg; AC23 HP130; 12 charges.\nOperation: Action, 1 charge: translate up to 1000 words of characterized language.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Corpus Assembly | 1 / Long rest\nAction; ten minutes align ten supplied recordings, supported translations only.\nPOOL: Corpus Assembly | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-universal-metrology-kit",
+      "name": "Universal Metrology Kit",
+      "group": "Gear",
+      "section": "Reserve artifacts",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-universal-metrology-kit.svg",
+      "body": "Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 65 kg; AC25 HP400; 20 charges.\nOperation: Action, 1 charge: +10 nonstacking assistance on characterized measurements within 30 ft.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Calibration Sweep | 1 / Long rest\nAction; one hour calibrate six compatible instruments against stored standards.\nPOOL: Calibration Sweep | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication."
+    },
+    {
+      "id": "expansion-m-31-gantry-walker",
+      "name": "M-31 Gantry Walker",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-m-31-gantry-walker.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 12 units; 18 m; AC34 HP4200; speed 60 ft; 12-hour shift.\nOperation: Machine action: lift up to 80 tonnes within 30 ft with stable footing.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Lift | 1 / Long rest\nMachine action; one minute support damaged structure within rated load.\nPOOL: Emergency Lift | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-c-9-deep-repair-frame",
+      "name": "C-9 Deep Repair Frame",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-c-9-deep-repair-frame.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 24 units; 4 m; AC34 HP2600; speed 90 ft; 16-hour shift.\nOperation: Machine action: restore 300 compatible adjacent HP per kit, six kits.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Service Surge | 1 / Long rest\nMachine action; one minute repair up to 1200 HP using four kits.\nPOOL: Service Surge | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-s-18-expedition-frame",
+      "name": "S-18 Expedition Frame",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-s-18-expedition-frame.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 18 units; 5 m; AC36 HP3500; walk90 ft fly120 ft; 24-hour shift.\nOperation: Machine action: scan 300-ft sector for characterized signatures; +4 applicable checks.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Expedition Mesh | 1 / Long rest\nMachine action; ten minutes combine six reachable survey nodes.\nPOOL: Expedition Mesh | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-l-40-habitat-carrier",
+      "name": "L-40 Habitat Carrier",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-l-40-habitat-carrier.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 8 units; 15 m; AC32 HP5100; speed60 ft; 20-hour shift.\nOperation: Machine action: carry 30-tonne habitat and 20 passengers within rating.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Shelter Brace | 1 / Long rest\nMachine action; one hour stabilize attached habitat during eligible disturbance.\nPOOL: Shelter Brace | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-p-22-boundary-survey-frame",
+      "name": "P-22 Boundary Survey Frame",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-p-22-boundary-survey-frame.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 6 units; 6 m; AC38 HP5200; speed90 ft; 12-hour shift.\nOperation: Machine action: compare accessible boundary segment within 30 ft with recorded data; +4 contest.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Boundary Brace | 1 / Long rest\nMachine action; one minute stabilize characterized segment against eligible T12 or lower distortion; T13+ contest.\nPOOL: Boundary Brace | 1 | Long rest\nULTIMATE: Return Beacon | 1 / Long rest\nMachine action; ten minutes restore one reachable registered beacon with surviving endpoint and spare.\nPOOL: Return Beacon | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-d-12-subsurface-crawler",
+      "name": "D-12 Subsurface Crawler",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-d-12-subsurface-crawler.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 20 units; 7 m; AC33 HP2800; speed40 ft; 30-hour shift.\nOperation: Machine action: survey accessible tunnel and collect 10 kg loose material.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Shoring | 1 / Long rest\nMachine action; deploy one stocked 20-tonne-rated support within 15 ft.\nPOOL: Emergency Shoring | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-v-8-vacuum-assembly-frame",
+      "name": "V-8 Vacuum Assembly Frame",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-v-8-vacuum-assembly-frame.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 30 units; 3 m; AC31 HP1700; fly90 ft in vacuum; 10-hour shift.\nOperation: Machine action: align compatible orbital components up to 15 tonnes within 20 ft.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Docking Stabilization | 1 / Long rest\nMachine action; one minute secure compatible assembly at rated mass.\nPOOL: Docking Stabilization | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-r-16-medical-attendant",
+      "name": "R-16 Medical Attendant",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-r-16-medical-attendant.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 24 units; 2 m; AC27 HP900; speed60 ft; 24-hour shift.\nOperation: Machine action: stabilize adjacent living patient or restore 60 HP with kit, eight kits.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Mass Triage | 1 / Long rest\nMachine action; one minute stabilize six accessible living patients using six kits.\nPOOL: Mass Triage | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-q-6-sample-retrieval-frame",
+      "name": "Q-6 Sample Retrieval Frame",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-q-6-sample-retrieval-frame.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 12 units; 3 m; AC33 HP1600; speed75 ft; 18-hour shift.\nOperation: Machine action: collect compatible 20 L sample into one of eight cells.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Quarantine Return | 1 / Long rest\nMachine action; one hour isolate four occupied cells from eligible T11 or lower contamination.\nPOOL: Quarantine Return | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-x-3-interfacial-service-frame",
+      "name": "X-3 Interfacial Service Frame",
+      "group": "Machines",
+      "section": "Mechs",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-x-3-interfacial-service-frame.svg",
+      "body": "Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 4 units; 8 m; AC40 HP6800; speed60 ft; 8-hour shift.\nOperation: Machine action: repair characterized multiversal interface within 15 ft with actual spare; one minute per minor repair.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Interface Lock | 1 / Long rest\nMachine action; one minute stabilize accessible known interface; T13+ contest.\nPOOL: Interface Lock | 1 | Long rest\nULTIMATE: Redundant Service | 1 / Long rest\nMachine action; ten minutes switch one connected system to actual spare interface.\nPOOL: Redundant Service | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-skylark-survey-shuttle",
+      "name": "Skylark Survey Shuttle",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-skylark-survey-shuttle.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 18 craft; 12 m; AC30 HP2400; six occupants; 2 tonnes cargo; fly600 ft/round; 8-hour endurance.\nOperation: Pilot action: mapped regional survey, ordinary weather, power and sensor limits.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Landing | 1 / Long rest\nPilot action; one minute redundant guidance toward verified reachable landing area.\nPOOL: Emergency Landing | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-morrow-heavy-lifter",
+      "name": "Morrow Heavy Lifter",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-morrow-heavy-lifter.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 12 craft; 70 m; AC35 HP12000; 20 crew; 800 tonnes cargo; fly300 ft/round; 48-hour endurance.\nOperation: Pilot action: move secured actual cargo along local flight route.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Cargo Brace | 1 / Long rest\nPilot action; one minute stabilize attached cargo against relevant T11 or lower displacement; T12+ contest.\nPOOL: Cargo Brace | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-pelagic-research-cutter",
+      "name": "Pelagic Research Cutter",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-pelagic-research-cutter.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 10 vessels; 90 m; AC31 HP10000; 40 crew; 200 tonnes cargo; swim180 ft/round; 30-day endurance.\nOperation: Survey action: inspect characterized ocean signatures within 2 miles; 12 km depth rating.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Pressure Reserve | 1 / Long rest\nPilot action; one hour isolate one damaged compartment with reserve gas and bulkheads.\nPOOL: Pressure Reserve | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-cinder-vacuum-courier",
+      "name": "Cinder Vacuum Courier",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-cinder-vacuum-courier.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 36 craft; 20 m; AC32 HP5000; four crew; 15 tonnes cargo; tactical thrust240 ft/round; 14-day supplies.\nOperation: Pilot action: travel along actual orbital trajectory using propulsion.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Navigation | 1 / Long rest\nPilot action; ten minutes cross-check six reachable navigation references.\nPOOL: Emergency Navigation | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-hinge-interplanar-tender",
+      "name": "Hinge Interplanar Tender",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-hinge-interplanar-tender.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 6 craft; 120 m; AC39 HP32000; 80 occupants; 1500 tonnes cargo; 60-day supplies.\nOperation: Pilot action: traverse existing compatible authorized threshold after docking; no independent planeswalk.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Channel Stabilization | 1 / Long rest\nPilot action; one minute protect calibrated docking interface against eligible T12 or lower disruption; T13+ contest.\nPOOL: Channel Stabilization | 1 | Long rest\nULTIMATE: Return Manifest | 1 / Long rest\nPilot action; ten minutes reconcile actual indexed cargo with reachable authorized depot.\nPOOL: Return Manifest | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-lantern-mobile-laboratory",
+      "name": "Lantern Mobile Laboratory",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-lantern-mobile-laboratory.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 10 vehicles; 35 m; AC33 HP7000; 12 stations; 20 tonnes cargo; speed120 ft; 72-hour service.\nOperation: Lab operation: +10 nonstacking technical assistance on characterized field analysis.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Isolated Trial | 1 / Long rest\nLab action; one hour isolate test bay against eligible T11 or lower contamination.\nPOOL: Isolated Trial | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-glacier-traversal-hauler",
+      "name": "Glacier Traversal Hauler",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-glacier-traversal-hauler.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 24 vehicles; 22 m; AC30 HP4400; speed90 ft; 40 tonnes cargo; 10-day service.\nOperation: Pilot action: traverse characterized terrain with appropriate traction.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Shelter | 1 / Long rest\nPilot action; one hour climate-controlled refuge for 12 occupants with reserve power.\nPOOL: Emergency Shelter | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-orchid-medical-transport",
+      "name": "Orchid Medical Transport",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-orchid-medical-transport.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 16 craft; 30 m; AC33 HP6000; fly360 ft; 20 berths; 48-hour service.\nOperation: Medical action: stabilize accessible living patient using supplies.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Critical Transfer | 1 / Long rest\nMedical action; one minute stabilize six living patients, consuming six kits.\nPOOL: Critical Transfer | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-meridian-long-range-observatory-ship",
+      "name": "Meridian Long-Range Observatory Ship",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-meridian-long-range-observatory-ship.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 4 craft; 800 m; AC37 HP85000; 120 workstations; 6000 tonnes cargo; two-year supplies.\nOperation: Research action: observe exposed astronomical phenomena respecting actual light/travel times.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Array Concordance | 1 / Long rest\nResearch action; one hour correlate working sensors on one observed source, +4 relevant checks.\nPOOL: Array Concordance | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-spindle-boundary-logistics-ark",
+      "name": "Spindle Boundary Logistics Ark",
+      "group": "Machines",
+      "section": "Vehicles",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-spindle-boundary-logistics-ark.svg",
+      "body": "Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 2 craft; 1.2 km; AC41 HP140000; 400 occupants; 25000 tonnes cargo; three-year supplies.\nOperation: Dock at actual registered compatible T13 gate; normal propulsion otherwise.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Docking Sanctuary | 1 / Long rest\nPilot action; one minute stabilize accessible docking envelope against eligible T12 or lower disruption.\nPOOL: Docking Sanctuary | 1 | Long rest\nULTIMATE: Inventory Recovery | 1 / Long rest\nLogistics action; one hour retrieve one verified spare cargo module from onboard stock.\nPOOL: Inventory Recovery | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-keystone-orbital-service-ring",
+      "name": "Keystone Orbital Service Ring",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-keystone-orbital-service-ring.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 3 rings; 4 km diameter; AC40 HP240000; 40 berths; 5000 MW site feed.\nOperation: Site: repair 10000 compatible docked HP/hour using actual material.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Priority Dock | 1 / Long rest\nSite action; one hour dedicate four berths to one queue at twice throughput and stock cost.\nPOOL: Priority Dock | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-tern-planetary-climate-observatory",
+      "name": "Tern Planetary Climate Observatory",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-tern-planetary-climate-observatory.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 12 sites; 2 km campus; AC34 HP70000; 240 sensors; 30 MW feed.\nOperation: Site: model observed planetary weather from measurements, no weather control.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Sensor Ensemble | 1 / Long rest\nSite action; six hours integrate functioning nodes to refine forecast.\nPOOL: Sensor Ensemble | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-palisade-habitat-foundry",
+      "name": "Palisade Habitat Foundry",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-palisade-habitat-foundry.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 8 sites; 10 km²; AC38 HP300000; 80 lines; 2 GW feed.\nOperation: Site: produce up to 1000 tonnes/day verified habitat parts with stock.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Emergency Habitat Line | 1 / Long rest\nSite action; one day double one verified line's output with twice energy and materials.\nPOOL: Emergency Habitat Line | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-helix-sterile-reconstruction-hospital",
+      "name": "Helix Sterile Reconstruction Hospital",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-helix-sterile-reconstruction-hospital.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 4 campuses; 600 beds; 24 bays; AC39 HP150000.\nOperation: Site: one eligible major living anatomy repair per 10 min per bay using actual templates and stock.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Continuity Ward | 1 / Long rest\nSite action; one hour protect 12 occupied bays against relevant T12 or lower template corruption.\nPOOL: Continuity Ward | 1 | Long rest\nULTIMATE: Emergency Triage | 1 / Long rest\nSite action; ten minutes restore up to 50% surviving maximum HP of 12 registered living patients with adequate kits.\nPOOL: Emergency Triage | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-fathom-subsurface-materials-institute",
+      "name": "Fathom Subsurface Materials Institute",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-fathom-subsurface-materials-institute.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 6 sites; 1 km shaft/lab; AC34 HP80000; 60 MW feed.\nOperation: Site: assay 100 tonnes/day of accessible characterized stock.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Sample Priority | 1 / Long rest\nSite action; one hour devote all working assays to one 10-tonne batch.\nPOOL: Sample Priority | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-penumbral-deep-space-array",
+      "name": "Penumbral Deep-Space Array",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-penumbral-deep-space-array.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 5 arrays; 1000 km baseline; AC36 HP120000 hub; 120 receivers.\nOperation: Site: observe exposed signals subject to actual light delay.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Phase Correlation | 1 / Long rest\nSite action; one hour correlate operating receivers against one observed target, +4 relevant checks.\nPOOL: Phase Correlation | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-lattice-gate-maintenance-yard",
+      "name": "Lattice Gate Maintenance Yard",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-lattice-gate-maintenance-yard.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 5 yards; 20 km²; AC42 HP500000; 12 service bays; 10 GW feed.\nOperation: Site: maintain registered authorized interfaces with actual parts and commissioning.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Boundary Hold | 1 / Long rest\nSite action; one hour stabilize one accessible known gate boundary against relevant T12 or lower disruption.\nPOOL: Boundary Hold | 1 | Long rest\nULTIMATE: Spare Interface Exchange | 1 / Long rest\nSite action; one hour install compatible prefabricated interface from stocked spares; no new gateway.\nPOOL: Spare Interface Exchange | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-quartz-standardization-institute",
+      "name": "Quartz Standardization Institute",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-quartz-standardization-institute.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 9 sites; 4 km²; AC35 HP90000; 100 rooms; 100 MW feed.\nOperation: Site: calibrate 200 compatible instruments/day using physical standards.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Reference Quarantine | 1 / Long rest\nSite action; 24 hours isolate reference vault against eligible T11 or lower unauthorized alteration.\nPOOL: Reference Quarantine | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-cobalt-protected-reservoir-complex",
+      "name": "Cobalt Protected Reservoir Complex",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-cobalt-protected-reservoir-complex.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 3 complexes; 40 km²; AC40 HP400000; 12 protected reservoirs.\nOperation: Site: route actual captured mana through rated channels.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Reservoir Lockdown | 1 / Long rest\nSite action; one hour isolate six connected reservoirs from eligible unauthorized drain; T13+ contest.\nPOOL: Reservoir Lockdown | 1 | Long rest\nULTIMATE: Supply Rebalance | 1 / Long rest\nSite action; one hour redistribute up to 10% actual contents among rated connected tanks.\nPOOL: Supply Rebalance | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-cairn-automated-recycling-moonlet",
+      "name": "Cairn Automated Recycling Moonlet",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T12",
+      "artwork": "assets/art/expansion/expansion-cairn-automated-recycling-moonlet.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 4 installations; 30 km diameter; AC38 HP250000 plant; 80 GW feed.\nOperation: Site: separate 5000 tonnes/day of characterized scrap with actual processing lines.\nAuthority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Priority Salvage | 1 / Long rest\nSite action; one day double one verified line's output with twice energy.\nPOOL: Priority Salvage | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-nimbus-emergency-habitat-depot",
+      "name": "Nimbus Emergency Habitat Depot",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T11",
+      "artwork": "assets/art/expansion/expansion-nimbus-emergency-habitat-depot.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 10 depots; 5 km²; AC35 HP95000; 200 stocked shelters; 200 MW feed.\nOperation: Site: supply actual prefabricated shelter per functioning berth per hour.\nAuthority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Reserve Release | 1 / Long rest\nSite action; one hour ready 20 stocked shelters for actual transport.\nPOOL: Reserve Release | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
+    },
+    {
+      "id": "expansion-parallax-cosmology-laboratory",
+      "name": "Parallax Cosmology Laboratory",
+      "group": "Estate",
+      "section": "Stations",
+      "tier": "T13",
+      "artwork": "assets/art/expansion/expansion-parallax-cosmology-laboratory.svg",
+      "body": "Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 2 complexes; 100 km²; AC43 HP600000; 16 bays; 20 GW feed.\nOperation: Site: measured experiments in authorized isolated volumes using characterized interfaces.\nAuthority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.\nULTIMATE: Test Isolation | 1 / Long rest\nSite action; one hour isolate active bay against eligible T12 or lower external perturbation.\nPOOL: Test Isolation | 1 | Long rest\nULTIMATE: Reference Comparison | 1 / Long rest\nSite action; one hour compare four actually observed compatible cosmological datasets.\nPOOL: Reference Comparison | 1 | Long rest\nRecharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed."
     }
   ],
   "legacy_source": "reference/revision-history/legacy-data.json",
@@ -2032,14 +2464,18 @@
       "Ultimates",
       "Modules",
       "Inventory",
-      "Bond rules"
+      "Bond rules",
+      "Reserve artifacts"
     ],
     "Machines": [
-      "Constructs"
+      "Constructs",
+      "Mechs",
+      "Vehicles"
     ],
     "Estate": [
       "The Workshop",
-      "Installations"
+      "Installations",
+      "Stations"
     ],
     "Lore & companions": [
       "Identity & appearance",

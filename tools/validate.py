@@ -33,7 +33,7 @@ for r in registry:
     for path in paths(manifest):assert (char/path).is_file(),path;count+=1
     assert count>0
     print(r['name'],count,'manifest links')
-sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1036,len(records)
+sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1037,len(records)
 assert next(x for x in records if x['id']=='spell-absolute-epoch')['tier']=='15'
 assert next(x for x in records if x['id']=='spell-existential-reinforcement-ii')['tier']=='13'
 alice=json.loads((root/'characters/alice/data/master.json').read_text()); assert len(alice['spells'])==616
@@ -44,19 +44,34 @@ js=(sol/'data/solomon-data.js').read_text().strip();assert json.loads(js.removep
 for p in [sol/'reference/ai-text/Solomon_AI_01_Character_Rules_Lore.txt',sol/'reference/ai-text/Solomon_AI_04_Crossverse_Register.txt',sol/'data/crossverse.js']:
     s=p.read_text();assert not any(x in s for x in ['2 PP and one reaction','2 PP and reaction','2 PP and 1 available reaction','third hostile time effect after reactions are spent']),p
 nix=root/'characters/nixie'; nd=json.loads((nix/'data/catalog.json').read_text()); nr=nd['records']; nm=json.loads((nix/'data/art-manifest.json').read_text())
-assert len(nr)==199 and len({r['id'] for r in nr})==len(nr)
+assert len(nr)==248 and len({r['id'] for r in nr})==len(nr)
 assert nd['character']['independent_spell_count']==0 and nd['character']['hp']==9228 and nd['character']['pp']==182
 assert sum(r['group']=='Engineering' and r['section']=='Devices' for r in nr)==40
 assert sum(r['group']=='Gear' and r['section']=='Modules' for r in nr)==20
 assert sum(r['group']=='Gear' and r['section']=='Inventory' for r in nr)==28
 assert sum(r['group']=='Abilities' for r in nr)==35
 assert sum(r['group']=='Engineering' and r['section']=='Blueprints' for r in nr)==19
-assert sum(r['group']=='Estate' for r in nr)==27
+assert sum(r['group']=='Estate' for r in nr)==39
 assert all(r['group'] in nd['navigation'] and r['section'] in nd['navigation'][r['group']] for r in nr)
 assert all(r['kind']==next(x['group'] for x in nr if x['id']==r['id']) for r in nm)
-assert len(nm)==len(nr) and {r['artwork'] for r in nm}=={r['artwork'] for r in nr}
+illustrated=[r for r in nr if r.get('artwork')]
+assert [r['id'] for r in nr if not r.get('artwork')]==['lore-transit-manifestation']
+assert len(nm)==len(illustrated) and {r['artwork'] for r in nm}=={r['artwork'] for r in illustrated}
 assert (nix/nd['body_map_preview']).is_file()
 assert json.loads((nix/'data/nixie-data.js').read_text().strip().removeprefix('window.NIXIE_DATA=').removesuffix(';'))==nd
+for x in alice['items']+alice['weapons']:
+    if 'ARTIFACT' in x.get('tier',''):
+        t=int(re.search(r'T(\d+)',x['tier']).group(1))
+        if t>=11: assert len(x.get('ultimates',[])) >= (2 if t==13 else 1), x['id']
+for x in records:
+    if 'ARTIFACT' in x.get('tier',''):
+        t=int(re.search(r'T(\d+)',x['tier']).group(1))
+        if t>=11: assert len(re.findall(r'^ULTIMATE:',x['body'],re.M)) >= (2 if t==13 else 1),x['id']
+for x in nr:
+    if (x['group'] in ('Gear','Machines') or x['section'] in ('Installations','Stations') or x['id'] in ('workshop-mana-extraction-and-storage','workshop-universe-construction-apparatus','workshop-research-archives-and-logistics')) and re.search(r'T1[1234]',x['tier']):
+        t=max(map(int,re.findall(r'T(\d+)',x['tier'])));assert len(re.findall(r'^ULTIMATE:',x['body'],re.M)) >= (2 if t==13 else 1),x['id']
+assert 'natural 20' in next(x for x in records if x['id']=='ability-creative-resurgence')['body']
+assert 'annihilated, unwilling' not in next(x for x in records if x['id']=='spell-true-resurrection')['body']
 if shutil.which('node'):
     subprocess.run(['node',str(root/'tools/test_shared_display.js')],check=True)
     for p in files:

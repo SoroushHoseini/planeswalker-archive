@@ -6321,7 +6321,7 @@ ENTRY: World-equivalent protection
 Effect: One functioning carried bonded T11+ artifact provides nonstacking protection against lower direct world-authority overwrites; not immunity to damage.
 
 ENTRY: Use and recharge
-Effect: Every T11+ artifact has an ultimate and explicit independent use pool. Refill after eligible genuine long rest, not reattunement, transfer, destruction or temporary acceleration. Passives only if worn/operated; reserve not equipped. Vespera shared pool and held recall permission unchanged.
+Effect: Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates. Each has an independent use pool unless an explicit covenant states otherwise. Refill after eligible genuine long rest, not reattunement, transfer, destruction or temporary acceleration. Passives only if worn/operated; reserve not equipped. Vespera shared pool and held recall permission unchanged.
 
 
 ========================================================================
@@ -12651,7 +12651,7 @@ Range: Prepared site
 Target: One engineered vessel and required materials
 Duration: Permanent while functional
 Concentration: No
-Save: Applicable soul protections for unwilling souls
+Save: No consent or ordinary save; applicable soul authority contests regardless of willingness.
 Damage: —
 Upcast: No upcasting; Firstborn is unique and cannot be duplicated by this spell.
 Source: Revised original Alice dossier
@@ -13578,7 +13578,7 @@ Authority: T9
 Dependency: Listed components, eligibility, costs, authority and targeting; no implicit bypass
 Manifestation: The deceased identity returns in a living restored body, which may form anew if permitted.
 Artwork: assets/art/spells/08/spell-true-resurrection.svg
-Effect: Restore one creature deceased up to 10,000 years even absent remains, from surviving original soul. Retrieve compulsorily; applicable confinement contested. Body reappears within 300 ft at full surviving HP, repaired organs and ordinary diseases. Restore age with plausible remaining lifespan; no permanent immortality, no mana/PP refill.
+Effect: Restore one creature deceased up to 10,000 years even absent remains, from surviving original soul. Retrieve compulsorily, without consent or a refusal-based saving throw; applicable confinement contested. Body reappears within 300 ft at full surviving HP, repaired organs and ordinary diseases removed. Restore age with plausible remaining lifespan; no permanent immortality, no mana/PP refill.
 
 ENTRY: Get Up
 Id: spell-get-up
@@ -26288,3 +26288,20 @@ Passive Planeswalker Point recovery (shared): an active integrated genuine spark
 
 PRE-CAMPAIGN RELATIONSHIP CLARIFICATION (GM-ONLY)
 Solomon's birth name is Arshavir Sarvani; Solomon Amiri is his stage name. Alice is the only person to whom he has disclosed his true name since ignition. She is his wife. His pre-ignition history, including the Sarvani family, the College of Whispers, Caspian Vardesh and the abrupt ignition at 23, is maintained in Solomon's private biography (GM-only). His account of falling in love at first sight does not override Alice's genuine initial fear and reluctance or the later voluntary development of trust. No new wedding date or ceremony is established.
+
+
+ADDITIONAL CURRENT T13 ULTIMATES
+ENTRY: Black Reliquary Gown — Continuity Shroud
+ULTIMATE: Continuity Shroud | No action on eligible damage | 1 minute | 1 / Long rest
+Preserve the wearer's accessible original bodily pattern against eligible T12 or lower forced anatomical alteration for 1 minute; T13+ contest. Once during the duration reconstruct one actually lost ordinary limb or organ around the surviving original soul. No additional life or resource refill.
+POOL: Continuity Shroud | 1 | Long rest
+
+ENTRY: Blackglass — Archive Lockdown
+ULTIMATE: Archive Lockdown | Action | 1 minute | 1 / Long rest
+Isolate up to 20 existing indexed archive compartments from unauthorized retrieval, transfer or alteration via eligible T12 or lower spiritual interfaces for 1 minute; T13+ contest. Authorized release remains possible. No new capture, soul creation, spark binding or external jurisdiction.
+POOL: Archive Lockdown | 1 | Long rest
+
+ENTRY: Grimoire of Ten Thousand Names — Concordance
+ULTIMATE: Concordance | Action | 10 minutes | 1 / Long rest
+Compare up to 12 already recorded learned formulas and verified experimental records in parallel for 10 minutes. Gain advantage on one relevant research check in addition to the existing applicable instrument bonus; identify actual evidenced incompatibilities. No new spells, skipped research, PP reduction or unrecorded knowledge.
+POOL: Concordance | 1 | Long rest

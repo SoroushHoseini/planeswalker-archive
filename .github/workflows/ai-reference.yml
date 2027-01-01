@@ -1,0 +1,26 @@
+name: AI reference archive
+on:
+  push:
+    branches: [rules-nixie-expansion, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate archive
+        run: python tools/validate.py
+      - name: Compile reference
+        if: always()
+        run: python tools/export_ai.py && python -m zipfile -t Planeswalker_AI_References.zip
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Planeswalker_AI_References
+          path: Planeswalker_AI_References.zip
+          if-no-files-found: error
