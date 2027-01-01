@@ -5,6 +5,12 @@ Canonical supplied text reference (V8.8); original master.json was not included 
 
 SECTION: CHARACTER & ATTRIBUTES
 
+ENTRY: Transit manifestation
+Name: The turning page
+Outside observer: Solomon, his gear and accompanying travelers appear to fold inward like their outlines are being folded out of the visible world, narrowing into nothingness. At the destination the folds unfold into their complete shapes. No portal, flash or sound is required.
+Passenger perspective: Travelers remain whole. The world around them folds together like a closing book; a page turns, and the book opens onto another plane or another location on the same plane.
+Scope: Default visual manifestation of both Planeswalk and Dimensional Passage; instantaneous and descriptive, with no physical deformation or additional faculty. His Art of Arrival can customize ordinary light, sound and residue within its actual scope. No change to resource cost, authority, targeting or access.
+
 ENTRY: Character & lore
 Origin: Ithravai
 Class levels: Bard 20 / Planeswalker 10

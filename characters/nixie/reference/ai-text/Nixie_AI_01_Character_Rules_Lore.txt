@@ -4,7 +4,7 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
   "name": "Nixie Kline",
   "title": "Universal Architect",
   "version": "1.1",
-  "origin": "Feline humanoid home universe; native name and coordinates not yet established",
+  "origin": "Kethra; Vaari feline humanoid; native settlement and coordinates not yet established",
   "species": "Feline humanoid; congenital albinism",
   "class_levels": "Artificer 20 / Planeswalker 10",
   "level": 30,
@@ -58,10 +58,18 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
 }
 
 SECTION: Lore & companions / Chronology
+ENTRY: Transit manifestation
+ID: lore-transit-manifestation
+Authority: Descriptive only
+Name: Pixelation
+Outside observer: Nixie, her equipment and accompanying travelers break visually into small, square, sharply defined pixels. The pixels flicker out until nothing remains. On arrival, a pixelated silhouette appears, resolves into smaller visual detail and sharpens into their complete forms.
+Passenger perspective: The world around the travelers loses resolution, becoming a mosaic of coarse pixels. The mosaic changes to the destination and progressively sharpens into ordinary vision. Travelers feel normal and remain physically intact throughout.
+Scope: Default visual manifestation of both Planeswalk and Dimensional Passage; descriptive only, not a literal digital conversion or technology requirement. No additional spell, concealment, time interval, resource cost, permission, targeting, authority or boundary exception.
+
 ENTRY: Origin and chronology
 ID: lore-origin-and-chronology
 Authority: Not a tiered effect
-Nixie is an albino feline humanoid born 18,000 years ago. Her native universe and species name remain unrecorded rather than invented. At age 30 she ignited; 17,970 years have elapsed personally and for her spark. At age 1,000 she created the Workshop, which is now 17,000 years old. No accelerated external chronology is assumed. Her appearance stopped aging at mature adulthood. The original universe is not her estate. She has no desire for worship, rulership or conquest.
+Nixie is an albino feline humanoid born 18,000 years ago. Her native universe is Kethra; her people are known as the Vaari. See the Multiversal Atlas; her native settlement, family details, present home-world conditions and coordinates remain unestablished. At age 30 she ignited; 17,970 years have elapsed personally and for her spark. At age 1,000 she created the Workshop, which is now 17,000 years old. No accelerated external chronology is assumed. Her appearance stopped aging at mature adulthood. The original universe is not her estate. She has no desire for worship, rulership or conquest.
 
 ======================================================================
 SECTION: Lore & companions / Identity & appearance
@@ -237,6 +245,8 @@ ENTRY: Planeswalk
 ID: faculties-planeswalk
 Authority: T13
 Action, 3 PP, known universe signature, self plus up to ten selected passengers within 30 ft; actual passenger permission and defenses individually resolved. Deliberate T12 or lower hostile boundary 12 PP per unauthorized genuine spark; relevant higher authority contests, absolute topology gates remain. No invented access to Neris or Meridian House.
+Manifestation: Nixie, her equipment and accompanying travelers break visually into small, square, sharply defined pixels. The pixels flicker out until nothing remains. On arrival, a pixelated silhouette appears, resolves into smaller visual detail and sharpens into their complete forms. The world around the travelers loses resolution, becoming a mosaic of coarse pixels. The mosaic changes to the destination and progressively sharpens into ordinary vision. Travelers feel normal and remain physically intact throughout. Default visual manifestation of both Planeswalk and Dimensional Passage; descriptive only, not a literal digital conversion or technology requirement. No additional spell, concealment, time interval, resource cost, permission, targeting, authority or boundary exception.
+
 
 ======================================================================
 SECTION: Abilities / Planeswalker abilities
@@ -244,6 +254,8 @@ ENTRY: Dimensional Passage
 ID: faculties-dimensional-passage
 Authority: T12/T13
 Action, 1 PP same-plane known or identified destination; 4 PP for qualifying hostile T12 or lower ward, relevant T13+ contests. Self and eligible selected passengers within 30 ft, up to ten. No arbitrary unknown destinations. Actual hard gates apply.
+Manifestation: Nixie, her equipment and accompanying travelers break visually into small, square, sharply defined pixels. The pixels flicker out until nothing remains. On arrival, a pixelated silhouette appears, resolves into smaller visual detail and sharpens into their complete forms. The world around the travelers loses resolution, becoming a mosaic of coarse pixels. The mosaic changes to the destination and progressively sharpens into ordinary vision. Travelers feel normal and remain physically intact throughout. Default visual manifestation of both Planeswalk and Dimensional Passage; descriptive only, not a literal digital conversion or technology requirement. No additional spell, concealment, time interval, resource cost, permission, targeting, authority or boundary exception.
+
 
 ======================================================================
 SECTION: Abilities / Planeswalker abilities

@@ -10,6 +10,9 @@ def main():
     with zipfile.ZipFile(args.output,"w",zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         z.writestr("START_HERE.txt","Complete archive references. Load current numbered texts and canonical data appendix. Shared rules supersede stale generalizations. Historical files are not live state. Spell tier always means native tier.\n")
         z.write(root/"shared/rules/authority-scale.md","Shared/Authority_and_Recovery.md")
+        z.write(root/"atlas/planes.txt","Shared/Multiversal_Atlas.txt")
+        z.write(root/"atlas/planes.json","Shared/Multiversal_Atlas.json")
+        z.write(root/"shared/rules/transit-manifestation.md","Shared/Transit_Manifestation.md")
         for char,source in (("solomon","catalog.json"),("alice","master.json"),("nixie","catalog.json")):
             base=root/"characters"/char
             for folder,pattern,label in (("ai-text","*.txt",""),("companions","*.txt","Companions/"),("rules","*.md","Rules/"),("data","*","Registers/")):

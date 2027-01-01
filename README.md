@@ -58,3 +58,7 @@ Existing navigation, IDs, themes and local saves are retained. Use `CampaignDisp
 Use `python tools/export_ai.py` to regenerate a full AI reference ZIP. Absolute Epoch's historical research is attached separately from its spell card.
 
 New record data should use structured `modes`, `details`, `active_abilities`, `ultimates`, `pools` and recursive `children`. Existing text-backed records adapt through `parseBody`; explicit mode/active/ultimate/pool headings and grouped indented techniques are recognized. Shared viewing options apply to every character without changing their navigation. Legacy text remains canonical during migration; do not manually duplicate renderer code.
+
+## Multiversal atlas
+
+[Browse the atlas](atlas/index.html) or read the [AI reference](atlas/planes.txt). The canonical source is `atlas/planes.json`; run `python tools/build_atlas.py` to regenerate the website data and plain-text reference after editing it. The atlas records thirty planes and one bonus estate complex. [Transit manifestation conventions](shared/rules/transit-manifestation.md) define the personal identity slot and its nonmechanical scope. The complete reference ZIP exporter includes the atlas and transit conventions.
