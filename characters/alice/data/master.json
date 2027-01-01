@@ -2445,6 +2445,16 @@
           "uses": 1,
           "recharge": "Long rest",
           "artwork": "assets/art/faculties/01/item-black-reliquary-gown-ultimates-0.svg"
+        },
+        {
+          "id": "item-black-reliquary-gown-ultimate-2",
+          "name": "Continuity Shroud",
+          "text": "Preserve the wearer's accessible original bodily pattern against eligible T12 or lower forced anatomical alteration for 1 minute; T13+ contest. Once during the duration reconstruct one actually lost ordinary limb or organ around the surviving original soul. No additional life or resource refill.",
+          "activation": "No action on eligible damage",
+          "duration": "1 minute",
+          "uses": 1,
+          "recharge": "Long rest",
+          "artwork": "assets/art/faculties/01/item-black-reliquary-gown-ultimates-1.svg"
         }
       ],
       "pools": [
@@ -2458,6 +2468,12 @@
           "id": "item-black-reliquary-gown-pool-1",
           "name": "Reflexive Reconstruction",
           "max": 5,
+          "recharge": "Long rest"
+        },
+        {
+          "id": "item-black-reliquary-gown-ultimate-2",
+          "name": "Continuity Shroud",
+          "max": 1,
           "recharge": "Long rest"
         }
       ],
@@ -2530,6 +2546,16 @@
           "uses": 1,
           "recharge": "Long rest",
           "artwork": "assets/art/faculties/01/item-blackglass-ultimates-0.svg"
+        },
+        {
+          "id": "item-blackglass-ultimate-2",
+          "name": "Archive Lockdown",
+          "text": "Isolate up to 20 existing indexed archive compartments from unauthorized retrieval, transfer or alteration via eligible T12 or lower spiritual interfaces for 1 minute; T13+ contest. Authorized release remains possible. No new capture, soul creation, spark binding or external jurisdiction.",
+          "activation": "Action",
+          "duration": "1 minute",
+          "uses": 1,
+          "recharge": "Long rest",
+          "artwork": "assets/art/faculties/01/item-blackglass-ultimates-1.svg"
         }
       ],
       "pools": [
@@ -2543,6 +2569,12 @@
           "id": "item-blackglass-pool-1",
           "name": "Extraction / Implantation",
           "max": 5,
+          "recharge": "Long rest"
+        },
+        {
+          "id": "item-blackglass-ultimate-2",
+          "name": "Archive Lockdown",
+          "max": 1,
           "recharge": "Long rest"
         }
       ],
@@ -2621,6 +2653,16 @@
           "uses": 1,
           "recharge": "Long rest",
           "artwork": "assets/art/faculties/01/item-grimoire-of-ten-thousand-names-ultimates-0.svg"
+        },
+        {
+          "id": "item-grimoire-of-ten-thousand-names-ultimate-2",
+          "name": "Concordance",
+          "text": "Compare up to 12 already recorded learned formulas and verified experimental records in parallel for 10 minutes. Gain advantage on one relevant research check in addition to the existing applicable instrument bonus; identify actual evidenced incompatibilities. No new spells, skipped research, PP reduction or unrecorded knowledge.",
+          "activation": "Action",
+          "duration": "10 minutes",
+          "uses": 1,
+          "recharge": "Long rest",
+          "artwork": "assets/art/faculties/01/item-grimoire-of-ten-thousand-names-ultimates-1.svg"
         }
       ],
       "pools": [
@@ -2634,6 +2676,12 @@
           "id": "item-grimoire-of-ten-thousand-names-pool-1",
           "name": "Arcane Reserve",
           "max": 5,
+          "recharge": "Long rest"
+        },
+        {
+          "id": "item-grimoire-of-ten-thousand-names-ultimate-2",
+          "name": "Concordance",
+          "max": 1,
           "recharge": "Long rest"
         }
       ],
@@ -18910,7 +18958,7 @@
       "concentration": false,
       "save": "No ordinary save; applicable confinement contests.",
       "damage": "",
-      "effect": "Restore one creature deceased up to 10,000 years even absent remains, from surviving original soul. Retrieve compulsorily; applicable confinement contested. Body reappears within 300 ft at full surviving HP, repaired organs and ordinary diseases. Restore age with plausible remaining lifespan; no permanent immortality, no mana/PP refill.",
+      "effect": "Restore one creature deceased up to 10,000 years even absent remains, from surviving original soul. Retrieve compulsorily, without consent or a refusal-based saving throw; applicable confinement contested. Body reappears within 300 ft at full surviving HP, repaired organs and ordinary diseases removed. Restore age with plausible remaining lifespan; no permanent immortality, no mana/PP refill.",
       "upcast": "Fixed base tier in this edition; explicit effect scaling only.",
       "source": "Shared campaign formula (revised for Alice)",
       "authority": "T9",
@@ -33129,7 +33177,7 @@
     },
     {
       "name": "Use and recharge",
-      "effect": "Every T11+ artifact has an ultimate and explicit independent use pool. Refill after eligible genuine long rest, not reattunement, transfer, destruction or temporary acceleration. Passives only if worn/operated; reserve not equipped. Vespera shared pool and held recall permission unchanged."
+      "effect": "Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates. Each has an independent use pool unless an explicit covenant states otherwise. Refill after eligible genuine long rest, not reattunement, transfer, destruction or temporary acceleration. Passives only if worn/operated; reserve not equipped. Vespera shared pool and held recall permission unchanged."
     }
   ],
   "combat_rules": [

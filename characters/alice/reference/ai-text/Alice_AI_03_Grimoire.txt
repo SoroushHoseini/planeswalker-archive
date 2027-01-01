@@ -5462,7 +5462,7 @@ Range: Prepared site
 Target: One engineered vessel and required materials
 Duration: Permanent while functional
 Concentration: No
-Save: Applicable soul protections for unwilling souls
+Save: No consent or ordinary save; applicable soul authority contests regardless of willingness.
 Damage: —
 Upcast: No upcasting; Firstborn is unique and cannot be duplicated by this spell.
 Source: Revised original Alice dossier
@@ -6389,7 +6389,7 @@ Authority: T9
 Dependency: Listed components, eligibility, costs, authority and targeting; no implicit bypass
 Manifestation: The deceased identity returns in a living restored body, which may form anew if permitted.
 Artwork: assets/art/spells/08/spell-true-resurrection.svg
-Effect: Restore one creature deceased up to 10,000 years even absent remains, from surviving original soul. Retrieve compulsorily; applicable confinement contested. Body reappears within 300 ft at full surviving HP, repaired organs and ordinary diseases. Restore age with plausible remaining lifespan; no permanent immortality, no mana/PP refill.
+Effect: Restore one creature deceased up to 10,000 years even absent remains, from surviving original soul. Retrieve compulsorily, without consent or a refusal-based saving throw; applicable confinement contested. Body reappears within 300 ft at full surviving HP, repaired organs and ordinary diseases removed. Restore age with plausible remaining lifespan; no permanent immortality, no mana/PP refill.
 
 ENTRY: Get Up
 Id: spell-get-up
