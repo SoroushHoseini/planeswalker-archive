@@ -29,7 +29,7 @@ Second fixed T13 spell, Mastered: 150 mana + 5 PP, one action, range 10 miles, c
 
 ## Nixie Kline — V1.1
 
-The Universal Architect is the third dossier: 18,000-year-old albino feline humanoid, no learned spells, active genuine spark, 17,000-year-old independently constructed manaless universe. 199 active engineering, character and lore records and 199 SVG record illustrations. Current and legacy sources are explicitly separated. V1.1 aligns navigation with the existing characters and nests related records under shared sections; no mechanical changes. See characters/nixie/README.md for image and validation notes.
+The Universal Architect is the third dossier: 18,000-year-old albino feline humanoid, no learned spells, active genuine spark, 17,000-year-old independently constructed manaless universe. 248 active engineering, character and lore records and 247 SVG record illustrations. Current and legacy sources are explicitly separated. V1.1 aligns navigation with the existing characters and nests related records under shared sections; no mechanical changes. See characters/nixie/README.md for image and validation notes.
 
 ## Solomon V8.11 — conditional T15 casting
 
