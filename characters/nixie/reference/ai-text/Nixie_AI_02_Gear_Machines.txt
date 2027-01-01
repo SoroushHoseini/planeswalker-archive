@@ -61,7 +61,10 @@ SECTION: Gear / Equipped
 ENTRY: Softshell Coat
 ID: gear-softshell-coat
 Authority: T13
-White lab coat, flexible unarmored appearance, charcoal researchwear, tail slit and ear-friendly collar. Integrated Personal Exclusion Array; 42 equipped AC replaces 21 unassisted; 20,000 integrity before HP; repair at supplied bench with appropriate material (100 HP per 25 kg ordinary compatible stock for standard repairs, exotic layers require matching feedstock). Powered flight/hover 240 ft, environmental shielding, adjustable opacity, UV/brightness filters, temperature regulation, self-repair and utility storage. Three automatic intercepts per ordinary round, 4d10+15 reduction per eligible hit; no personal reaction. T13 spatial exclusion only for the actual field, no blanket T13 durability. Action 6 charges for one-minute exclusion mode: relevant T12 or below physical/spatial intrusion into personal 5-ft envelope denied, T13+ contest. Does not negate already-present effects or bypass original identity gates. Six fuses independently tracked. Ultimate (1/LR): Emergency Isolation, no action on qualifying hit; one-round T13 exclusion centered on self, prevents eligible intrusion, no outgoing attacks through envelope, relevant peer contests. Can lower field voluntarily. No free reset of integrity.
+White lab coat, flexible unarmored appearance, charcoal researchwear, tail slit and ear-friendly collar. Integrated Personal Exclusion Array; 42 equipped AC replaces 21 unassisted; 20,000 integrity before HP; repair at supplied bench with appropriate material (100 HP per 25 kg ordinary compatible stock for standard repairs, exotic layers require matching feedstock). Powered flight/hover 240 ft, environmental shielding, adjustable opacity, UV/brightness filters, temperature regulation, self-repair and utility storage. Three automatic intercepts per ordinary round, 4d10+15 reduction per eligible hit; no personal reaction. T13 spatial exclusion only for the actual field, no blanket T13 durability. Action 6 charges for one-minute exclusion mode: relevant T12 or below physical/spatial intrusion into personal 5-ft envelope denied, T13+ contest. Does not negate already-present effects or bypass original identity gates. Six fuses independently tracked.
+ULTIMATE: Emergency Isolation | No action on qualifying hit | 1 round | 1 / Long rest
+One-round T13 exclusion centered on self, prevents eligible intrusion, no outgoing attacks through envelope, relevant peer contests. Can lower field voluntarily. No free reset of integrity.
+POOL: Emergency Isolation | 1 | Long rest
 ULTIMATE: Emergency Evacuation | 1 / Long rest
 Reaction; move through up to 120 ft of connected free local space with one adjacent willing creature; existing T13 exclusion protects the actual path for one round. No sealed topology or solid barrier bypass.
 POOL: Emergency Evacuation | 1 | Long rest
@@ -71,7 +74,10 @@ SECTION: Gear / Equipped
 ENTRY: Vector Dial
 ID: gear-vector-dial
 Authority: T12/T13
-Compact elbow-mounted linear accelerator. Two strikes per Attack action; normal needle +27 (INT +15, PB +9, enhancement +3), 4d10+18 piercing, 600/1,200 ft, 1 charge and 0.2 kg tungsten needle per shot, 60 carried. Ordinary kinetic projectile not T13. Device AC23 HP120 legacy housing. T12 characterized penetration round: +36 operator attack, 20d12+18 piercing, 2 charges and one specialist cartridge; contest actual T12 material protection. T13 special ammunition only when independently stocked with genuine multiversal substrate, +36, max(40d12,10% pre-hit maximum HP) piercing, 4 charges per shot; domain spatial penetration, T13+ contest; no soul/spark attack. Proposed six T12 and two T13 cartridges in ordinary reserve; replenish by manufacture not rest. Ultimate 1/LR: synchronized burst, action, up to six carried compatible rounds at separate targets/one target, pay each ammunition and charge; no additional ordinary attacks during activation.
+Compact elbow-mounted linear accelerator. Two strikes per Attack action; normal needle +27 (INT +15, PB +9, enhancement +3), 4d10+18 piercing, 600/1,200 ft, 1 charge and 0.2 kg tungsten needle per shot, 60 carried. Ordinary kinetic projectile not T13. Device AC23 HP120 legacy housing. T12 characterized penetration round: +36 operator attack, 20d12+18 piercing, 2 charges and one specialist cartridge; contest actual T12 material protection. T13 special ammunition only when independently stocked with genuine multiversal substrate, +36, max(40d12,10% pre-hit maximum HP) piercing, 4 charges per shot; domain spatial penetration, T13+ contest; no soul/spark attack. Proposed six T12 and two T13 cartridges in ordinary reserve; replenish by manufacture not rest.
+ULTIMATE: Synchronized Burst | Action | Instant | 1 / Long rest
+Up to six carried compatible rounds at separate targets or one target; pay each ammunition and charge; no additional ordinary attacks during activation.
+POOL: Synchronized Burst | 1 | Long rest
 ULTIMATE: Phase Calibration | 1 / Long rest
 Action; for one minute gain +4 to applicable spatial penetration contests against one actually observed material protection. Ordinary range, ammunition, charges and attacks unchanged.
 POOL: Phase Calibration | 1 | Long rest
@@ -81,7 +87,10 @@ SECTION: Gear / Equipped
 ENTRY: Nacre Probe
 ID: gear-nacre-probe
 Authority: T13
-Worn optical probe with spectacles and sensor overlay; continuous 30 W legacy low-power mode, integrated reactor. Unobstructed known EM/gravity/mana signatures 1 mile; scan exposed material up to 30 ft, composition precision 0.01% mass fraction in 1-cm sample, 10,000 tagged signals simultaneously. Active spatial tomography and comparison of observed universe signatures, T13 only for calibrated multiversal interface; no opaque superior concealment, automatic omniscience or reading sealed spark contents. +10 instrument assistance on applicable technical checks, no stacking full lab bonus. Action 2 charges: diagnostic of one accessible mechanism, resolve applicable authority and evidence; three successful distinct scans may identify characterized bypass category. Ultimate 1/LR: full-spectrum acquisition, 1 minute, six simultaneously observed channels with recorded data, not perfect precognition. Device AC18 HP80 legacy optical housing.
+Worn optical probe with spectacles and sensor overlay; continuous 30 W legacy low-power mode, integrated reactor. Unobstructed known EM/gravity/mana signatures 1 mile; scan exposed material up to 30 ft, composition precision 0.01% mass fraction in 1-cm sample, 10,000 tagged signals simultaneously. Active spatial tomography and comparison of observed universe signatures, T13 only for calibrated multiversal interface; no opaque superior concealment, automatic omniscience or reading sealed spark contents. +10 instrument assistance on applicable technical checks, no stacking full lab bonus. Action 2 charges: diagnostic of one accessible mechanism, resolve applicable authority and evidence; three successful distinct scans may identify characterized bypass category.
+ULTIMATE: Full-Spectrum Acquisition | 1 minute | 1 minute | 1 / Long rest
+Six simultaneously observed channels with recorded data, not perfect precognition. Device AC18 HP80 legacy optical housing.
+POOL: Full-Spectrum Acquisition | 1 | Long rest
 ULTIMATE: Cross-Frame Correlation | 1 / Long rest
 Action; compare up to six previously recorded signatures with one currently accessible signature for one minute; +4 relevant identification contest. No unseen signature acquisition.
 POOL: Cross-Frame Correlation | 1 | Long rest
@@ -91,7 +100,10 @@ SECTION: Gear / Equipped
 ENTRY: Pocket Foundry
 ID: gear-pocket-foundry
 Authority: T13
-Plain metal carried case with authorized access to independently anchored workshop. Legacy local transfer bins hold 2 metric tons, four assembly benches, 100 kg mundane parts per ten minutes, 0.1-mm or better known tolerances. 10 kW idle, 2 MW fabricating, site feed or 5 field charges/hour. Full archive workshop manufacture follows current material/time rules. T13 anchor/channel specifically applicable, no bypass of hard gates, no direct entry if disconnected. AC24 HP500 for deployed local housing. No infinite stock or instant new artifact. Ultimate 1/LR: emergency replacement, one action to retrieve one actually prefabricated compatible carried-size spare from registered accessible storage, consumes stock; does not manufacture on activation.
+Plain metal carried case with authorized access to independently anchored workshop. Legacy local transfer bins hold 2 metric tons, four assembly benches, 100 kg mundane parts per ten minutes, 0.1-mm or better known tolerances. 10 kW idle, 2 MW fabricating, site feed or 5 field charges/hour. Full archive workshop manufacture follows current material/time rules. T13 anchor/channel specifically applicable, no bypass of hard gates, no direct entry if disconnected. AC24 HP500 for deployed local housing. No infinite stock or instant new artifact.
+ULTIMATE: Emergency Replacement | Action | Instant | 1 / Long rest
+Retrieve one actually prefabricated compatible carried-size spare from registered accessible storage; consumes stock; does not manufacture on activation.
+POOL: Emergency Replacement | 1 | Long rest
 ULTIMATE: Field Service Bay | 1 / Long rest
 Action; deploy one actually prefabricated service bay from accessible stock within 30 ft. Operates for one hour on its own power and parts, repairing up to 2,000 compatible HP over the hour. No stock creation.
 POOL: Field Service Bay | 1 | Long rest
@@ -101,14 +113,20 @@ SECTION: Gear / Equipped
 ENTRY: Magnetic Arc Cutter
 ID: gear-magnetic-arc-cutter
 Authority: T12
-Industrial precision plasma/field cutter, 5-ft reach, one charge and one of 30 cutting cartridges per cut. Slices 50 cm ordinary steel plate per action when accessible; 0.1-mm fine cut mode at bench. T12 characterized materials require eligible mechanism/contest, no arbitrary cutting of artifacts. Emergency melee +26 conventional (INT +15 PB9 enhancement2), 4d10+17 thermal/slashing proposed; not blanket T12 offense. AC22 HP100 device. Ultimate 1/LR: stabilized disassembly, one minute against one accessible characterized component, precision authority contest, never automatic destruction of distributed identity.
+Industrial precision plasma/field cutter, 5-ft reach, one charge and one of 30 cutting cartridges per cut. Slices 50 cm ordinary steel plate per action when accessible; 0.1-mm fine cut mode at bench. T12 characterized materials require eligible mechanism/contest, no arbitrary cutting of artifacts. Emergency melee +26 conventional (INT +15 PB9 enhancement2), 4d10+17 thermal/slashing proposed; not blanket T12 offense. AC22 HP100 device.
+ULTIMATE: Stabilized Disassembly | 1 minute | 1 minute | 1 / Long rest
+Against one accessible characterized component, precision authority contest, never automatic destruction of distributed identity.
+POOL: Stabilized Disassembly | 1 | Long rest
 
 ======================================================================
 SECTION: Gear / Equipped
 ENTRY: Emergency Medical Pallet
 ID: gear-emergency-medical-pallet
 Authority: T13
-Microfluidic stabilizer, biological reconstruction and nanomachines, three sterile kits; 4 charges + kit per activation. Legacy immediate stabilization and 60 HP restored, ends poisoned/paralyzed/stunned if actual biological cause accessible. Action on adjacent living ally or automatic on Nixie dropping to 0 HP before actual death, one kit; does not override soul/spark extinction. T13 reconstruction mode at registered station restores missing physical anatomy using actual template, material and accessible continuity, 10 minutes per major reconstruction. Separate contingency handles actual death. Device AC24 HP150. Ultimate 1/LR: critical repair, action, restore up to 25% permanent maximum HP of one accessible registered living target and one major reconstructible injury, consumes kit and 8 charges; no refill PP or max HP reduction bypass.
+Microfluidic stabilizer, biological reconstruction and nanomachines, three sterile kits; 4 charges + kit per activation. Legacy immediate stabilization and 60 HP restored, ends poisoned/paralyzed/stunned if actual biological cause accessible. Action on adjacent living ally or automatic on Nixie dropping to 0 HP before actual death, one kit; does not override soul/spark extinction. T13 reconstruction mode at registered station restores missing physical anatomy using actual template, material and accessible continuity, 10 minutes per major reconstruction. Separate contingency handles actual death. Device AC24 HP150.
+ULTIMATE: Critical Repair | Action | Instant | 1 / Long rest
+Restore up to 25% permanent maximum HP of one accessible registered living target and one major reconstructible injury, consumes kit and 8 charges; no refill PP or max HP reduction bypass.
+POOL: Critical Repair | 1 | Long rest
 ULTIMATE: Continuity Triage | 1 / Long rest
 Action; ten minutes, two sterile kits and 12 charges; restore up to 50% surviving maximum HP and two major ordinary injuries of one registered accessible living patient. No dead soul retrieval or resource refill.
 POOL: Continuity Triage | 1 | Long rest
@@ -118,7 +136,10 @@ SECTION: Gear / Equipped
 ENTRY: Experimental Data Vault
 ID: gear-experimental-data-vault
 Authority: T13
-10 PB local storage, 0.5 kW, encrypted local connection up to 1,000 miles; authenticated multiversal archive terminal through fixed T13 channel, independently stored backups. Complete verified designs, measurement logs, material inventories and daily memory records. Does not turn a stored mind into original soul or supply observations of unknown worlds. AC30 HP500 local secure housing. Ultimate 1/LR: archive restoration of one actually backed-up corrupted local dataset, one minute, no recovery of never-recorded information or secret identity contents.
+10 PB local storage, 0.5 kW, encrypted local connection up to 1,000 miles; authenticated multiversal archive terminal through fixed T13 channel, independently stored backups. Complete verified designs, measurement logs, material inventories and daily memory records. Does not turn a stored mind into original soul or supply observations of unknown worlds. AC30 HP500 local secure housing.
+ULTIMATE: Archive Restoration | 1 minute | Instant | 1 / Long rest
+Restore one actually backed-up corrupted local dataset, no recovery of never-recorded information or secret identity contents.
+POOL: Archive Restoration | 1 | Long rest
 ULTIMATE: Distributed Quarantine | 1 / Long rest
 Action; one hour isolate up to 12 reachable registered datasets and archive links from eligible T12 or lower unauthorized alteration; T13+ contest.
 POOL: Distributed Quarantine | 1 | Long rest

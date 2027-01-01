@@ -336,6 +336,12 @@ ENTRY: Mana extraction and storage
 ID: workshop-mana-extraction-and-storage
 Authority: T13
 Permanent universe-wide extraction network, 10% of accessible maximum mana per ordinary second; current reserve reaches zero in ten seconds from full absent sufficient generation/resistance. Applies to creatures, imported artifacts and batteries including Nixie. Captured mana goes to isolated industrial storage and loads; protected delivery/storage circuitry exempt from re-extraction. No ambient native mana. Specifically applicable T13+ preservation contests; no HP, PP or spark drain. Nixie's spark contributes 26,955 mana/day while active. All her generation is routed to machines, both in Workshop and normally in field. See Rules: Mana drainage for formula.
+ULTIMATE: Protected Distribution | 1 / Long rest
+Site action; one hour redirect up to 10% of actual protected reserves among functioning rated connected reservoirs; no extra mana, no drain increase.
+POOL: Protected Distribution | 1 | Long rest
+ULTIMATE: Industrial Isolation | 1 / Long rest
+Site action; one hour isolate one existing protected storage district against eligible unauthorized T12 or lower interference; T13+ relevant contest. Extraction continues according to normal limits.
+POOL: Industrial Isolation | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / The Workshop
@@ -343,6 +349,12 @@ ENTRY: Universe construction apparatus
 ID: workshop-universe-construction-apparatus
 Authority: T13
 Historical fixed engineering project using genuine spark-dependent external geometry and prepared multiversal substrates. At age 1,000 created a new independently existing universe with custom initial conditions and laws; finished universe does not consume PP or mana for existence. This is not a personal spell, repeatable at will, or permission to destroy any universe. Exact original design, resource bill, and current reactivation status remain unestablished; no instantaneous second universe creation in combat.
+ULTIMATE: Geometry Diagnostics | 1 / Long rest
+Site action; one hour compare one accessible apparatus subsystem against actually recorded construction geometry; +4 applicable diagnostic contest. No universe creation or restart.
+POOL: Geometry Diagnostics | 1 | Long rest
+ULTIMATE: Controlled Shutdown | 1 / Long rest
+Site action; one minute isolate one accessible surviving historical subsystem from eligible T12 or lower interference for one hour; T13+ contest. No effect on the already independent universe or its laws.
+POOL: Controlled Shutdown | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / The Workshop
@@ -357,6 +369,12 @@ ENTRY: Research archives and logistics
 ID: workshop-research-archives-and-logistics
 Authority: T13
 Distributed authenticated data vaults, freight stations, matter compilers and registered fabrication lines maintain measurement histories, samples, stock and tested blueprints. Rare multiversal materials remain finite and cannot be fabricated by ordinary matter conversion. Solomon's expeditions and commissions provide particularly valuable samples. Uncharacterized universes need actual observations. No universal remote access to forbidden domains.
+ULTIMATE: Archive Reconciliation | 1 / Long rest
+Site action; one hour compare up to 12 reachable recorded datasets against verified backups, recover only actual stored data.
+POOL: Archive Reconciliation | 1 | Long rest
+ULTIMATE: Priority Logistics | 1 / Long rest
+Site action; one hour prioritize one registered shipment through functioning authorized channels; no new route, stock or capacity.
+POOL: Priority Logistics | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations

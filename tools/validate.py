@@ -68,8 +68,8 @@ for x in records:
         t=int(re.search(r'T(\d+)',x['tier']).group(1))
         if t>=11: assert len(re.findall(r'^ULTIMATE:',x['body'],re.M)) >= (2 if t==13 else 1),x['id']
 for x in nr:
-    if x['id'].startswith('expansion-'):
-        t=int(x['tier'][1:]);assert len(re.findall(r'^ULTIMATE:',x['body'],re.M)) >= (2 if t==13 else 1),x['id']
+    if (x['group'] in ('Gear','Machines') or x['section'] in ('Installations','Stations') or x['id'] in ('workshop-mana-extraction-and-storage','workshop-universe-construction-apparatus','workshop-research-archives-and-logistics')) and re.search(r'T1[1234]',x['tier']):
+        t=max(map(int,re.findall(r'T(\d+)',x['tier'])));assert len(re.findall(r'^ULTIMATE:',x['body'],re.M)) >= (2 if t==13 else 1),x['id']
 assert 'natural 20' in next(x for x in records if x['id']=='ability-creative-resurgence')['body']
 assert 'annihilated, unwilling' not in next(x for x in records if x['id']=='spell-true-resurrection')['body']
 if shutil.which('node'):
