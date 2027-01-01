@@ -1391,5 +1391,341 @@
     "kind": "Engineering",
     "artwork": "assets/art/blueprint-register/blueprint-register-workshop-cosmological-specification.svg",
     "section": "Blueprints"
+  },
+  {
+    "id": "expansion-continuity-caliper",
+    "name": "Continuity Caliper",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-continuity-caliper.svg"
+  },
+  {
+    "id": "expansion-horizon-survey-lens",
+    "name": "Horizon Survey Lens",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-horizon-survey-lens.svg"
+  },
+  {
+    "id": "expansion-inertial-workbench",
+    "name": "Inertial Workbench",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-inertial-workbench.svg"
+  },
+  {
+    "id": "expansion-aperture-index",
+    "name": "Aperture Index",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-aperture-index.svg"
+  },
+  {
+    "id": "expansion-spectral-sample-archive",
+    "name": "Spectral Sample Archive",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-spectral-sample-archive.svg"
+  },
+  {
+    "id": "expansion-gravitic-cradle",
+    "name": "Gravitic Cradle",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-gravitic-cradle.svg"
+  },
+  {
+    "id": "expansion-exotic-feedstock-assayer",
+    "name": "Exotic Feedstock Assayer",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-exotic-feedstock-assayer.svg"
+  },
+  {
+    "id": "expansion-sealed-transit-case",
+    "name": "Sealed Transit Case",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-sealed-transit-case.svg"
+  },
+  {
+    "id": "expansion-vacuum-habitat-capsule",
+    "name": "Vacuum Habitat Capsule",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-vacuum-habitat-capsule.svg"
+  },
+  {
+    "id": "expansion-axiom-reference-tablet",
+    "name": "Axiom Reference Tablet",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-axiom-reference-tablet.svg"
+  },
+  {
+    "id": "expansion-reservoir-manifold",
+    "name": "Reservoir Manifold",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-reservoir-manifold.svg"
+  },
+  {
+    "id": "expansion-optical-silence-canopy",
+    "name": "Optical Silence Canopy",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-optical-silence-canopy.svg"
+  },
+  {
+    "id": "expansion-chronometric-comparator",
+    "name": "Chronometric Comparator",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-chronometric-comparator.svg"
+  },
+  {
+    "id": "expansion-biological-pattern-loom",
+    "name": "Biological Pattern Loom",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-biological-pattern-loom.svg"
+  },
+  {
+    "id": "expansion-field-translation-lattice",
+    "name": "Field Translation Lattice",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-field-translation-lattice.svg"
+  },
+  {
+    "id": "expansion-universal-metrology-kit",
+    "name": "Universal Metrology Kit",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/expansion/expansion-universal-metrology-kit.svg"
+  },
+  {
+    "id": "expansion-m-31-gantry-walker",
+    "name": "M-31 Gantry Walker",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-m-31-gantry-walker.svg"
+  },
+  {
+    "id": "expansion-c-9-deep-repair-frame",
+    "name": "C-9 Deep Repair Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-c-9-deep-repair-frame.svg"
+  },
+  {
+    "id": "expansion-s-18-expedition-frame",
+    "name": "S-18 Expedition Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-s-18-expedition-frame.svg"
+  },
+  {
+    "id": "expansion-l-40-habitat-carrier",
+    "name": "L-40 Habitat Carrier",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-l-40-habitat-carrier.svg"
+  },
+  {
+    "id": "expansion-p-22-boundary-survey-frame",
+    "name": "P-22 Boundary Survey Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-p-22-boundary-survey-frame.svg"
+  },
+  {
+    "id": "expansion-d-12-subsurface-crawler",
+    "name": "D-12 Subsurface Crawler",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-d-12-subsurface-crawler.svg"
+  },
+  {
+    "id": "expansion-v-8-vacuum-assembly-frame",
+    "name": "V-8 Vacuum Assembly Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-v-8-vacuum-assembly-frame.svg"
+  },
+  {
+    "id": "expansion-r-16-medical-attendant",
+    "name": "R-16 Medical Attendant",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-r-16-medical-attendant.svg"
+  },
+  {
+    "id": "expansion-q-6-sample-retrieval-frame",
+    "name": "Q-6 Sample Retrieval Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-q-6-sample-retrieval-frame.svg"
+  },
+  {
+    "id": "expansion-x-3-interfacial-service-frame",
+    "name": "X-3 Interfacial Service Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/expansion/expansion-x-3-interfacial-service-frame.svg"
+  },
+  {
+    "id": "expansion-skylark-survey-shuttle",
+    "name": "Skylark Survey Shuttle",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-skylark-survey-shuttle.svg"
+  },
+  {
+    "id": "expansion-morrow-heavy-lifter",
+    "name": "Morrow Heavy Lifter",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-morrow-heavy-lifter.svg"
+  },
+  {
+    "id": "expansion-pelagic-research-cutter",
+    "name": "Pelagic Research Cutter",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-pelagic-research-cutter.svg"
+  },
+  {
+    "id": "expansion-cinder-vacuum-courier",
+    "name": "Cinder Vacuum Courier",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-cinder-vacuum-courier.svg"
+  },
+  {
+    "id": "expansion-hinge-interplanar-tender",
+    "name": "Hinge Interplanar Tender",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-hinge-interplanar-tender.svg"
+  },
+  {
+    "id": "expansion-lantern-mobile-laboratory",
+    "name": "Lantern Mobile Laboratory",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-lantern-mobile-laboratory.svg"
+  },
+  {
+    "id": "expansion-glacier-traversal-hauler",
+    "name": "Glacier Traversal Hauler",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-glacier-traversal-hauler.svg"
+  },
+  {
+    "id": "expansion-orchid-medical-transport",
+    "name": "Orchid Medical Transport",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-orchid-medical-transport.svg"
+  },
+  {
+    "id": "expansion-meridian-long-range-observatory-ship",
+    "name": "Meridian Long-Range Observatory Ship",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-meridian-long-range-observatory-ship.svg"
+  },
+  {
+    "id": "expansion-spindle-boundary-logistics-ark",
+    "name": "Spindle Boundary Logistics Ark",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/expansion/expansion-spindle-boundary-logistics-ark.svg"
+  },
+  {
+    "id": "expansion-keystone-orbital-service-ring",
+    "name": "Keystone Orbital Service Ring",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-keystone-orbital-service-ring.svg"
+  },
+  {
+    "id": "expansion-tern-planetary-climate-observatory",
+    "name": "Tern Planetary Climate Observatory",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-tern-planetary-climate-observatory.svg"
+  },
+  {
+    "id": "expansion-palisade-habitat-foundry",
+    "name": "Palisade Habitat Foundry",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-palisade-habitat-foundry.svg"
+  },
+  {
+    "id": "expansion-helix-sterile-reconstruction-hospital",
+    "name": "Helix Sterile Reconstruction Hospital",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-helix-sterile-reconstruction-hospital.svg"
+  },
+  {
+    "id": "expansion-fathom-subsurface-materials-institute",
+    "name": "Fathom Subsurface Materials Institute",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-fathom-subsurface-materials-institute.svg"
+  },
+  {
+    "id": "expansion-penumbral-deep-space-array",
+    "name": "Penumbral Deep-Space Array",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-penumbral-deep-space-array.svg"
+  },
+  {
+    "id": "expansion-lattice-gate-maintenance-yard",
+    "name": "Lattice Gate Maintenance Yard",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-lattice-gate-maintenance-yard.svg"
+  },
+  {
+    "id": "expansion-quartz-standardization-institute",
+    "name": "Quartz Standardization Institute",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-quartz-standardization-institute.svg"
+  },
+  {
+    "id": "expansion-cobalt-protected-reservoir-complex",
+    "name": "Cobalt Protected Reservoir Complex",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-cobalt-protected-reservoir-complex.svg"
+  },
+  {
+    "id": "expansion-cairn-automated-recycling-moonlet",
+    "name": "Cairn Automated Recycling Moonlet",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-cairn-automated-recycling-moonlet.svg"
+  },
+  {
+    "id": "expansion-nimbus-emergency-habitat-depot",
+    "name": "Nimbus Emergency Habitat Depot",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-nimbus-emergency-habitat-depot.svg"
+  },
+  {
+    "id": "expansion-parallax-cosmology-laboratory",
+    "name": "Parallax Cosmology Laboratory",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/expansion/expansion-parallax-cosmology-laboratory.svg"
   }
 ]
