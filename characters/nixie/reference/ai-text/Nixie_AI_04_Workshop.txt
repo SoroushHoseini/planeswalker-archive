@@ -447,6 +447,9 @@ Capstone method from elder tarrasque commission. Actual eligible tissue, nutrien
 ULTIMATE: Controlled Regrowth | 1 / Long rest
 Site action; one hour double one verified tissue culture's production with twice substrate; no novel adaptation.
 POOL: Controlled Regrowth | 1 | Long rest
+ULTIMATE: Adaptive Pattern Isolation | 1 / Long rest
+Site action; one hour isolate one existing characterized living tissue culture in a staffed, compatible sealed chamber. Preserve its recorded viable phenotype against specifically applicable T13 or lower unauthorized alteration of that culture; T14+ relevant contest. Requires a viable sample, nutrient stock, operating containment and the installed eligible adaptive substrate; no generation of new tissue, elevation of ordinary material, adaptation copying, or extension to another specimen. Natural metabolic requirements continue.
+POOL: Adaptive Pattern Isolation | 1 | Long rest
 
 ======================================================================
 SECTION: Estate / Installations
@@ -457,13 +460,16 @@ Six specialist facilities capable of hosting measured T14 experiments, not six a
 ULTIMATE: Emergency Containment | 1 / Long rest
 Site action; ten minutes activate all existing containment redundancies around one authorized test; normal applicable contests.
 POOL: Emergency Containment | 1 | Long rest
+ULTIMATE: Capstone Reference Lock | 1 / Long rest
+Site action; one hour dedicate one operational specialist testing bay to an already characterized installed mechanism and a verified reference standard. Gain +4 to applicable containment and calibration contests for that bay alone during the hour. T14 authority applies only if the actual installed mechanism qualifies; ordinary energy, feedstock, isolation and commissioning requirements remain. No new T14 construction, forced activation, spark access, or alteration of the host universe.
+POOL: Capstone Reference Lock | 1 | Long rest
 
 
 CURRENT SHARED PASSIVE PP RECOVERY
 Passive Planeswalker Point recovery (shared): an active integrated genuine spark continuously regenerates PP at 300% of its permanent maximum per 24 genuinely experienced hours (maximum/8 per hour, maximum/480 per minute, maximum/4800 per ordinary six-second round). Accumulate fractional PP, spend only whole PP for ordinary integer costs, discard overflow at the applicable recovery ceiling. Recovery continues during activity and genuine elapsed time; rests grant only their elapsed recovery, never an independent PP refill. Extra action slots and accelerated spell rounds do not add elapsed recovery. Dormant, desparked, suppressed or locked PP cannot regenerate; ordinary simulacra and artificial analogues receive no new PP recovery. Spark Fracture limits recovery to floor(normal permanent PP maximum/2), without reducing the permanent maximum or increasing the rate; lifting the ceiling does not refill the pool. Other explicit resource restrictions remain. At 182 permanent PP: 22.75 PP/hour, 0.0379166667 PP/ordinary round.
 
 
-Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates, with separate use pools unless an explicit shared covenant applies. T14+ require at least one. Ordinary resource, service, domain and access restrictions remain.
+Every independently tiered artifact of native tier T >= 11 has exactly floor((T - 9)/2) distinct named ultimates: T11–12 one, T13–14 two, T15–16 three, T17–18 four, and so on without an upper limit. Below T11 ultimates are optional. Each ultimate has its own use pool unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless independently tiered as artifacts. A specialized manifestation ceiling does not change an artifact's native tier. Existing recharge, material, interface, service, access and authority gates remain.
 
 
 ======================================================================

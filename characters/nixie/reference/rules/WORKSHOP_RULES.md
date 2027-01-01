@@ -19,6 +19,7 @@ Established T0–9 devices seconds–hours, T10 minutes–days, T11 hours–week
 ## Artifact interface and attunement
 
 Technical connection count is limited by interfaces, hands, placement, command bandwidth and actual device requirements, not a blanket ten-host cap. Ordinary class/species/proficiency prerequisites can be addressed by compatible instrument interfaces; INT substitutes for genuinely operator-dependent functions. Does not bypass active refusal, genuine spark, owner-specific covenants, hard sealed topology, protected identities or independent consent. Genuine soul-bound artifacts follow common six major/twelve lesser rules unless a specific lawful interface has been established. No infinite stacking, unlimited hands or remote operation of another's equipment.
+Every independently tiered artifact of native tier T >= 11 has exactly floor((T - 9)/2) distinct named ultimates: T11–12 one, T13–14 two, T15–16 three, T17–18 four, and so on without an upper limit. Below T11 ultimates are optional. Each ultimate has its own use pool unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless independently tiered as artifacts. A specialized manifestation ceiling does not change an artifact's native tier. Existing recharge, material, interface, service, access and authority gates remain.
 
 ## Machine command and autonomy
 
@@ -79,7 +80,7 @@ Passive Planeswalker Point recovery (shared): an active integrated genuine spark
 
 ## Current artifact and resurrection rules
 
-Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates with independent use pools unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless classified as independent artifacts. T14+ require at least one. Existing recharge, material, interface and authority gates remain.
+Every independently tiered artifact of native tier T >= 11 has exactly floor((T - 9)/2) distinct named ultimates: T11–12 one, T13–14 two, T15–16 three, T17–18 four, and so on without an upper limit. Below T11 ultimates are optional. Each ultimate has its own use pool unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless independently tiered as artifacts. A specialized manifestation ceiling does not change an artifact's native tier. Existing recharge, material, interface, service, access and authority gates remain.
 
 Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.
 

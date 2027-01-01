@@ -59,17 +59,25 @@ assert [r['id'] for r in nr if not r.get('artwork')]==['lore-transit-manifestati
 assert len(nm)==len(illustrated) and {r['artwork'] for r in nm}=={r['artwork'] for r in illustrated}
 assert (nix/nd['body_map_preview']).is_file()
 assert json.loads((nix/'data/nixie-data.js').read_text().strip().removeprefix('window.NIXIE_DATA=').removesuffix(';'))==nd
+def ultimate_count(t):
+    return max(0,(t-9)//2)
+def named_ultimates(body):
+    return [name.strip() for name in re.findall(r'^ULTIMATE:\s*([^|\n]+)',body,re.M)]
+def check_ultimates(t,names,record_id):
+    if t>=11:
+        assert len(names)==ultimate_count(t) and len(set(names))==len(names) and all(names),(record_id,t,names)
+assert [ultimate_count(t) for t in range(11,21)]==[1,1,2,2,3,3,4,4,5,5]
 for x in alice['items']+alice['weapons']:
     if 'ARTIFACT' in x.get('tier',''):
         t=int(re.search(r'T(\d+)',x['tier']).group(1))
-        if t>=11: assert len(x.get('ultimates',[])) >= (2 if t==13 else 1), x['id']
+        check_ultimates(t,[u['name'] for u in x.get('ultimates',[])],x['id'])
 for x in records:
     if 'ARTIFACT' in x.get('tier',''):
         t=int(re.search(r'T(\d+)',x['tier']).group(1))
-        if t>=11: assert len(re.findall(r'^ULTIMATE:',x['body'],re.M)) >= (2 if t==13 else 1),x['id']
+        check_ultimates(t,named_ultimates(x['body']),x['id'])
 for x in nr:
-    if (x['group'] in ('Gear','Machines') or x['section'] in ('Installations','Stations') or x['id'] in ('workshop-mana-extraction-and-storage','workshop-universe-construction-apparatus','workshop-research-archives-and-logistics')) and re.search(r'T1[1234]',x['tier']):
-        t=max(map(int,re.findall(r'T(\d+)',x['tier'])));assert len(re.findall(r'^ULTIMATE:',x['body'],re.M)) >= (2 if t==13 else 1),x['id']
+    if (x['group'] in ('Gear','Machines') or x['section'] in ('Installations','Stations') or x['id'] in ('workshop-mana-extraction-and-storage','workshop-universe-construction-apparatus','workshop-research-archives-and-logistics')) and re.search(r'T\d+',x['tier']):
+        t=max(map(int,re.findall(r'T(\d+)',x['tier'])));check_ultimates(t,named_ultimates(x['body']),x['id'])
 assert 'natural 20' in next(x for x in records if x['id']=='ability-creative-resurgence')['body']
 assert 'annihilated, unwilling' not in next(x for x in records if x['id']=='spell-true-resurrection')['body']
 if shutil.which('node'):
