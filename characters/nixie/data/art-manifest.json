@@ -1727,5 +1727,565 @@
     "kind": "Estate",
     "section": "Stations",
     "artwork": "assets/art/expansion/expansion-parallax-cosmology-laboratory.svg"
+  },
+  {
+    "id": "architect-paradox-loom",
+    "name": "Paradox Loom",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-paradox-loom.svg"
+  },
+  {
+    "id": "architect-null-choir",
+    "name": "Null Choir",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-null-choir.svg"
+  },
+  {
+    "id": "architect-mnemosyne-prism",
+    "name": "Mnemosyne Prism",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-mnemosyne-prism.svg"
+  },
+  {
+    "id": "architect-gravemetric-crown",
+    "name": "Gravemetric Crown",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-gravemetric-crown.svg"
+  },
+  {
+    "id": "architect-chrysalis-engine",
+    "name": "Chrysalis Engine",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-chrysalis-engine.svg"
+  },
+  {
+    "id": "architect-pale-relay",
+    "name": "Pale Relay",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-pale-relay.svg"
+  },
+  {
+    "id": "architect-covenant-analyzer",
+    "name": "Covenant Analyzer",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-covenant-analyzer.svg"
+  },
+  {
+    "id": "architect-asterion-mantle",
+    "name": "Asterion Mantle",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-asterion-mantle.svg"
+  },
+  {
+    "id": "architect-mobius-array",
+    "name": "Möbius Array",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-mobius-array.svg"
+  },
+  {
+    "id": "architect-lacuna-spindle",
+    "name": "Lacuna Spindle",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-lacuna-spindle.svg"
+  },
+  {
+    "id": "architect-ouroboros-battery",
+    "name": "Ouroboros Battery",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-ouroboros-battery.svg"
+  },
+  {
+    "id": "architect-horizon-steps",
+    "name": "Horizon Steps",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-horizon-steps.svg"
+  },
+  {
+    "id": "architect-sable-atlas",
+    "name": "Sable Atlas",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-sable-atlas.svg"
+  },
+  {
+    "id": "architect-glass-orchard",
+    "name": "Glass Orchard",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-glass-orchard.svg"
+  },
+  {
+    "id": "architect-heliograph",
+    "name": "Heliograph",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-heliograph.svg"
+  },
+  {
+    "id": "architect-gossamer-foundry",
+    "name": "Gossamer Foundry",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-gossamer-foundry.svg"
+  },
+  {
+    "id": "architect-eidolon-lattice",
+    "name": "Eidolon Lattice",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-eidolon-lattice.svg"
+  },
+  {
+    "id": "architect-lantern-of-the-deep-interval",
+    "name": "Lantern of the Deep Interval",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-lantern-of-the-deep-interval.svg"
+  },
+  {
+    "id": "architect-vitreous-bastion",
+    "name": "Vitreous Bastion",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-vitreous-bastion.svg"
+  },
+  {
+    "id": "architect-threadbare-world",
+    "name": "Threadbare World",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-threadbare-world.svg"
+  },
+  {
+    "id": "architect-moonlit-reservoir",
+    "name": "Moonlit Reservoir",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-moonlit-reservoir.svg"
+  },
+  {
+    "id": "architect-radiant-orrery",
+    "name": "Radiant Orrery",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-radiant-orrery.svg"
+  },
+  {
+    "id": "architect-abyssal-lens",
+    "name": "Abyssal Lens",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-abyssal-lens.svg"
+  },
+  {
+    "id": "architect-spectral-crucible",
+    "name": "Spectral Crucible",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-spectral-crucible.svg"
+  },
+  {
+    "id": "architect-a-90-atlas-colossus",
+    "name": "A-90 Atlas Colossus",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-a-90-atlas-colossus.svg"
+  },
+  {
+    "id": "architect-i-99-icarus-frame",
+    "name": "I-99 Icarus Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-i-99-icarus-frame.svg"
+  },
+  {
+    "id": "architect-m-77-mnemosyne-warden",
+    "name": "M-77 Mnemosyne Warden",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-m-77-mnemosyne-warden.svg"
+  },
+  {
+    "id": "architect-q-88-quietus-interceptor",
+    "name": "Q-88 Quietus Interceptor",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-q-88-quietus-interceptor.svg"
+  },
+  {
+    "id": "architect-c-80-chrysalis-frame",
+    "name": "C-80 Chrysalis Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-c-80-chrysalis-frame.svg"
+  },
+  {
+    "id": "architect-p-40-palisade-sentinel",
+    "name": "P-40 Palisade Sentinel",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-p-40-palisade-sentinel.svg"
+  },
+  {
+    "id": "architect-v-50-vesper-surveyor",
+    "name": "V-50 Vesper Surveyor",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-v-50-vesper-surveyor.svg"
+  },
+  {
+    "id": "architect-d-48-dolmen-siege-frame",
+    "name": "D-48 Dolmen Siege Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-d-48-dolmen-siege-frame.svg"
+  },
+  {
+    "id": "architect-r-52-ravel-repair-titan",
+    "name": "R-52 Ravel Repair Titan",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-r-52-ravel-repair-titan.svg"
+  },
+  {
+    "id": "architect-n-62-nacre-hunter",
+    "name": "N-62 Nacre Hunter",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-n-62-nacre-hunter.svg"
+  },
+  {
+    "id": "architect-s-66-spindle-courier",
+    "name": "S-66 Spindle Courier",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-s-66-spindle-courier.svg"
+  },
+  {
+    "id": "architect-o-74-orchid-guardian",
+    "name": "O-74 Orchid Guardian",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-o-74-orchid-guardian.svg"
+  },
+  {
+    "id": "architect-k-44-keystone-engineer",
+    "name": "K-44 Keystone Engineer",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-k-44-keystone-engineer.svg"
+  },
+  {
+    "id": "architect-f-58-fathom-explorer",
+    "name": "F-58 Fathom Explorer",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-f-58-fathom-explorer.svg"
+  },
+  {
+    "id": "architect-l-68-lattice-dispatcher",
+    "name": "L-68 Lattice Dispatcher",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-l-68-lattice-dispatcher.svg"
+  },
+  {
+    "id": "architect-h-71-helix-bioframe",
+    "name": "H-71 Helix Bioframe",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-h-71-helix-bioframe.svg"
+  },
+  {
+    "id": "architect-b-32-boreal-scout",
+    "name": "B-32 Boreal Scout",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-b-32-boreal-scout.svg"
+  },
+  {
+    "id": "architect-t-29-torrent-frame",
+    "name": "T-29 Torrent Frame",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-t-29-torrent-frame.svg"
+  },
+  {
+    "id": "architect-g-36-granite-hauler",
+    "name": "G-36 Granite Hauler",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-g-36-granite-hauler.svg"
+  },
+  {
+    "id": "architect-w-38-wisp-drone-flight",
+    "name": "W-38 Wisp Drone Flight",
+    "kind": "Machines",
+    "section": "Mechs",
+    "artwork": "assets/art/architect/architect-w-38-wisp-drone-flight.svg"
+  },
+  {
+    "id": "architect-axiomatic-dreadnought",
+    "name": "Axiomatic Dreadnought",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-axiomatic-dreadnought.svg"
+  },
+  {
+    "id": "architect-quiet-meridian",
+    "name": "Quiet Meridian",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-quiet-meridian.svg"
+  },
+  {
+    "id": "architect-chrysalis-ark",
+    "name": "Chrysalis Ark",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-chrysalis-ark.svg"
+  },
+  {
+    "id": "architect-penumbral-leviathan",
+    "name": "Penumbral Leviathan",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-penumbral-leviathan.svg"
+  },
+  {
+    "id": "architect-resonance-eclipse",
+    "name": "Resonance Eclipse",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-resonance-eclipse.svg"
+  },
+  {
+    "id": "architect-sovereign-meridian-carrier",
+    "name": "Sovereign Meridian Carrier",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-sovereign-meridian-carrier.svg"
+  },
+  {
+    "id": "architect-cobalt-treasury-ship",
+    "name": "Cobalt Treasury Ship",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-cobalt-treasury-ship.svg"
+  },
+  {
+    "id": "architect-vesper-observatory-cruiser",
+    "name": "Vesper Observatory Cruiser",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-vesper-observatory-cruiser.svg"
+  },
+  {
+    "id": "architect-palisade-escort",
+    "name": "Palisade Escort",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-palisade-escort.svg"
+  },
+  {
+    "id": "architect-helix-hospital-ship",
+    "name": "Helix Hospital Ship",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-helix-hospital-ship.svg"
+  },
+  {
+    "id": "architect-quartz-survey-frigate",
+    "name": "Quartz Survey Frigate",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-quartz-survey-frigate.svg"
+  },
+  {
+    "id": "architect-lattice-courier-ark",
+    "name": "Lattice Courier Ark",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-lattice-courier-ark.svg"
+  },
+  {
+    "id": "architect-gossamer-manufacturing-ark",
+    "name": "Gossamer Manufacturing Ark",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-gossamer-manufacturing-ark.svg"
+  },
+  {
+    "id": "architect-fathom-ocean-ark",
+    "name": "Fathom Ocean Ark",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-fathom-ocean-ark.svg"
+  },
+  {
+    "id": "architect-orrery-long-haul",
+    "name": "Orrery Long Haul",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-orrery-long-haul.svg"
+  },
+  {
+    "id": "architect-tern-climate-carrier",
+    "name": "Tern Climate Carrier",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-tern-climate-carrier.svg"
+  },
+  {
+    "id": "architect-boreal-corvette",
+    "name": "Boreal Corvette",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-boreal-corvette.svg"
+  },
+  {
+    "id": "architect-cairn-salvage-cruiser",
+    "name": "Cairn Salvage Cruiser",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-cairn-salvage-cruiser.svg"
+  },
+  {
+    "id": "architect-nimbus-rescue-cutter",
+    "name": "Nimbus Rescue Cutter",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-nimbus-rescue-cutter.svg"
+  },
+  {
+    "id": "architect-glacier-cargo-barge",
+    "name": "Glacier Cargo Barge",
+    "kind": "Machines",
+    "section": "Vehicles",
+    "artwork": "assets/art/architect/architect-glacier-cargo-barge.svg"
+  },
+  {
+    "id": "architect-axiom-citadel",
+    "name": "Axiom Citadel",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-axiom-citadel.svg"
+  },
+  {
+    "id": "architect-quiet-observatory",
+    "name": "Quiet Observatory",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-quiet-observatory.svg"
+  },
+  {
+    "id": "architect-chrysalis-planetary-sanctuary",
+    "name": "Chrysalis Planetary Sanctuary",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-chrysalis-planetary-sanctuary.svg"
+  },
+  {
+    "id": "architect-meridian-boundary-institute",
+    "name": "Meridian Boundary Institute",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-meridian-boundary-institute.svg"
+  },
+  {
+    "id": "architect-mnemosyne-archive-world",
+    "name": "Mnemosyne Archive World",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-mnemosyne-archive-world.svg"
+  },
+  {
+    "id": "architect-asterion-bastion-network",
+    "name": "Asterion Bastion Network",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-asterion-bastion-network.svg"
+  },
+  {
+    "id": "architect-ouroboros-industrial-reserve",
+    "name": "Ouroboros Industrial Reserve",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-ouroboros-industrial-reserve.svg"
+  },
+  {
+    "id": "architect-spindle-logistics-constellation",
+    "name": "Spindle Logistics Constellation",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-spindle-logistics-constellation.svg"
+  },
+  {
+    "id": "architect-gossamer-forge-world",
+    "name": "Gossamer Forge World",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-gossamer-forge-world.svg"
+  },
+  {
+    "id": "architect-horizon-survey-constellation",
+    "name": "Horizon Survey Constellation",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-horizon-survey-constellation.svg"
+  },
+  {
+    "id": "architect-vitreous-fleet-dock",
+    "name": "Vitreous Fleet Dock",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-vitreous-fleet-dock.svg"
+  },
+  {
+    "id": "architect-lacuna-materials-world",
+    "name": "Lacuna Materials World",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-lacuna-materials-world.svg"
+  },
+  {
+    "id": "architect-palisade-planetary-defense",
+    "name": "Palisade Planetary Defense",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-palisade-planetary-defense.svg"
+  },
+  {
+    "id": "architect-eidolon-control-world",
+    "name": "Eidolon Control World",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-eidolon-control-world.svg"
+  },
+  {
+    "id": "architect-tern-biosphere-reserve",
+    "name": "Tern Biosphere Reserve",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-tern-biosphere-reserve.svg"
+  },
+  {
+    "id": "architect-cairn-mass-recycling-belt",
+    "name": "Cairn Mass-Recycling Belt",
+    "kind": "Estate",
+    "section": "Stations",
+    "artwork": "assets/art/architect/architect-cairn-mass-recycling-belt.svg"
   }
 ]

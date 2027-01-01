@@ -597,3 +597,288 @@ Authority applies only to the named mechanism; hard gates, actual reach, eligibl
 
 CURRENT ENGINEERING POWER AND COMBAT RULES
 Current field generation: Nixie has no learned spells, spell slots, personal concentration, or personal spell attack. Her genuine spark generates mana normally; her carried protected field reservoir has 120,000 stored mana capacity, not part of her 8,985 internal mana maximum. It is charged from actual Workshop stock or redirected generated mana, never automatically filled by rest. The 36 ordinary electrical field charges are separate. Current equipped coat AC 52, integrity 120,000; native AC 21, HP 9,228 and native movement 90 ft unchanged. Equipment attack/DC are device-specific; +33/DC41 are her unassisted epic operator benchmarks. Named device effects are engineered mana circuits, stored-energy fields or genuine multiversal/exotic substrate mechanisms, not learned spells. T13 authority uses characterized multiversal foundations; T14 uses separately qualified specialized exotic substrates and tested superior domain mechanisms, never mana alone. Mana costs are deducted per activation from the named reservoir; autonomous frames and ships have their own protected stores. Routine activation consumes the listed action, reaction, bonus action or unit action; a sustained device field does not use personal concentration. Each ultimate has a separate once-per-genuine-long-rest pool plus actual mana/stock/authority requirements; site assets rearm after actual service. No automatic reserve deployment or manufacture, no unlimited personal turns, no new spark manufacture, no T15 authority, no bypass of hard gates.
+
+
+CURRENT UNIVERSAL ARCHITECT EXPANSION — COMMISSIONED HIGH-TIER ASSETS
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Axiom Citadel
+ID: architect-axiom-citadel
+Authority: T14
+Commissioned Workshop station; 12 installations; AC70, 2 billion structural HP, 10^16 mana, 10 million km² distributed sites. Native authority T14: qualified T14 geometric-stability core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Local Geometry | Site operation | As listed, or 10^7 mana/hour if not specified
+Maintain 100 independently isolated 10,000-mile characterized test/defense volumes for 10^8 mana/hour; peer contest +64, no host-law change.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Axiom Lock | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours protect one actual characterized geometry network against eligible T13 or lower alteration.
+POOL: Axiom Lock | 1 | Long rest
+ULTIMATE: Reference Reassembly | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Repair 100 accessible qualified local interfaces using actual spare substrates.
+POOL: Reference Reassembly | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Quiet Observatory
+ID: architect-quiet-observatory
+Authority: T14
+Commissioned Workshop station; 8 installations; AC68, 1.5 billion HP, 10^15 mana, 1,000 separate resonance chambers. Native authority T14: qualified T14 selective resonance containment core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Resonance Isolation | Site operation | As listed, or 10^7 mana/hour if not specified
+Suppress one experimentally characterized eligible mana-shaped mechanism in each active 1,000-mile isolated bay, 10^7 mana/hour/bay; T14+ contest +63.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Quiet Network | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 1 hour protect 100 occupied test volumes against eligible T13 or lower interference.
+POOL: Quiet Network | 1 | Long rest
+ULTIMATE: Baseline Separation | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Separate up to 1,000 actually contained compatible effects into individual stocked cells, no spark capture.
+POOL: Baseline Separation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Chrysalis Planetary Sanctuary
+ID: architect-chrysalis-planetary-sanctuary
+Authority: T14
+Commissioned Workshop station; 6 installations; AC68, 2 billion HP central hubs, 10^16 mana, 10 million sterile bays. Native authority T14: qualified T14 biological phenotype stability substrate. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Planetary Medicine | Site operation | As listed, or 10^7 mana/hour if not specified
+Restore 10,000 HP/patient/round to up to 1 million actually registered accessible living patients, 2,000 mana/patient and stock; no original soul creation.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Chrysalis Ward | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours protect occupied eligible bays against applicable T13 or lower phenotype alteration.
+POOL: Chrysalis Ward | 1 | Long rest
+ULTIMATE: Living Continuity | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Reconstruct eligible recorded physical injuries of 1 million living patients over 1 hour using actual qualified stock.
+POOL: Living Continuity | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Meridian Boundary Institute
+ID: architect-meridian-boundary-institute
+Authority: T14
+Commissioned Workshop station; 8 installations; AC69, 2 billion HP, 10^16 mana, 10,000 gate service bays. Native authority T14: qualified T14 authorized-boundary stability core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Qualified Boundary Service | Site operation | As listed, or 10^7 mana/hour if not specified
+Maintain 1,000 reachable characterized authorized links simultaneously, 10^7 mana/hour/link; T14+ contest +64; no opening hard sealed topology.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Meridian Lock | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours brace 100 actual characterized authorized boundary segments against eligible interference.
+POOL: Meridian Lock | 1 | Long rest
+ULTIMATE: Spare Lattice | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Replace 100 verified eligible interface modules with actual qualified spares, no unauthorized routes.
+POOL: Spare Lattice | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Mnemosyne Archive World
+ID: architect-mnemosyne-archive-world
+Authority: T14
+Commissioned Workshop station; 4 installations; AC68, 1 billion HP per hub, 10^15 mana, actual distributed vaults. Native authority T14: qualified T14 information integrity substrate. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Immutable Register | Site operation | As listed, or 10^7 mana/hour if not specified
+Preserve 10^30 bytes of actually stored verified data against eligible T13 or lower alteration, 10^7 mana/hour; T14+ contest +63.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Witness World | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours preserve all active authenticated observation streams in one connected archive district.
+POOL: Witness World | 1 | Long rest
+ULTIMATE: Record Reconciliation | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Restore up to 10^24 bytes of actually backed-up data and verified machine states, not physical matter or minds.
+POOL: Record Reconciliation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Asterion Bastion Network
+ID: architect-asterion-bastion-network
+Authority: T14
+Commissioned Workshop station; 10 installations; AC70, 3 billion HP per hub, 10^16 mana, 100,000 distributed projectors. Native authority T14: qualified T14 local ingress-protection core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Selective Bastion | Site operation | As listed, or 10^7 mana/hour if not specified
+Project up to 100 independent 1,000-mile selective protective shells, each 100 million HP, 10^8 mana/hour; eligible T13 and lower ingress denied where interface applies.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Asterion Shelter | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 1 hour reinforce 100 actual occupied regional shells; T14+ relevant contest +65.
+POOL: Asterion Shelter | 1 | Long rest
+ULTIMATE: Evacuation Network | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Transfer up to 1 million eligible consenting occupants along actual registered authorized local routes, receiving capacity required.
+POOL: Evacuation Network | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Ouroboros Industrial Reserve
+ID: architect-ouroboros-industrial-reserve
+Authority: T13
+Commissioned Workshop station; 24 installations; AC61, 500 million HP per hub, 10^17 protected mana capacity. Native authority T13: qualified T13 reservoir interface. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Protected Distribution | Site operation | As listed, or 10^7 mana/hour if not specified
+Transfer up to 10^12 actual stored mana/round through rated connected industrial channels.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Ouroboros Lock | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours isolate all connected protected reservoirs against eligible unauthorized extraction.
+POOL: Ouroboros Lock | 1 | Long rest
+ULTIMATE: Reserve Shift | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Redistribute up to 10^15 actual mana across rated functioning reservoirs in 1 hour.
+POOL: Reserve Shift | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Spindle Logistics Constellation
+ID: architect-spindle-logistics-constellation
+Authority: T13
+Commissioned Workshop station; 32 installations; AC60, 400 million HP per hub, 10^14 mana, 1 million cargo berths. Native authority T13: qualified T13 authorized spatial interface. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Mass Transit | Site operation | As listed, or 10^7 mana/hour if not specified
+Move 10 billion tonnes/hour actual indexed cargo through registered functioning authorized links; no stock duplication.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Spindle Sanctuary | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 1 hour protect 1,000 existing authorized freight routes against eligible interference.
+POOL: Spindle Sanctuary | 1 | Long rest
+ULTIMATE: Emergency Dispatch | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Transfer 1 billion tonnes actual prefabricated stock to functioning receiving depots over 1 hour.
+POOL: Emergency Dispatch | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Gossamer Forge World
+ID: architect-gossamer-forge-world
+Authority: T13
+Commissioned Workshop station; 18 installations; AC61, 800 million HP per hub, 10^15 mana, 1 million production lines. Native authority T13: qualified T13 manufacture interface. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Industrial Weave | Site operation | As listed, or 10^7 mana/hour if not specified
+Produce 100 billion tonnes/day verified compatible parts from actual stock; 10^8 mana/hour for qualified alignment.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Foundry Surge | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours triple one verified regional production queue, triple input.
+POOL: Foundry Surge | 1 | Long rest
+ULTIMATE: Service Constellation | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Repair 100 million compatible HP/round across 10,000 registered service sectors using actual components.
+POOL: Service Constellation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Horizon Survey Constellation
+ID: architect-horizon-survey-constellation
+Authority: T13
+Commissioned Workshop station; 40 installations; AC59, 300 million HP hub, 10^14 mana; distributed sensor arrays. Native authority T13: qualified T13 observation-channel core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Cross-World Survey | Site operation | As listed, or 10^7 mana/hour if not specified
+Observe up to 10 billion actual sources through registered reachable sensors; 10^7 mana/hour, actual propagation delays.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Horizon Mosaic | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 1 hour correlate all operating nodes on 1 million observed sources, +8 applicable diagnostics.
+POOL: Horizon Mosaic | 1 | Long rest
+ULTIMATE: Sensor Quarantine | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. For 24 hours isolate 1 million actual observation streams from eligible unauthorized change.
+POOL: Sensor Quarantine | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Vitreous Fleet Dock
+ID: architect-vitreous-fleet-dock
+Authority: T13
+Commissioned Workshop station; 30 installations; AC62, 600 million HP, 10^15 mana, 1 million actual docking berths. Native authority T13: qualified T13 spatial shield core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Dockyard Screen | Site operation | As listed, or 10^7 mana/hour if not specified
+Maintain 100 local protective shells of 10 million HP each across actual berths; 10^7 mana/hour.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Vitreous Harbor | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 1 hour protect all occupied actual berths against eligible T12 or lower spatial intrusion.
+POOL: Vitreous Harbor | 1 | Long rest
+ULTIMATE: Dock Repair | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Restore up to 100 million compatible HP/round across docked craft over 1 minute with actual stock.
+POOL: Dock Repair | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Lacuna Materials World
+ID: architect-lacuna-materials-world
+Authority: T13
+Commissioned Workshop station; 16 installations; AC61, 700 million HP, 10^15 mana. Native authority T13: qualified T13 exposed material interface. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Material Sectioning | Site operation | As listed, or 10^7 mana/hour if not specified
+Reconfigure up to 10 billion tonnes/day of actual characterized nonliving material into indexed parts, no new exotic substrate.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Lacuna Shift | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours triple one verified material processing queue using triple inputs.
+POOL: Lacuna Shift | 1 | Long rest
+ULTIMATE: Stock Reassembly | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Assemble up to 1 billion tonnes of actual prefabricated stock into verified structures over 1 hour.
+POOL: Stock Reassembly | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Palisade Planetary Defense
+ID: architect-palisade-planetary-defense
+Authority: T13
+Commissioned Workshop station; 30 installations; AC63, 900 million HP hub, 10^15 mana, distributed actual projectors. Native authority T13: qualified T13 local ingress protection core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Planetary Screen | Site operation | As listed, or 10^7 mana/hour if not specified
+Project 100 separate 1,000-mile selective protective shells, each 10 million HP, 10^7 mana/hour; actual operating nodes required.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Palisade Ring | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 1 hour maintain eligible boundary protection around selected accessible regions.
+POOL: Palisade Ring | 1 | Long rest
+ULTIMATE: Fleet Bastion | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. For 1 minute allocate up to 100 million barrier HP/round across actual threatened registered allies.
+POOL: Fleet Bastion | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Eidolon Control World
+ID: architect-eidolon-control-world
+Authority: T13
+Commissioned Workshop station; 20 installations; AC60, 500 million HP hub, 10^14 mana. Native authority T13: qualified T13 machine-record integrity core. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Controller Network | Site operation | As listed, or 10^7 mana/hour if not specified
+Maintain 1 billion authenticated owned/consenting machine control channels, no unauthorized takeover.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Eidolon Witness | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours protect 10 million authenticated control states against eligible interference.
+POOL: Eidolon Witness | 1 | Long rest
+ULTIMATE: Fleet Reconcile | Action unless specified | As specified | 1 / Long rest
+Cost: 3×10^9 stored mana. Restore up to 1 million reachable verified control states from actual backups, no body or energy refill.
+POOL: Fleet Reconcile | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Tern Biosphere Reserve
+ID: architect-tern-biosphere-reserve
+Authority: T12
+Commissioned Workshop station; 24 installations; AC54, 200 million HP hub, 10^13 mana, distributed compatible habitats. Native authority T12: T12 characterized environmental interface. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Habitat Regulation | Site operation | As listed, or 10^7 mana/hour if not specified
+Maintain 100 separate 1,000-mile characterized local pressure/temperature fields, actual energy and installed equipment.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Tern Refuge | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours stabilize eligible climate and pressure conditions across one observed compatible region.
+POOL: Tern Refuge | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Estate / Stations
+ENTRY: Cairn Mass-Recycling Belt
+ID: architect-cairn-mass-recycling-belt
+Authority: T12
+Commissioned Workshop station; 36 installations; AC55, 300 million HP hub, 10^13 mana, distributed actual processing lines. Native authority T12: T12 characterized material interface. Fixed independent site controller, actual installed networks and stored power required.
+ACTIVE: Mass Recovery | Site operation | As listed, or 10^7 mana/hour if not specified
+Process up to 100 billion tonnes/day actual characterized salvage; conserve matter, no exotic substance creation.
+ACTIVE: Sector Protection | Site action | 10^7 stored mana
+Project one 10-million-HP selective site-local shield in an occupied 1,000-mile sector for one minute; actual emitters and appropriate domain apply. No unrelated authority.
+ULTIMATE: Cairn Surge | Action unless specified | As specified | 1 / Long rest
+Cost: 10^9 stored mana. For 24 hours triple one verified processing queue with triple input.
+POOL: Cairn Surge | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.

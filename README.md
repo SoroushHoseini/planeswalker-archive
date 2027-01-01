@@ -29,7 +29,7 @@ Second fixed T13 spell, Mastered: 150 mana + 5 PP, one action, range 10 miles, c
 
 ## Nixie Kline — V1.1
 
-The Universal Architect is the third dossier: 18,000-year-old albino feline humanoid, no learned spells, active genuine spark, 17,000-year-old independently constructed manaless universe. 248 active engineering, character and lore records and 247 SVG record illustrations. Current and legacy sources are explicitly separated. V1.1 aligns navigation with the existing characters and nests related records under shared sections; no mechanical changes. See characters/nixie/README.md for image and validation notes.
+The Universal Architect is the third dossier: 18,000-year-old albino feline humanoid, no learned spells, active genuine spark, 17,000-year-old independently constructed manaless universe. 328 active engineering, character and lore records and 327 SVG record illustrations. Current and legacy sources are explicitly separated. V1.1 aligns navigation with the existing characters and nests related records under shared sections; no mechanical changes. See characters/nixie/README.md for image and validation notes.
 
 ## Solomon V8.11 — conditional T15 casting
 
@@ -71,3 +71,8 @@ Every independently tiered artifact of native tier T >= 11 has exactly floor((T 
 Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.
 
 Nixie: 248 active records, including 48 newly commissioned holdings (16 artifacts, 10 mech lineages, 10 vehicle lineages and 12 station classes). Counts, quantities and specifications are working campaign defaults; actual power, stock, command links and transport apply. See updated Gear/Machines and Workshop references.
+
+
+## Universal Architect combat and mana revision
+
+328 active records (327 illustrated). 81 existing records revised, including the original equipped gear and old fleet lineages; 80 new commissioned designs (24 artifacts, 20 mechs, 20 vehicles, 16 station classes; 44 T13 and 24 T14). Actual inventories, authority-bearing substrates and prices are working campaign design defaults, not real engineering specifications or personal spellcasting. Protected field mana 120,000 capacity, separate from native 8,985 mana; equipped AC 52 and coat integrity 120,000. Independent vehicle and machine power, movement, damage, normal modes and ultimates. No T15 devices, no true spark manufacture or bypass of hard gates. See canonical data and synchronized AI volumes.

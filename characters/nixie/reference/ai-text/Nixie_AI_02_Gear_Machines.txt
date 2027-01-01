@@ -1437,3 +1437,1128 @@ Authority applies only to the named mechanism; hard gates, actual reach, eligibl
 
 CURRENT ENGINEERING POWER AND COMBAT RULES
 Current field generation: Nixie has no learned spells, spell slots, personal concentration, or personal spell attack. Her genuine spark generates mana normally; her carried protected field reservoir has 120,000 stored mana capacity, not part of her 8,985 internal mana maximum. It is charged from actual Workshop stock or redirected generated mana, never automatically filled by rest. The 36 ordinary electrical field charges are separate. Current equipped coat AC 52, integrity 120,000; native AC 21, HP 9,228 and native movement 90 ft unchanged. Equipment attack/DC are device-specific; +33/DC41 are her unassisted epic operator benchmarks. Named device effects are engineered mana circuits, stored-energy fields or genuine multiversal/exotic substrate mechanisms, not learned spells. T13 authority uses characterized multiversal foundations; T14 uses separately qualified specialized exotic substrates and tested superior domain mechanisms, never mana alone. Mana costs are deducted per activation from the named reservoir; autonomous frames and ships have their own protected stores. Routine activation consumes the listed action, reaction, bonus action or unit action; a sustained device field does not use personal concentration. Each ultimate has a separate once-per-genuine-long-rest pool plus actual mana/stock/authority requirements; site assets rearm after actual service. No automatic reserve deployment or manufacture, no unlimited personal turns, no new spark manufacture, no T15 authority, no bypass of hard gates.
+
+
+CURRENT UNIVERSAL ARCHITECT EXPANSION — COMMISSIONED HIGH-TIER ASSETS
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Paradox Loom
+ID: architect-paradox-loom
+Authority: T14
+Native artifact tier T14; T14 qualified chronal-reference substrate; no actual time creation. AC55 HP40,000; worn bracer, field reach 1 mile. Draws on protected field mana when carried and connected.
+ACTIVE: Interval Denial | Reaction, 1,400 mana
+Contest one accessible imposed chronal alteration affecting a registered target, +58; on success preserve its unaltered local rate for 1 round. No additional turns.
+ACTIVE: Causal Stitch | Action, 2,500 mana
+Restore a damaged measured local clock reference and up to six associated device states to their valid current interval; no history rewrite.
+ULTIMATE: Closed Interval | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. For 1 minute up to 12 allies within 1 mile ignore eligible T13 and lower imposed local temporal alteration; T14+ contest +60.
+POOL: Closed Interval | 1 | Long rest
+ULTIMATE: Reference Sanctuary | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. For 1 hour stabilize one 10-mile characterized local temporal reference region against eligible distortion; no time travel.
+POOL: Reference Sanctuary | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Null Choir
+ID: architect-null-choir
+Authority: T14
+Native artifact tier T14; qualified T14 resonance-isolation substrate; mana-interference domain. AC56 HP36,000; six linked wrist-sized emitters. Draws on protected field mana when carried and connected.
+ACTIVE: Selective Silence | Action, 1,800 mana + 500/round
+Choose one characterized magical mechanism in 1-mile radius; eligible T13 and lower external activation of that mechanism fails for up to 1 minute; T14+ contest +57. Other magical functions continue.
+ACTIVE: Harmonic Rejection | Reaction, 900 mana
+Contest one incoming eligible mana-shaped effect at +58; on success isolate it in an expendable 10,000 HP containment cell; no absorption of spark.
+ULTIMATE: Mute Assembly | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. For 1 minute maintain three separately selected mechanism suppression fields within 10 miles, peer contest +60.
+POOL: Mute Assembly | 1 | Long rest
+ULTIMATE: Return to Baseline | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. End up to 24 accessible eligible ongoing effects matching an actually characterized resonance, independently contest each; no arbitrary dispel.
+POOL: Return to Baseline | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Mnemosyne Prism
+ID: architect-mnemosyne-prism
+Authority: T14
+Native artifact tier T14; T14 demonstrated information-integrity substrate; not mind control. AC54 HP30,000; 100-mile registered network reach. Draws on protected field mana when carried and connected.
+ACTIVE: Proof of Origin | Action, 1,000 mana
+Compare one accessible recorded identity assertion with original authenticated records; detect eligible T13 or lower falsification, T14+ contest +56. Cannot identify a soul absent evidence.
+ACTIVE: Immutable Witness | Bonus action, 600 mana
+Maintain 12 protected observation streams for 10 minutes; eligible T13 or lower tampering fails, peer contest.
+ULTIMATE: Unbroken Record | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. For 24 hours preserve 10,000 actually recorded event streams across functioning endpoints against eligible alteration.
+POOL: Unbroken Record | 1 | Long rest
+ULTIMATE: Contradiction Index | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. Compare up to 1 million observed records against authenticated baseline; identify actual inconsistencies, not future events or unknown truth.
+POOL: Contradiction Index | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Gravemetric Crown
+ID: architect-gravemetric-crown
+Authority: T14
+Native artifact tier T14; T14 qualified local spatial-stress substrate. AC56 HP50,000; 10-mile reachable field. Draws on protected field mana when carried and connected.
+ACTIVE: Frame Sovereignty | Action, 2,000 mana
+Select one exposed 300-ft spatial field; stabilize its physical geometry or impose characterized local shear. Eligible hostile target DEX DC58, half max(100d12,15% max HP); T14+ spatial contest.
+ACTIVE: Inertial Refuge | Reaction, 1,000 mana
+Prevent one eligible forced displacement within 1 mile, contest +58 against peer effect.
+ULTIMATE: Still Point | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. For 1 minute maintain a 1-mile local geometric anchor; eligible T13 or lower spatial distortion fails, T14+ contest +60.
+POOL: Still Point | 1 | Long rest
+ULTIMATE: Metric Reassembly | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. Repair up to 12 accessible characterized disrupted local spatial interfaces without rewriting world topology.
+POOL: Metric Reassembly | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Chrysalis Engine
+ID: architect-chrysalis-engine
+Authority: T14
+Native artifact tier T14; qualified T14 phenotype-stability substrate; viable living template required. AC55 HP48,000; 24 sterile cartridges. Draws on protected field mana when carried and connected.
+ACTIVE: Adaptive Regeneration | Action, 2,000 mana + 2 kits
+Restore max(200d12,40% surviving max HP) to one accessible living patient within 1 mile; repair eligible recorded phenotype damage, T14+ contest +58. No soul recreation.
+ACTIVE: Phenotype Lock | Reaction, 900 mana
+Protect one registered accessible living subject against one specifically applicable forced anatomical change; +57 contest.
+ULTIMATE: Second Skin | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. For 1 minute reconstruct 8,000 HP/round of eligible bodily damage to up to six registered living patients with actual stock.
+POOL: Second Skin | 1 | Long rest
+ULTIMATE: Unbroken Form | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. Restore one accessible living original to full surviving HP and eligible recorded major anatomy; contest applicable max-HP wound, no spark repair.
+POOL: Unbroken Form | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Pale Relay
+ID: architect-pale-relay
+Authority: T14
+Native artifact tier T14; qualified T14 authorized-channel preservation substrate. AC56 HP40,000; two actual registered endpoints required. Draws on protected field mana when carried and connected.
+ACTIVE: Route Integrity | Action, 1,800 mana
+Maintain one established authorized interworld link against eligible T13 or lower disruption for 1 minute; T14+ contest +58. Cannot open a hard sealed route.
+ACTIVE: Link Recovery | Reaction, 1,200 mana
+Fail over one damaged authorized link to a functioning registered alternate; no invented endpoint.
+ULTIMATE: Last Route | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. For 1 hour protect 100 existing reachable authorized links against eligible interference, peer contest +60.
+POOL: Last Route | 1 | Long rest
+ULTIMATE: Transit Reconciliation | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. Move one indexed shipment up to 1 million tonnes along a functioning authorized route; restore only accessible registered manifests and link states.
+POOL: Transit Reconciliation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Covenant Analyzer
+ID: architect-covenant-analyzer
+Authority: T14
+Native artifact tier T14; qualified T14 contract-observation substrate; no covenant override. AC54 HP32,000; 10-mile exposed-mechanism reach. Draws on protected field mana when carried and connected.
+ACTIVE: Bond Cartography | Action, 1,500 mana
+Map actually exposed dependencies of one supernatural bond; identify owner, activation and one accessible anchor if measurable; T14+ concealment contest +57.
+ACTIVE: Interface Shield | Reaction, 900 mana
+Protect one authorized accessible device connection against eligible unauthorized change, +58 contest; does not defeat owner refusal.
+ULTIMATE: Covenant Witness | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. Observe and authenticate up to 100 actually exposed contract transitions for 24 hours against eligible falsification.
+POOL: Covenant Witness | 1 | Long rest
+ULTIMATE: Anchor Inventory | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. Map all accessible recorded anchors of 12 bonds over 1 minute; no extraction, severance, compulsory consent or hidden knowledge.
+POOL: Anchor Inventory | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Asterion Mantle
+ID: architect-asterion-mantle
+Authority: T14
+Native artifact tier T14; qualified T14 narrow ingress barrier; not general T14 durability. AC54 wearer while equipped (not stacked with coat); 180,000 integrity; flight 6,000 ft/round. Draws on protected field mana when carried and connected.
+ACTIVE: Aster Shield | Reaction, 1,600 mana
+Intercept one eligible spatial/force ingress within 1 mile; reduce actual damage by 20,000, T14+ relevant contest +58. Three automatic interceptions/round at 300 mana each.
+ACTIVE: Selective Domain | Bonus action, 1,800 mana
+Establish 60-ft selective field for 1 minute; deny eligible T13 or lower ingress, peer contest +58.
+ULTIMATE: Asterion Citadel | Action unless specified | As specified | 1 / Long rest
+Cost: 12000 stored mana. For 1 minute protect a 1-mile accessible region with 250,000 shell HP and six intercepts/round; peer contest +60.
+POOL: Asterion Citadel | 1 | Long rest
+ULTIMATE: Meteor Veil | Action unless specified | As specified | 1 / Long rest
+Cost: 18000 stored mana. Move wearer and 12 consenting adjacent allies along a verified local unsealed path up to 1,000 miles; maintain independent 20,000 HP shells for 1 round.
+POOL: Meteor Veil | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Möbius Array
+ID: architect-mobius-array
+Authority: T13
+Native artifact tier T13; qualified multiversal spatial-interface core. AC47 HP20,000; six independently mobile emitters. Draws on protected field mana when carried and connected.
+ACTIVE: Folded Arena | Action, 1,200 mana
+Define one 600-ft radius local space within 10 miles; eligible forced exits must contest +50 for 1 minute. Authorized passage remains. No new plane or hard gate bypass.
+ACTIVE: Vector Switch | Bonus action, 300 mana
+Swap locations of two accessible willing units within 1 mile through connected unsealed space.
+ULTIMATE: Looped Passage | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 minute maintain up to six authorized one-way local relocation links within 100 miles.
+POOL: Looped Passage | 1 | Long rest
+ULTIMATE: Arena Collapse | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Release all fields and safely translate up to 12 authorized units to verified connected free points within 10 miles.
+POOL: Arena Collapse | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Lacuna Spindle
+ID: architect-lacuna-spindle
+Authority: T13
+Native artifact tier T13; qualified multiversal material-interface core. AC48 HP22,000; held artifact. Draws on protected field mana when carried and connected.
+ACTIVE: Lacuna Edge | Attack action, 180 mana/strike
+Four +47 attacks at 300 ft, 48d12+48 force each; on damaging hit isolate one accessible material connection until next turn, T13+ contest.
+ACTIVE: Section Field | Action, 1,000 mana
+Disassemble one eligible 300-ft-radius nonliving section within 1 mile into indexed components; peer contest, no distributed identity destruction.
+ULTIMATE: Open Seam | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 minute six strikes/action; each hit gains 25d12 force and +6 exposed-component contest.
+POOL: Open Seam | 1 | Long rest
+ULTIMATE: Material Excision | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Resolve up to 12 accessible separate component isolations within 1 mile, one contest per component.
+POOL: Material Excision | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Ouroboros Battery
+ID: architect-ouroboros-battery
+Authority: T13
+Native artifact tier T13; qualified protected multiversal reservoir housing. AC48 HP30,000; 2 million mana stored capacity. Draws on protected field mana when carried and connected.
+ACTIVE: Selective Capture | Reaction, 300 mana
+On actual eligible incoming mana-shaped effect, divert up to 1,000 of its measurable released mana after successful +50 domain contest; no PP or spark drain, no extra mana generation.
+ACTIVE: Power Share | Action, 100 mana
+Transfer up to 100,000 actual stored mana to a compatible connected device within 1 mile.
+ULTIMATE: Closed Circuit | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 minute distribute up to 1 million stored mana among 24 connected devices while shielding channels.
+POOL: Closed Circuit | 1 | Long rest
+ULTIMATE: Reservoir Sanctuary | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. For 24 hours protect own stored mana against eligible T12 or lower unauthorized draw, T13+ contest +54.
+POOL: Reservoir Sanctuary | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Horizon Steps
+ID: architect-horizon-steps
+Authority: T13
+Native artifact tier T13; qualified multiversal route-interface core. AC46 HP15,000; paired boots, no stacking movement with another mode. Draws on protected field mana when carried and connected.
+ACTIVE: Step Between | Bonus action, 300 mana
+Translate wearer to one verified free connected local point within 10 miles; hard boundaries remain.
+ACTIVE: Inertial Flight | Passive, 120 mana/round
+Flight 12,000 ft/round; maintain environmental shell in vacuum; ordinary occupied movement still resolves.
+ULTIMATE: Horizon March | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 minute relocate up to 100 miles once per turn as the wearer's movement along verified open local routes.
+POOL: Horizon March | 1 | Long rest
+ULTIMATE: Return Footprint | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Reaction return wearer and one adjacent consenting ally to a recorded accessible free point within 1,000 miles; no rewind.
+POOL: Return Footprint | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Sable Atlas
+ID: architect-sable-atlas
+Authority: T13
+Native artifact tier T13; qualified multiversal cartographic interface. AC47 HP18,000; registered-network access. Draws on protected field mana when carried and connected.
+ACTIVE: Living Map | Action, 300 mana
+Display current observed geometry across 1,000 miles or up to 100 registered endpoints; identify actual authorized routes and unreachable segments.
+ACTIVE: Survey Mark | Bonus action, 180 mana
+Mark up to six observed targets; linked sensors receive +5 eligible tracking contest for 1 minute.
+ULTIMATE: World Ledger | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 hour map all functioning observed routes across one connected world; no hidden-area omniscience.
+POOL: World Ledger | 1 | Long rest
+ULTIMATE: Atlas Relay | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Synchronize up to 1 million actually verified map observations from connected worlds in 10 minutes.
+POOL: Atlas Relay | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Glass Orchard
+ID: architect-glass-orchard
+Authority: T13
+Native artifact tier T13; qualified multiversal living-template interface. AC48 HP25,000; 120 actual seed cultures. Draws on protected field mana when carried and connected.
+ACTIVE: Biome Module | Action, 800 mana + seed culture
+Deploy one 300-ft controlled compatible biological habitat for 24 hours; actual substrates and nutrients required.
+ACTIVE: Recovery Garden | Action, 400 mana + stock
+Restore 2,000 HP each to six eligible living patients in an existing cultivated region, no soul retrieval.
+ULTIMATE: Orchard Bloom | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 24 hours expand compatible controlled habitat to 10 miles with actual materials and life support.
+POOL: Orchard Bloom | 1 | Long rest
+ULTIMATE: Living Archive | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Preserve up to 1,000 existing viable cultures against eligible T12 or lower biological corruption for 24 hours.
+POOL: Living Archive | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Heliograph
+ID: architect-heliograph
+Authority: T13
+Native artifact tier T13; qualified multiversal observation channel. AC47 HP20,000; 12 deployed relay surfaces. Draws on protected field mana when carried and connected.
+ACTIVE: Remote Witness | Action, 300 mana
+Observe an actual exposed region through one registered reachable surface; 100-mile sensing radius at endpoint, T13+ concealment contest +50.
+ACTIVE: Signal Relay | Bonus action, 180 mana
+Coordinate twelve linked units, +5 on next actual sensor/targeting contest.
+ULTIMATE: Constellation Eye | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 hour observe 100 functioning registered surfaces in parallel, no opaque or sealed-region bypass.
+POOL: Constellation Eye | 1 | Long rest
+ULTIMATE: Blind Sector | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. For 1 minute shield selected relay endpoints against eligible T12 or lower unauthorized observation.
+POOL: Blind Sector | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Gossamer Foundry
+ID: architect-gossamer-foundry
+Authority: T13
+Native artifact tier T13; qualified multiversal manufacturing-interface core. AC48 HP32,000; 100,000 tonnes accessible indexed stock. Draws on protected field mana when carried and connected.
+ACTIVE: Matter Weave | Action, 800 mana + stock
+Assemble 1,000 tonnes of verified compatible structural modules within 300 ft; mass and stock conserved.
+ACTIVE: Pattern Repair | Action, 400 mana + stock
+Restore 20,000 compatible HP within 1 mile or replace one damaged qualified component with actual spare.
+ULTIMATE: Foundry Rain | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 minute distribute up to 100,000 tonnes of verified prefabricated modules across reachable sites.
+POOL: Foundry Rain | 1 | Long rest
+ULTIMATE: Distributed Service | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. For 1 minute restore 100,000 compatible HP/round across 24 reachable devices from actual repair stock.
+POOL: Distributed Service | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Eidolon Lattice
+ID: architect-eidolon-lattice
+Authority: T13
+Native artifact tier T13; qualified multiversal machine-state integrity core. AC49 HP28,000; 100,000 authenticated machine profiles. Draws on protected field mana when carried and connected.
+ACTIVE: Control Anchor | Action, 500 mana
+Protect 12 reachable consenting/owned device controllers against eligible T12 or lower unauthorized control, T13+ contest +52.
+ACTIVE: State Patch | Action, 400 mana
+Restore one actually verified compatible machine control configuration; no HP, energy or original mind recovery.
+ULTIMATE: Distributed Identity | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 24 hours protect 1,000 registered device control records and channels against eligible tampering.
+POOL: Distributed Identity | 1 | Long rest
+ULTIMATE: Fleet Reconciliation | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Reconcile 10,000 reachable machine control states with valid actual backups in 1 minute, without physical duplication.
+POOL: Fleet Reconciliation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Lantern of the Deep Interval
+ID: architect-lantern-of-the-deep-interval
+Authority: T13
+Native artifact tier T13; qualified multiversal measurement reference. AC46 HP18,000; 1-mile reach. Draws on protected field mana when carried and connected.
+ACTIVE: Local Clock Lock | Action, 500 mana
+Preserve one 300-ft reference region against eligible T12 or lower measurement distortion for 1 minute; T13+ contest +50; no extra actions.
+ACTIVE: Duration Audit | Bonus action, 200 mana
+Identify actual elapsed time of one exposed event or ongoing field from valid measurements.
+ULTIMATE: Measured Hour | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 hour maintain 12 independent registered time references across connected worlds.
+POOL: Measured Hour | 1 | Long rest
+ULTIMATE: Reference Release | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. End up to 12 eligible local imposed clock distortions affecting actual measurement instruments, separate contests.
+POOL: Reference Release | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Vitreous Bastion
+ID: architect-vitreous-bastion
+Authority: T13
+Native artifact tier T13; qualified multiversal shielding interface. AC49 HP35,000; deployed 300-ft shell. Draws on protected field mana when carried and connected.
+ACTIVE: Barrier Stitch | Action, 900 mana
+Create a 100,000 HP selective shell within 1 mile for 1 minute; eligible T12 or lower boundary intrusion fails, peer contest +52.
+ACTIVE: Emergency Screen | Reaction, 500 mana
+Reduce incoming eligible damage by up to 12,000 to one accessible ally within 1 mile.
+ULTIMATE: Glass Citadel | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 minute maintain a 1-mile 300,000 HP selective shell with actual emitters.
+POOL: Glass Citadel | 1 | Long rest
+ULTIMATE: Refracted Passage | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. For 1 minute create 12 separately authorized safe paths through the existing shell; no extra topology.
+POOL: Refracted Passage | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Threadbare World
+ID: architect-threadbare-world
+Authority: T13
+Native artifact tier T13; qualified multiversal local material-interface core. AC48 HP26,000; 1-mile field reach. Draws on protected field mana when carried and connected.
+ACTIVE: Surface Rewrite | Action, 1,000 mana + actual stock
+Reconfigure up to 100,000 m³ eligible nonliving surface material into known geometry within 1 mile; no life or new element creation.
+ACTIVE: Terrain Brace | Reaction, 300 mana
+Stabilize one accessible failing nonliving support, up to 1 million tonnes for 1 round.
+ULTIMATE: Rebuild District | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. Over 1 minute reconfigure up to 1 million m³ of compatible actual material into verified infrastructure.
+POOL: Rebuild District | 1 | Long rest
+ULTIMATE: Open Ground | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Create up to twelve accessible 300-ft passages through eligible nonliving material, separate protected-component contests.
+POOL: Open Ground | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Moonlit Reservoir
+ID: architect-moonlit-reservoir
+Authority: T13
+Native artifact tier T13; qualified multiversal containment interface. AC48 HP40,000; 5 million mana capacity. Draws on protected field mana when carried and connected.
+ACTIVE: Mana Sanctuary | Action, 800 mana
+Protect up to twelve connected rated reservoirs against eligible T12 or lower unauthorized extraction for 1 minute, peer contest +52.
+ACTIVE: Controlled Bleed | Action, 100 mana
+Transfer 100,000 actual mana through a rated connection; no living creature drain.
+ULTIMATE: Silent Ocean | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 24 hours protect all connected registered tank interfaces from eligible unauthorized draw.
+POOL: Silent Ocean | 1 | Long rest
+ULTIMATE: Shared Reserve | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Distribute up to 5 million actual stored mana among 100 rated connected devices, capacity respected.
+POOL: Shared Reserve | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Radiant Orrery
+ID: architect-radiant-orrery
+Authority: T13
+Native artifact tier T13; qualified multiversal astronomical-reference core. AC47 HP22,000; registered distributed sensors. Draws on protected field mana when carried and connected.
+ACTIVE: Orbital Model | Action, 400 mana
+Model 1 million observed objects from actual ephemerides; +15 nonstacking analysis, no predicted unknown decisions.
+ACTIVE: Trajectory Correction | Action, 600 mana
+Apply a characterized local field to one accessible unattended load up to 100,000 tonnes, alter actual orbit through rated interface.
+ULTIMATE: Celestial Reference | Action unless specified | As specified | 1 / Long rest
+Cost: 6000 stored mana. For 1 hour synchronize 100,000 connected orbital references across reachable nodes.
+POOL: Celestial Reference | 1 | Long rest
+ULTIMATE: Safe Conjunction | Action unless specified | As specified | 1 / Long rest
+Cost: 10000 stored mana. Resolve up to 100 eligible actual orbital trajectory corrections within operating field, paying actual movement energy.
+POOL: Safe Conjunction | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Abyssal Lens
+ID: architect-abyssal-lens
+Authority: T12
+Native artifact tier T12; universal-class accessible pressure and material interface. AC43 HP18,000; 100-mile observed reach. Draws on protected field mana when carried and connected.
+ACTIVE: Depth Gate | Action, 300 mana
+Project a 300-ft pressure-safe local field; support 10,000 tonnes of compatible loads and suppress eligible T11 or lower pressure intrusion.
+ACTIVE: Abyss Scan | Bonus action, 120 mana
+Map accessible pressure and material anomalies in a 100-mile observed region.
+ULTIMATE: Deep Refuge | Action unless specified | As specified | 1 / Long rest
+Cost: 3000 stored mana. For 1 hour maintain a 10-mile compatible pressure-safe service field with actual energy and life support.
+POOL: Deep Refuge | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Spectral Crucible
+ID: architect-spectral-crucible
+Authority: T12
+Native artifact tier T12; universal-class phase-control interface. AC44 HP30,000; 1,000-tonne rated chamber. Draws on protected field mana when carried and connected.
+ACTIVE: Phase Sort | Action, 500 mana + stock
+Separate or reconfigure 1,000 tonnes of characterized actual nonliving material; eligible T12 defenses contest.
+ACTIVE: Phase Lock | Reaction, 200 mana
+Protect one accessible compatible material sample against eligible T11 or lower phase alteration.
+ULTIMATE: Refining Hour | Action unless specified | As specified | 1 / Long rest
+Cost: 3000 stored mana. For 1 hour process 100,000 tonnes of actual characterized material through installed rated chamber.
+POOL: Refining Hour | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: A-90 Atlas Colossus
+ID: architect-a-90-atlas-colossus
+Authority: T14
+48 actually commissioned units; per-unit AC 64, hull HP 1,800,000, replaceable independent barrier HP 1,170,000; ground 7,200 ft/round, flight/propulsion 24,000 ft/round. Protected mana capacity 12,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 local geometric load-anchor. Shield repair up to 117,000 HP/round for 2,400 mana, no free hull repair.
+ACTIVE: Atlas Fists | Unit attack action | 2,400 mana per strike
+Six +58 attacks within 1 mile, max(120d12+100,12% target maximum HP) force each; eligible exposed geometry contests.
+ACTIVE: World Brace | Unit action unless specified | 9,600 mana per activation or sustained round, plus any listed stock
+Support one eligible 100-mile structure/interface against specifically applicable T13 or lower displacement for one minute; peer contest +60.
+ULTIMATE: Mountain Stance | Action unless specified | As specified | 1 / Long rest
+Cost: 360,000 stored mana. For 1 minute shield twelve allies within 10 miles, distribute 500,000 actual barrier HP/round among incoming hits.
+POOL: Mountain Stance | 1 | Long rest
+ULTIMATE: Anchor Assembly | Action unless specified | As specified | 1 / Long rest
+Cost: 600,000 stored mana. Stabilize twelve reachable characterized large structures using actual anchors; no host-universe rewrite.
+POOL: Anchor Assembly | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: I-99 Icarus Frame
+ID: architect-i-99-icarus-frame
+Authority: T14
+96 actually commissioned units; per-unit AC 61, hull HP 950,000, replaceable independent barrier HP 617,500; ground 9,000 ft/round, flight/propulsion 60,000 ft/round. Protected mana capacity 9,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 trajectory-preservation core. Shield repair up to 61,750 HP/round for 2,400 mana, no free hull repair.
+ACTIVE: Arc Flight Blades | Unit attack action | 2,400 mana per strike
+Eight +57 strikes within 10 miles, max(95d12+90,10% max HP) force each against exposed spatial defenses.
+ACTIVE: Inertial Crossing | Unit action unless specified | 9,600 mana per activation or sustained round, plus any listed stock
+Move up to 10,000 miles along verified connected local space as unit action, hard gates remain.
+ULTIMATE: Icarus Vector | Action unless specified | As specified | 1 / Long rest
+Cost: 270,000 stored mana. For 1 minute move up to 100,000 miles per turn along verified unsealed routes; six protected allied units may follow.
+POOL: Icarus Vector | 1 | Long rest
+ULTIMATE: Return Arc | Action unless specified | As specified | 1 / Long rest
+Cost: 450,000 stored mana. Reaction protect up to 12 nearby allies from one eligible forced displacement, T14+ contest +60.
+POOL: Return Arc | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: M-77 Mnemosyne Warden
+ID: architect-m-77-mnemosyne-warden
+Authority: T14
+120 actually commissioned units; per-unit AC 60, hull HP 800,000, replaceable independent barrier HP 520,000; ground 6,000 ft/round, flight/propulsion 18,000 ft/round. Protected mana capacity 8,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 machine-record integrity core. Shield repair up to 52,000 HP/round for 2,400 mana, no free hull repair.
+ACTIVE: Witness Bolts | Unit attack action | 2,400 mana per strike
+Six +56 attacks within 100 miles, 105d12+90 force each; actual local targeting required.
+ACTIVE: Control Witness | Unit action unless specified | 9,600 mana per activation or sustained round, plus any listed stock
+Protect 100 reachable owned or consenting controllers against eligible unauthorized alteration for 1 minute; T14+ contest +58.
+ULTIMATE: Black Record | Action unless specified | As specified | 1 / Long rest
+Cost: 240,000 stored mana. For 24 hours preserve 10,000 authenticated controller records against eligible T13 or lower interference.
+POOL: Black Record | 1 | Long rest
+ULTIMATE: Controller Reconciliation | Action unless specified | As specified | 1 / Long rest
+Cost: 400,000 stored mana. Restore up to 100 actually verified control states from backups, no mind or physical resource restoration.
+POOL: Controller Reconciliation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: Q-88 Quietus Interceptor
+ID: architect-q-88-quietus-interceptor
+Authority: T14
+64 actually commissioned units; per-unit AC 62, hull HP 1,100,000, replaceable independent barrier HP 715,000; ground 6,000 ft/round, flight/propulsion 48,000 ft/round. Protected mana capacity 10,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 selective resonance containment core. Shield repair up to 71,500 HP/round for 2,400 mana, no free hull repair.
+ACTIVE: Quietus Pulses | Unit attack action | 2,400 mana per strike
+Six +58 fictional force strikes within 100 miles, max(110d12+95,10% max HP) each against characterized interface.
+ACTIVE: Resonance Cage | Unit action unless specified | 9,600 mana per activation or sustained round, plus any listed stock
+Within 1 mile suppress one observed eligible mana-shaped mechanism for 1 round, T14+ contest +59.
+ULTIMATE: Silence Screen | Action unless specified | As specified | 1 / Long rest
+Cost: 300,000 stored mana. For 1 minute sustain suppression of one characterized mechanism across 10 miles, eligible T13 and lower denied.
+POOL: Silence Screen | 1 | Long rest
+ULTIMATE: Containment Transfer | Action unless specified | As specified | 1 / Long rest
+Cost: 500,000 stored mana. Move up to twelve actually contained eligible effects into registered compatible cells; no spark capture.
+POOL: Containment Transfer | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: C-80 Chrysalis Frame
+ID: architect-c-80-chrysalis-frame
+Authority: T14
+80 actually commissioned units; per-unit AC 61, hull HP 1,000,000, replaceable independent barrier HP 650,000; ground 7,200 ft/round, flight/propulsion 24,000 ft/round. Protected mana capacity 9,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 living-pattern stability core. Shield repair up to 65,000 HP/round for 2,400 mana, no free hull repair.
+ACTIVE: Chrysalis Guard | Unit attack action | 2,400 mana per strike
+Six +56 force strikes within 10 miles, 95d12+90 each; protective role.
+ACTIVE: Tissue Reconstruction | Unit action unless specified | 9,600 mana per activation or sustained round, plus any listed stock
+Restore 10,000 HP and one eligible physical injury each to six accessible living patients within 1 mile using stock; no original soul creation.
+ULTIMATE: Living Fortress | Action unless specified | As specified | 1 / Long rest
+Cost: 270,000 stored mana. For 1 minute protect 100 living patients, restore up to 5,000 HP each/round with actual stock.
+POOL: Living Fortress | 1 | Long rest
+ULTIMATE: Phenotype Ward | Action unless specified | As specified | 1 / Long rest
+Cost: 450,000 stored mana. For 1 hour protect 12 registered accessible patients against eligible T13 or lower forced phenotype alteration.
+POOL: Phenotype Ward | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: P-40 Palisade Sentinel
+ID: architect-p-40-palisade-sentinel
+Authority: T13
+1,600 actually commissioned units; per-unit AC 56, hull HP 420,000, replaceable independent barrier HP 273,000; ground 3,600 ft/round, flight/propulsion 12,000 ft/round. Protected mana capacity 4,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 spatial exclusion core. Shield repair up to 27,300 HP/round for 900 mana, no free hull repair.
+ACTIVE: Palisade Lances | Unit attack action | 900 mana per strike
+Six +52 attacks within 100 miles, max(75d12+65,8% max HP) force each.
+ACTIVE: Guard Line | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Reaction protect an ally within 1 mile, absorb 30,000 damage in barrier; three reactions limited to dedicated guard intercepts/round.
+ULTIMATE: Palisade Ring | Action unless specified | As specified | 1 / Long rest
+Cost: 120,000 stored mana. For 1 minute protect 100 accessible allied units with 150,000 shared barrier HP/round.
+POOL: Palisade Ring | 1 | Long rest
+ULTIMATE: Line Advance | Action unless specified | As specified | 1 / Long rest
+Cost: 200,000 stored mana. Move and deploy 12 linked units within 100 miles through verified local route.
+POOL: Line Advance | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: V-50 Vesper Surveyor
+ID: architect-v-50-vesper-surveyor
+Authority: T13
+2,400 actually commissioned units; per-unit AC 54, hull HP 260,000, replaceable independent barrier HP 169,000; ground 4,800 ft/round, flight/propulsion 24,000 ft/round. Protected mana capacity 3,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 observation channel. Shield repair up to 16,900 HP/round for 900 mana, no free hull repair.
+ACTIVE: Survey Arc | Unit attack action | 900 mana per strike
+Five +50 force strikes within 100 miles, 70d12+60 each.
+ACTIVE: Exposed Fault | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Identify one exposed mechanism within 100 miles; linked allies gain +6 eligible contest for 1 round.
+ULTIMATE: Vesper Mesh | Action unless specified | As specified | 1 / Long rest
+Cost: 90,000 stored mana. For 1 hour integrate 1,000 deployed nodes across reachable space, +8 eligible sensor contests.
+POOL: Vesper Mesh | 1 | Long rest
+ULTIMATE: Fault Assembly | Action unless specified | As specified | 1 / Long rest
+Cost: 150,000 stored mana. Reveal one actually observed actionable dependency each for up to 12 accessible mechanisms.
+POOL: Fault Assembly | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: D-48 Dolmen Siege Frame
+ID: architect-d-48-dolmen-siege-frame
+Authority: T13
+640 actually commissioned units; per-unit AC 57, hull HP 600,000, replaceable independent barrier HP 390,000; ground 3,600 ft/round, flight/propulsion 9,600 ft/round. Protected mana capacity 6,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 exposed material interface. Shield repair up to 39,000 HP/round for 900 mana, no free hull repair.
+ACTIVE: Dolmen Driver | Unit attack action | 900 mana per strike
+Six +53 strikes within 100 miles, max(85d12+70,10% max HP) force each; actual component targeting.
+ACTIVE: Barrier Section | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Separate one exposed eligible nonliving section within 1 mile; T13+ contest +53; no distributed destruction.
+ULTIMATE: Dolmen Array | Action unless specified | As specified | 1 / Long rest
+Cost: 180,000 stored mana. For 1 minute eight strikes/action, each adds 40d12 force against actual exposed structures.
+POOL: Dolmen Array | 1 | Long rest
+ULTIMATE: Structural Hold | Action unless specified | As specified | 1 / Long rest
+Cost: 300,000 stored mana. Stabilize up to 12 eligible 1-mile structures against applicable lower-tier alteration.
+POOL: Structural Hold | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: R-52 Ravel Repair Titan
+ID: architect-r-52-ravel-repair-titan
+Authority: T13
+960 actually commissioned units; per-unit AC 55, hull HP 480,000, replaceable independent barrier HP 312,000; ground 4,800 ft/round, flight/propulsion 12,000 ft/round. Protected mana capacity 5,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 characterized repair interface. Shield repair up to 31,200 HP/round for 900 mana, no free hull repair.
+ACTIVE: Ravel Screen | Unit attack action | 900 mana per strike
+Five +51 force strikes within 100 miles, 65d12+65 each.
+ACTIVE: Mass Reconstruction | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Repair 50,000 compatible HP/round within 1 mile, actual stock and 3,000 mana/activation.
+ULTIMATE: Ravel Workshop | Action unless specified | As specified | 1 / Long rest
+Cost: 150,000 stored mana. For 1 minute repair 250,000 compatible HP/round across 24 connected units, actual feedstock.
+POOL: Ravel Workshop | 1 | Long rest
+ULTIMATE: Spare Body | Action unless specified | As specified | 1 / Long rest
+Cost: 250,000 stored mana. Deploy one actual prefabricated replacement chassis for a registered machine, no free resource refill or mind recreation.
+POOL: Spare Body | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: N-62 Nacre Hunter
+ID: architect-n-62-nacre-hunter
+Authority: T13
+2,400 actually commissioned units; per-unit AC 54, hull HP 280,000, replaceable independent barrier HP 182,000; ground 6,000 ft/round, flight/propulsion 18,000 ft/round. Protected mana capacity 3,500,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 tracked-target interface. Shield repair up to 18,200 HP/round for 900 mana, no free hull repair.
+ACTIVE: Nacre Needles | Unit attack action | 900 mana per strike
+Eight +51 force strikes within 100 miles, 50d12+55 each.
+ACTIVE: Tracking Matrix | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Track 100 actual observed targets; mark up to twelve for +5 eligible allied contests.
+ULTIMATE: Hunter Constellation | Action unless specified | As specified | 1 / Long rest
+Cost: 105,000 stored mana. For 1 minute synchronize twelve reachable units; each receives +5 on its next actual hit per round.
+POOL: Hunter Constellation | 1 | Long rest
+ULTIMATE: Blind Pursuit | Action unless specified | As specified | 1 / Long rest
+Cost: 175,000 stored mana. For 1 minute maintain observation of up to 12 eligible tracked targets through characterized concealment, peer contest.
+POOL: Blind Pursuit | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: S-66 Spindle Courier
+ID: architect-s-66-spindle-courier
+Authority: T13
+1,800 actually commissioned units; per-unit AC 54, hull HP 300,000, replaceable independent barrier HP 195,000; ground 4,800 ft/round, flight/propulsion 36,000 ft/round. Protected mana capacity 4,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 authorized transit core. Shield repair up to 19,500 HP/round for 900 mana, no free hull repair.
+ACTIVE: Spindle Pulses | Unit attack action | 900 mana per strike
+Five +51 force strikes within 100 miles, 65d12+60 each.
+ACTIVE: Cargo Route | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Move up to 10,000 tonnes of actual cargo through a functioning registered authorized threshold.
+ULTIMATE: Spindle Return | Action unless specified | As specified | 1 / Long rest
+Cost: 120,000 stored mana. For 1 minute protect one authorized route against applicable T12 interference.
+POOL: Spindle Return | 1 | Long rest
+ULTIMATE: Emergency Relay | Action unless specified | As specified | 1 / Long rest
+Cost: 200,000 stored mana. Transfer 12 actual compatible pallets to verified reachable depots, rated limits.
+POOL: Emergency Relay | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: O-74 Orchid Guardian
+ID: architect-o-74-orchid-guardian
+Authority: T13
+1,200 actually commissioned units; per-unit AC 54, hull HP 360,000, replaceable independent barrier HP 234,000; ground 4,800 ft/round, flight/propulsion 16,000 ft/round. Protected mana capacity 4,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 living restoration interface. Shield repair up to 23,400 HP/round for 900 mana, no free hull repair.
+ACTIVE: Orchid Ward | Unit attack action | 900 mana per strike
+Five +50 force attacks within 50 miles, 65d12+60 each.
+ACTIVE: Triage Network | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Restore 5,000 HP each to twelve eligible living patients within 1 mile with actual kits.
+ULTIMATE: Orchid Refuge | Action unless specified | As specified | 1 / Long rest
+Cost: 120,000 stored mana. For 1 minute protect 100 living patients within 1 mile, heal 2,000 HP each/round using stock.
+POOL: Orchid Refuge | 1 | Long rest
+ULTIMATE: Critical Rebuild | Action unless specified | As specified | 1 / Long rest
+Cost: 200,000 stored mana. Restore six eligible living patients to full surviving HP and repair recorded anatomy; no soul retrieval.
+POOL: Critical Rebuild | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: K-44 Keystone Engineer
+ID: architect-k-44-keystone-engineer
+Authority: T13
+1,000 actually commissioned units; per-unit AC 55, hull HP 500,000, replaceable independent barrier HP 325,000; ground 3,600 ft/round, flight/propulsion 12,000 ft/round. Protected mana capacity 5,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 construction-interface core. Shield repair up to 32,500 HP/round for 900 mana, no free hull repair.
+ACTIVE: Keystone Field | Unit attack action | 900 mana per strike
+Five +51 force attacks within 100 miles, 72d12+65 each.
+ACTIVE: Modular Deployment | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Assemble up to 10,000 tonnes of verified prefabricated modules within 1 mile from stock.
+ULTIMATE: Keystone Array | Action unless specified | As specified | 1 / Long rest
+Cost: 150,000 stored mana. For 1 minute assemble 100,000 tonnes/round of actually stocked modules.
+POOL: Keystone Array | 1 | Long rest
+ULTIMATE: Foundation Lock | Action unless specified | As specified | 1 / Long rest
+Cost: 250,000 stored mana. Protect 100 characterized installed anchors from eligible T12 or lower disturbance for 1 hour.
+POOL: Foundation Lock | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: F-58 Fathom Explorer
+ID: architect-f-58-fathom-explorer
+Authority: T13
+1,600 actually commissioned units; per-unit AC 54, hull HP 320,000, replaceable independent barrier HP 208,000; ground 3,600 ft/round, flight/propulsion 18,000 ft/round. Protected mana capacity 3,500,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 pressure-boundary interface. Shield repair up to 20,800 HP/round for 900 mana, no free hull repair.
+ACTIVE: Fathom Pulses | Unit attack action | 900 mana per strike
+Five +51 force attacks within 100 miles, 68d12+60 each.
+ACTIVE: Pressure Domain | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Maintain 1-mile compatible pressure refuge for 1 minute, T13+ contest on eligible boundary intrusion.
+ULTIMATE: Deep Horizon | Action unless specified | As specified | 1 / Long rest
+Cost: 105,000 stored mana. For 1 hour survey a 10,000-mile observed pressure environment using actual sensors.
+POOL: Deep Horizon | 1 | Long rest
+ULTIMATE: Fathom Refuge | Action unless specified | As specified | 1 / Long rest
+Cost: 175,000 stored mana. For 1 hour support up to 100,000 occupants in installed pressure habitat, actual life support.
+POOL: Fathom Refuge | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: L-68 Lattice Dispatcher
+ID: architect-l-68-lattice-dispatcher
+Authority: T13
+1,200 actually commissioned units; per-unit AC 55, hull HP 400,000, replaceable independent barrier HP 260,000; ground 4,800 ft/round, flight/propulsion 24,000 ft/round. Protected mana capacity 4,500,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 link-stability core. Shield repair up to 26,000 HP/round for 900 mana, no free hull repair.
+ACTIVE: Dispatch Lance | Unit attack action | 900 mana per strike
+Five +52 force attacks within 100 miles, 75d12+65 each.
+ACTIVE: Network Hand-off | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Switch 100 reachable registered machine links to qualified active alternates; no unauthorized control.
+ULTIMATE: Dispatch Mesh | Action unless specified | As specified | 1 / Long rest
+Cost: 135,000 stored mana. For 1 hour protect 10,000 actual reachable machine links against eligible interference.
+POOL: Dispatch Mesh | 1 | Long rest
+ULTIMATE: Supply Bridge | Action unless specified | As specified | 1 / Long rest
+Cost: 225,000 stored mana. Deliver up to 100,000 tonnes of actual indexed cargo through a rated open authorized route.
+POOL: Supply Bridge | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: H-71 Helix Bioframe
+ID: architect-h-71-helix-bioframe
+Authority: T13
+800 actually commissioned units; per-unit AC 54, hull HP 360,000, replaceable independent barrier HP 234,000; ground 4,800 ft/round, flight/propulsion 14,400 ft/round. Protected mana capacity 4,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 biological template interface. Shield repair up to 23,400 HP/round for 900 mana, no free hull repair.
+ACTIVE: Helix Guard | Unit attack action | 900 mana per strike
+Five +50 force strikes within 50 miles, 66d12+60 each.
+ACTIVE: Biological Recovery | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
+Repair one eligible living organism's major injury within 300 ft and restore 10,000 HP using compatible stock.
+ULTIMATE: Helix Ward | Action unless specified | As specified | 1 / Long rest
+Cost: 120,000 stored mana. For 1 minute protect up to 24 accessible living patients against eligible T12 or lower pattern corruption.
+POOL: Helix Ward | 1 | Long rest
+ULTIMATE: Tissue Assembly | Action unless specified | As specified | 1 / Long rest
+Cost: 200,000 stored mana. Repair 100 eligible recorded physical injuries over 1 minute with actual tissue stock.
+POOL: Tissue Assembly | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: B-32 Boreal Scout
+ID: architect-b-32-boreal-scout
+Authority: T12
+10,000 actually commissioned units; per-unit AC 48, hull HP 150,000, replaceable independent barrier HP 97,500; ground 3,600 ft/round, flight/propulsion 12,000 ft/round. Protected mana capacity 1,500,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized sensor interface. Shield repair up to 9,750 HP/round for 500 mana, no free hull repair.
+ACTIVE: Boreal Lance | Unit attack action | 500 mana per strike
+Four +46 force attacks within 100 miles, 50d12+45 each.
+ACTIVE: Survey Map | Unit action unless specified | 2,000 mana per activation or sustained round, plus any listed stock
+Map 100 miles of actual exposed environment, +6 applicable observation contests.
+ULTIMATE: Boreal Grid | Action unless specified | As specified | 1 / Long rest
+Cost: 45,000 stored mana. For 1 hour coordinate up to 100 deployed sensor units on observed region.
+POOL: Boreal Grid | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: T-29 Torrent Frame
+ID: architect-t-29-torrent-frame
+Authority: T12
+8,000 actually commissioned units; per-unit AC 49, hull HP 200,000, replaceable independent barrier HP 130,000; ground 4,800 ft/round, flight/propulsion 12,000 ft/round. Protected mana capacity 2,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized fluid interface. Shield repair up to 13,000 HP/round for 500 mana, no free hull repair.
+ACTIVE: Torrent Pulses | Unit attack action | 500 mana per strike
+Five +46 force attacks within 100 miles, 52d12+50 each.
+ACTIVE: Fluid Refuge | Unit action unless specified | 2,000 mana per activation or sustained round, plus any listed stock
+Maintain 600-ft compatible local pressure/flow barrier for 1 minute using own power.
+ULTIMATE: Torrent Wall | Action unless specified | As specified | 1 / Long rest
+Cost: 60,000 stored mana. For 1 minute protect up to 12 allied units from eligible fluid/pressure ingress.
+POOL: Torrent Wall | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: G-36 Granite Hauler
+ID: architect-g-36-granite-hauler
+Authority: T12
+6,000 actually commissioned units; per-unit AC 50, hull HP 240,000, replaceable independent barrier HP 156,000; ground 3,600 ft/round, flight/propulsion 9,600 ft/round. Protected mana capacity 2,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized load interface. Shield repair up to 15,600 HP/round for 500 mana, no free hull repair.
+ACTIVE: Granite Guard | Unit attack action | 500 mana per strike
+Four +46 force strikes within 50 miles, 56d12+50 each.
+ACTIVE: Load Field | Unit action unless specified | 2,000 mana per activation or sustained round, plus any listed stock
+Carry and position up to 1 million tonnes rated accessible stock, actual stability required.
+ULTIMATE: Granite Brace | Action unless specified | As specified | 1 / Long rest
+Cost: 60,000 stored mana. For 1 minute stabilize 10 million tonnes in connected rated workspace.
+POOL: Granite Brace | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Mechs
+ENTRY: W-38 Wisp Drone Flight
+ID: architect-w-38-wisp-drone-flight
+Authority: T12
+20,000 actually commissioned units; per-unit AC 44, hull HP 30,000, replaceable independent barrier HP 19,500; ground 0 ft/round, flight/propulsion 36,000 ft/round. Protected mana capacity 600,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized sensor/force interface. Shield repair up to 1,950 HP/round for 500 mana, no free hull repair.
+ACTIVE: Wisp Volley | Unit attack action | 500 mana per strike
+Six drones per flight, each two +44 force strikes within 20 miles, 28d12+35 each; one controller action.
+ACTIVE: Sensor Scatter | Unit action unless specified | 2,000 mana per activation or sustained round, plus any listed stock
+Maintain six independent optical viewpoints and mark twelve observed targets.
+ULTIMATE: Wisp Constellation | Action unless specified | As specified | 1 / Long rest
+Cost: 18,000 stored mana. For 1 minute surviving drones each make one additional strike per flight action; actual losses reduce attacks.
+POOL: Wisp Constellation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Axiomatic Dreadnought
+ID: architect-axiomatic-dreadnought
+Authority: T14
+12 actually commissioned ships; per-unit AC 68, hull HP 120,000,000, replaceable independent barrier HP 78,000,000; ground 0 ft/round, flight/propulsion 600,000 ft/round. Protected mana capacity 10,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 narrow spatial-stress core. Shield repair up to 7,800,000 HP/round for 24,000 mana, no free hull repair.
+ACTIVE: Axiom Battery | Unit attack action | 24,000 mana per strike
+Twelve +62 fictional force strikes within 100,000 miles, max(200d12+150,12% target max HP) each against exposed geometry.
+ACTIVE: Geometry Screen | Unit action unless specified | 96,000 mana per activation or sustained round, plus any listed stock
+Project 10-million HP selective shield within 1,000 miles for 1 minute, peer contest +63.
+ULTIMATE: Axiom Citadel | Action unless specified | As specified | 1 / Long rest
+Cost: 300,000,000 stored mana. For 1 minute protect one actual 1,000-mile fleet sector with 50 million HP shell, T14+ relevant contest.
+POOL: Axiom Citadel | 1 | Long rest
+ULTIMATE: Metric Passage | Action unless specified | As specified | 1 / Long rest
+Cost: 500,000,000 stored mana. Traverse a verified connected unsealed local route up to 1 million miles in one unit action, no independent interworld bypass.
+POOL: Metric Passage | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Quiet Meridian
+ID: architect-quiet-meridian
+Authority: T14
+18 actually commissioned ships; per-unit AC 65, hull HP 80,000,000, replaceable independent barrier HP 52,000,000; ground 0 ft/round, flight/propulsion 480,000 ft/round. Protected mana capacity 8,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 authorized-route stability core. Shield repair up to 5,200,000 HP/round for 24,000 mana, no free hull repair.
+ACTIVE: Meridian Lances | Unit attack action | 24,000 mana per strike
+Ten +60 fictional force strikes within 100,000 miles, max(160d12+130,10% max HP) each.
+ACTIVE: Gate Sanctuary | Unit action unless specified | 96,000 mana per activation or sustained round, plus any listed stock
+Stabilize one existing authorized route against eligible T13 or lower interference for 1 minute, T14+ contest +62.
+ULTIMATE: Meridian Convoy | Action unless specified | As specified | 1 / Long rest
+Cost: 240,000,000 stored mana. Protect 100 actual reachable craft through an existing authorized route for 1 hour.
+POOL: Meridian Convoy | 1 | Long rest
+ULTIMATE: Last Dock | Action unless specified | As specified | 1 / Long rest
+Cost: 400,000,000 stored mana. Reconcile up to 1,000 reachable authorized route anchors using qualified spares, no new gate.
+POOL: Last Dock | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Chrysalis Ark
+ID: architect-chrysalis-ark
+Authority: T14
+24 actually commissioned ships; per-unit AC 64, hull HP 60,000,000, replaceable independent barrier HP 39,000,000; ground 0 ft/round, flight/propulsion 360,000 ft/round. Protected mana capacity 7,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 living-pattern preservation core. Shield repair up to 3,900,000 HP/round for 24,000 mana, no free hull repair.
+ACTIVE: Ark Screen | Unit attack action | 24,000 mana per strike
+Ten +59 fictional force strikes within 10,000 miles, 140d12+120 each.
+ACTIVE: Mobile Reconstruction | Unit action unless specified | 96,000 mana per activation or sustained round, plus any listed stock
+10,000 treatment bays, restore 10,000 HP/patient/round with actual stock; one registered bay per patient.
+ULTIMATE: Living Ark | Action unless specified | As specified | 1 / Long rest
+Cost: 210,000,000 stored mana. For 1 minute protect all occupied eligible bays against applicable T13 or lower pattern alteration.
+POOL: Living Ark | 1 | Long rest
+ULTIMATE: Chrysalis Refuge | Action unless specified | As specified | 1 / Long rest
+Cost: 350,000,000 stored mana. For 1 hour maintain protected habitat and restore up to 5,000 HP each/round to 10,000 living patients using stock.
+POOL: Chrysalis Refuge | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Penumbral Leviathan
+ID: architect-penumbral-leviathan
+Authority: T14
+16 actually commissioned ships; per-unit AC 65, hull HP 90,000,000, replaceable independent barrier HP 58,500,000; ground 0 ft/round, flight/propulsion 600,000 ft/round. Protected mana capacity 9,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 observation-record integrity core. Shield repair up to 5,850,000 HP/round for 24,000 mana, no free hull repair.
+ACTIVE: Penumbral Array | Unit attack action | 24,000 mana per strike
+Twelve +60 fictional force attacks within 100,000 miles, 160d12+135 each against observed targets.
+ACTIVE: Witness Network | Unit action unless specified | 96,000 mana per activation or sustained round, plus any listed stock
+Correlate 1 billion actual observations from functioning deployed nodes; T14+ eligible concealment contest +61.
+ULTIMATE: Unbroken Survey | Action unless specified | As specified | 1 / Long rest
+Cost: 270,000,000 stored mana. For 24 hours preserve 1 million observed data streams against eligible T13 or lower alteration.
+POOL: Unbroken Survey | 1 | Long rest
+ULTIMATE: Night Mosaic | Action unless specified | As specified | 1 / Long rest
+Cost: 450,000,000 stored mana. Map one actually observed stellar region through working distributed sensors respecting actual signal delay.
+POOL: Night Mosaic | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Resonance Eclipse
+ID: architect-resonance-eclipse
+Authority: T14
+10 actually commissioned ships; per-unit AC 66, hull HP 100,000,000, replaceable independent barrier HP 65,000,000; ground 0 ft/round, flight/propulsion 480,000 ft/round. Protected mana capacity 10,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T14: qualified T14 selective mana-interference core. Shield repair up to 6,500,000 HP/round for 24,000 mana, no free hull repair.
+ACTIVE: Eclipse Pulses | Unit attack action | 24,000 mana per strike
+Twelve +61 fictional force strikes within 100,000 miles, max(175d12+140,10% max HP) each against characterized interface.
+ACTIVE: Selective Quiet | Unit action unless specified | 96,000 mana per activation or sustained round, plus any listed stock
+Suppress one observed eligible mana-shaped mechanism in 100-mile radius for 1 minute; T14+ contest +62.
+ULTIMATE: Eclipse Domain | Action unless specified | As specified | 1 / Long rest
+Cost: 300,000,000 stored mana. For 1 minute sustain suppression of three characterized mechanisms across 1,000 miles; unrelated magic remains.
+POOL: Eclipse Domain | 1 | Long rest
+ULTIMATE: Containment Harbor | Action unless specified | As specified | 1 / Long rest
+Cost: 500,000,000 stored mana. Isolate up to 100 actually captured eligible effects in compatible cells, no spark capture.
+POOL: Containment Harbor | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Sovereign Meridian Carrier
+ID: architect-sovereign-meridian-carrier
+Authority: T13
+100 actually commissioned ships; per-unit AC 61, hull HP 30,000,000, replaceable independent barrier HP 19,500,000; ground 0 ft/round, flight/propulsion 240,000 ft/round. Protected mana capacity 2,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 authorized spatial-interface core. Shield repair up to 1,950,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Carrier Array | Unit attack action | 9,000 mana per strike
+Ten +56 fictional force attacks within 10,000 miles, 110d12+95 each.
+ACTIVE: Launch Deck | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Deploy up to 100 actually embarked units per round into verified free local space, no copied units.
+ULTIMATE: Carrier Shelter | Action unless specified | As specified | 1 / Long rest
+Cost: 60,000,000 stored mana. For 1 minute shield 1,000 actually docked units with 5 million HP shell.
+POOL: Carrier Shelter | 1 | Long rest
+ULTIMATE: Fleet Translation | Action unless specified | As specified | 1 / Long rest
+Cost: 100,000,000 stored mana. Move up to 100 embarked units through a functioning authorized threshold with actual cargo capacity.
+POOL: Fleet Translation | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Cobalt Treasury Ship
+ID: architect-cobalt-treasury-ship
+Authority: T13
+160 actually commissioned ships; per-unit AC 59, hull HP 18,000,000, replaceable independent barrier HP 11,700,000; ground 0 ft/round, flight/propulsion 180,000 ft/round. Protected mana capacity 100,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 reservoir interface. Shield repair up to 1,170,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Treasury Screen | Unit attack action | 9,000 mana per strike
+Eight +55 fictional force attacks within 10,000 miles, 100d12+90 each.
+ACTIVE: Protected Supply | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Transfer up to 100 million actual stored mana/round to rated docked compatible craft.
+ULTIMATE: Treasury Lock | Action unless specified | As specified | 1 / Long rest
+Cost: 3,000,000,000 stored mana. For 24 hours protect all connected protected reservoirs against eligible T12 or lower interference.
+POOL: Treasury Lock | 1 | Long rest
+ULTIMATE: Fleet Refill | Action unless specified | As specified | 1 / Long rest
+Cost: 5,000,000,000 stored mana. Distribute up to 10 billion actual stored mana to 1,000 rated connected craft, no generation.
+POOL: Fleet Refill | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Vesper Observatory Cruiser
+ID: architect-vesper-observatory-cruiser
+Authority: T13
+240 actually commissioned ships; per-unit AC 58, hull HP 15,000,000, replaceable independent barrier HP 9,750,000; ground 0 ft/round, flight/propulsion 240,000 ft/round. Protected mana capacity 1,500,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 observation-channel core. Shield repair up to 975,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Vesper Array | Unit attack action | 9,000 mana per strike
+Eight +55 fictional force attacks within 10,000 miles, 95d12+85 each.
+ACTIVE: Deep Survey | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Track 10 million observed sources with actual distributed sensor network.
+ULTIMATE: Vesper Constellation | Action unless specified | As specified | 1 / Long rest
+Cost: 45,000,000 stored mana. For 1 hour coordinate 10,000 functioning receivers, +8 eligible diagnostic contests.
+POOL: Vesper Constellation | 1 | Long rest
+ULTIMATE: Signal Sanctuary | Action unless specified | As specified | 1 / Long rest
+Cost: 75,000,000 stored mana. Protect up to 100,000 actual observed data streams from eligible unauthorized change for 24 hours.
+POOL: Signal Sanctuary | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Palisade Escort
+ID: architect-palisade-escort
+Authority: T13
+800 actually commissioned ships; per-unit AC 60, hull HP 22,000,000, replaceable independent barrier HP 14,300,000; ground 0 ft/round, flight/propulsion 300,000 ft/round. Protected mana capacity 1,800,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 spatial exclusion core. Shield repair up to 1,430,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Palisade Battery | Unit attack action | 9,000 mana per strike
+Ten +56 fictional force attacks within 10,000 miles, max(100d12+90,8% max HP) each.
+ACTIVE: Fleet Interpose | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Reaction absorb up to 200,000 actual incoming damage from one reachable allied craft in barrier.
+ULTIMATE: Escort Bastion | Action unless specified | As specified | 1 / Long rest
+Cost: 54,000,000 stored mana. For 1 minute protect twelve actual allied ships within 1,000 miles with 2 million shared barrier HP/round.
+POOL: Escort Bastion | 1 | Long rest
+ULTIMATE: Safe Passage | Action unless specified | As specified | 1 / Long rest
+Cost: 90,000,000 stored mana. Maintain one connected verified local convoy route for 1 minute against applicable lower-tier intrusion.
+POOL: Safe Passage | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Helix Hospital Ship
+ID: architect-helix-hospital-ship
+Authority: T13
+240 actually commissioned ships; per-unit AC 58, hull HP 16,000,000, replaceable independent barrier HP 10,400,000; ground 0 ft/round, flight/propulsion 180,000 ft/round. Protected mana capacity 1,500,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 biological repair core. Shield repair up to 1,040,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Helix Screen | Unit attack action | 9,000 mana per strike
+Eight +54 fictional force attacks within 10,000 miles, 90d12+80 each.
+ACTIVE: Treatment Deck | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+2,000 bays, restore 5,000 HP/patient/round with actual supplies, no dead soul recall.
+ULTIMATE: Hospital Sanctuary | Action unless specified | As specified | 1 / Long rest
+Cost: 45,000,000 stored mana. For 24 hours protect occupied bays against eligible T12 or lower template corruption.
+POOL: Hospital Sanctuary | 1 | Long rest
+ULTIMATE: Fleet Triage | Action unless specified | As specified | 1 / Long rest
+Cost: 75,000,000 stored mana. For 1 minute restore 3,000 HP each/round to up to 2,000 eligible registered living patients using stock.
+POOL: Fleet Triage | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Quartz Survey Frigate
+ID: architect-quartz-survey-frigate
+Authority: T13
+600 actually commissioned ships; per-unit AC 57, hull HP 12,000,000, replaceable independent barrier HP 7,800,000; ground 0 ft/round, flight/propulsion 300,000 ft/round. Protected mana capacity 1,200,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 metrology-channel core. Shield repair up to 780,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Quartz Array | Unit attack action | 9,000 mana per strike
+Eight +55 fictional force attacks within 10,000 miles, 92d12+85 each.
+ACTIVE: Reference Sweep | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Measure 100,000 accessible anomalies from deployed instruments; +15 relevant nonstacking assistance.
+ULTIMATE: Quartz Standard | Action unless specified | As specified | 1 / Long rest
+Cost: 36,000,000 stored mana. For 1 hour maintain 1,000,000 connected calibrated references.
+POOL: Quartz Standard | 1 | Long rest
+ULTIMATE: Fault Report | Action unless specified | As specified | 1 / Long rest
+Cost: 60,000,000 stored mana. Reveal one actually supported actionable dependency each of up to 100 observed mechanisms.
+POOL: Fault Report | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Lattice Courier Ark
+ID: architect-lattice-courier-ark
+Authority: T13
+400 actually commissioned ships; per-unit AC 59, hull HP 20,000,000, replaceable independent barrier HP 13,000,000; ground 0 ft/round, flight/propulsion 300,000 ft/round. Protected mana capacity 1,800,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 authorized-link core. Shield repair up to 1,300,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Lattice Battery | Unit attack action | 9,000 mana per strike
+Eight +55 fictional force strikes within 10,000 miles, 100d12+90 each.
+ACTIVE: Cargo Link | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Transport 10 million tonnes actual cargo through a registered functioning authorized link.
+ULTIMATE: Lattice Passage | Action unless specified | As specified | 1 / Long rest
+Cost: 54,000,000 stored mana. For 1 hour stabilize 100 existing registered authorized cargo routes.
+POOL: Lattice Passage | 1 | Long rest
+ULTIMATE: Inventory Migration | Action unless specified | As specified | 1 / Long rest
+Cost: 90,000,000 stored mana. Transfer up to 100 million tonnes actual indexed cargo to reachable depots over 1 hour.
+POOL: Inventory Migration | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Gossamer Manufacturing Ark
+ID: architect-gossamer-manufacturing-ark
+Authority: T13
+120 actually commissioned ships; per-unit AC 59, hull HP 24,000,000, replaceable independent barrier HP 15,600,000; ground 0 ft/round, flight/propulsion 180,000 ft/round. Protected mana capacity 2,000,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 manufacture-interface core. Shield repair up to 1,560,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Gossamer Array | Unit attack action | 9,000 mana per strike
+Eight +55 fictional force attacks within 10,000 miles, 100d12+90 each.
+ACTIVE: Industrial Deck | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Produce up to 10 million tonnes/day verified modules from actual feedstock; 10^6 mana/hour for authority-bearing alignment.
+ULTIMATE: Gossamer Shift | Action unless specified | As specified | 1 / Long rest
+Cost: 60,000,000 stored mana. For 24 hours triple one verified production line using triple inputs.
+POOL: Gossamer Shift | 1 | Long rest
+ULTIMATE: Fleet Service | Action unless specified | As specified | 1 / Long rest
+Cost: 100,000,000 stored mana. For 1 hour repair up to 1 million compatible HP/round across 100 docked craft with actual stock.
+POOL: Fleet Service | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Fathom Ocean Ark
+ID: architect-fathom-ocean-ark
+Authority: T13
+160 actually commissioned ships; per-unit AC 58, hull HP 18,000,000, replaceable independent barrier HP 11,700,000; ground 0 ft/round, flight/propulsion 120,000 ft/round. Protected mana capacity 1,500,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 pressure-boundary core. Shield repair up to 1,170,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Fathom Array | Unit attack action | 9,000 mana per strike
+Eight +54 fictional force strikes within 10,000 miles, 96d12+85 each.
+ACTIVE: Ocean Refuge | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Maintain 100-mile pressure-safe compatible habitat with installed life support; T13+ boundary contest.
+ULTIMATE: Abyssal Passage | Action unless specified | As specified | 1 / Long rest
+Cost: 45,000,000 stored mana. For 1 hour protect up to 100 actually connected craft from eligible pressure intrusion.
+POOL: Abyssal Passage | 1 | Long rest
+ULTIMATE: Ocean Survey | Action unless specified | As specified | 1 / Long rest
+Cost: 75,000,000 stored mana. Map one observed planet's accessible ocean using functioning distributed instruments.
+POOL: Ocean Survey | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Orrery Long Haul
+ID: architect-orrery-long-haul
+Authority: T13
+300 actually commissioned ships; per-unit AC 58, hull HP 20,000,000, replaceable independent barrier HP 13,000,000; ground 0 ft/round, flight/propulsion 480,000 ft/round. Protected mana capacity 1,600,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 route-reference core. Shield repair up to 1,300,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Orrery Screen | Unit attack action | 9,000 mana per strike
+Eight +55 fictional force strikes within 10,000 miles, 98d12+90 each.
+ACTIVE: Local Transit | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Translate along verified connected open local route up to 100,000 miles as pilot action.
+ULTIMATE: Orrery Relay | Action unless specified | As specified | 1 / Long rest
+Cost: 48,000,000 stored mana. For 1 hour maintain 1,000 verified navigation reference channels.
+POOL: Orrery Relay | 1 | Long rest
+ULTIMATE: Return Convoy | Action unless specified | As specified | 1 / Long rest
+Cost: 80,000,000 stored mana. Translate up to 12 consenting linked craft along one verified connected free local route, no sealed crossing.
+POOL: Return Convoy | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Tern Climate Carrier
+ID: architect-tern-climate-carrier
+Authority: T13
+180 actually commissioned ships; per-unit AC 58, hull HP 18,000,000, replaceable independent barrier HP 11,700,000; ground 0 ft/round, flight/propulsion 180,000 ft/round. Protected mana capacity 1,500,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T13: qualified T13 characterized environmental-interface core. Shield repair up to 1,170,000 HP/round for 9,000 mana, no free hull repair.
+ACTIVE: Tern Array | Unit attack action | 9,000 mana per strike
+Eight +54 fictional force strikes within 10,000 miles, 92d12+85 each.
+ACTIVE: Atmosphere Field | Unit action unless specified | 36,000 mana per activation or sustained round, plus any listed stock
+Regulate characterized atmosphere in 1,000-mile selected region via actually deployed nodes; no unobserved targets.
+ULTIMATE: Climate Sanctuary | Action unless specified | As specified | 1 / Long rest
+Cost: 45,000,000 stored mana. For 24 hours stabilize eligible atmospheric condition in one selected observed region.
+POOL: Climate Sanctuary | 1 | Long rest
+ULTIMATE: Refuge Fleet | Action unless specified | As specified | 1 / Long rest
+Cost: 75,000,000 stored mana. Maintain 100-mile compatible refuge around actual fleet for 1 hour using stocked life support.
+POOL: Refuge Fleet | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Boreal Corvette
+ID: architect-boreal-corvette
+Authority: T12
+4,000 actually commissioned ships; per-unit AC 53, hull HP 6,000,000, replaceable independent barrier HP 3,900,000; ground 0 ft/round, flight/propulsion 180,000 ft/round. Protected mana capacity 400,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized local force interface. Shield repair up to 390,000 HP/round for 5,000 mana, no free hull repair.
+ACTIVE: Boreal Battery | Unit attack action | 5,000 mana per strike
+Six +50 fictional force attacks within 10,000 miles, 75d12+65 each.
+ACTIVE: Escort Screen | Unit action unless specified | 20,000 mana per activation or sustained round, plus any listed stock
+Reaction absorb 100,000 eligible incoming damage in barrier for one nearby craft.
+ULTIMATE: Boreal Guard | Action unless specified | As specified | 1 / Long rest
+Cost: 12,000,000 stored mana. For 1 minute distribute 500,000 shared barrier HP/round across twelve reachable allies.
+POOL: Boreal Guard | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Cairn Salvage Cruiser
+ID: architect-cairn-salvage-cruiser
+Authority: T12
+2,000 actually commissioned ships; per-unit AC 53, hull HP 7,000,000, replaceable independent barrier HP 4,550,000; ground 0 ft/round, flight/propulsion 120,000 ft/round. Protected mana capacity 500,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized material interface. Shield repair up to 455,000 HP/round for 5,000 mana, no free hull repair.
+ACTIVE: Cairn Array | Unit attack action | 5,000 mana per strike
+Six +50 fictional force attacks within 10,000 miles, 78d12+65 each.
+ACTIVE: Salvage Hold | Unit action unless specified | 20,000 mana per activation or sustained round, plus any listed stock
+Process up to 1 million tonnes/day actual characterized salvage.
+ULTIMATE: Cairn Recovery | Action unless specified | As specified | 1 / Long rest
+Cost: 15,000,000 stored mana. For 1 hour repair 500,000 compatible HP/round in docked units with actual feedstock.
+POOL: Cairn Recovery | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Nimbus Rescue Cutter
+ID: architect-nimbus-rescue-cutter
+Authority: T12
+2,400 actually commissioned ships; per-unit AC 52, hull HP 5,000,000, replaceable independent barrier HP 3,250,000; ground 0 ft/round, flight/propulsion 180,000 ft/round. Protected mana capacity 350,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized environmental interface. Shield repair up to 325,000 HP/round for 5,000 mana, no free hull repair.
+ACTIVE: Nimbus Guard | Unit attack action | 5,000 mana per strike
+Six +49 fictional force attacks within 10,000 miles, 70d12+60 each.
+ACTIVE: Refuge Deck | Unit action unless specified | 20,000 mana per activation or sustained round, plus any listed stock
+Support 100,000 actual occupants with stored pressure and life support.
+ULTIMATE: Nimbus Haven | Action unless specified | As specified | 1 / Long rest
+Cost: 10,500,000 stored mana. For 1 hour protect one 10-mile compatible refuge and stabilize up to 1,000 living patients.
+POOL: Nimbus Haven | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+======================================================================
+SECTION: Machines / Vehicles
+ENTRY: Glacier Cargo Barge
+ID: architect-glacier-cargo-barge
+Authority: T12
+4,000 actually commissioned ships; per-unit AC 53, hull HP 8,000,000, replaceable independent barrier HP 5,200,000; ground 0 ft/round, flight/propulsion 96,000 ft/round. Protected mana capacity 500,000,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized handling interface. Shield repair up to 520,000 HP/round for 5,000 mana, no free hull repair.
+ACTIVE: Glacier Screen | Unit attack action | 5,000 mana per strike
+Six +49 fictional force attacks within 10,000 miles, 75d12+65 each.
+ACTIVE: Load Deck | Unit action unless specified | 20,000 mana per activation or sustained round, plus any listed stock
+Carry up to 100 million tonnes actual secured stock with rated handling field.
+ULTIMATE: Glacier Brace | Action unless specified | As specified | 1 / Long rest
+Cost: 15,000,000 stored mana. For 1 minute protect attached actual cargo against eligible T11 or lower displacement, peer contest.
+POOL: Glacier Brace | 1 | Long rest
+All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
