@@ -41,8 +41,10 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
   "operator_attack": 33,
   "operator_dc": 41,
   "unassisted_ac": 21,
-  "coat_ac": 42,
-  "integrity": 20000,
+  "coat_ac": 52,
+  "integrity": 120000,
+  "field_mana_capacity": 120000,
+  "field_mana_initial": 120000,
   "initiative": 20,
   "networked_initiative": 24,
   "walking_ft": 90,
@@ -118,19 +120,8 @@ SECTION: Estate / Installations
 ENTRY: Continuity Reconstruction Engine
 ID: workshop-systems-continuity-reconstruction-engine
 Authority: T11
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: HYBRID
-platform: Four fixed pylons within 200-ft radius
-activation: 4 hours install; automatic start on registered damage
-range: 200-ft-radius site
-target: Recorded structures and living bodies
-duration: 24-hour active window
-energy: 50 MWh site energy + 10 metric tons refined raw material per 24 h
-effect: At start of every round, reconstruct up to 400 HP of damaged registered structures or equipment and restore up to 100 HP across willing living creatures whose bodies remain present. Total restoration budget 20,000 HP per activation; each 100 HP of structures consumes 25 kg feedstock.
-limits: Cannot return a departed soul, regrow a wholly missing living creature, reverse time or heal a metaphysical maximum-HP wound; no recharge without materials.
-build: Six months assembly at full foundry
-recharge: Needs 24 hours coolant maintenance after activation
+Modern four-pylon installation; 1,000-mile registered service area, AC50, 80 million structural HP; protected 10^11 mana. Site action: repair 100,000 compatible structural HP/round or restore 3,000 HP each to 100 accessible living patients for 10,000 mana/round plus material. Total physical restoration budget 100 million HP per stock cycle. No departed soul retrieval.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Recovery Surge | 1 / Long rest
 Site action; one minute redistribute up to 4,000 HP from remaining restoration budget to eligible registered structures and living bodies at normal material cost.
 POOL: Recovery Surge | 1 | Long rest
@@ -140,19 +131,8 @@ SECTION: Estate / Installations
 ENTRY: Planetary Sentry Charter
 ID: workshop-systems-planetary-sentry-charter
 Authority: T11
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: NONMAGICAL
-platform: Defensive command architecture governing an existing satellite net
-activation: 24-hour calibration of complete network
-range: One planet plus 200,000-km near-space zone
-target: Orbital threats and launch vehicles
-duration: Persistent while platforms operational
-energy: Local orbital generators + ammunition; no Nixie PP
-effect: Creates an integrated defense protocol. The first 12 incoming qualifying large objects per minute (>=20 m across) receive an intercept attempt at +24 targeting; each successful interceptor deals 80d10 physical damage before atmospheric impact. Engage only preapproved signatures or assigned defense zones.
-limits: The protocol does not manufacture the 96 platforms or bypass sensor occlusion. Military engagement policy is an equipment setting, not Nixie's personal command each turn.
-build: Existing Planetary Sentry Net or equivalent must be constructed
-recharge: Rearm each platform from on-site stores
+Modern planetary network architecture; AC50 control hub, 60 million HP; 10^11 mana. Site action: coordinate 10,000 installed sensor/defense nodes across one observed planet; choose up to 100 eligible threats per round for +48 fictional force interception, each 100d12 force on successful hit, 2,000 mana each. Actual nodes, targets and routes required.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Emergency Coordination | 1 / Long rest
 Site action; ten minutes coordinate functioning platforms on one observed incident, +4 applicable local detection and coordination contests.
 POOL: Emergency Coordination | 1 | Long rest
@@ -162,19 +142,8 @@ SECTION: Estate / Installations
 ENTRY: Autonomous World Foundry
 ID: workshop-systems-autonomous-world-foundry
 Authority: T11
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: NONMAGICAL
-platform: Planetary seed industrial system
-activation: 30 days deploy seed; autonomous thereafter
-range: One mineral-bearing planet or moon
-target: Mining, refinement, assembly
-duration: Permanent while supplied
-energy: 100,000 tons seed stock + 1 GW sustained start power
-effect: After 90 days produces 500 tons/day of ordinary machines and structures; after 365 days 5,000 tons/day; after 10 years 100,000 tons/day if local ore and energy are available. Capable of reproducing its industrial subassemblies but not original epic artifacts without exotic materials.
-limits: Self-replication is constrained to the declared production schedule. Does not automatically replicate magical sites, souls or rare minerals.
-build: Requires a 30-day on-site commissioning team
-recharge: Maintenance consumes 20% output
+Planetary automated factory; AC52 HP 100 million central hub; 10^12 protected mana. Site operation: reconfigure up to 10 billion tonnes/day of compatible actual stock into verified components, 10^6 mana/hour for authority-bearing alignment; deploy 10,000 actually prefabricated modules/hour through installed logistics.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Priority Assembly | 1 / Long rest
 Site action; one hour double one verified production queue's throughput at twice energy and stock cost.
 POOL: Priority Assembly | 1 | Long rest
@@ -184,19 +153,8 @@ SECTION: Estate / Installations
 ENTRY: Axiom Forge
 ID: workshop-systems-axiom-forge
 Authority: T12
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: HYBRID
-platform: Subterranean cross-planar research foundry
-activation: 365 days build; 8 hours to install one validated environment module
-range: 10-mile-radius field anchored to fixed structure
-target: One selected environmental constant or magical interaction
-duration: Continuous while powered
-energy: 1 TW site power; 8 PP to initialize; one year between wholesale module redesigns
-effect: Impose ONE measured operating condition within radius: gravity 0.1g to 3g, ambient pressure 0.1 to 10 atmospheres, or suppression of one specifically characterized tier-9-or-lower magical transport mechanism. Physical objects respond to the imposed local conditions; original plane is not rewritten.
-limits: No history rewrite, soul command or universal cancellation of magic. Destroying three of six foundations shuts the module down in 1 minute.
-build: One year plus 2 million tons structural material, cross-planar calibration elements
-recharge: Core overhaul 30 days after shutdown
+T12 universal-law materials facility; AC55 HP 120 million; 10^12 protected mana. Site operation: impose one characterized local material invariant within a 1,000-mile isolated work volume for 10^6 mana/hour; manufacture up to 1 million tonnes/day qualified components with actual substrates. T12+ contest +52, no universal law rewrite.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Invariant Calibration | 1 / Long rest
 Site action; one hour test one characterized accessible material invariant, +4 applicable contest; no elevation.
 POOL: Invariant Calibration | 1 | Long rest
@@ -206,19 +164,8 @@ SECTION: Estate / Installations
 ENTRY: Cosmological Test Chamber
 ID: workshop-systems-cosmological-test-chamber
 Authority: T12
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: HYBRID
-platform: Artificial pocket laboratory, 500-m radius
-activation: 180 days build; 10 days program test
-range: Pocket site isolated from host plane
-target: One studied physical or magical condition
-duration: Up to 72 hours/test
-energy: 250 GW continuous and 5 PP per experiment
-effect: Run a contained volume at one programmed pressure (0-1e10 Pa), temperature (3-1e9 K), gravity (0-5g) or one measured tier-9-or-lower magical background. Internal sensors record changes at 10^12 samples/second; a successful INT Engineering DC 40 test yields one validated model and prototype specification.
-limits: Test matter cannot leave while chamber field active. Failure containment requires on-site shutoff; this is research, not an offensive ranged attack.
-build: 180 days, 500,000-ton shell and instrumentation
-recharge: Seven-day cooldown and field realignment
+T12 isolated laboratory; AC56 HP 150 million; 10^12 mana. Site action: sustain a characterized alternate physical-law environment in one 10,000-mile test volume, 10^6 mana/hour, with 10 million HP containment shell; no alteration of outside universe.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Isolated Trial | 1 / Long rest
 Site action; ten minutes hold one authorized test volume under existing containment with +4 relevant contest.
 POOL: Isolated Trial | 1 | Long rest
@@ -228,19 +175,8 @@ SECTION: Estate / Installations
 ENTRY: Interplanar Supply Constellation
 ID: workshop-systems-interplanar-supply-constellation
 Authority: T12
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: HYBRID
-platform: Two fixed industrial transfer stations, one on each plane
-activation: One year build both sites; 24-hour synchronization
-range: Two known, consenting/owned planes
-target: Cargo, people and compatible machines
-duration: Continuous while powered
-energy: 100 GW at each end; 8 PP activation; major rekey 30 days
-effect: Transfer up to 10,000 metric tons of nonliving cargo/hour or 2,000 willing creatures/hour through shielded industrial gates. A creature travels between station portals without using Nixie's personal Planeswalk action. Transit is logged and safety-rated for differing atmospheres.
-limits: No arbitrary plane targeting, forced transportation, free power or instantaneous construction. Destroying either station closes the connection; supply is physically constrained by rail yards and loading systems.
-build: One year and at least 100,000 tons rare alloys each end
-recharge: 30-day realignment after forced shutdown
+T12 authorized logistics network; AC55 HP 100 million per hub; 10^12 mana. Site operation: transport up to 100 million tonnes/hour through actual registered open channels, 10^6 mana/hour; interworld transport uses named lawful channels and is not T13 authority.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Priority Routing | 1 / Long rest
 Site action; one hour reserve existing authorized channels for one registered shipment, ordinary capacity and topology apply.
 POOL: Priority Routing | 1 | Long rest
@@ -250,16 +186,8 @@ SECTION: Estate / Installations
 ENTRY: M-20 Mountain Rail Battery
 ID: workshop-systems-m-20-mountain-rail-battery
 Authority: T11
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: NONMAGICAL
-size: 20-km accelerator, 1,000-ton projectiles; embedded in a mountain
-construction: 8 years at one world foundry; 20 million metric tons structural material, 1 million tonnes refined conductor
-power: 200 TJ per firing + losses; on-site 10-GW reactor network charges for >=6 hours
-activation: Fire after 10-min alignment; one discharge every 6 hours at adequate power
-range: Orbital and interplanetary line of sight; not usable against a human-scale target in a room
-effect: A 1,000,000-kg projectile accelerated to 20 km/s carries 2 x 10^14 J (about 48 kilotons TNT). Direct hit: 300d20 bludgeoning to a colossal target/structure; a one-mile ground-impact region takes 100d20 bludgeoning, Dexterity DC 32 for half. Structures take x3 damage. The physical shock is not a spell.
-limits: Targeting requires an observed trajectory and unobstructed path. Atmosphere, interception, orbital geometry and ammunition supply matter. Cannot fire once per combat round.
+T11 fictional force-defense installation; AC52, 100 million HP, 10^12 mana. Site action: eight +48 abstract force attacks within 1,000 miles against exposed threats, 120d12+100 force per hit, 10,000 mana/strike. Characterized world-domain defense only; no practical weapon construction data.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Emergency Service | 1 / Long rest
 Site action; one minute restore one accessible disabled control interface with matching spare and power.
 POOL: Emergency Service | 1 | Long rest
@@ -269,16 +197,8 @@ SECTION: Estate / Installations
 ENTRY: Planetary Sentry Net
 ID: workshop-systems-planetary-sentry-net
 Authority: T11
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: HYBRID
-size: 96 orbital platforms + 12 deep-space sensor stations
-construction: 6 years and 50 million metric tons production throughput
-power: Each platform 50 MW continuous plus capacitor banks; self-powered
-activation: Always monitoring; assign engagement in 1 minute
-range: Coverage of one planet out to 200,000 km
-effect: Track an object at least 20 meters across within 200,000 km, subject to occlusion; coordinate up to 12 simultaneous interceptors per minute. In tactical siege play, one battery salvo at a target within orbit inflicts 80d10 piercing (Dex save DC 32 half). Individual platforms have AC 24 and 2,000 HP.
-limits: Station count, ammunition and intercept geometry are real limits. Planar portals opening inside the net's coverage require separate ward emitters; orbit does not prevent teleportation.
+T11 distributed planetary guard; AC50 50 million HP per active hub; 10^11 mana. Site action: establish selective 1,000-mile local force screen with 10 million HP, 100,000 mana/round, or 24 +47 fictional force strikes within observed region, 80d12+80 per hit. Actual installed nodes required.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Coordinated Watch | 1 / Long rest
 Site action; one hour prioritize one observed planetary sector, +4 applicable sensor contests.
 POOL: Coordinated Watch | 1 | Long rest
@@ -288,16 +208,8 @@ SECTION: Estate / Installations
 ENTRY: Zero-Person Industrial Moon
 ID: workshop-systems-zero-person-industrial-moon
 Authority: T12
-Retained verified subsystem of the Workshop. Its listed physical output does not automatically grant that tier to all operations. Current installation uses independent power/materials and eligible domain-specific authority; old generic tier tests are replaced by shared authority contests. No natural ambient mana; magical modules use protected captured supply.
-
-technology: NONMAGICAL
-size: Automated manufacturing facilities across one small moon
-construction: 12 years, initial 100,000 metric tons seed machinery and habitable industrial orbit
-power: Local nuclear/fusion grid, 100 GW installed by year 12
-activation: Autonomous 24-hour cycles
-range: One moon and its orbital transfer network
-effect: After maturation mines and refines 100,000 metric tons per day of common engineering stock, producing 20 fully equipped heavy-frame units per day or equivalent structural work. 20% of throughput reserved for maintenance and power components.
-limits: Source ore, heat rejection, component fabrication and transport constrain output. Does not produce unique artifact components or bypass research requirements.
+T12 autonomous lunar factory; AC55 300 million HP central hub; 10^13 mana. Site operation: fabricate 100 billion tonnes/day verified modules from actual stock, 10^7 mana/hour for eligible authority-bearing processes; 100,000 independent production lines.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Reserve Shift | 1 / Long rest
 Site action; one hour double verified repair-line output with twice feedstock and energy.
 POOL: Reserve Shift | 1 | Long rest
@@ -381,7 +293,8 @@ SECTION: Estate / Installations
 ENTRY: Phase Caliper
 ID: workshop-systems-phase-caliper
 Authority: T12
-Standard portable universal-law metrology. Touch/30-ft exposed component, action or ten-minute calibrated scan. Compares observed distances, material fields, boundary response and measured phase to known standards. T12 metrology only. 30 W idle, 1 kW scan, six-hour cell or station power. Manufacture two hours with verified stock. +43 instrument-assisted checks when applicable, not cumulative with Nacre.
+Portable T12 calibrated metrology apparatus; AC44 HP 25,000; 120,000 stored mana if field-connected. Action 400 mana: compare 100 accessible local material/spatial invariants within 100 miles; +12 nonstacking diagnostics and +6 eligible contests, no host-law modification.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Reference Lock | 1 / Long rest
 Action; one minute preserve one measured local calibration against eligible T11 or lower distortion, T12+ contest.
 POOL: Reference Lock | 1 | Long rest
@@ -391,7 +304,8 @@ SECTION: Estate / Installations
 ENTRY: Boundary Jig
 ID: workshop-systems-boundary-jig
 Authority: T13
-Reusable fabrication fixture for verified multiversal reference elements. Two independently surveyed external geometrical references and a characterized multiversal substrate align the exposed component to a fixed interuniversal relationship, not a spark. 10 m³ envelope; 100 MW electrical feed plus 1,000 stored mana per calibration cycle when mana-shaped controls used. Seven days per established element with stock; new substrates need research. T13 alignment only, no teleportation or hard gate bypass. Underlying family for Pocket Foundry, Nacre Probe and Exclusion Array. No true spark or exotic substance made from ordinary matter.
+T13 multiversal boundary service site; AC58 HP 200 million; 10^12 mana. Site action 10,000 mana/round: stabilize one characterized 100-mile accessible boundary segment against eligible T12 or lower change; T13+ contest +55. Open no unauthorized gate.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Boundary Stabilization | 1 / Long rest
 Site action; ten minutes brace one accessible characterized boundary segment, +4 applicable stability contests; no forced opening.
 POOL: Boundary Stabilization | 1 | Long rest
@@ -404,7 +318,8 @@ SECTION: Estate / Installations
 ENTRY: Parallax Relay
 ID: workshop-systems-parallax-relay
 Authority: T13
-Authenticated two-endpoint data and metrology relay. Requires two installed surveyed stations with eligible Boundary Jig reference elements, 10 MW per active link; up to 10^12 bits/sec under synchronized load. Cross-universe communication only; no automatic observation through walls or protected domains. A new pair takes weeks and actual endpoint installation.
+T13 authorized relay installation; AC57 HP 120 million; 10^12 mana. Site operation: maintain 1 million authenticated simultaneous interworld channels through actual registered reachable endpoints; 100,000 mana/hour; T13+ interference contest +54; no sealed topology bypass.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Signal Recovery | 1 / Long rest
 Site action; ten minutes restore one registered reachable channel with surviving endpoint and spare.
 POOL: Signal Recovery | 1 | Long rest
@@ -417,7 +332,8 @@ SECTION: Estate / Installations
 ENTRY: Sample Casket
 ID: workshop-systems-sample-casket
 Authority: T13
-Portable multiversal specimen containment, 1 m³ working volume, 1 metric ton load, four field charges per active hour or authorized station power. Characterized spatial/chemical/environmental isolation through T12; applicable T13+ contest. Eligible reference lattice, actual specimen, appropriate capture method. Not a universal prison or spark binding; no automatic containment of superior entities.
+T13 protected specimen installation; AC55 HP 50 million; 10^11 mana. Site action 5,000 mana: isolate up to 1,000 actual 100-m³ compatible samples in separate preserved chambers; eligible T12 contamination fails; T13+ contest +54. No original soul capture.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Absolute Sample Hold | 1 / Long rest
 Action; one hour isolate one actually stored compatible sample from relevant T12 or lower environmental change; T13+ contest.
 POOL: Absolute Sample Hold | 1 | Long rest
@@ -430,7 +346,8 @@ SECTION: Estate / Installations
 ENTRY: Closed-Loop Reservoir
 ID: workshop-systems-closed-loop-reservoir
 Authority: T12/T13
-Standard protected industrial storage 1,000,000 mana maximum, metered inlet and outlet each 100,000 mana/sec. Network actual modules and pipes or authorized links. T13 isolation for authenticated closed delivery channels, ordinary T12 storage creates no mana. Extraction grid directs excess to other live reservoirs or approved loads. No infinite storage or arbitrary mana-to-joules conversion. Nixie's spark contributes 0.311979 mana/sec.
+T12/T13 isolated industrial reservoir; AC58 HP 200 million; 10^15 protected mana capacity. Site operation: route up to 10^10 actual stored mana/round through compatible rated lines; T13 protection applies only to characterized containment and distribution, no mana creation.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Reserve Isolation | 1 / Long rest
 Site action; one hour isolate one existing reservoir from eligible unauthorized drain.
 POOL: Reserve Isolation | 1 | Long rest
@@ -443,7 +360,8 @@ SECTION: Estate / Installations
 ENTRY: Adaptive Tissue Vat
 ID: workshop-systems-adaptive-tissue-vat
 Authority: T14 specialized
-Capstone method from elder tarrasque commission. Actual eligible tissue, nutrients/matter, characterization and long controlled development required. Preserve existing adaptation and install specific T14 ceiling; cannot elevate ordinary tissue to T14. Confirmed finished external commission is Solomon's umbrella. No assumed retained spare elder tissue or duplicate umbrella. Capstone facility requires stock; new project years to centuries.
+T14 specialized living-substrate installation; AC62 HP 500 million; 10^13 mana. Site action 10^6 mana/hour + viable eligible substrate and nutrients: grow 100,000 compatible tissue units/day and hold up to 10,000 characterized adaptive cultures; repeated eligible exposure can record up to three adaptation stages in one viable culture, T12 then T13 then T14 only where experimentally demonstrated. No assumed elder-tarrasque spare stock; no manufacture of unqualified T14 material.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Controlled Regrowth | 1 / Long rest
 Site action; one hour double one verified tissue culture's production with twice substrate; no novel adaptation.
 POOL: Controlled Regrowth | 1 | Long rest
@@ -456,7 +374,8 @@ SECTION: Estate / Installations
 ENTRY: Capstone testing bays
 ID: workshop-systems-capstone-testing-bays
 Authority: T14 conditional
-Six specialist facilities capable of hosting measured T14 experiments, not six active T14 weapons. Separate isolation chambers, handling, metrology and manufacturing lines. Active authority requires installed eligible mechanism. No T15 construction demonstrated. Solomon may provide rare specimens and measurements; unverified prototypes remain unverified.
+Six installed specialist T14-capable test facilities; AC64 HP 750 million each; 10^14 protected mana/site. Site operation 10^7 mana/hour: maintain up to 100 independent isolated 1,000-mile test volumes with 50 million HP shell each; +20 relevant laboratory assistance and +8 containment contests for characterized installed mechanism; T14 requires actual qualified substrate. No blanket active T14 authority.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 ULTIMATE: Emergency Containment | 1 / Long rest
 Site action; ten minutes activate all existing containment redundancies around one authorized test; normal applicable contests.
 POOL: Emergency Containment | 1 | Long rest
@@ -477,13 +396,15 @@ SECTION: Estate / Stations
 ENTRY: Keystone Orbital Service Ring
 ID: expansion-keystone-orbital-service-ring
 Authority: T12
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 3 rings; 4 km diameter; AC40 HP240000; 40 berths; 5000 MW site feed.
-Operation: Site: repair 10000 compatible docked HP/hour using actual material.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Priority Dock | 1 / Long rest
-Site action; one hour dedicate four berths to one queue at twice throughput and stock cost.
+Current commissioned Workshop infrastructure. 3 rings, each 400 km diameter, 400,000 docking berths; AC56 HP 100 million; protected 10^12 mana capacity.
+ACTIVE: Rapid Overhaul | Site operation | Actual protected supply, as listed
+Restore up to 1 million compatible hull HP/round per active service sector using actual parts; 100 sectors.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Priority Dock | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 1 hour triple throughput for one designated fleet; maximum 300 million HP/round; material/energy triple.
 POOL: Priority Dock | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -491,13 +412,15 @@ SECTION: Estate / Stations
 ENTRY: Tern Planetary Climate Observatory
 ID: expansion-tern-planetary-climate-observatory
 Authority: T11
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 12 sites; 2 km campus; AC34 HP70000; 240 sensors; 30 MW feed.
-Operation: Site: model observed planetary weather from measurements, no weather control.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Sensor Ensemble | 1 / Long rest
-Site action; six hours integrate functioning nodes to refine forecast.
+Current commissioned Workshop infrastructure. 12 sites, each 10,000 km distributed baseline; AC48 HP 20 million; protected 10^10 mana.
+ACTIVE: Planetary Regulation | Site operation | Actual protected supply, as listed
+Use observed conditions and installed atmospheric fields to regulate temperature, precipitation or pressure within a 1,000-mile selected region; T11 domain, 100,000 mana/hour; no automatic hostile living effects.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Sensor Ensemble | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 24 hours stabilize an eligible planet's selected climate disturbance across its working network; peer contests +48.
 POOL: Sensor Ensemble | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -505,13 +428,15 @@ SECTION: Estate / Stations
 ENTRY: Palisade Habitat Foundry
 ID: expansion-palisade-habitat-foundry
 Authority: T12
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 8 sites; 10 km²; AC38 HP300000; 80 lines; 2 GW feed.
-Operation: Site: produce up to 1000 tonnes/day verified habitat parts with stock.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Habitat Line | 1 / Long rest
-Site action; one day double one verified line's output with twice energy and materials.
+Current commissioned Workshop infrastructure. 8 sites, 10,000 km² each; AC52 HP 80 million; 10^11 mana per site.
+ACTIVE: Habitat Production | Site operation | Actual protected supply, as listed
+Manufacture up to 10 million tonnes/day verified habitat components from actual stock; 10^6 mana/hour for authority-bearing alignment.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Emergency Habitat Line | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 24 hours triple one registered habitat production queue, consuming triple input.
 POOL: Emergency Habitat Line | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -519,16 +444,18 @@ SECTION: Estate / Stations
 ENTRY: Helix Sterile Reconstruction Hospital
 ID: expansion-helix-sterile-reconstruction-hospital
 Authority: T13
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 4 campuses; 600 beds; 24 bays; AC39 HP150000.
-Operation: Site: one eligible major living anatomy repair per 10 min per bay using actual templates and stock.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Continuity Ward | 1 / Long rest
-Site action; one hour protect 12 occupied bays against relevant T12 or lower template corruption.
+Current commissioned Workshop infrastructure. 4 campuses; 1 million beds, 10,000 reconstruction bays; AC57 HP 100 million; 10^12 mana.
+ACTIVE: Continuity Medicine | Site operation | Actual protected supply, as listed
+Each bay can restore 5,000 HP/round or reconstruct eligible major anatomy in 1 minute; 500 mana per patient/round, actual stock; T13 body repair.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Continuity Ward | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 24 hours protect all occupied bays against eligible T12 or lower template alteration; T13+ contest +54.
 POOL: Continuity Ward | 1 | Long rest
-ULTIMATE: Emergency Triage | 1 / Long rest
-Site action; ten minutes restore up to 50% surviving maximum HP of 12 registered living patients with adequate kits.
+ULTIMATE: Emergency Triage | Site action | As specified | 1 / Long rest
+Cost: 3,000,000 stored mana. For 1 minute restore 5,000 HP/round per occupied bay across 10,000 eligible patients, using actual sterile material.
 POOL: Emergency Triage | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -536,13 +463,15 @@ SECTION: Estate / Stations
 ENTRY: Fathom Subsurface Materials Institute
 ID: expansion-fathom-subsurface-materials-institute
 Authority: T11
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 6 sites; 1 km shaft/lab; AC34 HP80000; 60 MW feed.
-Operation: Site: assay 100 tonnes/day of accessible characterized stock.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Sample Priority | 1 / Long rest
-Site action; one hour devote all working assays to one 10-tonne batch.
+Current commissioned Workshop infrastructure. 6 sites, 1,000-km research network each; AC48 HP 20 million; 10^10 mana.
+ACTIVE: Deep Assay | Site operation | Actual protected supply, as listed
+Classify 10 million tonnes/day actual material, measure anomalies through connected sensors; 100,000 mana/hour.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Sample Priority | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 1 hour analyze one verified 1-million-tonne anomalous batch with all installed instruments.
 POOL: Sample Priority | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -550,13 +479,15 @@ SECTION: Estate / Stations
 ENTRY: Penumbral Deep-Space Array
 ID: expansion-penumbral-deep-space-array
 Authority: T12
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 5 arrays; 1000 km baseline; AC36 HP120000 hub; 120 receivers.
-Operation: Site: observe exposed signals subject to actual light delay.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Phase Correlation | 1 / Long rest
-Site action; one hour correlate operating receivers against one observed target, +4 relevant checks.
+Current commissioned Workshop infrastructure. 5 arrays, each 1-light-year distributed baseline; AC52 HP 50 million hub; 10^11 mana.
+ACTIVE: Cosmic Sensor Grid | Site operation | Actual protected supply, as listed
+Observe up to 1 billion accessible astronomical sources, actual signal delay; 10^6 mana/hour for T12 calibration.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Phase Correlation | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 1 hour correlate all functioning receivers against 1 million observed sources, +8 relevant diagnostic contests.
 POOL: Phase Correlation | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -564,16 +495,18 @@ SECTION: Estate / Stations
 ENTRY: Lattice Gate Maintenance Yard
 ID: expansion-lattice-gate-maintenance-yard
 Authority: T13
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 5 yards; 20 km²; AC42 HP500000; 12 service bays; 10 GW feed.
-Operation: Site: maintain registered authorized interfaces with actual parts and commissioning.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Boundary Hold | 1 / Long rest
-Site action; one hour stabilize one accessible known gate boundary against relevant T12 or lower disruption.
+Current commissioned Workshop infrastructure. 5 yards, 10,000 km² each; AC58 HP 200 million; 10^12 mana.
+ACTIVE: Multiversal Service | Site operation | Actual protected supply, as listed
+Repair up to 100 registered connected gate interfaces/hour using actual replacement parts; 10^6 mana/interface; T13 spatial authority.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Boundary Hold | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 1 hour stabilize 100 characterized accessible boundary segments, peer contest +56.
 POOL: Boundary Hold | 1 | Long rest
-ULTIMATE: Spare Interface Exchange | 1 / Long rest
-Site action; one hour install compatible prefabricated interface from stocked spares; no new gateway.
+ULTIMATE: Spare Interface Exchange | Site action | As specified | 1 / Long rest
+Cost: 3,000,000 stored mana. Replace up to 100 compatible prefabricated interfaces in 1 hour with actual stock and approved routes.
 POOL: Spare Interface Exchange | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -581,13 +514,15 @@ SECTION: Estate / Stations
 ENTRY: Quartz Standardization Institute
 ID: expansion-quartz-standardization-institute
 Authority: T12
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 9 sites; 4 km²; AC35 HP90000; 100 rooms; 100 MW feed.
-Operation: Site: calibrate 200 compatible instruments/day using physical standards.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Reference Quarantine | 1 / Long rest
-Site action; 24 hours isolate reference vault against eligible T11 or lower unauthorized alteration.
+Current commissioned Workshop infrastructure. 9 sites, 1,000 km² each; AC50 HP 40 million; 10^11 mana.
+ACTIVE: Reference Network | Site operation | Actual protected supply, as listed
+Calibrate up to 1 million compatible instruments/day against actual physical standards; 100,000 mana/hour.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Reference Quarantine | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 24 hours isolate up to 1,000 reference vaults against eligible T11 or lower unauthorized change.
 POOL: Reference Quarantine | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -595,16 +530,18 @@ SECTION: Estate / Stations
 ENTRY: Cobalt Protected Reservoir Complex
 ID: expansion-cobalt-protected-reservoir-complex
 Authority: T13
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 3 complexes; 40 km²; AC40 HP400000; 12 protected reservoirs.
-Operation: Site: route actual captured mana through rated channels.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Reservoir Lockdown | 1 / Long rest
-Site action; one hour isolate six connected reservoirs from eligible unauthorized drain; T13+ contest.
+Current commissioned Workshop infrastructure. 3 complexes; 100,000 km² each; AC58 HP 200 million; 10^15 stored mana capacity per complex.
+ACTIVE: Industrial Transfer | Site operation | Actual protected supply, as listed
+Route up to 10^10 actual stored mana/round among rated connected tanks; selectively isolate unauthorized T12 or lower draw, T13+ contest +55.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Reservoir Lockdown | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 24 hours protect all connected reserves against eligible T12 or lower unauthorized drain.
 POOL: Reservoir Lockdown | 1 | Long rest
-ULTIMATE: Supply Rebalance | 1 / Long rest
-Site action; one hour redistribute up to 10% actual contents among rated connected tanks.
+ULTIMATE: Supply Rebalance | Site action | As specified | 1 / Long rest
+Cost: 3,000,000 stored mana. Redistribute up to 10^14 actual stored mana among rated connected tanks over 1 hour.
 POOL: Supply Rebalance | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -612,13 +549,15 @@ SECTION: Estate / Stations
 ENTRY: Cairn Automated Recycling Moonlet
 ID: expansion-cairn-automated-recycling-moonlet
 Authority: T12
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 4 installations; 30 km diameter; AC38 HP250000 plant; 80 GW feed.
-Operation: Site: separate 5000 tonnes/day of characterized scrap with actual processing lines.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Priority Salvage | 1 / Long rest
-Site action; one day double one verified line's output with twice energy.
+Current commissioned Workshop infrastructure. 4 industrial moonlets, 1,000 km diameter; AC54 HP 150 million central plant; 10^12 mana.
+ACTIVE: Mass Recycling | Site operation | Actual protected supply, as listed
+Process up to 10 billion tonnes/day characterized scrap, maintaining mass and actual material; 10^6 mana/hour for authority-bearing components.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Priority Salvage | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 24 hours triple one characterized processing region's throughput using triple energy and actual scrap.
 POOL: Priority Salvage | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -626,13 +565,15 @@ SECTION: Estate / Stations
 ENTRY: Nimbus Emergency Habitat Depot
 ID: expansion-nimbus-emergency-habitat-depot
 Authority: T11
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 10 depots; 5 km²; AC35 HP95000; 200 stocked shelters; 200 MW feed.
-Operation: Site: supply actual prefabricated shelter per functioning berth per hour.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Reserve Release | 1 / Long rest
-Site action; one hour ready 20 stocked shelters for actual transport.
+Current commissioned Workshop infrastructure. 10 depots, 10,000 km² each; AC50 HP 50 million; 10^11 mana; 1 million actual stocked shelters.
+ACTIVE: Habitat Dispatch | Site operation | Actual protected supply, as listed
+Deploy up to 100,000 actual prefabricated shelters/hour to compatible local transport channels, 100 mana/shelter.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Reserve Release | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. Ready 1 million actual shelters for dispatch over 1 hour using operating channels; no material generation.
 POOL: Reserve Release | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -640,13 +581,19 @@ SECTION: Estate / Stations
 ENTRY: Parallax Cosmology Laboratory
 ID: expansion-parallax-cosmology-laboratory
 Authority: T13
-Commissioned Workshop stations holding; owned and stored at registered facilities, not automatically deployed or carried. 2 complexes; 100 km²; AC43 HP600000; 16 bays; 20 GW feed.
-Operation: Site: measured experiments in authorized isolated volumes using characterized interfaces.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Test Isolation | 1 / Long rest
-Site action; one hour isolate active bay against eligible T12 or lower external perturbation.
+Current commissioned Workshop infrastructure. 2 complexes, 100,000 km² each; AC59 HP 300 million; 10^13 mana; 1,000 isolated test bays.
+ACTIVE: Local Law Chamber | Site operation | Actual protected supply, as listed
+Sustain one characterized alternative-law test volume of radius 1,000 miles per installed bay, 10^6 mana/hour, T13 only for installed interworld interface; no host-law overwrite.
+ACTIVE: Site Defense | Site action | 50,000 stored mana per activation
+Project a site-local selective protective shell of 1 million HP over one occupied 100-mile sector for 1 minute; eligible lower-tier spatial intrusion contests or fails according to the named interface. No blanket higher-tier protection.
+ULTIMATE: Test Isolation | Site action | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. For 24 hours isolate 100 active bays against eligible T12 or lower external perturbation.
 POOL: Test Isolation | 1 | Long rest
-ULTIMATE: Reference Comparison | 1 / Long rest
-Site action; one hour compare four actually observed compatible cosmological datasets.
+ULTIMATE: Reference Comparison | Site action | As specified | 1 / Long rest
+Cost: 3,000,000 stored mana. Compare 1 million actually observed compatible cosmological reference datasets in 1 hour; +10 applicable research contests.
 POOL: Reference Comparison | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
+
+
+CURRENT ENGINEERING POWER AND COMBAT RULES
+Current field generation: Nixie has no learned spells, spell slots, personal concentration, or personal spell attack. Her genuine spark generates mana normally; her carried protected field reservoir has 120,000 stored mana capacity, not part of her 8,985 internal mana maximum. It is charged from actual Workshop stock or redirected generated mana, never automatically filled by rest. The 36 ordinary electrical field charges are separate. Current equipped coat AC 52, integrity 120,000; native AC 21, HP 9,228 and native movement 90 ft unchanged. Equipment attack/DC are device-specific; +33/DC41 are her unassisted epic operator benchmarks. Named device effects are engineered mana circuits, stored-energy fields or genuine multiversal/exotic substrate mechanisms, not learned spells. T13 authority uses characterized multiversal foundations; T14 uses separately qualified specialized exotic substrates and tested superior domain mechanisms, never mana alone. Mana costs are deducted per activation from the named reservoir; autonomous frames and ships have their own protected stores. Routine activation consumes the listed action, reaction, bonus action or unit action; a sustained device field does not use personal concentration. Each ultimate has a separate once-per-genuine-long-rest pool plus actual mana/stock/authority requirements; site assets rearm after actual service. No automatic reserve deployment or manufacture, no unlimited personal turns, no new spark manufacture, no T15 authority, no bypass of hard gates.

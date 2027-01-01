@@ -41,8 +41,10 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
   "operator_attack": 33,
   "operator_dc": 41,
   "unassisted_ac": 21,
-  "coat_ac": 42,
-  "integrity": 20000,
+  "coat_ac": 52,
+  "integrity": 120000,
+  "field_mana_capacity": 120000,
+  "field_mana_initial": 120000,
   "initiative": 20,
   "networked_initiative": 24,
   "walking_ft": 90,
@@ -677,3 +679,7 @@ Every independently tiered artifact of native tier T >= 11 has exactly floor((T 
 Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.
 
 Nixie: 248 active records, including 48 newly commissioned holdings (16 artifacts, 10 mech lineages, 10 vehicle lineages and 12 station classes). Counts, quantities and specifications are working campaign defaults; actual power, stock, command links and transport apply. See updated Gear/Machines and Workshop references.
+
+
+CURRENT ENGINEERING POWER AND COMBAT RULES
+Current field generation: Nixie has no learned spells, spell slots, personal concentration, or personal spell attack. Her genuine spark generates mana normally; her carried protected field reservoir has 120,000 stored mana capacity, not part of her 8,985 internal mana maximum. It is charged from actual Workshop stock or redirected generated mana, never automatically filled by rest. The 36 ordinary electrical field charges are separate. Current equipped coat AC 52, integrity 120,000; native AC 21, HP 9,228 and native movement 90 ft unchanged. Equipment attack/DC are device-specific; +33/DC41 are her unassisted epic operator benchmarks. Named device effects are engineered mana circuits, stored-energy fields or genuine multiversal/exotic substrate mechanisms, not learned spells. T13 authority uses characterized multiversal foundations; T14 uses separately qualified specialized exotic substrates and tested superior domain mechanisms, never mana alone. Mana costs are deducted per activation from the named reservoir; autonomous frames and ships have their own protected stores. Routine activation consumes the listed action, reaction, bonus action or unit action; a sustained device field does not use personal concentration. Each ultimate has a separate once-per-genuine-long-rest pool plus actual mana/stock/authority requirements; site assets rearm after actual service. No automatic reserve deployment or manufacture, no unlimited personal turns, no new spark manufacture, no T15 authority, no bypass of hard gates.

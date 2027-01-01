@@ -41,8 +41,10 @@ Canonical: data/catalog.json. Legacy records inactive. Working design values:
   "operator_attack": 33,
   "operator_dc": 41,
   "unassisted_ac": 21,
-  "coat_ac": 42,
-  "integrity": 20000,
+  "coat_ac": 52,
+  "integrity": 120000,
+  "field_mana_capacity": 120000,
+  "field_mana_initial": 120000,
   "initiative": 20,
   "networked_initiative": 24,
   "walking_ft": 90,
@@ -61,140 +63,183 @@ SECTION: Gear / Equipped
 ENTRY: Softshell Coat
 ID: gear-softshell-coat
 Authority: T13
-White lab coat, flexible unarmored appearance, charcoal researchwear, tail slit and ear-friendly collar. Integrated Personal Exclusion Array; 42 equipped AC replaces 21 unassisted; 20,000 integrity before HP; repair at supplied bench with appropriate material (100 HP per 25 kg ordinary compatible stock for standard repairs, exotic layers require matching feedstock). Powered flight/hover 240 ft, environmental shielding, adjustable opacity, UV/brightness filters, temperature regulation, self-repair and utility storage. Three automatic intercepts per ordinary round, 4d10+15 reduction per eligible hit; no personal reaction. T13 spatial exclusion only for the actual field, no blanket T13 durability. Action 6 charges for one-minute exclusion mode: relevant T12 or below physical/spatial intrusion into personal 5-ft envelope denied, T13+ contest. Does not negate already-present effects or bypass original identity gates. Six fuses independently tracked.
-ULTIMATE: Emergency Isolation | No action on qualifying hit | 1 round | 1 / Long rest
-One-round T13 exclusion centered on self, prevents eligible intrusion, no outgoing attacks through envelope, relevant peer contests. Can lower field voluntarily. No free reset of integrity.
+White lab coat with integrated exclusion array; equipped AC52, 120,000 independently tracked integrity before personal HP. T13 spatial exclusion; ordinary bodily HP and native attributes unchanged. Powered movement: walk/climb 900 ft, fly/hover 3,600 ft/round; vacuum and pressure shielding, optical filtering. Three automatic field interceptions/round, each reduces an eligible hit by max(100d12, 2,000) damage, 120 stored mana per trigger; eligible T12 or lower spatial intrusion fails entirely when the coat interposes; T13+ contest +48 against actual ingress. No suppression of already-internal effects. Integrity repair: 2,000 per round at 100 mana + compatible material, while operational; no auto reset.
+ACTIVE: Selective Exclusion | Bonus action | 600 stored mana + 120/round
+For 1 minute establish a 30-ft radius selectable exclusion field, denying eligible T12 or lower physical/spatial entry or exit across the surface; T13+ contest +48. Authorized trajectories may pass, including outgoing effects when selectively configured. No enclosing an inaccessible target or overriding hard topology.
+ACTIVE: Distributed Intercession | Reaction | 800 stored mana
+Extend a field to one accessible ally within 1 mile, resolve one incoming instance using the coat's interception; actual residual damage is paid from coat integrity.
+ULTIMATE: Emergency Isolation | No action on qualifying hit | 1 minute | 1 / Long rest
+Cost: 3,000 stored mana. Expand a selective 300-ft T13 envelope; for the duration five automatic interceptions per round, each negates eligible T12 or lower ingress, peer contest +52. Restore 30,000 damaged coat integrity from installed repair stock once, never above maximum.
 POOL: Emergency Isolation | 1 | Long rest
-ULTIMATE: Emergency Evacuation | 1 / Long rest
-Reaction; move through up to 120 ft of connected free local space with one adjacent willing creature; existing T13 exclusion protects the actual path for one round. No sealed topology or solid barrier bypass.
+ULTIMATE: Emergency Evacuation | Reaction | Instant | 1 / Long rest
+Cost: 2,500 stored mana. Translate wearer and up to 12 adjacent eligible allies through connected local space to a verified free point within 100 miles; T13 route protection; may not cross hard sealed boundaries. At arrival each receives a 5,000 HP temporary exclusion shell for one round; shells do not stack.
 POOL: Emergency Evacuation | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 ======================================================================
 SECTION: Gear / Equipped
 ENTRY: Vector Dial
 ID: gear-vector-dial
 Authority: T12/T13
-Compact elbow-mounted linear accelerator. Two strikes per Attack action; normal needle +27 (INT +15, PB +9, enhancement +3), 4d10+18 piercing, 600/1,200 ft, 1 charge and 0.2 kg tungsten needle per shot, 60 carried. Ordinary kinetic projectile not T13. Device AC23 HP120 legacy housing. T12 characterized penetration round: +36 operator attack, 20d12+18 piercing, 2 charges and one specialist cartridge; contest actual T12 material protection. T13 special ammunition only when independently stocked with genuine multiversal substrate, +36, max(40d12,10% pre-hit maximum HP) piercing, 4 charges per shot; domain spatial penetration, T13+ contest; no soul/spark attack. Proposed six T12 and two T13 cartridges in ordinary reserve; replenish by manufacture not rest.
+Elbow-mounted variable-state projector; AC44, 9,000 device HP. Three attacks per Attack action, +43 attack, 30d12+35 force per ordinary strike (T12 characterized material/spatial interface), range 10 miles. 60 stored mana and one compatible cartridge/strike; 300 ordinary cartridges, 36 T13 cartridges. T13 mode +47, max(60d12+45, 12% target pre-hit maximum HP), 240 mana + one qualified substrate cartridge; eligible lower spatial/material defense fails, T13+ contest. Ordinary physical energy is not universal authority.
+ACTIVE: Vector Inversion | On hit | 300 stored mana
+Reverse one accessible local displacement vector of the struck target: STR DC50 or relocate up to 600 ft to a reachable unoccupied point and lose its reaction until next turn. T13 applicable defenses contest; no internal organ targeting.
+ACTIVE: Coherent Aperture | Action | 900 stored mana + 3 T13 cartridges
+One 60-ft-wide, 20-mile-long fictional force field, DEX DC50 half max(150d12, 20% max HP), one instance per target; actual terrain and domain gates apply. Replaces the Attack action.
 ULTIMATE: Synchronized Burst | Action | Instant | 1 / Long rest
-Up to six carried compatible rounds at separate targets or one target; pay each ammunition and charge; no additional ordinary attacks during activation.
+Cost: 1,800 stored mana + up to 12 compatible cartridges. Make up to twelve independent +47 T13-mode strikes within the normal range; pay actual cartridges, no extra ordinary attacks. Each struck eligible target can be displaced once by Vector Inversion at no extra mana.
 POOL: Synchronized Burst | 1 | Long rest
-ULTIMATE: Phase Calibration | 1 / Long rest
-Action; for one minute gain +4 to applicable spatial penetration contests against one actually observed material protection. Ordinary range, ammunition, charges and attacks unchanged.
+ULTIMATE: Phase Calibration | Bonus action | 1 minute | 1 / Long rest
+Cost: 2,400 stored mana. Against up to three observed defense mechanisms, gain +8 relevant penetration contest; T13 mode becomes four strikes/action and each hit adds 30d12 force. No authority beyond T13 or free ammunition.
 POOL: Phase Calibration | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 ======================================================================
 SECTION: Gear / Equipped
 ENTRY: Nacre Probe
 ID: gear-nacre-probe
 Authority: T13
-Worn optical probe with spectacles and sensor overlay; continuous 30 W legacy low-power mode, integrated reactor. Unobstructed known EM/gravity/mana signatures 1 mile; scan exposed material up to 30 ft, composition precision 0.01% mass fraction in 1-cm sample, 10,000 tagged signals simultaneously. Active spatial tomography and comparison of observed universe signatures, T13 only for calibrated multiversal interface; no opaque superior concealment, automatic omniscience or reading sealed spark contents. +10 instrument assistance on applicable technical checks, no stacking full lab bonus. Action 2 charges: diagnostic of one accessible mechanism, resolve applicable authority and evidence; three successful distinct scans may identify characterized bypass category.
-ULTIMATE: Full-Spectrum Acquisition | 1 minute | 1 minute | 1 / Long rest
-Six simultaneously observed channels with recorded data, not perfect precognition. Device AC18 HP80 legacy optical housing.
+Spectacles and optical probe, AC40 HP6,000. Passive characterized local sensing to 100 miles, registered network observations across connected worlds; observe accessible mana, spatial continuity, material and energy signatures simultaneously. Up to 1 million tracks, +15 nonstacking instrument bonus to technical checks, no perfect knowledge. Peer concealment contests +48.
+ACTIVE: Fault Map | Action | 300 stored mana
+Analyze one exposed mechanism within 10 miles; on successful applicable contest identify its actual tier, present energy state, protected components and one actionable dependency if observed. For 1 minute one named ally or device gains +6 to eligible contests against that observed dependency.
+ACTIVE: Trajectory Solver | Bonus action | 180 stored mana
+For one round share a predictive solution with up to twelve linked units; +5 to their next attack or defense roll against one actually tracked effect, not both. Does not predict unobserved choices.
+ULTIMATE: Full-Spectrum Acquisition | Action | 10 minutes | 1 / Long rest
+Cost: 2,000 stored mana. Map all accessible known signature classes in a 1,000-mile region through deployed sensors; classify up to 100,000 active mechanisms and share Fault Map on twelve selected targets. Applicable concealment still contests.
 POOL: Full-Spectrum Acquisition | 1 | Long rest
-ULTIMATE: Cross-Frame Correlation | 1 / Long rest
-Action; compare up to six previously recorded signatures with one currently accessible signature for one minute; +4 relevant identification contest. No unseen signature acquisition.
+ULTIMATE: Cross-Frame Correlation | Action | 1 minute | 1 / Long rest
+Cost: 3,000 stored mana. Compare up to 24 actually registered accessible manifestations of one mechanism across connected universes. +10 eligible identification contests; give up to six cooperating devices one independent documented bypass category where supported by evidence.
 POOL: Cross-Frame Correlation | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 ======================================================================
 SECTION: Gear / Equipped
 ENTRY: Pocket Foundry
 ID: gear-pocket-foundry
 Authority: T13
-Plain metal carried case with authorized access to independently anchored workshop. Legacy local transfer bins hold 2 metric tons, four assembly benches, 100 kg mundane parts per ten minutes, 0.1-mm or better known tolerances. 10 kW idle, 2 MW fabricating, site feed or 5 field charges/hour. Full archive workshop manufacture follows current material/time rules. T13 anchor/channel specifically applicable, no bypass of hard gates, no direct entry if disconnected. AC24 HP500 for deployed local housing. No infinite stock or instant new artifact.
+Portable T13 access case, AC46 HP18,000; independently anchored store with 2 million tonnes of indexed stock and 40,000 m³ local staging volume, not carried mass. 24 concurrent fabrication channels at registered infrastructure. A 120,000-mana field reservoir is integrated in the standard kit; recharge only by actual transfer. Authorized local item retrieval bonus action within 300 ft, up to 100 tonnes per request with safe receiving space.
+ACTIVE: Field Assembly | Action | 600 stored mana + actual stock
+Deploy one prefabricated compatible field module, vehicle or mech up to 1,000 tonnes at a valid point within 1 mile. It enters with actual stored resources and its own turn starting next round; no duplicate or sealed transit.
+ACTIVE: Matter Repair | Action | 400 stored mana + compatible material
+Restore 10,000 HP to an accessible construct or equipment within 300 ft; missing specialized components require matching stock.
 ULTIMATE: Emergency Replacement | Action | Instant | 1 / Long rest
-Retrieve one actually prefabricated compatible carried-size spare from registered accessible storage; consumes stock; does not manufacture on activation.
+Cost: 3,000 stored mana. Transfer up to six actually stocked compatible equipment/mech modules or one vehicle up to 10,000 tonnes to valid free locations within 10 miles via authorized route. No unbuilt assets or action duplication.
 POOL: Emergency Replacement | 1 | Long rest
-ULTIMATE: Field Service Bay | 1 / Long rest
-Action; deploy one actually prefabricated service bay from accessible stock within 30 ft. Operates for one hour on its own power and parts, repairing up to 2,000 compatible HP over the hour. No stock creation.
+ULTIMATE: Field Service Bay | Action | 1 hour | 1 / Long rest
+Cost: 5,000 stored mana + stock. Deploy a registered mobile 1-mile service field; up to 50,000 HP repaired per round across compatible equipment within it, paid from 1 million HP-equivalent matching feedstock. Up to 100 independently controlled units may dock; no original identity restoration.
 POOL: Field Service Bay | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 ======================================================================
 SECTION: Gear / Equipped
 ENTRY: Magnetic Arc Cutter
 ID: gear-magnetic-arc-cutter
 Authority: T12
-Industrial precision plasma/field cutter, 5-ft reach, one charge and one of 30 cutting cartridges per cut. Slices 50 cm ordinary steel plate per action when accessible; 0.1-mm fine cut mode at bench. T12 characterized materials require eligible mechanism/contest, no arbitrary cutting of artifacts. Emergency melee +26 conventional (INT +15 PB9 enhancement2), 4d10+17 thermal/slashing proposed; not blanket T12 offense. AC22 HP100 device.
-ULTIMATE: Stabilized Disassembly | 1 minute | 1 minute | 1 / Long rest
-Against one accessible characterized component, precision authority contest, never automatic destruction of distributed identity.
+T12 characterized material disjunction edge, AC40 HP8,000; four +42 attacks/action, reach 120 ft via projected edge, 24d12+32 force/slashing per hit, 60 stored mana per strike. Eligible T11 or lower material protection fails; T12+ contest +44. Can selectively sever exposed joints, barriers or nonliving support components on contact, never entire distributed identities by a local cut.
+ACTIVE: Sectioning Field | Action | 500 stored mana
+Choose a 60-ft-radius accessible material section within 300 ft; disassemble up to 10,000 m³ of qualifying nonliving stock into indexed components, or deal 100d12 force to one protected structure on successful domain contest.
+ACTIVE: Precision Isolation | Bonus action | 180 stored mana
+Mark one exposed component within reach; next qualifying strike isolates that component's local connection until next turn, T12+ relevant contest.
+ULTIMATE: Stabilized Disassembly | Action | 1 minute | 1 / Long rest
+Cost: 2,000 stored mana. Maintain a 300-ft radius disassembly interface within 1 mile. Each round selectively separate up to 10,000 m³ eligible nonliving material or one accessible protected component; +8 applicable precision contests. No automatic whole-artifact destruction.
 POOL: Stabilized Disassembly | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 ======================================================================
 SECTION: Gear / Equipped
 ENTRY: Emergency Medical Pallet
 ID: gear-emergency-medical-pallet
 Authority: T13
-Microfluidic stabilizer, biological reconstruction and nanomachines, three sterile kits; 4 charges + kit per activation. Legacy immediate stabilization and 60 HP restored, ends poisoned/paralyzed/stunned if actual biological cause accessible. Action on adjacent living ally or automatic on Nixie dropping to 0 HP before actual death, one kit; does not override soul/spark extinction. T13 reconstruction mode at registered station restores missing physical anatomy using actual template, material and accessible continuity, 10 minutes per major reconstruction. Separate contingency handles actual death. Device AC24 HP150.
+T13 living-body reconstruction equipment, AC44 HP12,000; 120 sterile cartridges. 300-ft treatment reach through actual field interface, twenty patient tracks. Does not require personal concentration or spellcasting. No dead identity recall by ordinary modes.
+ACTIVE: Reconstruction Pulse | Action | 300 stored mana + 1 kit
+Restore max(100d12, 20% surviving max HP) to one accessible living creature; repair one eligible organ or limb and end up to three characterized physical conditions. T13 restoration; superior damage authority contests +48. No resource refill.
+ACTIVE: Critical Stabilization | Reaction or automatic once/round on registered ally dropping to 0 before death | 600 stored mana + 1 kit
+Within 300 ft, stabilize and restore 2,000 HP to one living eligible patient; does not trigger after true death.
 ULTIMATE: Critical Repair | Action | Instant | 1 / Long rest
-Restore up to 25% permanent maximum HP of one accessible registered living target and one major reconstructible injury, consumes kit and 8 charges; no refill PP or max HP reduction bypass.
+Cost: 3,000 stored mana + 4 kits. Restore up to full surviving HP and all eligible ordinary physical injuries of up to six accessible living patients within 1 mile; repair one specifically eligible T13 max-HP injury per patient, subject to actual damage authority and normal contests.
 POOL: Critical Repair | 1 | Long rest
-ULTIMATE: Continuity Triage | 1 / Long rest
-Action; ten minutes, two sterile kits and 12 charges; restore up to 50% surviving maximum HP and two major ordinary injuries of one registered accessible living patient. No dead soul retrieval or resource refill.
+ULTIMATE: Continuity Triage | Action | 1 minute | 1 / Long rest
+Cost: 5,000 stored mana + 12 kits. Establish a 600-ft-radius treatment network. Each round restore up to 5,000 HP each to twelve eligible living patients and maintain life support. No duplicate bodies, annihilated soul restoration or ordinary recovery of PP.
 POOL: Continuity Triage | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 ======================================================================
 SECTION: Gear / Equipped
 ENTRY: Experimental Data Vault
 ID: gear-experimental-data-vault
 Authority: T13
-10 PB local storage, 0.5 kW, encrypted local connection up to 1,000 miles; authenticated multiversal archive terminal through fixed T13 channel, independently stored backups. Complete verified designs, measurement logs, material inventories and daily memory records. Does not turn a stored mind into original soul or supply observations of unknown worlds. AC30 HP500 local secure housing.
-ULTIMATE: Archive Restoration | 1 minute | Instant | 1 / Long rest
-Restore one actually backed-up corrupted local dataset, no recovery of never-recorded information or secret identity contents.
+T13 physically distributed protected archive, local housing AC48 HP15,000; 10^24 bytes indexed working storage across actually connected endpoints; local verified data mirror, no instant unobserved information. Authenticated access anywhere registered link reaches; independent protected backups.
+ACTIVE: State Reconciliation | Action | 200 stored mana
+Compare one accessible device, sample or recorded event with up to 100 verified snapshots; identify changed fields and optionally restore one compatible device configuration (not matter, energy or original soul).
+ACTIVE: Distributed Sandbox | Action | 600 stored mana
+For 10 minutes instantiate up to 100,000 parallel models from supplied observations; +15 relevant nonstacking analysis assistance, never guarantees correct extrapolation.
+ULTIMATE: Archive Restoration | Action | 1 minute | 1 / Long rest
+Cost: 3,000 stored mana. Restore up to 10^18 bytes of actually backed-up corrupted data across reachable endpoints, including verified control states of up to 1,000 devices; no restoring physical assets or resources from records.
 POOL: Archive Restoration | 1 | Long rest
-ULTIMATE: Distributed Quarantine | 1 / Long rest
-Action; one hour isolate up to 12 reachable registered datasets and archive links from eligible T12 or lower unauthorized alteration; T13+ contest.
+ULTIMATE: Distributed Quarantine | Action | 24 hours | 1 / Long rest
+Cost: 4,000 stored mana. Partition up to 1,000 connected endpoints into independently protected T13 archive enclaves; eligible T12 or lower unauthorized alteration fails, T13+ contest +52. Authorized isolated operation continues.
 POOL: Distributed Quarantine | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 ======================================================================
 SECTION: Machines / Constructs
 ENTRY: B-4 Bulwark Frame
 ID: machines-b-4-bulwark-frame
 Authority: T12 interface
-Current field lineage: 5,200 HP, AC38, STR32 DEX14 CON34 INT10 WIS16 CHA4, PB+9; movement 90 ft, +25 two 12d12+11 strikes/action, 24 combat-minutes. Reaction interpose within 15 ft and absorb up to 1,000 damage, equal HP loss; 40-ton carry baseline. T12 armor interface only. 2-hour powered recharge, repairs with materials.
-
-Legacy verified subsystem baseline: Reaction once/round: interpose adjacent ally within 15 ft; absorb up to 100 damage from triggering attack, frame loses equal HP. Can carry 40 metric tons within balance limits.
-Each unit has independent power, actual local access and orders; no ownership cap.
-ULTIMATE: Emergency Bulwark | 1 / Long rest
-Machine action; for one minute interpose for an accessible ally up to twice per round within existing 15-ft reach, absorbing up to 1,000 actual HP loss per intercept. No extra personal actions.
+Commissioned machine lineage; 240 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 48; hull HP 68,000; independent replaceable shield 40,800 HP; walk/ground 1,800 ft and flight/propulsion 2,400 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 400,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 4,080 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Aegis Ram | Unit attack action | 350 mana per strike
+Within 600 ft, four +46 attacks, 44d12+50 force each; hit can move target 300 ft on failed STR DC50, eligible T12 defenses contest.
+ACTIVE: Interpose | As specified | As specified
+Reaction; 800 mana; intercept for one ally within 1 mile, reduce incoming eligible damage by 12,000, residual deducted from frame barrier; three interceptions/round.
+ULTIMATE: Emergency Bulwark | Unit action unless stated | As specified | 1 / Long rest
+Cost: 12,000 stored mana. For 1 minute shield up to 12 allies within 1 mile; each round distribute 30,000 points of interception among actual hits.
 POOL: Emergency Bulwark | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 ======================================================================
 SECTION: Machines / Constructs
 ENTRY: P-7 Survey & Intervention Frame
 ID: machines-p-7-survey-intervention-frame
 Authority: T12 interface
-Current field lineage: 2,900 HP, AC35, STR24 DEX26 CON28 INT18 WIS22 CHA4, PB+9; walk/climb90 ft, flight120 ft, +17 two 8d12+8 strikes/action; 30 mission-hours, 4-hour recharge. Action repair nearby construct within10 ft 6d10+20 legacy or 300 HP with compatible modern kit, 3 uses per service; isolate 20 L sample. T12 analytical/repair interface only.
-
-Legacy verified subsystem baseline: Action: field-repair a construct within 10 ft by 6d10+20 HP, 3 times/long rest. Can take 20-litre biological samples and isolate them under vacuum.
-Each unit has independent power, actual local access and orders; no ownership cap.
-ULTIMATE: Deep Service | 1 / Long rest
-Machine action; one minute, two repair kits, restore 900 HP to one compatible construct within 10 ft. No unavailable components.
+Commissioned machine lineage; 480 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 45; hull HP 48,000; independent replaceable shield 28,800 HP; walk/ground 2,400 ft and flight/propulsion 6,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 300,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 2,880 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Survey Lances | Unit attack action | 350 mana per strike
+Four +44 strikes within 20 miles, 36d12+40 force each; on hit mark one exposed local mechanism for allied +5 contest for 1 round.
+ACTIVE: Intervention Repair | As specified | As specified
+Action; 500 mana + stock; restore 12,000 HP to compatible unit within 1 mile or isolate a characterized T12 field for one round, peer contest +46.
+ULTIMATE: Deep Service | Unit action unless stated | As specified | 1 / Long rest
+Cost: 9,000 stored mana. In 1 minute restore up to 150,000 compatible HP across 12 reachable units using actual feedstock; no erased identity.
 POOL: Deep Service | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 ======================================================================
 SECTION: Machines / Constructs
 ENTRY: Six Needle Drones / Flight 09
 ID: machines-six-needle-drones-flight-09
 Authority: T12 interface
-Six physically separate drones, shared controller one turn, 150 HP each, AC30, fly180 ft, total six +18 needle attacks 3d10+6 each per flight action; 2 combat hours, 30-minute recharge. Instead designate three observed enemies within300 ft for optical tracking until next round, no opaque/superior concealment. Loss of a drone removes its attack; no free replacements.
-
-Legacy verified subsystem baseline: Action instead of volley: designate up to three enemies within 300 ft, each loses invisibility to Nixie's nonmagical optical tracker until end of next round if not behind total cover.
-Each unit has independent power, actual local access and orders; no ownership cap.
-ULTIMATE: Survey Mesh | 1 / Long rest
-Flight action; one minute maintain six actual optical viewpoints; +4 qualifying local observation checks, no opaque concealment bypass.
+Commissioned machine lineage; 6,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 42; hull HP 9,000; independent replaceable shield 5,400 HP; walk/ground 0 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 120,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 540 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Distributed Needle Field | Unit attack action | 350 mana per strike
+Flight action: six drones, each two +43 strikes within 10 miles, 24d12+25 force each; each lost drone removes its two attacks. One controller turn per six.
+ACTIVE: Distributed Tracking | As specified | As specified
+Bonus action; 300 mana per flight; track 24 actual targets across six viewpoints and deny eligible concealment through T11, T12+ contest +44.
+ULTIMATE: Survey Mesh | Unit action unless stated | As specified | 1 / Long rest
+Cost: 3,600 stored mana. For 1 minute each surviving drone gains one additional sensor-guided strike per flight action, and shares +6 eligible tracking contests with linked units.
 POOL: Survey Mesh | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 ======================================================================
 SECTION: Machines / Constructs
 ENTRY: Assembly Colony R-12
 ID: machines-assembly-colony-r-12
 Authority: T12 interface
-Colony treated as one autonomous mobile assembly platform, 2,000 HP AC30 speed60 ft, no offensive role; 8-hour service cycle, station recharge. Repairs 500 HP/hour with actual feedstock, assembles 100 kg precision components/hour. T12 material alignment on compatible components, not universal regeneration or independent artifact research.
-
-Legacy verified subsystem baseline: Repair structures or unattended machinery at up to 500 HP per hour with raw materials, or assemble 100 kg precision components per hour.
-Each unit has independent power, actual local access and orders; no ownership cap.
-ULTIMATE: Emergency Fabrication | 1 / Long rest
-Machine action; ten minutes assemble up to 100 kg of characterized replacement components using actual feedstock and half remaining service energy.
+Commissioned machine lineage; 1,200 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 44; hull HP 100,000; independent replaceable shield 60,000 HP; walk/ground 1,200 ft and flight/propulsion 2,400 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 800,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 6,000 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Fabrication Field | Unit attack action | 350 mana per strike
+Four +43 force pulses within 10 miles, 40d12+40 damage each, intended to separate eligible nonliving material; peer protection contests.
+ACTIVE: Mass Service | As specified | As specified
+Action; 1,000 mana + stock; restore 20,000 compatible HP or assemble 1,000 tonnes of verified prefabricated modules per round; no new designs.
+ULTIMATE: Emergency Fabrication | Unit action unless stated | As specified | 1 / Long rest
+Cost: 24,000 stored mana. For 1 minute assemble up to 20,000 tonnes of characterized compatible components per round from actual stock; cannot fabricate higher-tier mechanisms without appropriate qualified components.
 POOL: Emergency Fabrication | 1 | Long rest
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 ======================================================================
 SECTION: Gear / Modules
@@ -481,7 +526,7 @@ SECTION: Gear / Inventory
 ENTRY: Softshell and exclusion array
 ID: carry-manifest-softshell-and-exclusion-array
 Authority: Not a tiered effect
-Worn white Softshell Coat with Personal Exclusion Array. Current AC42, 20,000 integrity and three automatic interceptions; see Gear.
+Worn white Softshell Coat with Personal Exclusion Array. Current AC42, 120,000 integrity and three automatic interceptions; see Gear.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -824,16 +869,16 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Continuity Caliper
 ID: expansion-continuity-caliper
 Authority: T13
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 2 kg; AC28 HP180; 12 charges.
-Operation: Action, 2 charges: compare one accessible original continuity within 30 ft against an actual recorded reference; +4 diagnostic contest.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Anchor Recall | 1 / Long rest
-Action; one minute restore one verified damaged local calibration from reachable backup.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC44 HP8,000; 300-ft measurement reach, 24 simultaneous tracks.
+ACTIVE: Continuity Trace | Action | 240 mana
+Resolve one accessible identity or continuity mechanism; identify surviving local anchors and whether copies are originals, if measurable. On success +8 to one eligible restoration/continuity contest by a linked device in the next minute. No original soul retrieval.
+ULTIMATE: Anchor Recall | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Restore up to six damaged registered calibration anchors from actual backups within 10 miles, not missing original identities.
 POOL: Anchor Recall | 1 | Long rest
-ULTIMATE: Cross-Frame Check | 1 / Long rest
-Action; ten minutes compare four recorded frames with one accessible target; no sealed observations.
+ULTIMATE: Cross-Frame Check | Action | As specified | 1 / Long rest
+Cost: 4,000 stored mana. Trace 24 accessible manifestations of the same recorded continuity across linked worlds, maintaining their verified correspondence for 1 hour.
 POOL: Cross-Frame Check | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -841,13 +886,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Horizon Survey Lens
 ID: expansion-horizon-survey-lens
 Authority: T12
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. AC24 HP100; 20 charges.
-Operation: Action, 1 charge: map exposed geometry within 1 mile, +10 nonstacking technical assistance.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Survey Mosaic | 1 / Long rest
-Action; ten minutes integrate 12 actually observed viewpoints.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC38 HP3,000; exposed sensing radius 10,000 miles, 100,000 tracks.
+ACTIVE: Horizon Map | Action | 120 mana
+Reconstruct reachable local geometry and gravitational anomalies; +10 applicable survey checks, reveal verified accessible routes and spatial discontinuities, T12+ concealment contests.
+ULTIMATE: Survey Mosaic | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Map a complete observed planetary hemisphere using functioning distributed sensors in 10 minutes; no observation through sealed topology.
 POOL: Survey Mosaic | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -855,13 +900,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Inertial Workbench
 ID: expansion-inertial-workbench
 Authority: T11
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 180 kg; AC27 HP700; 8-hour battery.
-Operation: Action: stabilize supported assembly up to 10 tonnes within 15 ft.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Precision Lock | 1 / Long rest
-Action; one minute hold characterized load against eligible T10 or lower displacement; T11+ contest.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC38 HP25,000; 100-ft field, 100,000-tonne rated support.
+ACTIVE: Inertia Lock | Action | 160 mana/round
+Stabilize a supported assembly, or one accessible unattended object in field, against displacement and vibration; T11 authority, peer contest +40. Can rotate/translate rated stock at 300 ft/round.
+ULTIMATE: Precision Lock | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. For 1 minute support up to 1 million tonnes in a 300-ft volume and isolate machining work against eligible T10 disturbances.
 POOL: Precision Lock | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -869,16 +914,16 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Aperture Index
 ID: expansion-aperture-index
 Authority: T13
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. Wrist terminal; AC25 HP120; 16 charges.
-Operation: Action, 2 charges: identify one registered reachable authorized threshold within 300 ft.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Route Audit | 1 / Long rest
-Action; one minute compare six registered authorized routes.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC42 HP5,000; mapped network reach; local free point radius 100 miles.
+ACTIVE: Route Splice | Action | 600 mana
+Connect two actually registered accessible authorized thresholds for 1 minute; throughput 10,000 tonnes/round, no new endpoint or topology bypass. Close on bonus action.
+ULTIMATE: Route Audit | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Analyze all functioning authorized routes in one connected region and switch up to 100 freight links to verified alternate endpoints.
 POOL: Route Audit | 1 | Long rest
-ULTIMATE: Emergency Closure | 1 / Long rest
-Reaction; close one directly controlled authorized threshold for one round; T13+ relevant contest.
+ULTIMATE: Emergency Closure | Reaction | As specified | 1 / Long rest
+Cost: 4,000 stored mana. Reaction seal up to twelve directly controlled thresholds for 1 hour with T13 domain protection, preserving authorized egress if configured.
 POOL: Emergency Closure | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -886,13 +931,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Spectral Sample Archive
 ID: expansion-spectral-sample-archive
 Authority: T12
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 40 kg; AC30 HP600; 40 indexed 1 L cells.
-Operation: Action: seal compatible sample in available cell, maintain measured conditions while powered.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Archive Isolation | 1 / Long rest
-Action; 24 hours isolate 10 occupied cells against eligible T11 or lower contamination; T12+ contest.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC42 HP35,000; 10,000 independently sealed cells, 1 m³ each.
+ACTIVE: State Vault | Action | 180 mana
+Preserve or retrieve up to 100 compatible samples within 1 mile, each in its measured condition, resisting eligible T11 or lower corruption. Track actual material; no living original soul storage.
+ULTIMATE: Archive Isolation | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. For 24 hours protect all occupied cells against eligible T11 or lower environmental/temporal contamination; T12+ contest +46.
 POOL: Archive Isolation | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -900,13 +945,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Gravitic Cradle
 ID: expansion-gravitic-cradle
 Authority: T12
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 320 kg; AC30 HP900; 20 MWh battery.
-Operation: Action: support up to 100 tonnes within 30 ft on calibrated interface.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Catch | 1 / Long rest
-Reaction; arrest one falling eligible load within rated mass and reach.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC43 HP50,000; 1-mile reach; 1 million tonnes rated load.
+ACTIVE: Gravitic Grip | Action | 300 mana/round
+Support, rotate or move eligible loads at 1,200 ft/round; unwilling creature STR DC46 or restrained in field until end of next turn, T12+ applicable contest.
+ULTIMATE: Emergency Catch | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Reaction; suspend up to twelve eligible falling objects totaling 10 million tonnes for 1 minute; no overriding superior force mechanisms.
 POOL: Emergency Catch | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -914,13 +959,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Exotic Feedstock Assayer
 ID: expansion-exotic-feedstock-assayer
 Authority: T11
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 9 kg; AC24 HP120; 12 charges.
-Operation: Action, 1 charge: classify exposed 100 g sample against verified records.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Batch Concordance | 1 / Long rest
-Action; one hour analyze 100 compatible samples, flag discrepancies.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC39 HP8,000; 10-mile sample transfer within registered lab network.
+ACTIVE: Material Fingerprint | Action | 100 mana
+Identify actual composition and phase of up to 10 tonnes of accessible material, including measured authority-bearing substrates; +10 technical assessment, flags uncharacterized specimens.
+ULTIMATE: Batch Concordance | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Assay up to 100,000 registered samples in 1 hour, separate contaminated lots through actual handling equipment.
 POOL: Batch Concordance | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -928,16 +973,16 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Sealed Transit Case
 ID: expansion-sealed-transit-case
 Authority: T13
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 25 kg; AC32 HP800; 2 m³ cargo; 10 charges.
-Operation: Action, 2 charges: secure actual compatible cargo inside authorized boundary.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Cargo Isolation | 1 / Long rest
-Action; one hour protect contents against eligible T12 or lower unauthorized access; T13+ contest.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC46 HP50,000; 100,000 m³ rated storage, 100,000 tonnes max.
+ACTIVE: Cargo Translation | Action | 300 mana
+Transfer up to 1,000 tonnes actual indexed cargo to a registered accessible staging point within 100 miles; T13 authorized interface, no living soul transport.
+ULTIMATE: Cargo Isolation | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. For 24 hours protect up to 100 occupied cargo compartments against eligible T12 or lower unauthorized alteration; T13+ contest +50.
 POOL: Cargo Isolation | 1 | Long rest
-ULTIMATE: Authorized Transfer | 1 / Long rest
-Action, 4 charges: transfer one indexed case-sized cargo lot to registered reachable endpoint.
+ULTIMATE: Authorized Transfer | Action | As specified | 1 / Long rest
+Cost: 4,000 stored mana. Move an actual indexed 100,000-tonne cargo lot to a registered reachable cross-world depot with sufficient receiving capacity.
 POOL: Authorized Transfer | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -945,13 +990,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Vacuum Habitat Capsule
 ID: expansion-vacuum-habitat-capsule
 Authority: T11
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 120 kg; AC25 HP500; 12-hour battery, four-person consumables.
-Operation: Action: deploy 20-ft pressure shelter on compatible surface using stored atmosphere.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Seal | 1 / Long rest
-Reaction; maintain pressure for one minute after eligible breach using reserve gas.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC40 HP50,000; 300-ft shelter, 500 occupants, 30-day consumables.
+ACTIVE: Habitat Bubble | Action | 240 mana + stored supplies
+Deploy pressure, temperature and radiation-controlled space on suitable surface; 20,000 HP replaceable shell, T11 environmental authority, no infinite gas.
+ULTIMATE: Emergency Seal | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Reaction; create a 1-mile pressure refuge with installed reserve atmosphere and 100,000 HP shell for 1 hour.
 POOL: Emergency Seal | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -959,13 +1004,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Axiom Reference Tablet
 ID: expansion-axiom-reference-tablet
 Authority: T12
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 8 kg; AC26 HP160; 10 charges.
-Operation: Action, 1 charge: compare one observed rule with measured reference; +4 relevant contest.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Invariant Snapshot | 1 / Long rest
-Action; ten minutes record one exposed characterized rule; cannot change it.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC42 HP8,000; observation radius 10 miles.
+ACTIVE: Constraint Analyzer | Action | 180 mana
+Analyze one observed characterized local rule and create a 300-ft comparison field for 1 minute; +8 eligible law/measurement contests, cannot rewrite host rules.
+ULTIMATE: Invariant Snapshot | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Record up to twelve exposed local rule manifestations over 10 minutes, maintaining reference stability against eligible T11 distortion.
 POOL: Invariant Snapshot | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -973,16 +1018,16 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Reservoir Manifold
 ID: expansion-reservoir-manifold
 Authority: T13
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 80 kg; AC31 HP900; 8 tank ports.
-Operation: Action: route actual stored supply between rated connected tanks at 100 mana/minute.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Isolation Cascade | 1 / Long rest
-Action; ten minutes isolate four connected tanks against eligible unauthorized drainage.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC46 HP40,000; 24 rated ports, 1 billion mana/minute maximum connected throughput.
+ACTIVE: Mana Routing | Action | 120 mana
+Transfer actual stored mana among connected protected tanks; selectively isolate one channel against eligible T12 or lower unauthorized drain, T13+ contest.
+ULTIMATE: Isolation Cascade | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Protect all 24 connected channels for 1 hour against eligible T12 or lower drain and contamination.
 POOL: Isolation Cascade | 1 | Long rest
-ULTIMATE: Balanced Distribution | 1 / Long rest
-Action; one minute transfer up to 400 stored mana into rated connected tanks; no generation.
+ULTIMATE: Balanced Distribution | Action | As specified | 1 / Long rest
+Cost: 4,000 stored mana. Redistribute up to 1 billion actual stored mana across rated connected reservoirs over 1 minute without capacity increase.
 POOL: Balanced Distribution | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -990,13 +1035,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Optical Silence Canopy
 ID: expansion-optical-silence-canopy
 Authority: T12
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 35 kg; AC24 HP350; 8-hour service.
-Operation: Action: 20-ft-radius shielding against characterized optical/radio channels.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Quiet Laboratory | 1 / Long rest
-Action; one hour isolate 40-ft-diameter site from eligible T11 or lower observation; T12+ contest.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC42 HP35,000; deployable 1-mile radius.
+ACTIVE: Sensor Eclipse | Action | 240 mana/round
+Suppress unauthorized T11 and lower remote optical, magical scrying and characterized sensor access across local envelope; T12+ contest +46; authorized internal observation remains.
+ULTIMATE: Quiet Laboratory | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. For 24 hours conceal up to a 100-mile region against eligible remote observation using actual distributed nodes; not an impenetrable physical wall.
 POOL: Quiet Laboratory | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -1004,13 +1049,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Chronometric Comparator
 ID: expansion-chronometric-comparator
 Authority: T12
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 3 kg; AC26 HP100; 14 charges.
-Operation: Action, 1 charge: compare two accessible clocks over 60 seconds.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Reference Ensemble | 1 / Long rest
-Action; ten minutes synchronize six test clocks to valid reference; no temporal alteration.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC42 HP5,000; compare up to 1,000 observed reference clocks.
+ACTIVE: Interval Anchor | Action | 180 mana
+For 1 minute preserve a 300-ft measurement reference against eligible T11 or lower chronal measurement distortion; T12+ contest. Does not grant extra time or actions.
+ULTIMATE: Reference Ensemble | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Synchronize 100,000 connected clocks and isolate their recorded time standards for 1 hour against eligible distortion.
 POOL: Reference Ensemble | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -1018,16 +1063,16 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Biological Pattern Loom
 ID: expansion-biological-pattern-loom
 Authority: T13
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 400 kg; AC31 HP1100; 10 sterile cartridges.
-Operation: Ten minutes: rebuild eligible major ordinary tissue defect using actual template and stock.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Tissue Reserve | 1 / Long rest
-Action; ten minutes reconstruct one major living patient's eligible injury using three cartridges.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC46 HP60,000; 12 simultaneous treatment tracks, 120 kits.
+ACTIVE: Body Repair | Action | 480 mana + 1 kit
+Within 600 ft restore up to 3,000 HP and one eligible missing major organ of one accessible living patient; T13 body-pattern contest +49. No original soul recreation.
+ULTIMATE: Tissue Reserve | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Restore up to full surviving HP and eligible major injuries of 12 accessible living patients using actual compatible stock.
 POOL: Tissue Reserve | 1 | Long rest
-ULTIMATE: Pattern Firewall | 1 / Long rest
-Action; one minute protect verified template against eligible T12 or lower corruption; T13+ contest.
+ULTIMATE: Pattern Firewall | Action | As specified | 1 / Long rest
+Cost: 4,000 stored mana. For 24 hours protect 100 existing living tissue templates against eligible T12 or lower corruption; T13+ contest +50.
 POOL: Pattern Firewall | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -1035,13 +1080,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Field Translation Lattice
 ID: expansion-field-translation-lattice
 Authority: T11
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 18 kg; AC23 HP130; 12 charges.
-Operation: Action, 1 charge: translate up to 1000 words of characterized language.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Corpus Assembly | 1 / Long rest
-Action; ten minutes align ten supplied recordings, supported translations only.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC38 HP3,000; 1 million simultaneous connected language channels.
+ACTIVE: Semantic Bridge | Action | 80 mana
+Interpret up to 100,000 words/minute of supported languages and project synchronized translation within 1 mile, +10 applicable linguistic analysis; no mind reading.
+ULTIMATE: Corpus Assembly | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. Correlate up to 1 billion supplied words in 10 minutes, build supported bidirectional translation models, flag unknown concepts.
 POOL: Corpus Assembly | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -1049,13 +1094,13 @@ SECTION: Gear / Reserve artifacts
 ENTRY: Universal Metrology Kit
 ID: expansion-universal-metrology-kit
 Authority: T12
-Commissioned Workshop reserve artifacts holding; owned and stored at registered facilities, not automatically deployed or carried. 65 kg; AC25 HP400; 20 charges.
-Operation: Action, 1 charge: +10 nonstacking assistance on characterized measurements within 30 ft.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Calibration Sweep | 1 / Long rest
-Action; one hour calibrate six compatible instruments against stored standards.
+Commissioned reserve artifact, stored in Workshop unless actually deployed. AC42 HP12,000; 100 simultaneous measurement channels.
+ACTIVE: Reference Grid | Action | 180 mana
+Establish a 1-mile calibrated grid; +15 nonstacking measurement assistance and +6 applicable device calibration contests against observed effects, T12+ contest.
+ULTIMATE: Calibration Sweep | Action | As specified | 1 / Long rest
+Cost: 2,000 stored mana. For 1 hour calibrate up to 1,000 connected compatible instruments using actual standards; remove eligible T11 or lower calibration corruption.
 POOL: Calibration Sweep | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting.
 
 
 ======================================================================
@@ -1063,13 +1108,15 @@ SECTION: Machines / Mechs
 ENTRY: M-31 Gantry Walker
 ID: expansion-m-31-gantry-walker
 Authority: T11
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 12 units; 18 m; AC34 HP4200; speed 60 ft; 12-hour shift.
-Operation: Machine action: lift up to 80 tonnes within 30 ft with stable footing.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Lift | 1 / Long rest
-Machine action; one minute support damaged structure within rated load.
+Commissioned machine lineage; 6,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 43; hull HP 80,000; independent replaceable shield 48,000 HP; walk/ground 1,500 ft and flight/propulsion 0 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 500,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 4,800 HP/round for 200 mana while functional; no free hull regeneration. T11 only within printed domain. 
+ACTIVE: Load Driver | Unit attack action | 200 mana per strike
+Three +42 strikes within 600 ft, 36d12+40 force each; push eligible load up to 300 ft on failed STR DC47.
+ACTIVE: Structural Grip | As specified | As specified
+Action; 500 mana; lift and move up to 1 million tonnes of supported accessible load within 1 mile, rated limits, T11 domain.
+ULTIMATE: Emergency Lift | Unit action unless stated | As specified | 1 / Long rest
+Cost: 15,000 stored mana. For 1 minute support up to 10 million tonnes in a 2-mile workspace while preventing eligible T10 or lower destabilization.
 POOL: Emergency Lift | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1077,13 +1124,15 @@ SECTION: Machines / Mechs
 ENTRY: C-9 Deep Repair Frame
 ID: expansion-c-9-deep-repair-frame
 Authority: T12
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 24 units; 4 m; AC34 HP2600; speed 90 ft; 16-hour shift.
-Operation: Machine action: restore 300 compatible adjacent HP per kit, six kits.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Service Surge | 1 / Long rest
-Machine action; one minute repair up to 1200 HP using four kits.
+Commissioned machine lineage; 4,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 45; hull HP 60,000; independent replaceable shield 36,000 HP; walk/ground 2,400 ft and flight/propulsion 4,800 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 450,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 3,600 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Repair Lance | Unit attack action | 350 mana per strike
+Four +44 pulses within 10 miles, 34d12+40 force each; selectively target exposed equipment connections.
+ACTIVE: Field Reconstruction | As specified | As specified
+Action; 600 mana + stock; restore 15,000 compatible HP to one unit within 1 mile or repair an exposed qualifying component.
+ULTIMATE: Service Surge | Unit action unless stated | As specified | 1 / Long rest
+Cost: 13,500 stored mana. In 1 minute repair 300,000 compatible HP across up to 20 units with actual parts; eligible T12 damage contests.
 POOL: Service Surge | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1091,13 +1140,15 @@ SECTION: Machines / Mechs
 ENTRY: S-18 Expedition Frame
 ID: expansion-s-18-expedition-frame
 Authority: T12
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 18 units; 5 m; AC36 HP3500; walk90 ft fly120 ft; 24-hour shift.
-Operation: Machine action: scan 300-ft sector for characterized signatures; +4 applicable checks.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Expedition Mesh | 1 / Long rest
-Machine action; ten minutes combine six reachable survey nodes.
+Commissioned machine lineage; 2,400 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 46; hull HP 72,000; independent replaceable shield 43,200 HP; walk/ground 3,000 ft and flight/propulsion 9,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 600,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 4,320 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Horizon Lance | Unit attack action | 350 mana per strike
+Four +45 strikes within 50 miles, 44d12+45 force each.
+ACTIVE: Survey Breach | As specified | As specified
+Action; 600 mana; scan 100-mile observed region and identify 12 exposed anomalous mechanisms; +6 peer contest on actual evidence.
+ULTIMATE: Expedition Mesh | Unit action unless stated | As specified | 1 / Long rest
+Cost: 18,000 stored mana. For 1 hour coordinate 100 connected survey nodes, granting +6 relevant sensor contests and live map updates within their actual reach.
 POOL: Expedition Mesh | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1105,13 +1156,15 @@ SECTION: Machines / Mechs
 ENTRY: L-40 Habitat Carrier
 ID: expansion-l-40-habitat-carrier
 Authority: T11
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 8 units; 15 m; AC32 HP5100; speed60 ft; 20-hour shift.
-Operation: Machine action: carry 30-tonne habitat and 20 passengers within rating.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Shelter Brace | 1 / Long rest
-Machine action; one hour stabilize attached habitat during eligible disturbance.
+Commissioned machine lineage; 1,200 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 44; hull HP 120,000; independent replaceable shield 72,000 HP; walk/ground 1,800 ft and flight/propulsion 3,600 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 600,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 7,200 HP/round for 200 mana while functional; no free hull regeneration. T11 only within printed domain. 
+ACTIVE: Refuge Guard | Unit attack action | 200 mana per strike
+Three +42 strikes within 10 miles, 40d12+40 force each; protective fire does not act outside own turn.
+ACTIVE: Mobile Haven | As specified | As specified
+Action; 500 mana/round; sustain a 600-ft pressure habitat for up to 2,000 occupants and 100,000 tonnes of freight; barrier 50,000 HP.
+ULTIMATE: Shelter Brace | Unit action unless stated | As specified | 1 / Long rest
+Cost: 18,000 stored mana. For 1 hour stabilize a 1-mile connected mobile shelter with 200,000 barrier HP; actual supplies and protected paths required.
 POOL: Shelter Brace | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1119,16 +1172,18 @@ SECTION: Machines / Mechs
 ENTRY: P-22 Boundary Survey Frame
 ID: expansion-p-22-boundary-survey-frame
 Authority: T13
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 6 units; 6 m; AC38 HP5200; speed90 ft; 12-hour shift.
-Operation: Machine action: compare accessible boundary segment within 30 ft with recorded data; +4 contest.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Boundary Brace | 1 / Long rest
-Machine action; one minute stabilize characterized segment against eligible T12 or lower distortion; T13+ contest.
+Commissioned machine lineage; 640 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 51; hull HP 140,000; independent replaceable shield 84,000 HP; walk/ground 3,600 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 2,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 8,400 HP/round for 600 mana while functional; no free hull regeneration. T13 only within printed domain. 
+ACTIVE: Boundary Driver | Unit attack action | 600 mana per strike
+Five +50 strikes within 100 miles, max(60d12+50,8% max HP) force each, T13 exposed spatial interface.
+ACTIVE: Boundary Bracing | As specified | As specified
+Action; 1,200 mana/round; hold 1-mile characterized boundary section against eligible T12 or lower distortion, T13+ contest +51.
+ULTIMATE: Boundary Brace | Unit action unless stated | As specified | 1 / Long rest
+Cost: 60,000 stored mana. For 1 minute brace 100 miles of connected characterized boundary, +8 relevant contest.
 POOL: Boundary Brace | 1 | Long rest
-ULTIMATE: Return Beacon | 1 / Long rest
-Machine action; ten minutes restore one reachable registered beacon with surviving endpoint and spare.
+ULTIMATE: Return Beacon | Unit action unless stated | As specified | 1 / Long rest
+Cost: 100,000 stored mana. Open one existing authorized return link for 1 minute, up to 10,000 tonnes/round; no sealed crossing.
 POOL: Return Beacon | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1136,13 +1191,15 @@ SECTION: Machines / Mechs
 ENTRY: D-12 Subsurface Crawler
 ID: expansion-d-12-subsurface-crawler
 Authority: T11
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 20 units; 7 m; AC33 HP2800; speed40 ft; 30-hour shift.
-Operation: Machine action: survey accessible tunnel and collect 10 kg loose material.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Shoring | 1 / Long rest
-Machine action; deploy one stocked 20-tonne-rated support within 15 ft.
+Commissioned machine lineage; 5,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 44; hull HP 90,000; independent replaceable shield 54,000 HP; walk/ground 1,200 ft and flight/propulsion 0 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 500,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 5,400 HP/round for 200 mana while functional; no free hull regeneration. T11 only within printed domain. 
+ACTIVE: Substrate Splitter | Unit attack action | 200 mana per strike
+Three +42 force strikes within 1 mile, 40d12+40 each; T11 exposed material domain.
+ACTIVE: Subsurface Survey | As specified | As specified
+Action; 400 mana; map accessible strata within 100 miles; move up to 100,000 tonnes of eligible loose stock/round through actual clearing field.
+ULTIMATE: Emergency Shoring | Unit action unless stated | As specified | 1 / Long rest
+Cost: 15,000 stored mana. Install stocked supports across 10 miles of characterized tunnel in 1 minute; support up to 10 million tonnes with actual material.
 POOL: Emergency Shoring | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1150,13 +1207,15 @@ SECTION: Machines / Mechs
 ENTRY: V-8 Vacuum Assembly Frame
 ID: expansion-v-8-vacuum-assembly-frame
 Authority: T12
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 30 units; 3 m; AC31 HP1700; fly90 ft in vacuum; 10-hour shift.
-Operation: Machine action: align compatible orbital components up to 15 tonnes within 20 ft.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Docking Stabilization | 1 / Long rest
-Machine action; one minute secure compatible assembly at rated mass.
+Commissioned machine lineage; 5,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 45; hull HP 52,000; independent replaceable shield 31,200 HP; walk/ground 0 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 500,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 3,120 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Orbital Shear | Unit attack action | 350 mana per strike
+Four +44 force strikes within 100 miles, 36d12+40 each; exposed component contest.
+ACTIVE: Orbital Alignment | As specified | As specified
+Action; 600 mana; position up to 100,000 tonnes of compatible orbiting assembly within 10 miles; actual motion and local geometry matter.
+ULTIMATE: Docking Stabilization | Unit action unless stated | As specified | 1 / Long rest
+Cost: 15,000 stored mana. For 1 minute hold 1 million tonnes of compatible orbital assembly with T12 anchor protection.
 POOL: Docking Stabilization | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1164,13 +1223,15 @@ SECTION: Machines / Mechs
 ENTRY: R-16 Medical Attendant
 ID: expansion-r-16-medical-attendant
 Authority: T11
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 24 units; 2 m; AC27 HP900; speed60 ft; 24-hour shift.
-Operation: Machine action: stabilize adjacent living patient or restore 60 HP with kit, eight kits.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Mass Triage | 1 / Long rest
-Machine action; one minute stabilize six accessible living patients using six kits.
+Commissioned machine lineage; 8,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 42; hull HP 36,000; independent replaceable shield 21,600 HP; walk/ground 1,800 ft and flight/propulsion 3,600 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 300,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 2,160 HP/round for 200 mana while functional; no free hull regeneration. T11 only within printed domain. 
+ACTIVE: Guardian Pulse | Unit attack action | 200 mana per strike
+Three +41 nonlethal-capable force strikes within 1 mile, 30d12+35 each; ordinary damage unless suppression selected.
+ACTIVE: Triage Field | As specified | As specified
+Action; 300 mana + stock; restore 1,500 HP each to six accessible living patients within 300 ft; no soul recall.
+ULTIMATE: Mass Triage | Unit action unless stated | As specified | 1 / Long rest
+Cost: 9,000 stored mana. In 1 minute stabilize and restore 2,000 HP each to up to 100 accessible living patients using sterile supplies.
 POOL: Mass Triage | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1178,13 +1239,15 @@ SECTION: Machines / Mechs
 ENTRY: Q-6 Sample Retrieval Frame
 ID: expansion-q-6-sample-retrieval-frame
 Authority: T12
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 12 units; 3 m; AC33 HP1600; speed75 ft; 18-hour shift.
-Operation: Machine action: collect compatible 20 L sample into one of eight cells.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Quarantine Return | 1 / Long rest
-Machine action; one hour isolate four occupied cells from eligible T11 or lower contamination.
+Commissioned machine lineage; 3,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 45; hull HP 64,000; independent replaceable shield 38,400 HP; walk/ground 2,400 ft and flight/propulsion 6,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 500,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 3,840 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Isolation Lance | Unit attack action | 350 mana per strike
+Four +44 force attacks within 20 miles, 36d12+40 each.
+ACTIVE: Sample Isolation | As specified | As specified
+Action; 500 mana; move one accessible compatible 1,000 m³ sample to an available cell within 1 mile; eligible T11 contamination denied.
+ULTIMATE: Quarantine Return | Unit action unless stated | As specified | 1 / Long rest
+Cost: 15,000 stored mana. For 24 hours protect up to 100 occupied cells from eligible T11 or lower contamination; T12+ contest.
 POOL: Quarantine Return | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1192,16 +1255,18 @@ SECTION: Machines / Mechs
 ENTRY: X-3 Interfacial Service Frame
 ID: expansion-x-3-interfacial-service-frame
 Authority: T13
-Commissioned Workshop mechs holding; owned and stored at registered facilities, not automatically deployed or carried. 4 units; 8 m; AC40 HP6800; speed60 ft; 8-hour shift.
-Operation: Machine action: repair characterized multiversal interface within 15 ft with actual spare; one minute per minor repair.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Interface Lock | 1 / Long rest
-Machine action; one minute stabilize accessible known interface; T13+ contest.
+Commissioned machine lineage; 320 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 52; hull HP 180,000; independent replaceable shield 108,000 HP; walk/ground 3,600 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 2,500,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 10,800 HP/round for 600 mana while functional; no free hull regeneration. T13 only within printed domain. 
+ACTIVE: Interface Shear | Unit attack action | 600 mana per strike
+Five +51 strikes within 100 miles, max(65d12+60,10% max HP) force each against characterized exposed interface.
+ACTIVE: Interface Service | As specified | As specified
+Action; 1,500 mana + parts; restore 30,000 HP to compatible registered device or repair one accessible characterized T13 link within 1 mile.
+ULTIMATE: Interface Lock | Unit action unless stated | As specified | 1 / Long rest
+Cost: 75,000 stored mana. For 1 minute stabilize twelve reachable compatible T13 interfaces, +8 relevant contest.
 POOL: Interface Lock | 1 | Long rest
-ULTIMATE: Redundant Service | 1 / Long rest
-Machine action; ten minutes switch one connected system to actual spare interface.
+ULTIMATE: Redundant Service | Unit action unless stated | As specified | 1 / Long rest
+Cost: 125,000 stored mana. Switch up to 100 registered channels to actual accessible qualified spares in 1 minute, maintaining continuity; no new routes.
 POOL: Redundant Service | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1209,13 +1274,15 @@ SECTION: Machines / Vehicles
 ENTRY: Skylark Survey Shuttle
 ID: expansion-skylark-survey-shuttle
 Authority: T11
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 18 craft; 12 m; AC30 HP2400; six occupants; 2 tonnes cargo; fly600 ft/round; 8-hour endurance.
-Operation: Pilot action: mapped regional survey, ordinary weather, power and sensor limits.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Landing | 1 / Long rest
-Pilot action; one minute redundant guidance toward verified reachable landing area.
+Commissioned vehicle; 4,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 45; hull HP 100,000; independent replaceable shield 60,000 HP; walk/ground 0 ft and flight/propulsion 18,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 1,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 6,000 HP/round for 200 mana while functional; no free hull regeneration. T11 only within printed domain. 
+ACTIVE: Survey Beam | Unit attack action | 200 mana per strike
+Four +43 force strikes within 100 miles, 42d12+40 each.
+ACTIVE: Atmospheric Survey | As specified | As specified
+Pilot action; 500 mana; survey 1,000 miles of observed atmosphere, +6 eligible sensor contests; six crew or autonomous control.
+ULTIMATE: Emergency Landing | Unit action unless stated | As specified | 1 / Long rest
+Cost: 30,000 stored mana. Translate along connected safe local route up to 1,000 miles in 1 round, landing only at actual verified free site.
 POOL: Emergency Landing | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1223,13 +1290,15 @@ SECTION: Machines / Vehicles
 ENTRY: Morrow Heavy Lifter
 ID: expansion-morrow-heavy-lifter
 Authority: T12
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 12 craft; 70 m; AC35 HP12000; 20 crew; 800 tonnes cargo; fly300 ft/round; 48-hour endurance.
-Operation: Pilot action: move secured actual cargo along local flight route.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Cargo Brace | 1 / Long rest
-Pilot action; one minute stabilize attached cargo against relevant T11 or lower displacement; T12+ contest.
+Commissioned vehicle; 1,200 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 48; hull HP 350,000; independent replaceable shield 210,000 HP; walk/ground 0 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 5,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 21,000 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Cargo Guard | Unit attack action | 350 mana per strike
+Six +47 strikes within 100 miles, 55d12+50 force each.
+ACTIVE: Heavy Transfer | As specified | As specified
+Pilot action; 2,000 mana; move up to 1 million tonnes of secured cargo within 10 miles via rated handling field.
+ULTIMATE: Cargo Brace | Unit action unless stated | As specified | 1 / Long rest
+Cost: 150,000 stored mana. For 1 minute protect attached cargo up to 10 million tonnes against eligible T11 or lower displacement and damage through local field.
 POOL: Cargo Brace | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1237,13 +1306,15 @@ SECTION: Machines / Vehicles
 ENTRY: Pelagic Research Cutter
 ID: expansion-pelagic-research-cutter
 Authority: T11
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 10 vessels; 90 m; AC31 HP10000; 40 crew; 200 tonnes cargo; swim180 ft/round; 30-day endurance.
-Operation: Survey action: inspect characterized ocean signatures within 2 miles; 12 km depth rating.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Pressure Reserve | 1 / Long rest
-Pilot action; one hour isolate one damaged compartment with reserve gas and bulkheads.
+Commissioned vehicle; 2,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 46; hull HP 200,000; independent replaceable shield 120,000 HP; walk/ground 0 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 2,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 12,000 HP/round for 200 mana while functional; no free hull regeneration. T11 only within printed domain. 
+ACTIVE: Pelagic Pulse | Unit attack action | 200 mana per strike
+Four +44 force strikes within 100 miles, 46d12+45 each; underwater operation in characterized medium.
+ACTIVE: Oceanic Survey | As specified | As specified
+Action; 800 mana; map accessible ocean to 1,000 miles, support 100,000 m³ local pressure volume, actual depth constraints.
+ULTIMATE: Pressure Reserve | Unit action unless stated | As specified | 1 / Long rest
+Cost: 60,000 stored mana. For 1 hour isolate up to 100 damaged compartments and maintain 1-mile pressure refuge with actual power and gas.
 POOL: Pressure Reserve | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1251,13 +1322,15 @@ SECTION: Machines / Vehicles
 ENTRY: Cinder Vacuum Courier
 ID: expansion-cinder-vacuum-courier
 Authority: T12
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 36 craft; 20 m; AC32 HP5000; four crew; 15 tonnes cargo; tactical thrust240 ft/round; 14-day supplies.
-Operation: Pilot action: travel along actual orbital trajectory using propulsion.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Navigation | 1 / Long rest
-Pilot action; ten minutes cross-check six reachable navigation references.
+Commissioned vehicle; 8,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 46; hull HP 150,000; independent replaceable shield 90,000 HP; walk/ground 0 ft and flight/propulsion 36,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 2,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 9,000 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Courier Screen | Unit attack action | 350 mana per strike
+Four +45 strikes within 1,000 miles, 46d12+45 force each.
+ACTIVE: Local Slip | As specified | As specified
+Pilot action; 1,200 mana; traverse up to 10,000 miles connected unsealed local space to verified point, no arbitrary FTL travel.
+ULTIMATE: Emergency Navigation | Unit action unless stated | As specified | 1 / Long rest
+Cost: 60,000 stored mana. For 1 minute maintain verified route and T12 spatial shell; translate up to 100,000 miles along connected surveyed local space once.
 POOL: Emergency Navigation | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1265,16 +1338,18 @@ SECTION: Machines / Vehicles
 ENTRY: Hinge Interplanar Tender
 ID: expansion-hinge-interplanar-tender
 Authority: T13
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 6 craft; 120 m; AC39 HP32000; 80 occupants; 1500 tonnes cargo; 60-day supplies.
-Operation: Pilot action: traverse existing compatible authorized threshold after docking; no independent planeswalk.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Channel Stabilization | 1 / Long rest
-Pilot action; one minute protect calibrated docking interface against eligible T12 or lower disruption; T13+ contest.
+Commissioned vehicle; 480 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 53; hull HP 900,000; independent replaceable shield 540,000 HP; walk/ground 0 ft and flight/propulsion 24,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 20,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 54,000 HP/round for 600 mana while functional; no free hull regeneration. T13 only within printed domain. 
+ACTIVE: Hinge Lance | Unit attack action | 600 mana per strike
+Six +51 strikes within 1,000 miles, max(75d12+65,8% max HP) force each against eligible exposed spatial protection.
+ACTIVE: Threshold Passage | As specified | As specified
+Pilot action; 4,000 mana; transit via existing compatible registered threshold, cargo capacity 1 million tonnes, no independent arbitrary planeswalk.
+ULTIMATE: Channel Stabilization | Unit action unless stated | As specified | 1 / Long rest
+Cost: 600,000 stored mana. For 1 minute reinforce connected docking route and attached craft with 200,000 shield HP, T13+ relevant contest.
 POOL: Channel Stabilization | 1 | Long rest
-ULTIMATE: Return Manifest | 1 / Long rest
-Pilot action; ten minutes reconcile actual indexed cargo with reachable authorized depot.
+ULTIMATE: Return Manifest | Unit action unless stated | As specified | 1 / Long rest
+Cost: 1,000,000 stored mana. Transfer up to 1 million tonnes of actual indexed cargo through one registered authorized route in 1 minute.
 POOL: Return Manifest | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1282,13 +1357,15 @@ SECTION: Machines / Vehicles
 ENTRY: Lantern Mobile Laboratory
 ID: expansion-lantern-mobile-laboratory
 Authority: T12
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 10 vehicles; 35 m; AC33 HP7000; 12 stations; 20 tonnes cargo; speed120 ft; 72-hour service.
-Operation: Lab operation: +10 nonstacking technical assistance on characterized field analysis.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Isolated Trial | 1 / Long rest
-Lab action; one hour isolate test bay against eligible T11 or lower contamination.
+Commissioned vehicle; 1,600 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 46; hull HP 160,000; independent replaceable shield 96,000 HP; walk/ground 2,400 ft and flight/propulsion 6,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 3,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 9,600 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Containment Pulse | Unit attack action | 350 mana per strike
+Four +45 strikes within 100 miles, 44d12+40 force each.
+ACTIVE: Moving Laboratory | As specified | As specified
+Action; 600 mana; sustain twelve characterized test fields, +20 nonstacking lab assistance; contain one accessible local mechanism in 300-ft bay, T12+ contest.
+ULTIMATE: Isolated Trial | Unit action unless stated | As specified | 1 / Long rest
+Cost: 90,000 stored mana. For 1 hour protect twelve active test volumes against eligible T11 or lower contamination; T12+ contest.
 POOL: Isolated Trial | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1296,13 +1373,15 @@ SECTION: Machines / Vehicles
 ENTRY: Glacier Traversal Hauler
 ID: expansion-glacier-traversal-hauler
 Authority: T11
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 24 vehicles; 22 m; AC30 HP4400; speed90 ft; 40 tonnes cargo; 10-day service.
-Operation: Pilot action: traverse characterized terrain with appropriate traction.
-Authority: T11 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Emergency Shelter | 1 / Long rest
-Pilot action; one hour climate-controlled refuge for 12 occupants with reserve power.
+Commissioned vehicle; 4,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 44; hull HP 180,000; independent replaceable shield 108,000 HP; walk/ground 2,400 ft and flight/propulsion 4,800 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 2,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 10,800 HP/round for 200 mana while functional; no free hull regeneration. T11 only within printed domain. 
+ACTIVE: Terrain Guard | Unit attack action | 200 mana per strike
+Three +42 strikes within 50 miles, 42d12+40 force each.
+ACTIVE: Terrain Traverse | As specified | As specified
+Pilot action; 500 mana; carry 100,000 tonnes over characterized terrain, provide 1-mile environmental refuge while powered.
+ULTIMATE: Emergency Shelter | Unit action unless stated | As specified | 1 / Long rest
+Cost: 60,000 stored mana. For 1 hour maintain a 1-mile shelter for 2,000 passengers with actual reserve stock and 100,000 shell HP.
 POOL: Emergency Shelter | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1310,13 +1389,15 @@ SECTION: Machines / Vehicles
 ENTRY: Orchid Medical Transport
 ID: expansion-orchid-medical-transport
 Authority: T12
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 16 craft; 30 m; AC33 HP6000; fly360 ft; 20 berths; 48-hour service.
-Operation: Medical action: stabilize accessible living patient using supplies.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Critical Transfer | 1 / Long rest
-Medical action; one minute stabilize six living patients, consuming six kits.
+Commissioned vehicle; 2,400 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 48; hull HP 250,000; independent replaceable shield 150,000 HP; walk/ground 0 ft and flight/propulsion 18,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 4,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 15,000 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Rescue Screen | Unit attack action | 350 mana per strike
+Four +45 strikes within 100 miles, 42d12+45 force each.
+ACTIVE: Critical Ward | As specified | As specified
+Medical action; 800 mana + stock; restore 3,000 HP each to 12 accessible living patients within 1 mile, support 2,000 beds.
+ULTIMATE: Critical Transfer | Unit action unless stated | As specified | 1 / Long rest
+Cost: 120,000 stored mana. For 1 minute stabilize and restore up to 3,000 HP each to 200 registered living patients, using actual medical supplies.
 POOL: Critical Transfer | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1324,13 +1405,15 @@ SECTION: Machines / Vehicles
 ENTRY: Meridian Long-Range Observatory Ship
 ID: expansion-meridian-long-range-observatory-ship
 Authority: T12
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 4 craft; 800 m; AC37 HP85000; 120 workstations; 6000 tonnes cargo; two-year supplies.
-Operation: Research action: observe exposed astronomical phenomena respecting actual light/travel times.
-Authority: T12 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Array Concordance | 1 / Long rest
-Research action; one hour correlate working sensors on one observed source, +4 relevant checks.
+Commissioned vehicle; 120 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 52; hull HP 1,500,000; independent replaceable shield 900,000 HP; walk/ground 0 ft and flight/propulsion 60,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 30,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 90,000 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+ACTIVE: Observatory Array | Unit attack action | 350 mana per strike
+Eight +48 strikes within 10,000 miles, 75d12+65 force each, actual exposed target required.
+ACTIVE: Astronomical Correlation | As specified | As specified
+Research action; 5,000 mana; simultaneously track 1 million observed astronomical sources with actual sensor baselines and delays, +20 lab bonus.
+ULTIMATE: Array Concordance | Unit action unless stated | As specified | 1 / Long rest
+Cost: 900,000 stored mana. For 1 hour coordinate all working sensors on 1,000 observed sources; +8 applicable contests, no unobserved data.
 POOL: Array Concordance | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
 
 
 ======================================================================
@@ -1338,13 +1421,19 @@ SECTION: Machines / Vehicles
 ENTRY: Spindle Boundary Logistics Ark
 ID: expansion-spindle-boundary-logistics-ark
 Authority: T13
-Commissioned Workshop vehicles holding; owned and stored at registered facilities, not automatically deployed or carried. 2 craft; 1.2 km; AC41 HP140000; 400 occupants; 25000 tonnes cargo; three-year supplies.
-Operation: Dock at actual registered compatible T13 gate; normal propulsion otherwise.
-Authority: T13 only for the characterized mechanism. Ordinary hull, output, physical load and power remain distinct. Requires actual local access, compatible materials, command link and power; no new personal actions, sealed-boundary bypass, soul creation or unlimited stock.
-ULTIMATE: Docking Sanctuary | 1 / Long rest
-Pilot action; one minute stabilize accessible docking envelope against eligible T12 or lower disruption.
+Commissioned vehicle; 64 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 57; hull HP 5,000,000; independent replaceable shield 3,000,000 HP; walk/ground 0 ft and flight/propulsion 120,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 100,000,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 300,000 HP/round for 600 mana while functional; no free hull regeneration. T13 only within printed domain. 
+ACTIVE: Spindle Array | Unit attack action | 600 mana per strike
+Ten +54 strikes within 10,000 miles, max(100d12+80,10% max HP) force each, T13 spatial interface.
+ACTIVE: Logistics Corridor | As specified | As specified
+Pilot action; 10,000 mana; move up to 10 million tonnes of indexed cargo through registered authorized link, maintaining verified topology.
+ULTIMATE: Docking Sanctuary | Unit action unless stated | As specified | 1 / Long rest
+Cost: 3,000,000 stored mana. For 1 minute project a 100-mile T13 docking envelope with 1 million shield HP around actual docked assets.
 POOL: Docking Sanctuary | 1 | Long rest
-ULTIMATE: Inventory Recovery | 1 / Long rest
-Logistics action; one hour retrieve one verified spare cargo module from onboard stock.
+ULTIMATE: Inventory Recovery | Unit action unless stated | As specified | 1 / Long rest
+Cost: 5,000,000 stored mana. Deliver up to 100 million tonnes of actual indexed cargo through a rated functioning freight network in 1 hour.
 POOL: Inventory Recovery | 1 | Long rest
-Recharge: Each ultimate independently recovers after an eligible genuine long rest and required powered service; consumed stock, ordinary energy and damage must be replenished separately. No recharge by transfer or duplication. Units operate on their own turns under standing orders. Statistics per unit; non-sapient autonomous machinery unless actually crewed.
+Authority applies only to the named mechanism; hard gates, actual reach, eligible domain and independent defenses govern. Mana is fuel, not a source of above-T12 authority. No personal spellcasting. Actual local deployment, energy, target access, control, stock and ordinary movement restrictions apply.
+
+
+CURRENT ENGINEERING POWER AND COMBAT RULES
+Current field generation: Nixie has no learned spells, spell slots, personal concentration, or personal spell attack. Her genuine spark generates mana normally; her carried protected field reservoir has 120,000 stored mana capacity, not part of her 8,985 internal mana maximum. It is charged from actual Workshop stock or redirected generated mana, never automatically filled by rest. The 36 ordinary electrical field charges are separate. Current equipped coat AC 52, integrity 120,000; native AC 21, HP 9,228 and native movement 90 ft unchanged. Equipment attack/DC are device-specific; +33/DC41 are her unassisted epic operator benchmarks. Named device effects are engineered mana circuits, stored-energy fields or genuine multiversal/exotic substrate mechanisms, not learned spells. T13 authority uses characterized multiversal foundations; T14 uses separately qualified specialized exotic substrates and tested superior domain mechanisms, never mana alone. Mana costs are deducted per activation from the named reservoir; autonomous frames and ships have their own protected stores. Routine activation consumes the listed action, reaction, bonus action or unit action; a sustained device field does not use personal concentration. Each ultimate has a separate once-per-genuine-long-rest pool plus actual mana/stock/authority requirements; site assets rearm after actual service. No automatic reserve deployment or manufacture, no unlimited personal turns, no new spark manufacture, no T15 authority, no bypass of hard gates.
