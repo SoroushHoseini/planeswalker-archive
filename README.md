@@ -62,3 +62,12 @@ New record data should use structured `modes`, `details`, `active_abilities`, `u
 ## Multiversal atlas
 
 [Browse the atlas](atlas/index.html) or read the [AI reference](atlas/planes.txt). The canonical source is `atlas/planes.json`; run `python tools/build_atlas.py` to regenerate the website data and plain-text reference after editing it. The atlas records thirty planes and one bonus estate complex. [Transit manifestation conventions](shared/rules/transit-manifestation.md) define the personal identity slot and its nonmechanical scope. The complete reference ZIP exporter includes the atlas and transit conventions.
+
+
+## Current artifact and resurrection rules
+
+Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates with independent use pools unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless classified as independent artifacts. T14+ require at least one. Existing recharge, material, interface and authority gates remain.
+
+Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.
+
+Nixie: 248 active records, including 48 newly commissioned holdings (16 artifacts, 10 mech lineages, 10 vehicle lineages and 12 station classes). Counts, quantities and specifications are working campaign defaults; actual power, stock, command links and transport apply. See updated Gear/Machines and Workshop references.

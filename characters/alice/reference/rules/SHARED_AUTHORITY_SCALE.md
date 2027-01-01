@@ -15,3 +15,10 @@ The existing CR values are provisional legacy benchmark labels. This revision is
 
 CURRENT SHARED PASSIVE PP RECOVERY
 Passive Planeswalker Point recovery (shared): an active integrated genuine spark continuously regenerates PP at 300% of its permanent maximum per 24 genuinely experienced hours (maximum/8 per hour, maximum/480 per minute, maximum/4800 per ordinary six-second round). Accumulate fractional PP, spend only whole PP for ordinary integer costs, discard overflow at the applicable recovery ceiling. Recovery continues during activity and genuine elapsed time; rests grant only their elapsed recovery, never an independent PP refill. Extra action slots and accelerated spell rounds do not add elapsed recovery. Dormant, desparked, suppressed or locked PP cannot regenerate; ordinary simulacra and artificial analogues receive no new PP recovery. Spark Fracture limits recovery to floor(normal permanent PP maximum/2), without reducing the permanent maximum or increasing the rate; lifting the ceiling does not refill the pool. Other explicit resource restrictions remain. At 13 permanent PP: 1.625 PP/hour, 0.0027083333 PP/ordinary round.
+
+
+## Current artifact and resurrection rules
+
+Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates with independent use pools unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless classified as independent artifacts. T14+ require at least one. Existing recharge, material, interface and authority gates remain.
+
+Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.

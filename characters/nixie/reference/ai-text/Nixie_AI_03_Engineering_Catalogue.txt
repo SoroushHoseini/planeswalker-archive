@@ -668,3 +668,12 @@ ENTRY: Workshop cosmological specification
 ID: blueprint-register-workshop-cosmological-specification
 Authority: T13
 Working fictional parameters: three spatial and one temporal dimensions, approximately flat periodic 3-torus of comoving side 100 million light-years; no native mana field; age 17,000 years. Dimensionless low-energy fine-structure constant α=1/140, stable reference baryon/electron mass ratio 1,900, gravitational coupling for two reference baryons αG=5.5×10^-39. Seeded galaxy-scale initial matter distribution; expansion scale H≈2.0×10^-18 s^-1. Background expansion is a selected solution, not an ongoing spell. Remaining nuclear-sector and particle-spectrum parameters intentionally open pending coherent fictional microphysics. No claim of real-world physical realizability. No naturally evolved complex life. Universe independently existent.
+
+
+## Current artifact and resurrection rules
+
+Every independently tiered T11+ artifact has at least one named ultimate; every T13 artifact has at least two distinct named ultimates with independent use pools unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless classified as independent artifacts. T14+ require at least one. Existing recharge, material, interface and authority gates remain.
+
+Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.
+
+Nixie: 248 active records, including 48 newly commissioned holdings (16 artifacts, 10 mech lineages, 10 vehicle lineages and 12 station classes). Counts, quantities and specifications are working campaign defaults; actual power, stock, command links and transport apply. See updated Gear/Machines and Workshop references.
