@@ -3035,3 +3035,6 @@ Dependency: Possession/bond and explicit activation as listed
 Category: Miscellaneous
 Estate location: estate-logistics
 Effect: no attunement. Speak with Dead: five questions to eligible corpse over 10 min. Corpse knows only what it knew when alive, can lie, needs mouth, usual repeat restrictions.
+
+ARTIFACT ULTIMATE PROGRESSION (CURRENT SHARED RULE)
+Every independently tiered artifact of native tier T >= 11 has exactly floor((T - 9)/2) distinct named ultimates: T11–12 one, T13–14 two, T15–16 three, T17–18 four, and so on without an upper limit. Below T11 ultimates are optional. Each ultimate has its own use pool unless an explicit shared covenant applies. Components of one coordinated artifact (such as the Fourteen Paths) do not each require a separate ultimate unless independently tiered as artifacts. A specialized manifestation ceiling does not change an artifact's native tier. Existing recharge, material, interface, service, access and authority gates remain.
