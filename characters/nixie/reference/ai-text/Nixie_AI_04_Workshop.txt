@@ -233,7 +233,7 @@ SECTION: Estate / The Workshop
 ENTRY: Astronomical inventory
 ID: workshop-astronomical-inventory
 Authority: Not a tiered effect
-Working baseline: 50,000 galaxies; 2,400 directly developed stellar systems, of which 240 dedicated industrial systems; 12,000 artificial research planets, 96,000 industrial moons, 600 stellar collection networks, 180 active black-hole research facilities, approximately 10^13 autonomous machines. 4,096 independent experimental districts, 128 multiversal chambers, 64 specialist artifact facilities and 6 T14-capable specialized facilities as a subset of developed regions. No naturally evolved complex biosphere. Counts refer to current working infrastructure; not every body is inhabited or armed. A whole system may be abandoned after one experiment.
+Working baseline: 50,000 galaxies; 2,400 directly developed stellar systems, of which 240 dedicated industrial systems; 12,000 artificial research planets, 96,000 industrial moons, 600 stellar collection networks, 180 active black-hole research facilities, approximately 10^13 autonomous machines. 4,096 independent experimental districts, 128 multiversal chambers, 64 original specialist artifact facilities, six original T14 capstone testing sites and 48 additional dedicated T14 station sites as a subset of developed regions. No naturally evolved complex biosphere. Counts refer to current working infrastructure; not every body is inhabited or armed. A whole system may be abandoned after one experiment.
 
 ======================================================================
 SECTION: Estate / The Workshop
@@ -882,3 +882,6 @@ ULTIMATE: Cairn Surge | Action unless specified | As specified | 1 / Long rest
 Cost: 10^9 stored mana. For 24 hours triple one verified processing queue with triple input.
 POOL: Cairn Surge | 1 | Long rest
 All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+
+Nixie: 340 active records. Current high-tier expansion adds 92 designs beyond the previous 248-record catalog (36 personal/reserve artifacts including eight dedicated weapon designs, 20 mechs, 20 vehicles and 16 station classes). 32 new T14 and 48 new T13 designs; quantities and specifications are working campaign defaults. See current canonical Gear/Machines and Workshop references.

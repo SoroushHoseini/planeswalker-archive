@@ -51,7 +51,7 @@ Engineered dimensionless constants and particle spectrum, not mere rescaling of 
 
 ## Astronomical inventory
 
-Working baseline: 50,000 galaxies; 2,400 directly developed stellar systems, of which 240 dedicated industrial systems; 12,000 artificial research planets, 96,000 industrial moons, 600 stellar collection networks, 180 active black-hole research facilities, approximately 10^13 autonomous machines. 4,096 independent experimental districts, 128 multiversal chambers, 64 specialist artifact facilities and 6 T14-capable specialized facilities as a subset of developed regions. No naturally evolved complex biosphere. Counts refer to current working infrastructure; not every body is inhabited or armed. A whole system may be abandoned after one experiment.
+Working baseline: 50,000 galaxies; 2,400 directly developed stellar systems, of which 240 dedicated industrial systems; 12,000 artificial research planets, 96,000 industrial moons, 600 stellar collection networks, 180 active black-hole research facilities, approximately 10^13 autonomous machines. 4,096 independent experimental districts, 128 multiversal chambers, 64 original specialist artifact facilities, six original T14 capstone testing sites and 48 additional dedicated T14 station sites as a subset of developed regions. No naturally evolved complex biosphere. Counts refer to current working infrastructure; not every body is inhabited or armed. A whole system may be abandoned after one experiment.
 
 ## Energy economy
 
@@ -92,7 +92,7 @@ Every independently tiered artifact of native tier T >= 11 has exactly floor((T 
 
 Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.
 
-Nixie: 248 active records, including 48 newly commissioned holdings (16 artifacts, 10 mech lineages, 10 vehicle lineages and 12 station classes). Counts, quantities and specifications are working campaign defaults; actual power, stock, command links and transport apply. See updated Gear/Machines and Workshop references.
+Nixie: 340 active records. Current high-tier expansion adds 92 designs beyond the previous 248-record catalog (36 personal/reserve artifacts including eight dedicated weapon designs, 20 mechs, 20 vehicles and 16 station classes). 32 new T14 and 48 new T13 designs; quantities and specifications are working campaign defaults. See current canonical Gear/Machines and Workshop references.
 
 
 CURRENT ENGINEERING POWER AND COMBAT RULES

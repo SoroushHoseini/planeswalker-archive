@@ -2287,5 +2287,89 @@
     "kind": "Estate",
     "section": "Stations",
     "artwork": "assets/art/architect/architect-cairn-mass-recycling-belt.svg"
+  },
+  {
+    "id": "architect-event-horizon-gauntlets",
+    "name": "Event Horizon Gauntlets",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-event-horizon-gauntlets.svg"
+  },
+  {
+    "id": "architect-white-noise",
+    "name": "White Noise",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-white-noise.svg"
+  },
+  {
+    "id": "architect-penumbral-needle",
+    "name": "Penumbral Needle",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-penumbral-needle.svg"
+  },
+  {
+    "id": "architect-palimpsest-edge",
+    "name": "Palimpsest Edge",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-palimpsest-edge.svg"
+  },
+  {
+    "id": "architect-chronal-shears",
+    "name": "Chronal Shears",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-chronal-shears.svg"
+  },
+  {
+    "id": "architect-asterion-spear",
+    "name": "Asterion Spear",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-asterion-spear.svg"
+  },
+  {
+    "id": "architect-vector-harp",
+    "name": "Vector Harp",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-vector-harp.svg"
+  },
+  {
+    "id": "architect-orchid-arc",
+    "name": "Orchid Arc",
+    "kind": "Gear",
+    "section": "Weapons",
+    "artwork": "assets/art/architect/architect-orchid-arc.svg"
+  },
+  {
+    "id": "architect-meridian-keyring",
+    "name": "Meridian Keyring",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-meridian-keyring.svg"
+  },
+  {
+    "id": "architect-continuity-seed",
+    "name": "Continuity Seed",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-continuity-seed.svg"
+  },
+  {
+    "id": "architect-sunken-archive",
+    "name": "Sunken Archive",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-sunken-archive.svg"
+  },
+  {
+    "id": "architect-glass-horizon",
+    "name": "Glass Horizon",
+    "kind": "Gear",
+    "section": "Reserve artifacts",
+    "artwork": "assets/art/architect/architect-glass-horizon.svg"
   }
 ]

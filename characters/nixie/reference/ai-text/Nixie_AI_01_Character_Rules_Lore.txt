@@ -371,7 +371,7 @@ SECTION: Abilities / Artificer abilities
 ENTRY: Capstone Engineering
 ID: faculties-capstone-engineering
 Authority: T14
-Specialized T14 projects with demonstrably eligible material, knowledge, testing and containment. Tarrasque adaptive tissue is the established example. Highest demonstrated construction specialization, not general T14 attacks or existence. No true spark manufacture or T15 extinction capability.
+Specialized T14 projects with demonstrably eligible material, knowledge, testing and containment. Tarrasque adaptive tissue was the original established example. Subsequent commissioned capstone programs have independently characterized narrow chronal-reference, geometry, resonance isolation, information-integrity, biological phenotype, and authorized-link substrates. Each is valid only in the measured domain and requires actual qualified material and installation. Highest demonstrated construction specialization, not general T14 attacks or existence. No true spark manufacture or T15 extinction capability.
 
 ======================================================================
 SECTION: Abilities / Artificer abilities
@@ -468,7 +468,7 @@ Every independently tiered artifact of native tier T >= 11 has exactly floor((T 
 
 Consent is not required for Revivify, Resurrection, True Resurrection or Reincarnate wherever learned. Refusal alone is not a save, failure or authority defense. The original soul must survive and be eligible; actual confinement, superior identity claims and applicable soul defenses retain their contests and hard gates. No duplication or recreation of annihilated original identities.
 
-Nixie: 248 active records, including 48 newly commissioned holdings (16 artifacts, 10 mech lineages, 10 vehicle lineages and 12 station classes). Counts, quantities and specifications are working campaign defaults; actual power, stock, command links and transport apply. See updated Gear/Machines and Workshop references.
+Nixie: 340 active records. Current high-tier expansion adds 92 designs beyond the previous 248-record catalog (36 personal/reserve artifacts including eight dedicated weapon designs, 20 mechs, 20 vehicles and 16 station classes). 32 new T14 and 48 new T13 designs; quantities and specifications are working campaign defaults. See current canonical Gear/Machines and Workshop references.
 
 
 CURRENT REVISED RECORD: Recovery and power accounting

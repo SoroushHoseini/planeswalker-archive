@@ -216,7 +216,7 @@ SECTION: Machines / Constructs
 ENTRY: Six Needle Drones / Flight 09
 ID: machines-six-needle-drones-flight-09
 Authority: T12 interface
-Commissioned machine lineage; 6,000 existing units of this lineage, distributed in Workshop depots; per-unit stats unless expressly stated. AC 42; hull HP 9,000; independent replaceable shield 5,400 HP; walk/ground 0 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 120,000 per unit; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 540 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
+Commissioned machine lineage; 6,000 existing six-drone flights of this lineage, distributed in Workshop depots; per-drone HP, barrier, movement and mana statistics; flight has a single controller turn. AC 42; hull HP 9,000; independent replaceable shield 5,400 HP; walk/ground 0 ft and flight/propulsion 12,000 ft per ordinary six-second round, zero indicates not a native mode. Protected mana capacity 120,000 per drone; no rest refill. One unit action, bonus action and reaction, independent controller unless grouped. Shield recovers up to 540 HP/round for 350 mana while functional; no free hull regeneration. T12 only within printed domain. 
 ACTIVE: Distributed Needle Field | Unit attack action | 350 mana per strike
 Flight action: six drones, each two +43 strikes within 10 miles, 24d12+25 force each; each lost drone removes its two attacks. One controller turn per six.
 ACTIVE: Distributed Tracking | As specified | As specified
@@ -526,7 +526,7 @@ SECTION: Gear / Inventory
 ENTRY: Softshell and exclusion array
 ID: carry-manifest-softshell-and-exclusion-array
 Authority: Not a tiered effect
-Worn white Softshell Coat with Personal Exclusion Array. Current AC42, 120,000 integrity and three automatic interceptions; see Gear.
+Worn white Softshell Coat with Personal Exclusion Array. Current AC52, 120,000 integrity and three automatic interceptions; see Gear.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -534,12 +534,7 @@ SECTION: Gear / Inventory
 ENTRY: Nacre spectacles and probe
 ID: carry-manifest-nacre-spectacles-and-probe
 Authority: Not a tiered effect
-location: WORN
-quantity: 1 pair and probe
-access: Always available
-mass: 0.35 kg
-resource: Shared central bus
-effect: Visible spectral data, target scans, optical overlay; not a separate infusion host.
+Worn Nacre Probe and spectacles: AC40 HP6,000, 100-mile characterized passive sensing and Fault Map/Trajectory Solver; use actual field mana. See Gear.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -547,7 +542,7 @@ SECTION: Gear / Inventory
 ENTRY: Vector Dial rail accelerator
 ID: carry-manifest-vector-dial-rail-accelerator
 Authority: Not a tiered effect
-Right-side compact accelerator; two +27 ordinary strikes per Attack action, 4d10+18, 60 tungsten needles and separately stocked specialist cartridges; see Gear.
+Worn Vector Dial: three +43 ordinary T12 strikes per action, 30d12+35 force, or T13 mode +47 max(60d12+45,12% max HP); 300 ordinary and 36 qualified T13 cartridges, actual mana costs per gear card.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -555,12 +550,7 @@ SECTION: Gear / Inventory
 ENTRY: Magnetic arc cutter
 ID: carry-manifest-magnetic-arc-cutter
 Authority: Not a tiered effect
-location: LEFT HIP
-quantity: 1
-access: Object interaction to draw
-mass: 1.3 kg
-resource: 30 cartridges
-effect: Cutting / emergency melee modes as listed in equipment chapter.
+Left hip Magnetic Arc Cutter: four +42 attacks/action, 120-ft reach, 24d12+32 force/slashing; 60 field mana/strike. The old 30 cutting cartridges remain ordinary consumables for mechanical shop work only.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -568,7 +558,7 @@ SECTION: Gear / Inventory
 ENTRY: Pocket Foundry Index Case
 ID: carry-manifest-pocket-foundry-index-case
 Authority: Not a tiered effect
-Back strap. Access actual independently anchored workshop; 100 kg ordinary parts/10 minutes, no instant artifact manufacture.
+Back strap; independently anchored 2-million-tonne indexed store and 40,000 m³ local staging volume. 120,000-mana protected field reservoir; bonus action indexed retrieval and actual prefabricated deployment per Gear.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -576,12 +566,7 @@ SECTION: Gear / Inventory
 ENTRY: Experimental data vault
 ID: carry-manifest-experimental-data-vault
 Authority: Not a tiered effect
-location: COAT INNER POCKET
-quantity: 1
-access: One action access
-mass: 0.45 kg
-resource: 10 PB local storage
-effect: Encrypted designs, laboratory records, precise build logs and artifact blueprints.
+Coat inner pocket; AC48 HP15,000 local housing, 10^24 bytes of actually indexed distributed storage, verified local mirror and authenticated reachable endpoint access.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -589,7 +574,7 @@ SECTION: Gear / Inventory
 ENTRY: Emergency medical pallet
 ID: carry-manifest-emergency-medical-pallet
 Authority: Not a tiered effect
-Coat inner pocket; 3 sterile kits, 4 charges each, 60 HP ordinary mode and current Gear reconstruction modes.
+Coat inner pocket; 120 sterile cartridges, T13 reconstruction field, action 300 stored mana + kit for max(100d12,20% surviving maximum HP) healing and one eligible injury; no personal spells.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -597,12 +582,7 @@ SECTION: Gear / Inventory
 ENTRY: Sterile medical kits
 ID: carry-manifest-sterile-medical-kits
 Authority: Not a tiered effect
-location: PALLET CASSETTE
-quantity: 3
-access: Automatic by medical pallet
-mass: 0.12 kg each
-resource: One kit consumed per activation
-effect: Sealed replacement injectors and bio-support matrices; no soul restoration.
+120 actual sterile cartridges in medical pallet; consumed per listed operation, including multi-kit ultimates. Replenish from finite stocked Workshop supplies.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -610,12 +590,7 @@ SECTION: Gear / Inventory
 ENTRY: Tungsten needle cartridges
 ID: carry-manifest-tungsten-needle-cartridges
 Authority: Not a tiered effect
-location: UTILITY POUCH
-quantity: 60 rounds
-access: Loaded by accelerator
-mass: 0.7 kg total
-resource: One consumed per rail shot
-effect: Ammunition reserve; accelerator spends a separate Charge each shot.
+300 ordinary compatible cartridges and 36 separately qualified T13 cartridges in actual accessible kit storage. One cartridge and listed stored mana per appropriate Vector Dial strike. Replenishment by real stock transfer, not rest.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -623,12 +598,7 @@ SECTION: Gear / Inventory
 ENTRY: Arc-cutter consumables
 ID: carry-manifest-arc-cutter-consumables
 Authority: Not a tiered effect
-location: LEFT HIP POUCH
-quantity: 30 cartridges
-access: Feed by cutter
-mass: 0.5 kg total
-resource: One per specified cutter shot
-effect: Field-ready cutting consumables; no free reload to full.
+30 ordinary shop cutting cartridges, separate from the cutter's upgraded mana-powered combat and disassembly modes. No automatic replacement on rest.
 Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
 
 ======================================================================
@@ -1966,7 +1936,7 @@ Authority: T13
 ACTIVE: Palisade Lances | Unit attack action | 900 mana per strike
 Six +52 attacks within 100 miles, max(75d12+65,8% max HP) force each.
 ACTIVE: Guard Line | Unit action unless specified | 3,600 mana per activation or sustained round, plus any listed stock
-Reaction protect an ally within 1 mile, absorb 30,000 damage in barrier; three reactions limited to dedicated guard intercepts/round.
+Reaction protect an ally within 1 mile, absorb 30,000 damage in barrier; one ordinary reaction plus two automatic dedicated guard intercepts/round, each separately funded at the listed mode cost.
 ULTIMATE: Palisade Ring | Action unless specified | As specified | 1 / Long rest
 Cost: 120,000 stored mana. For 1 minute protect 100 accessible allied units with 150,000 shared barrier HP/round.
 POOL: Palisade Ring | 1 | Long rest
@@ -2205,7 +2175,7 @@ SECTION: Machines / Mechs
 ENTRY: W-38 Wisp Drone Flight
 ID: architect-w-38-wisp-drone-flight
 Authority: T12
-20,000 actually commissioned units; per-unit AC 44, hull HP 30,000, replaceable independent barrier HP 19,500; ground 0 ft/round, flight/propulsion 36,000 ft/round. Protected mana capacity 600,000 per unit; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized sensor/force interface. Shield repair up to 1,950 HP/round for 500 mana, no free hull repair.
+20,000 actually commissioned six-drone flights; per-drone AC 44, hull HP 30,000, replaceable independent barrier HP 19,500; ground 0 ft/round, flight/propulsion 36,000 ft/round. Protected mana capacity 600,000 per drone; no rest refill. One independent unit action, bonus action and reaction per ordinary round; grouped drone flights act on one controller turn. Native authority T12: T12 characterized sensor/force interface. Shield repair up to 1,950 HP/round for 500 mana, no free hull repair.
 ACTIVE: Wisp Volley | Unit attack action | 500 mana per strike
 Six drones per flight, each two +44 force strikes within 20 miles, 28d12+35 each; one controller action.
 ACTIVE: Sensor Scatter | Unit action unless specified | 2,000 mana per activation or sustained round, plus any listed stock
@@ -2562,3 +2532,228 @@ ULTIMATE: Glacier Brace | Action unless specified | As specified | 1 / Long rest
 Cost: 15,000,000 stored mana. For 1 minute protect attached actual cargo against eligible T11 or lower displacement, peer contest.
 POOL: Glacier Brace | 1 | Long rest
 All attacks, fields and weapons use fictional campaign mechanics only. A T13 device requires actual tested multiversal foundations; T14 requires the specifically qualified superior-domain substrate stated on the card. Mana fuels its operation and does not alone confer its tier. Normal hard gates and eligible peer contests apply; no arbitrary planeswalk, extra personal actions, spark creation or identity duplication. Each ultimate has an independent once-per-genuine-long-rest pool, actual mana and service requirements; no automatic mana refill. Owned and commissioned, held in Workshop unless actually deployed.
+
+
+CURRENT REVISED RECORD: Softshell and exclusion array
+ID: carry-manifest-softshell-and-exclusion-array
+Worn Softshell Coat with Personal Exclusion Array: AC52, 120,000 integrity, 900-ft powered ground/climb and 3,600-ft flight per round, three automatic mana-powered interceptions. See current gear card.
+Current resource and equipment rules take precedence; finite carried stock, no automatic replacement on rest.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: Event Horizon Gauntlets
+ID: architect-event-horizon-gauntlets
+Authority: T14
+Native artifact tier T14. T14 qualified local geometric-stress substrate, paired gloves; AC55 HP60,000; 1-mile projected reach.
+ACTIVE: Singularity Grasp | Attack action, 900 mana/strike
+Four +57 strikes/action; max(100d12+90,12% pre-hit max HP) force each. On actual hit may isolate one accessible material/spatial connection until next turn, relevant T14+ contest +58. Not an astrophysical black hole.
+ACTIVE: Frame Arrest | Reaction, 1,400 mana
+Contest one eligible imposed displacement of an accessible target within 1 mile at +58; on success hold it in its current local frame for one round.
+ULTIMATE: Collapsed Frame | Action, 15,000 mana | 1 / Long rest
+For 1 minute six strikes/action; each successful eligible hit additionally imposes local restraint until next turn, STR DC60, separate applicable authority contest.
+POOL: Collapsed Frame | 1 | Long rest
+ULTIMATE: Horizon Fracture | Action, 22,000 mana | 1 / Long rest
+One 600-ft-radius local field within 10 miles: DEX DC60 half max(240d12,25% maximum HP) force, T14 geometry domain; no world destruction or identity annihilation.
+POOL: Horizon Fracture | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: White Noise
+ID: architect-white-noise
+Authority: T14
+Native artifact tier T14. T14 qualified resonance-isolation substrate; AC55 HP45,000; held fictional field instrument.
+ACTIVE: Discordant Lance | Attack action, 1,100 mana/strike
+Four +57 attacks within 10 miles; max(95d12+90,10% max HP) force, eligible characterized mana-shaped defenses contest. On a successful eligible hit suppress one observed active external magical mechanism on target until next turn, T14+ contest +58.
+ACTIVE: Quiet Counterpoint | Reaction, 1,500 mana
+Isolate one actually incoming eligible mana-shaped effect in local 20,000 HP cell on successful +58 contest; no spark capture.
+ULTIMATE: Absolute Dissonance | Action, 16,000 mana | 1 / Long rest
+For 1 minute choose two experimentally characterized mechanism classes in a 1-mile field; eligible T13 or lower external activation fails, T14+ contest +60.
+POOL: Absolute Dissonance | 1 | Long rest
+ULTIMATE: Harmonic Severance | Action, 20,000 mana | 1 / Long rest
+Resolve up to 12 independent contests against exposed ongoing effects in 1 mile, ending those defeated; no indiscriminate suppression of unrelated magic.
+POOL: Harmonic Severance | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: Penumbral Needle
+ID: architect-penumbral-needle
+Authority: T14
+Native artifact tier T14. T14 qualified observation-linked spatial precision substrate; AC54 HP40,000; 100-mile actual observed reach.
+ACTIVE: Measured Strike | Attack action, 1,000 mana/strike
+Five +58 attacks/action, max(90d12+95,10% max HP) force each; selectable actual exposed structural component; +58 relevant precision contest. Requires observation and reachable line of effect, not unseen targeting.
+ACTIVE: Trace and Mark | Bonus action, 800 mana
+Mark one actually observed accessible defense mechanism for 1 minute; +8 to next eligible penetration contest per turn against that mechanism only.
+ULTIMATE: Unbroken Sightline | Bonus action, 14,000 mana | 1 / Long rest
+For 1 minute track up to 12 accessible targets through characterized concealment; six strikes/action, +8 applicable observation contests; no opaque or sealed access bypass.
+POOL: Unbroken Sightline | 1 | Long rest
+ULTIMATE: Seam Resection | Action, 19,000 mana | 1 / Long rest
+Against one actually exposed compatible structure, isolate up to six distinct local components, separate attack/authority contests; no automatic soul, spark or identity damage.
+POOL: Seam Resection | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: Palimpsest Edge
+ID: architect-palimpsest-edge
+Authority: T14
+Native artifact tier T14. T14 qualified material-pattern stability substrate; AC56 HP55,000; articulated projection blade.
+ACTIVE: Pattern Severance | Attack action, 950 mana/strike
+Four +57 strikes within 600 ft, max(110d12+95,12% max HP) force/slashing; on damaging hit isolate one accessible material connection against T13 or lower eligible defenses; T14+ contest +58.
+ACTIVE: Pattern Reversal | Action, 1,200 mana + stock
+Rejoin one accessible damaged compatible nonliving component using recorded pattern and actual replacement material; restore up to 30,000 equipment HP.
+ULTIMATE: Open Palimpsest | Bonus action, 15,000 mana | 1 / Long rest
+For 1 minute six strikes/action; each hit adds 40d12 force against actual damaged nonliving structures and grants one precision isolation attempt.
+POOL: Open Palimpsest | 1 | Long rest
+ULTIMATE: Reconstruction of Ruin | Action, 22,000 mana + stock | 1 / Long rest
+Repair up to 250,000 compatible HP across twelve damaged devices using actual recorded patterns; no restoration of original identities or lost resources.
+POOL: Reconstruction of Ruin | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: Chronal Shears
+ID: architect-chronal-shears
+Authority: T14
+Native artifact tier T14. T14 qualified local chronal reference substrate; AC54 HP42,000; paired instrument edges.
+ACTIVE: Interval Strike | Attack action, 1,000 mana/strike
+Four +56 attacks within 1 mile, max(95d12+85,10% max HP) force each. On successful eligible hit disrupt one exposed imposed time-alteration mechanism until next turn, contest +58. No slowing native time, stealing turns or time travel.
+ACTIVE: Refuse the Interval | Reaction, 1,600 mana
+Protect one accessible allied local time reference against eligible imposed alteration; T14+ contest +58.
+ULTIMATE: Fixed Moment | Action, 14,000 mana | 1 / Long rest
+For 1 minute protect a 1-mile characterized reference region against eligible T13 or lower imposed chronal distortion; no extra actions.
+POOL: Fixed Moment | 1 | Long rest
+ULTIMATE: Clock Reconciliation | Action, 18,000 mana | 1 / Long rest
+End up to twelve actual eligible local time-reference distortions affecting registered equipment; independent authority contests.
+POOL: Clock Reconciliation | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: Asterion Spear
+ID: architect-asterion-spear
+Authority: T14
+Native artifact tier T14. T14 qualified ingress-stability substrate; AC56 HP50,000; 10-mile reach.
+ACTIVE: Asterion Thrust | Attack action, 1,200 mana/strike
+Four +58 attacks/action, max(120d12+95,12% max HP) force; one exposed eligible ingress barrier may be contested at +58 on contact.
+ACTIVE: Guard Aperture | Reaction, 1,400 mana
+Extend a protective field to one accessible ally within 1 mile, reduce actual incoming damage by 25,000; eligible spatial ingress contests separately.
+ULTIMATE: Spear of the Bastion | Bonus action, 15,000 mana | 1 / Long rest
+For 1 minute six strikes/action and one automatic funded guard intercept each round; gain +6 eligible ingress contest.
+POOL: Spear of the Bastion | 1 | Long rest
+ULTIMATE: Aster Gate | Action, 22,000 mana | 1 / Long rest
+For 1 minute establish a 600-ft protective field at one existing authorized threshold, 300,000 shell HP, T14+ relevant contest +60; no new route.
+POOL: Aster Gate | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: Vector Harp
+ID: architect-vector-harp
+Authority: T13
+Native artifact tier T13. T13 qualified multiversal vector-interface core; AC49 HP28,000; 10-mile reach.
+ACTIVE: String of Force | Attack action, 400 mana/strike
+Five +49 strikes/action, max(65d12+60,10% max HP) force; on failed STR DC52 move actual hit target 300 ft to eligible free point, peer contest.
+ACTIVE: Countervector | Reaction, 600 mana
+Contest one incoming displacement of an accessible ally within 1 mile; +51 relevant contest.
+ULTIMATE: Harmonic Volley | Action, 7,000 mana | 1 / Long rest
+Make twelve independent +50 attacks against accessible targets within normal reach; each hit may attempt ordinary Vector Harp displacement.
+POOL: Harmonic Volley | 1 | Long rest
+ULTIMATE: Vector Sanctuary | Action, 10,000 mana | 1 / Long rest
+For 1 minute protect twelve accessible allies from eligible imposed spatial displacement; T13+ contest +54.
+POOL: Vector Sanctuary | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Weapons
+ENTRY: Orchid Arc
+ID: architect-orchid-arc
+Authority: T13
+Native artifact tier T13. T13 qualified local living-pattern interface; AC48 HP26,000; 1-mile reach; actual sterile stock.
+ACTIVE: Merciful Arc | Attack action, 300 mana/strike
+Four +48 strikes/action, 55d12+55 force each; choose ordinary damage or nonlethal suppression where applicable. On hit identify one actual exposed bodily injury, no mind reading.
+ACTIVE: Reconstructive Contact | Action, 600 mana + kit
+Restore 5,000 HP and one eligible injury of one accessible living patient within 600 ft; T13+ restoration contest +51.
+ULTIMATE: Orchid Chorus | Action, 7,000 mana + 6 kits | 1 / Long rest
+Heal up to six accessible living patients to full surviving HP and repair eligible recorded major anatomy.
+POOL: Orchid Chorus | 1 | Long rest
+ULTIMATE: Living Screen | Action, 10,000 mana + 12 kits | 1 / Long rest
+For 1 minute maintain a 600-ft medical refuge, restore 3,000 HP each/round to up to twelve actual living patients; no original soul retrieval.
+POOL: Living Screen | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Meridian Keyring
+ID: architect-meridian-keyring
+Authority: T14
+Native artifact tier T14. T14 qualified authorized-link stability substrate; AC55 HP35,000; 24 recorded reachable keys.
+ACTIVE: Route Custody | Action, 1,300 mana
+Protect one actually registered authorized threshold for 1 minute against eligible T13 or lower unauthorized topology alteration; peer contest +58.
+ACTIVE: Emergency Key Exchange | Reaction, 1,000 mana
+Switch one actual registered reachable key interface to a functioning qualified spare; no unauthorized route.
+ULTIMATE: Unbroken Corridor | Action, 15,000 mana | 1 / Long rest
+For 1 hour stabilize up to 100 existing authorized links with actual nodes; +8 applicable stability contests.
+POOL: Unbroken Corridor | 1 | Long rest
+ULTIMATE: Locked Atlas | Action, 18,000 mana | 1 / Long rest
+For 24 hours protect all 24 stored actual key records from eligible alteration; authorized access remains.
+POOL: Locked Atlas | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Continuity Seed
+ID: architect-continuity-seed
+Authority: T14
+Native artifact tier T14. T14 qualified phenotype-stability substrate; AC55 HP38,000; 12 actual viable culture cells.
+ACTIVE: Phenotype Restoration | Action, 1,800 mana + compatible stock
+Restore one accessible living original's eligible physical phenotype and up to 8,000 HP from verified template; T14+ contest +58. No recreation of soul or spark.
+ACTIVE: Culture Lock | Reaction, 900 mana
+Protect one actual viable recorded culture against one eligible alteration; T14+ contest +57.
+ULTIMATE: Living Index | Action, 12,000 mana | 1 / Long rest
+For 24 hours maintain up to 12 actual viable cultures in independently protected conditions, actual nutrition required.
+POOL: Living Index | 1 | Long rest
+ULTIMATE: Continuity Ward | Action, 18,000 mana + stock | 1 / Long rest
+For 1 minute protect six accessible eligible living patients against applicable T13 or lower forced bodily pattern alteration and restore 4,000 HP each/round.
+POOL: Continuity Ward | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Sunken Archive
+ID: architect-sunken-archive
+Authority: T13
+Native artifact tier T13. T13 qualified multiversal information-storage interface; AC49 HP30,000; 1 billion indexed records.
+ACTIVE: State Archive | Action, 600 mana
+Record up to 100 actually observed device configurations and local signatures; authenticate against available original observations.
+ACTIVE: Control Recovery | Action, 400 mana
+Restore one verified accessible device control configuration; no matter or resource refill.
+ULTIMATE: Archive Seal | Action, 7,000 mana | 1 / Long rest
+For 24 hours protect 100,000 actual indexed records against eligible T12 or lower tampering, T13+ contest.
+POOL: Archive Seal | 1 | Long rest
+ULTIMATE: Archive Restoration | Action, 10,000 mana | 1 / Long rest
+Restore up to 100,000 actually backed-up records to reachable authorized endpoints.
+POOL: Archive Restoration | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+======================================================================
+SECTION: Gear / Reserve artifacts
+ENTRY: Glass Horizon
+ID: architect-glass-horizon
+Authority: T13
+Native artifact tier T13. T13 qualified multiversal local boundary interface; AC49 HP30,000; 100-mile reachable range.
+ACTIVE: Horizon Shell | Action, 900 mana
+Create a 100,000-HP 300-ft selective protective field at a reachable location for 1 minute; eligible T12 or lower ingress fails; T13+ contest +52.
+ACTIVE: Shifting Shelter | Bonus action, 500 mana
+Relocate active field along verified connected free local space within 1 mile; no sealed crossing.
+ULTIMATE: Transparent Fortress | Action, 8,000 mana | 1 / Long rest
+For 1 minute expand protective field to 1 mile, 300,000 shell HP and +6 applicable boundary contests.
+POOL: Transparent Fortress | 1 | Long rest
+ULTIMATE: Safe Window | Action, 12,000 mana | 1 / Long rest
+For 1 minute establish 24 separate authorized passages through the active shell; no new plane or forced entry.
+POOL: Safe Window | 1 | Long rest
+All effects are fictional campaign mechanics. Actual installed qualified material, verified research, compatible power, eligible domain and reachable interface are required; mana alone cannot exceed T12. No blanket tier immunity, true spark creation, forced hard-gate bypass, or additional personal actions. Stored mana is finite and does not refill on rest. Each ultimate has its own once-per-genuine-long-rest pool and actual service/stock requirements. Commissioned reserve artifact; not automatically equipped.
+
+
+Nixie: 340 active records. Current high-tier expansion adds 92 designs beyond the previous 248-record catalog (36 personal/reserve artifacts including eight dedicated weapon designs, 20 mechs, 20 vehicles and 16 station classes). 32 new T14 and 48 new T13 designs; quantities and specifications are working campaign defaults. See current canonical Gear/Machines and Workshop references.

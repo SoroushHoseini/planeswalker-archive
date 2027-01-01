@@ -44,7 +44,7 @@ js=(sol/'data/solomon-data.js').read_text().strip();assert json.loads(js.removep
 for p in [sol/'reference/ai-text/Solomon_AI_01_Character_Rules_Lore.txt',sol/'reference/ai-text/Solomon_AI_04_Crossverse_Register.txt',sol/'data/crossverse.js']:
     s=p.read_text();assert not any(x in s for x in ['2 PP and one reaction','2 PP and reaction','2 PP and 1 available reaction','third hostile time effect after reactions are spent']),p
 nix=root/'characters/nixie'; nd=json.loads((nix/'data/catalog.json').read_text()); nr=nd['records']; nm=json.loads((nix/'data/art-manifest.json').read_text())
-assert len(nr)==328 and len({r['id'] for r in nr})==len(nr)
+assert len(nr)==340 and len({r['id'] for r in nr})==len(nr)
 assert nd['character']['independent_spell_count']==0 and nd['character']['hp']==9228 and nd['character']['pp']==182
 assert sum(r['group']=='Engineering' and r['section']=='Devices' for r in nr)==40
 assert sum(r['group']=='Gear' and r['section']=='Modules' for r in nr)==20
@@ -80,8 +80,8 @@ for x in nr:
         t=max(map(int,re.findall(r'T(\d+)',x['tier'])));check_ultimates(t,named_ultimates(x['body']),x['id'])
 assert nd['character']['field_mana_capacity']==120000 and nd['character']['coat_ac']==52 and nd['character']['integrity']==120000
 new_assets=[x for x in nr if x['id'].startswith('architect-')]
-assert len(new_assets)==80
-assert sum(x['tier']=='T14' for x in new_assets)==24
+assert len(new_assets)==92
+assert sum(x['tier']=='T14' for x in new_assets)==32
 assert all('ACTIVE:' in x['body'] and 'ULTIMATE:' in x['body'] for x in new_assets)
 assert all('force' in x['body'].lower() and 'mana capacity' in x['body'].lower() for x in new_assets if x['group']=='Machines')
 assert 'natural 20' in next(x for x in records if x['id']=='ability-creative-resurgence')['body']
