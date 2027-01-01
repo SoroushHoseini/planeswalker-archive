@@ -598,6 +598,9 @@ Effect: Black hooded robe with violet cartographic tracery; +5 AC while worn. Th
 ULTIMATE: The Sovereign Estate | Action | Until dismissed | 1 / Long rest
 Open an entrance up to 300 ft across indefinitely; alternatively unfold an identified estate section into a surveyed compatible exterior area, letting its buildings and existing defenses physically interact. Close to return the section to its estate location. No duplicated matter.
 POOL: The Sovereign Estate | 1 | Long rest
+ULTIMATE: Meridian Bastion | Action | 10 minutes | 1 / Long rest
+At one existing authorized physical threshold, expand its protective vestibule to a 60-ft-radius local envelope for 10 minutes. Eligible T12 or lower unauthorized physical/spatial intrusion through its boundary fails; T13+ relevant contests. No new entrance, Closed Horizon bypass, topology alteration or duplicated matter.
+POOL: Meridian Bastion | 1 | Long rest
 Estate access
 Action to open or close a physical entrance; bonus action to retrieve an indexed object into a free hand if it fits. Authorized visitors and cargo traverse established district gateways. Physically opposed insertion uses actual opposition. The estate persists if cloak is destroyed.
 Spatial sovereignty

@@ -831,21 +831,14 @@ Recover all 22 BI after short or long rest.
 ENTRY: Creative Resurgence
 ID: ability-creative-resurgence
 Group: BARD
-Activation: On genuine original achievement
+Activation: On successful natural 20 by Solomon or an ally
 Target: Self
 Duration: Instant
 Cost: None
 Source: Learned bardic mastery
 Authority: Native learned authority; specific effect rules govern
 Dependency: Personal mastery and listed resource/trigger
-Domain: General mastery
-Effect: Recover 1 BI when making a genuinely novel discovery, artistic performance, deception or magical innovation. At most once/round, four per short rest. Repetition or artificial farming does not qualify.
-Resolution and scope
-Recover 1 BI when making a genuinely novel discovery, artistic performance, deception or magical innovation.
-  Rule 2
-  At most once/round, four per short rest.
-  Rule 3
-  Repetition or artificial farming does not qualify.
+Effect: Recover 1 BI whenever Solomon or a genuine ally rolls a natural 20 on a consequential attack roll, ability check, saving throw or other genuine d20 resolution and succeeds at that roll's actual objective. A natural 20 that misses, fails its DC or loses the applicable contest grants nothing. Resolve under normal rules, including automatic critical hits where applicable; this faculty does not make natural 20s automatic successes. Each independently resolved qualifying roll grants 1 BI, capped at Solomon's existing maximum; no per-round or per-rest trigger limit. Count only the final selected natural die; advantage, disadvantage and rerolls do not multiply recovery. No unused dice, fabricated checks, staged repetition or hostile creatures; actual allied independent actions qualify.
 
 ENTRY: Song of Rest
 ID: ability-song-of-rest

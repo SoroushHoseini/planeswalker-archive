@@ -5309,7 +5309,7 @@ Power class: Conventional
 Mastery: Prepared
 Effect: Touch a dead creature whose soul is free and who died within the last century; restore life with full bodily injuries healed, except death by age. A refusal alone does not prevent restoration; applicable soul defenses, binding and identity requirements remain in force.
 RESOLUTION
-Use the stated range, target and duration on this card. If the spell requires a saving throw against an unwilling creature, use Solomon's DC {spellDC}; a spellcasting ability check uses +32. A target that succeeds on an applicable saving throw avoids the spell's hostile effect. The spell retains its own magical restrictions unless an explicit upgraded rule on this card overrides them.
+No ordinary saving throw or consent requirement. Resolve only applicable soul confinement or authority contests and stated eligibility, range and duration.
 
 ENTRY: The Thousandfold Clinic
 ID: spell-the-thousandfold-clinic
@@ -5410,7 +5410,7 @@ Duration: Instant
 Concentration: No
 Save: None; soul must be extant, accessible and not bound by unresolved opposing authority
 Cost: 37 mana
-Upcast: Per extra tier to T9 choose one compatible option: +50% base range. Add base increments; no duplication of persistent/unique effects or intrinsic limits.
+Upcast: Fixed T9.
 Keywords: NINTH LEVEL; HEAL; DEATH
 Mana cost: 37
 Categories: Healing & restoration; Damage
@@ -5422,7 +5422,7 @@ Power class: Conventional
 Mastery: Prepared
 Effect: Restore one creature dead for no more than 10,000 years, even if no physical remains survive, provided its soul is free and accessible. The creature reappears in an unoccupied space within 300 feet with its full hit points, intact nonmagical body and no ordinary injuries, diseases or missing limbs. Death from old age can be reversed only if the target is restored to an age with a plausible remaining natural lifespan; the spell grants no permanent immortality. A refusal alone does not prevent restoration; applicable soul defenses, binding and identity requirements remain in force.
 SOUL AND BODY
-The target must once have been alive and possess an identifiable individual soul or consciousness. If the soul is imprisoned, annihilated, unwilling, already reincarnated under higher authority, or inaccessible behind a tier-10+ seal, the spell fails or requires the appropriate separate contest. The spell does not copy lost magical equipment.
+The target must once have been alive and possess an identifiable individual soul or consciousness. If the soul is imprisoned, annihilated, already reincarnated under higher authority, or inaccessible behind a tier-10+ seal, the spell fails or requires the appropriate separate contest. Refusal alone never grants a save or prevents restoration. The spell does not copy lost magical equipment.
 
 ENTRY: Absolute Restoration
 ID: spell-sovereign-restoration
