@@ -4,7 +4,7 @@ ability-null-interest-ward,Null Interest Ward,Character / faculties,,T11,,Local 
 ability-faceless-relic,Faceless Relic,Character / faculties,,T12,,Local or conditional interface; no inferred world/universe output
 ability-veiled-presence,Veiled Presence,Character / faculties,,T12 concealment,,Local or conditional interface; no inferred world/universe output
 ability-ageless-spark,Ageless Spark,Character / faculties,,Engraved physiology; T13 spark endowment,,Local or conditional interface; no inferred world/universe output
-ability-multiversal-acclimatization,Multiversal Acclimatization,Character / faculties,,T12 environmental coherence,,Local or conditional interface; no inferred world/universe output
+ability-multiversal-acclimatization,Multiversal Acclimatization,Character / faculties,T13,T13 active genuine spark; T12 engraved fallback,,Local or conditional interface; no inferred world/universe output
 ability-sovereignty-of-the-ignited-spark,Spark Inviolability,Character / faculties,,T13 in relevant domain; SVG T12,,Local or conditional interface; no inferred world/universe output
 ability-planeswalk,Planeswalk,Character / faculties,,T13 spatial; SVG T12,,Local or conditional interface; no inferred world/universe output
 ability-dimensional-passage,Dimensional Passage,Character / faculties,,T13 spatial; SVG T12,,Local or conditional interface; no inferred world/universe output
@@ -221,3 +221,4 @@ path-ooze,Ooze Path,Gear / estate,T12,T12 specialty + material interface,600 ft;
 path-plant,Plant Path,Gear / estate,T12,T12 specialty + material terrain,600 ft; 10-ft-radius surface,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
 path-undead,Undead Path,Gear / estate,T12,T12 specialty + external recovery interface,Hit; one external healing source,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
 weapon-epoch-key,The Epoch Key,Gear / estate,SUPERIOR MULTIVERSAL ARTIFACT / T14,"T14 physical; T15 historical temporal and causal operations",5 ft melee; current universe for borrowed Epoch,"T15 effects restricted to prior genuine manifestation; no generic T15 authority"
+spell-create-void,Create Void,Grimoire,13,T13 spatial and temporal excision,10 miles,"Permanent coherence radius c_local × 305.011008649 ns; finite excess envelope; reflecting boundary; current universe only"

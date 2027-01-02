@@ -7548,31 +7548,59 @@ Tier: 13
 Authority scope: Genuine multiversal spark-dependent excision of a bounded spacetime region from its host universe; spatial and temporal domain only. Printed jurisdiction and hard gates apply.
 Casting time: 1 action
 Range: 10 miles
-Target: One precisely specified contiguous three-dimensional region in the current universe, entirely within range and a 300-ft-radius enclosing sphere; no minimum volume
-Duration: Instantaneous excision; permanent discontinuity
+Target: One contiguous prescribed 4D excision in current universe; permanent 300-ft envelope in Earth-like spacetime; transient excess envelope per capacity; all initial excision points within range
+Duration: Permanent or finite; expansion, hold, contraction
 Concentration: No
 Save: DEX DC {spellDC} for half damage; relevant T13+ spatial/temporal defenses contest excision
 Damage: 100% pre-effect maximum HP multiplied by actual fraction of occupied body volume excised; half on successful DEX save
 Cost: 150 mana + 5 PP
-Upcast: Fixed T13; no upcasting, improvised variants, or increase of intrinsic envelope. Mandatory PP cannot be discounted.
+Upcast: Fixed T13; no upcasting or improvised variants. Listed configurations only. Mandatory PP cannot be discounted.
 Keywords: EPIC SPELL; DAMAGE; SPATIAL; TIME; CONTROL
 Mana cost: 150
 Categories: Space & travel; Damage; Battlefield control; Environment & terrain
 Valid tiers: 13
-Manifestation: A region disappears from the geometry of the universe. The surviving boundary is a discontinuity, not a black substance, vacuum, singularity or portal. Light cannot propagate through absent spacetime.
+Manifestation: Expansion excises geometry and contents; stable and contracting boundaries are flawless mirrors.
 Source: Solomon's fixed spark-discharge formulation, developed through spatial geometry and planeswalking research.
 Authority: T13 spatial and temporal excision
 Dependency: Active genuine spark and mastered fixed formula; no ordinary simulacrum. Original SVG may reproduce only the reduced T12 artificial analogue, subject to T12+ relevant opposition and its existing limits.
 Power class: Multiversal
 Mastery: Mastered
 Pp cost: 5
-Effect: Activate the spark's intrinsic departure from a universe's geometry without transporting Solomon, and shape the discharge with mana to excise one bounded contiguous region of the current universe's spacetime. Designate any shape within a sphere of radius at most 300 ft (maximum spherical volume 113,097,336 cubic feet); all selected points must be within 10 miles. No minimum volume; smaller applications cost the same. The operation removes the present spacetime and its future continuation within the designated region, together with unprotected local matter, energy and physical manifestations, without retroactively erasing their history. Resolve applicable hard gates and relevant authority before ordinary saves and damage. T12 and lower spatial/temporal protections, physical durability, damage resistance and immunity cannot prevent genuine T13 excision; eligible T13+ mechanisms contest. No inherent soul annihilation, spark extraction, spark extinction, divine identity extinction or bypass of independently protected continuity.
-VOLUMETRIC DAMAGE
-For each affected creature, f = actual initially encompassed occupied physical body volume / actual total occupied physical body volume, bounded from 0 to 1. Use actual anatomy, not combat space or bounding boxes. Damage equals f times the creature's pre-effect maximum HP, rounded down; Dexterity save against current spell DC ({spellDC}) halves this amount. Fully encompassed: 100% maximum HP on failure, 50% on success. A successful save represents evasion or partial preservation at the boundary; place surviving physical portions in the nearest viable exterior geometry if necessary. A successful save cannot leave a creature occupying nonexistent space. Resolve actual anatomical loss separately using the portion ultimately removed; on success reduce effective exposure in accordance with the half-damage result rather than automatically deleting the whole originally targeted body. Loss of a vital dependency can be fatal independently of HP, but never assume an unfamiliar creature requires a given organ or that destroying a manifestation destroys distributed continuity. No extra arbitrary percentage damage for anatomical loss.
-PERMANENT GEOMETRY
-The void has no interior, traversable distance, destination or internal time. Ordinary matter and light cannot enter; ordinary transit cannot target it. Surviving geometry borders the missing region. Excision resolves once; the boundary is not a recurring damage field, gravitational singularity, perpetual erasure trap or automatic propagating collapse. Eligible T13+ spatial reconstruction can restore the missing geometry, not automatically its former matter, energy or occupants. No retroactive alteration of history. Unaffected portions and independent anchors persist where their own mechanisms permit.
-SPARK FORMULATION
-Fixed T13 hybrid construction: PP supplies the multiversal spark operation; mana shapes the discharge. Cannot be improvised, acquired by ordinary fusion, Wishful Decree, upcasting or metamagic tier elevation. No ordinary simulacrum; original SVG manifests its explicit reduced T12 analogue only, with the same numeric output and narrower authority. No ordinary preparation or signature slot required.
+Effect: Remove spacetime and its contents from one defined region. Choose shape, motion, duration and orientation at casting. Within the permanent coherence radius, no upkeep is needed. Larger envelopes are temporary. Growth excises; stable and shrinking boundaries reflect. Returning space does not restore erased contents or history.
+DETAIL: Permanent excision
+Any contiguous solid, shell, planar layer of positive thickness or sculpted volume within the permanent enclosing sphere; no minimum volume. Invariant shape is default. The boundary persists without concentration, fuel or recurring damage. Moving an established reflecting worldtube is not a new erasing sweep. Eligible T13+ reconstruction restores geometry, not erased contents; no resource refund.
+
+DETAIL: Transient excision
+Specify a finite 4D worldtube with chosen cross section, trajectory, orientation and topology. One initial growth, optional hold and final shrink. Newly included spacetime and unprotected contents are excised once during growth. Stable and shrinking boundaries reflect rather than erase arrivals. At the end space returns without erased contents, retroactive changes or duplication. Initial expansion envelope must remain within 10 miles; off-center shapes have less available range.
+
+DETAIL: Formation and contraction
+Growth and shrink rates are independent casting parameters; the speed of light constant defines the permanent coherence radius, not either front speed. Each transition is finite, default coupling window τ₀ per transition. Distributed spark manifestation coordinates instructions outside the local universe. The stable-capacity rule governs hold and prescribed shape changes, not one-time formation/restoration. No repeated expansion or erasing sweep through unselected geometry. Zero hold requires a finite bounded envelope. Use local rest-frame reflection for timelike walls; if no such frame exists, the T13 prescription reflects normal momentum in the selected anchor frame.
+
+DETAIL: Reflecting boundary
+No interior space, time, mass, inertia, temperature or physical degrees of freedom. Matter and radiation cannot enter, transmit or be absorbed. R=1, T=0, A=0; zero emission, friction, deformation, recoil or structural HP. Specular reflection: p′ = p − 2(p·n)n. Normal momentum reverses; tangential momentum is preserved in the applicable reflection frame. No momentum is stored in missing space. A stationary boundary breaks translational symmetry; energy stays outside it, though colliding bodies may deform and dissipate energy internally. Moving boundaries can Doppler-shift radiation. Contact is supported but frictionless; in zero gravity a separate force is needed to stay against it.
+
+DETAIL: Gravitational isolation
+A closed shell disconnects surviving interior and exterior: no matter, radiation, gravitational interactions or gravitational waves cross. Exterior curvature due to isolated contents is removed by the T13 boundary rule; other curvature remains. Hawking radiation can arise inside an enclosed black hole's surviving spacetime, but cannot escape outside and is reflected back. Thermal equilibrium is not guaranteed. No singularity, mass or gravitational attraction belongs to the void itself. This is a supernatural boundary rule, not ordinary general relativity.
+
+DETAIL: Shape and orientation
+Invariant T13 geometry (default) preserves its prescribed boundary metric against ordinary curvature or lesser spatial authority. Optional local-metric mode conforms to chosen metric. Choose solid, shell, planar layer or custom contiguous shape. Orientation: co-rotate with anchor, Fermi–Walker transport, prescribed rotation, or locked asymptotic orientation.
+
+DETAIL: Reference frames
+Local surface/structure (default), body center, stellar frame, free-fall geodesic, custom worldline, asymptotic infinity frame or external multiversal reference. Ordinary force cannot alter the prescription. Infinity anchoring requires finite directional distance residuals, suitable host asymptotics and a mapping to local events; infinite distance alone is insufficient. Fixed comoving and fixed proper coordinates differ. External anchoring is independent of host matter and metric, needs a defined external reference, and still excises only the current universe.
+
+DETAIL: Anchor loss
+Free fall (default), continue a predeclared worldline, or transfer to a predeclared fallback frame. Preserve instantaneous position, velocity, orientation and invariant shape. Free fall follows surviving spacetime rather than orbiting vanished bodies. No automatic restoration when an anchor is destroyed. If the host universe ends, no host geometry remains to excise.
+
+DETAIL: Coherence and duration math
+τ₀ = 305.011008649 ns. R₀ = c_local τ₀; c_local is the local physical causal constant, not expansion or shrink speed. In Earth-like spacetime R₀ = 300 ft = 91.44 m; V₀ = 4πR₀³/3 ≈ 3.20256×10⁶ m³. For each hold slice use minimum enclosing proper sphere volume V_env = 4πR_env³/3. Excess budget ∫hold max(V_env − V₀,0) dt ≤ V₀τ₀ ≈ 0.976816 m³ s. For constant R > R₀, T_max = τ₀/[(R/R₀)³−1]; R_max = R₀(1+τ₀/T)^(1/3), capped by targeting range. R ≤ R₀ may last forever. Time is measured in the selected reference frame; use proper geometry on its slices. The envelope budget prevents thin-shell loopholes. Permanent equilibrium requires no ongoing budget. This is a magical conservation law inspired by null intervals, not derived from relativity.
+
+DETAIL: Volumetric damage
+For each affected creature, f = actual newly encompassed occupied physical body volume / actual total occupied physical body volume, bounded from 0 to 1. Use actual anatomy, not combat space or bounding boxes. Damage equals f times the creature's pre-effect maximum HP, rounded down; Dexterity save against current spell DC ({spellDC}) halves this amount. Fully encompassed: 100% maximum HP on failure, 50% on success. A successful save represents evasion or partial preservation at the boundary; place surviving physical portions in the nearest viable exterior geometry if necessary. A successful save cannot leave a creature occupying nonexistent space. Resolve actual anatomical loss separately using the portion ultimately removed; on success reduce effective exposure in accordance with the half-damage result rather than automatically deleting the whole originally targeted body. Loss of a vital dependency can be fatal independently of HP, but never assume an unfamiliar creature requires a given organ or that destroying a manifestation destroys distributed continuity. No extra arbitrary percentage damage for anatomical loss.
+Resolve each creature once for actual exposure during the single expansion, not per microscopic boundary step. Relevant T13+ authority contests before ordinary saves. T12 and lower spatial/temporal protections, durability, resistance and immunity cannot prevent genuine excision. No inherent soul annihilation, spark extraction, spark extinction, divine identity extinction or bypass of independently protected continuity. Passive environmental equilibrium does not negate deliberate excision.
+
+DETAIL: Spark formulation and limits
+Fixed T13 hybrid construction: PP supplies the multiversal spark operation; mana shapes the discharge. Cannot be improvised, acquired by ordinary fusion, Wishful Decree, upcasting or metamagic tier elevation. No ordinary simulacrum; original SVG manifests its explicit reduced T12 analogue only, with its existing permanent envelope and narrower authority. No ordinary preparation or signature slot required.
+Fixed 150 mana + 5 PP in either genuine mode. Original SVG retains only its existing reduced T12 analogue and 300-ft permanent envelope; new transient/external-frame configurations require a genuine spark. No automatic enlargement of unrelated spells.
 
 ENTRY: Greater Teleport
 ID: spell-amiri-s-greater-teleport

@@ -7006,5 +7006,41 @@
     "name": "Existential Reinforcement II",
     "kind": "Grimoire",
     "artwork": "assets/art/spells/03/spell-existential-reinforcement-ii.svg"
+  },
+  {
+    "id": "spell-create-void-visual-1",
+    "name": "Permanent excision",
+    "kind": "Grimoire illustration",
+    "artwork": "assets/art/spells/03/spell-create-void-permanent.svg"
+  },
+  {
+    "id": "spell-create-void-visual-2",
+    "name": "Transient excision",
+    "kind": "Grimoire illustration",
+    "artwork": "assets/art/spells/03/spell-create-void-transient.svg"
+  },
+  {
+    "id": "spell-create-void-visual-3",
+    "name": "Reflecting boundary",
+    "kind": "Grimoire illustration",
+    "artwork": "assets/art/spells/03/spell-create-void-reflection.svg"
+  },
+  {
+    "id": "spell-create-void-visual-4",
+    "name": "Gravitational isolation",
+    "kind": "Grimoire illustration",
+    "artwork": "assets/art/spells/03/spell-create-void-shell.svg"
+  },
+  {
+    "id": "spell-create-void-visual-5",
+    "name": "Shape and orientation",
+    "kind": "Grimoire illustration",
+    "artwork": "assets/art/spells/03/spell-create-void-shapes.svg"
+  },
+  {
+    "id": "spell-create-void-visual-6",
+    "name": "Reference frames",
+    "kind": "Grimoire illustration",
+    "artwork": "assets/art/spells/03/spell-create-void-frames.svg"
   }
 ]

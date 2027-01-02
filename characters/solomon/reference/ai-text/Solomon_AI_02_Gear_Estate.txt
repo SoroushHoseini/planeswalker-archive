@@ -332,23 +332,30 @@ ULTIMATE: The Severed Epoch | 1 reaction | Instantaneous | Paired with The Borro
 Sever the historical connection at T15 without reversing completed actions or effects. Normal chronology resumes; completed alterations remain genuine. PP stays zero and normal recovery resumes. Early termination does not refund the minute. Borrowed authority expires after ten rounds regardless. Reserve the reaction for the full operation, including arrival after time travel. No separate pool or generic causal-cutting power. Combined activation and severance cost 2 actions and 1 reaction.
 POOL: Paired historical reserve | 1420 | Genuine new Absolute Epoch casting only
 
-Historical reserve
+DETAIL: Historical reserve
 24 genuine hours = 1,440 minutes; 20 used in the original adventure before Paradox advanced the caster past expiration. 1,420 unused minutes = 14,200 rounds = 23 h 40 min. Acquisition balance 1,420/1,420; no dagger use yet. Each activation consumes one minute. Later genuine castings establish their own unused historical time; rest, time bubbles, rewind, duplication and reconstruction cannot replenish the ledger. Actual spell remains separate: reaction during applicable successful T15 preservation response, 150 mana + all remaining accessible PP (viable positive minimum untested), 24 genuine hours, immediate 30-day Spark Fracture. Never force another cast during fracture.
 
-Absolute Epoch while borrowed
+DETAIL: Borrowed state — scope and contests
 Default: all time in current universe stops except the wielder. The wielder explicitly allows selected individuals to experience time. Unadmitted beings remain frozen unless applicable independent T15+ temporal/causal defense wins a contest against the wielder's T15 authority attack. Lower applicable defenses automatically fail. Explicit admission allows movement; no automatic exemption for a spark or ordinary Time Stop immunity. Use shared authority rules: Solomon +32 attack/DC40, or +38/DC46 with Self Actualization actually active; applicable tier, Foresight, BI and opposing special rules apply. Paradox can contest using his native T15 temporal faculties. No unrelated T15 authority, generic T15 physical damage or omniscience.
 
-Temporal abilities — ten-round budget
+DETAIL: Temporal operations — ten-round budget
 All operations use T15 temporal/causal authority. No mana, PP, BI or extra artifact charge. Ordinary elapsed rounds also consume the ten-round budget; the listed costs include execution time and are not charged twice. Finish before expiry. Targets/events/epochs must be identified sufficiently. No arbitrary mass, target-count, age or distance limits within current universe; eligible T15+ opposition contests.
-Stop and resume time | 0 rounds: Freeze or unfreeze any number of creatures, objects or regions in this universe. Change admitted participants freely during activation.
-Accelerate or slow time | 1 round: Set a creature's, object's or region's time rate (e.g. 100 years in one second or one second per hour). Rate change ends with Epoch; accumulated aging, physical changes and genuinely experienced recovery remain. Mana may recover normally according to experienced time and accessible maximum, subject to actual suppression. The wielder's PP stays zero and the borrowed duration cannot be extended.
-View the past | 1 round: See and hear what actually happened at an identified historical location, creature or object and date. Observation only, no physical interaction. Applicable concealment and superior temporal defenses apply.
-Restore yourself | 2 rounds: Restore an identified earlier viable bodily state including HP, missing limbs, organs, physical conditions and internal mana reserve up to current accessible maximum. Retain current memories and location. Mana recovery explicitly allowed. No PP restoration, BI/charge/other resource refund, spark fracture repair, annihilated original identity restoration or historical-use refund. After physical death only if original identity survives and Epoch remains active.
-Rewind a target | 3 rounds: Return an identified creature, object or region to a specified earlier state; reverse injuries, aging, destroyed equipment or physical changes. Rest of universe unchanged except actual causal consequences. No annihilated identity restoration, spark fracture repair, historical ledger refund or PP bypass.
-Create a time bubble | 5 rounds: Establish specified region, participants and independent internal duration. Occupants can work, rest, study and recover resources according to genuinely experienced time and applicable restrictions. Cannot extend wielder's ten-round Epoch, unlock PP or replenish historical uses.
-Time travel | 10 rounds: Transport caster and chosen willing passengers with carried equipment to identified past or future date of current universe; retain memories and physical condition. Uses a complete fresh activation. Sever connection on arrival and end Epoch. Does not permit inter-universe travel or historical ledger replenishment.
+MODE: Stop and resume time | 0 rounds
+Freeze or unfreeze any number of creatures, objects or regions in this universe. Change admitted participants freely during activation.
+MODE: Accelerate or slow time | 1 round
+Set a creature's, object's or region's time rate (e.g. 100 years in one second or one second per hour). Rate change ends with Epoch; accumulated aging, physical changes and genuinely experienced recovery remain. Mana may recover normally according to experienced time and accessible maximum, subject to actual suppression. The wielder's PP stays zero and the borrowed duration cannot be extended.
+MODE: View the past | 1 round
+See and hear what actually happened at an identified historical location, creature or object and date. Observation only, no physical interaction. Applicable concealment and superior temporal defenses apply.
+MODE: Restore yourself | 2 rounds
+Restore an identified earlier viable bodily state including HP, missing limbs, organs, physical conditions and internal mana reserve up to current accessible maximum. Retain current memories and location. Mana recovery explicitly allowed. No PP restoration, BI/charge/other resource refund, spark fracture repair, annihilated original identity restoration or historical-use refund. After physical death only if original identity survives and Epoch remains active.
+MODE: Rewind a target | 3 rounds
+Return an identified creature, object or region to a specified earlier state; reverse injuries, aging, destroyed equipment or physical changes. Rest of universe unchanged except actual causal consequences. No annihilated identity restoration, spark fracture repair, historical ledger refund or PP bypass.
+MODE: Create a time bubble | 5 rounds
+Establish specified region, participants and independent internal duration. Occupants can work, rest, study and recover resources according to genuinely experienced time and applicable restrictions. Cannot extend wielder's ten-round Epoch, unlock PP or replenish historical uses.
+MODE: Time travel | 10 rounds
+Transport caster and chosen willing passengers with carried equipment to identified past or future date of current universe; retain memories and physical condition. Uses a complete fresh activation. Sever connection on arrival and end Epoch. Does not permit inter-universe travel or historical ledger replenishment.
 
-Interaction with original spell
+DETAIL: Interaction with original spell
 Borrowing is not casting, not a new spark discharge, and does not qualify for spell-cast triggers or new Spark Fracture. Actual learned spell remains conditional. Earlier proposed three-charge stimulation device is superseded; no such charges, recharge by Paradox or attunement. The historical reserve and PP lock cannot be circumvented while retaining benefits.
 
 

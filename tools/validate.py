@@ -90,7 +90,18 @@ assert all('ACTIVE:' in x['body'] and 'ULTIMATE:' in x['body'] for x in new_asse
 assert all('force' in x['body'].lower() and 'mana capacity' in x['body'].lower() for x in new_assets if x['group']=='Machines')
 assert 'natural 20' in next(x for x in records if x['id']=='ability-creative-resurgence')['body']
 assert 'annihilated, unwilling' not in next(x for x in records if x['id']=='spell-true-resurrection')['body']
+assert void['visualization']['kind']=='void-worldtube' and len(void['subart'])==6
+assert all((sol/a['artwork']).is_file() for a in void['subart'])
+assert all('DETAIL: '+s in void['body'] for s in ('Permanent excision','Transient excision','Reflecting boundary','Reference frames','Coherence and duration math'))
+assert len(re.findall(r'^MODE:',epoch['body'],re.M))==7
+eq=next(x for x in records if x['id']=='ability-multiversal-acclimatization')
+assert eq['tier']=='T13' and 'T12 independent soul engraving' in eq['body']
+assert 'T13 active genuine spark' in next(x for x in alice['abilities'] if x['id']=='abilities-multiversal-adaptation')['authority']
+assert 'T13 with an active integrated genuine spark' in next(x for x in nr if x['id']=='faculties-ageless-spark')['body']
+for data in (records,alice,nd):assert '305.011008649 ns' in json.dumps(data,ensure_ascii=False)
+assert json.loads((root/'characters/alice/data/alice-data.js').read_text().strip().removeprefix('window.ALICE_DATA=').removesuffix(';'))==alice
 if shutil.which('node'):
+    subprocess.run(['node',str(root/'tools/test_worldtube_visual.js')],check=True)
     subprocess.run(['node',str(root/'tools/test_shared_display.js')],check=True)
     for p in files:
         if p.suffix=='.js':subprocess.run(['node','--check',str(p)],check=True,stdout=subprocess.DEVNULL)

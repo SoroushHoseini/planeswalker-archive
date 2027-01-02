@@ -9,7 +9,8 @@ ENTRY: Transit manifestation
 Name: The turning page
 Outside observer: Solomon, his gear and accompanying travelers appear to fold inward like their outlines are being folded out of the visible world, narrowing into nothingness. At the destination the folds unfold into their complete shapes. No portal, flash or sound is required.
 Passenger perspective: Travelers remain whole. The world around them folds together like a closing book; a page turns, and the book opens onto another plane or another location on the same plane.
-Scope: Default visual manifestation of both Planeswalk and Dimensional Passage; instantaneous and descriptive, with no physical deformation or additional faculty. His Art of Arrival can customize ordinary light, sound and residue within its actual scope. No change to resource cost, authority, targeting or access.
+Scope: Default visual manifestation of both Planeswalk and Dimensional Passage; mechanically instantaneous and descriptive, with no physical deformation or additional faculty. His Art of Arrival can customize ordinary light, sound and residue within its actual scope. No change to resource cost, authority, targeting or access.
+Genuine spark transit: the complete local manifestation interval of Planeswalk or Dimensional Passage is τ₀ = 91.44 m / 299,792,458 m/s = 305.011008649 ns. Solomon's turning page, Alice's shadow dissolution and Nixie's pixelation express the same interval. Interstitial travel is distance-independent; the interval measures local coupling, not travel through intervening space. Do not charge departure and arrival twice. Mechanically instantaneous within one action; costs, permissions and hard gates unchanged. Unrelated teleportation and artificial transit do not inherit this timing.
 
 ENTRY: Character & lore
 Origin: Ithravai
@@ -1612,11 +1613,11 @@ Target: Self
 Duration: Permanent
 Cost: None
 Source: Innate planeswalker engraving
-Authority: T12 environmental coherence
-Dependency: Carved soul; persists without spark
+Authority: T13 active genuine spark; T12 engraved fallback
+Dependency: Active genuine spark for T13; independent soul engraving for T12
 Domain: Environmental existence
-Spark dependency: Engraved; no PP required; retained on desparking
-Effect: Existential Equilibrium: automatically maintain viable physical and cognitive existence in prevailing environments, including vacuum, stars, neutron-star pressure/gravity/tidal fields, radiation, toxins, pathogens, temperature and unfamiliar physical constants. No PP; T12 carved-soul faculty common to planeswalkers. Protects ambient environmental equilibrium, not discrete injurious collisions, concentrated energy transfers, deliberate or accidental attacks, forced transformations or superior conceptual opposition. Does not grant movement, escape from horizons, immunity at singularities or general physical durability. Infer local physics/magic through observation and experiments, not automatic omniscience.
+Spark dependency: No PP; T12 retained on dormancy or desparking
+Effect: Existential Equilibrium: T13 with an active integrated genuine spark; T12 independent soul engraving during full dormancy or after desparking. Passive, self only; no mana, PP, action or concentration. Perfectly acclimatizes to any environmental phenomenon or law of a single universe (T12 or lower), regardless of intensity, scale, physical constants or metaphysics. Negates all harmful or disabling environmental effects on physical and cognitive function, including vacuum, atmosphere, temperature, pressure, radiation, brightness/glare, gravity, tides, rotation, acceleration, nausea, disorientation, toxins, pathogens and ambient supernatural conditions. Normal function, senses and voluntary movement remain available without harmful overload; not automatic knowledge. No protection for ordinary clothing, possessions or other beings. Discrete collisions, concentrated transfers, direct attacks and forced transformations remain separate. Relevant T13+ environmental opposition contests; T12 fallback retains its domain but contests relevant T12+ opposition. No general durability, flight, creation of missing geometry, automatic horizon escape or guarantee of a traversable singularity. Artificial analogues remain T12 at most; no stacking.
 
 ENTRY: Multiversal Linguistic Attunement
 ID: ability-multiversal-linguistic-attunement
@@ -1704,6 +1705,7 @@ This is the default appearance of genuine spark transit, not an added mechanical
   The surrounding world folds shut like a book. A page turns and the book opens onto the destination; the travelers themselves appear unchanged.
   Sensory choice
   The Art of Arrival can vary ordinary light, sound and residue. This visual does not reveal the destination or bypass wards, permissions or perception rules.
+Genuine spark transit: the complete local manifestation interval of Planeswalk or Dimensional Passage is τ₀ = 91.44 m / 299,792,458 m/s = 305.011008649 ns. Solomon's turning page, Alice's shadow dissolution and Nixie's pixelation express the same interval. Interstitial travel is distance-independent; the interval measures local coupling, not travel through intervening space. Do not charge departure and arrival twice. Mechanically instantaneous within one action; costs, permissions and hard gates unchanged. Unrelated teleportation and artificial transit do not inherit this timing.
 
 ENTRY: Dimensional Passage
 ID: ability-dimensional-passage
@@ -1738,6 +1740,7 @@ This is the default appearance of genuine spark transit, not an added mechanical
   The surrounding world folds shut like a book. A page turns and the book opens onto the destination; the travelers themselves appear unchanged.
   Sensory choice
   The Art of Arrival can vary ordinary light, sound and residue. This visual does not reveal the destination or bypass wards, permissions or perception rules.
+Genuine spark transit: the complete local manifestation interval of Planeswalk or Dimensional Passage is τ₀ = 91.44 m / 299,792,458 m/s = 305.011008649 ns. Solomon's turning page, Alice's shadow dissolution and Nixie's pixelation express the same interval. Interstitial travel is distance-independent; the interval measures local coupling, not travel through intervening space. Do not charge departure and arrival twice. Mechanically instantaneous within one action; costs, permissions and hard gates unchanged. Unrelated teleportation and artificial transit do not inherit this timing.
 
 ENTRY: Planar Anchor
 ID: ability-planar-anchor

@@ -1,0 +1,12 @@
+const assert=require("node:assert/strict");
+const {solve,render}=require("../shared/app/worldtube-visual.js");
+const tau=91.44/299792458;
+assert.equal(solve(tau,300,52800,1,true).radius,300);
+assert(Math.abs(solve(tau,300,52800,tau).ratio-Math.cbrt(2))<1e-12);
+assert.equal(solve(tau,300,52800,1e-18).radius,52800);
+assert(solve(tau,300,52800,1e-18).limit);
+assert(solve(tau,300,52800,1).radius>300);
+assert.equal(solve(tau,300,52800,1e-9).hold,1e-9);
+assert.equal(render({kind:"unrelated"},"x"),"");
+assert(render({kind:"void-worldtube",coupling_seconds:tau,coherence_radius_ft:300,range_ft:52800},"void").includes("data-v-time"));
+console.log("Worldtube capacity and optional renderer checks passed");
