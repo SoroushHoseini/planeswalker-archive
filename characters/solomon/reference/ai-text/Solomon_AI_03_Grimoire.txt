@@ -45,6 +45,8 @@ Successful manifestation immediately causes the shared Spark Fracture condition 
 MODE: Limits
 Targets and epochs must be sufficiently identified; no omniscience, unrelated T15 authority, blanket HP or damage increase, or automatic superiority over an equal-tier specialist. No self-extension, expenditure reversal, generic T15 casting or permanent tier increase. Separate learned Time Stop and Unwritten Moment remain unchanged. Spell-created effects and historical consequences follow their actual scope; sovereignty ends when the duration expires.
 Research history: See the attached research record (historical, not live state).
+Epoch Key exception: see weapon-epoch-key in Gear / Weapons. Its two T15 operations borrow unused history from a genuine previous Absolute Epoch casting; they are not a fresh spell manifestation. The dagger fixes PP at zero, allows restoration of mana, and does not reproduce Spark Fracture. Original actual-casting conditions, costs, duration and fracture remain unchanged.
+
 
 ENTRY: Foresight
 ID: spell-foresight

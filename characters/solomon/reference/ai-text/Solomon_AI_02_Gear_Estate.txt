@@ -300,6 +300,58 @@ Covenant Recall
 Either bearer may recall Vespera if unattended or the other consents. One original, one shared set of resources; the joint covenant is independent of its physical manifestation.
 
 
+ENTRY: The Epoch Key
+ID: weapon-epoch-key
+Category: Weapons
+Group: NORMAL LOADOUT
+Tier: SUPERIOR MULTIVERSAL ARTIFACT / T14
+Authority scope: T14 physical dagger; two T15 temporal/causal ultimates granted by Paradox; borrowed Absolute Epoch governs only the current universe.
+Authority: T14 weapon and bodily integrity; T15 historical state access and causal severance
+Attunement: None; 0 major slots, 0 lesser bonds. Prior personal casting eligibility is not attunement.
+Activation: Attack action; ultimates require 2 actions then 1 reaction
+Attack bonus: +36 baseline (DEX +7, expertise +18, enhancement +11)
+Attack formula: baseline: 36; ability: DEX; baseline_modifier: 7; proficiency_multiplier: 2; baseline_proficiency: 9
+Enhancement: 11
+Damage: 24d12+18 magical piercing (mean 174)
+Damage type: Magical piercing / T14
+Reach: 5 ft
+Range: 5 ft melee
+Attacks per action: 4
+Critical range: 20
+Charges: Unlimited ordinary attacks; 1,420 paired one-minute historical activations at acquisition
+Recharge: A genuine new casting of Absolute Epoch creates a new historical reserve; never by rest, rewind, recall or reconstruction
+Properties: Finesse; 15 in overall length; 1.8 lb; dark silver scale blade with branching violet lines; artifact AC 83; structural HP 180,000
+Estate location: carried
+Storage: Physical possession; unbonded, no sovereign recall or automatic reconstruction granted
+Source: 120 subjective days of research in Paradox's Folded Kingdom; Nixie fabricated the dagger from Paradox's naturally shed T14 scales; Paradox authored both T15 operations; Alice designed the historical spark interface.
+Limits: Only a bearer who has personally and genuinely cast Absolute Epoch can access their own unused historical reserve. Others wield only a minor T14 artifact dagger. No copies, artificial sparks, borrowed histories or third ultimate.
+Effect: T14 bodily integrity from Paradox's scales: mundane and T12-or-lower damage fails; T13 damage halved; T14+ resolves normally. Lower applicable material alteration, disintegration, transmutation and destruction fail. No inherited reserve HP, regeneration, precognition or innate temporal faculties. Exactly two ultimates satisfy T13–14 progression; T15–16 requires three. Native tier remains T14.
+ULTIMATE: The Borrowed Epoch | 2 actions | 1 minute (10 rounds) | 1 paired historical use
+Access a genuine prior Absolute Epoch manifestation in the original caster's personal timeline and borrow one previously unspent minute. Temporarily grant its T15 temporal and causal authority and T15 temporal/causal integrity. This is historical state access, NOT spellcasting, new spark discharge, preservation stimulation or reproduction of Spark Fracture. Immediately set accessible PP to zero and lock PP recovery for the entire activation. No mana, PP or BI casting cost, no concentration, no new fracture. Returning to a state before the PP restriction undoes the activation and all actions, memories and causal consequences gained through it; PP cannot be restored while retaining those benefits. Allocate one unused minute at activation, even if terminated early.
+ULTIMATE: The Severed Epoch | 1 reaction | Instantaneous | Paired with The Borrowed Epoch
+Sever the historical connection at T15 without reversing completed actions or effects. Normal chronology resumes; completed alterations remain genuine. PP stays zero and normal recovery resumes. Early termination does not refund the minute. Borrowed authority expires after ten rounds regardless. Reserve the reaction for the full operation, including arrival after time travel. No separate pool or generic causal-cutting power. Combined activation and severance cost 2 actions and 1 reaction.
+POOL: Paired historical reserve | 1420 | Genuine new Absolute Epoch casting only
+
+Historical reserve
+24 genuine hours = 1,440 minutes; 20 used in the original adventure before Paradox advanced the caster past expiration. 1,420 unused minutes = 14,200 rounds = 23 h 40 min. Acquisition balance 1,420/1,420; no dagger use yet. Each activation consumes one minute. Later genuine castings establish their own unused historical time; rest, time bubbles, rewind, duplication and reconstruction cannot replenish the ledger. Actual spell remains separate: reaction during applicable successful T15 preservation response, 150 mana + all remaining accessible PP (viable positive minimum untested), 24 genuine hours, immediate 30-day Spark Fracture. Never force another cast during fracture.
+
+Absolute Epoch while borrowed
+Default: all time in current universe stops except the wielder. The wielder explicitly allows selected individuals to experience time. Unadmitted beings remain frozen unless applicable independent T15+ temporal/causal defense wins a contest against the wielder's T15 authority attack. Lower applicable defenses automatically fail. Explicit admission allows movement; no automatic exemption for a spark or ordinary Time Stop immunity. Use shared authority rules: Solomon +32 attack/DC40, or +38/DC46 with Self Actualization actually active; applicable tier, Foresight, BI and opposing special rules apply. Paradox can contest using his native T15 temporal faculties. No unrelated T15 authority, generic T15 physical damage or omniscience.
+
+Temporal abilities — ten-round budget
+All operations use T15 temporal/causal authority. No mana, PP, BI or extra artifact charge. Ordinary elapsed rounds also consume the ten-round budget; the listed costs include execution time and are not charged twice. Finish before expiry. Targets/events/epochs must be identified sufficiently. No arbitrary mass, target-count, age or distance limits within current universe; eligible T15+ opposition contests.
+Stop and resume time | 0 rounds: Freeze or unfreeze any number of creatures, objects or regions in this universe. Change admitted participants freely during activation.
+Accelerate or slow time | 1 round: Set a creature's, object's or region's time rate (e.g. 100 years in one second or one second per hour). Rate change ends with Epoch; accumulated aging, physical changes and genuinely experienced recovery remain. Mana may recover normally according to experienced time and accessible maximum, subject to actual suppression. The wielder's PP stays zero and the borrowed duration cannot be extended.
+View the past | 1 round: See and hear what actually happened at an identified historical location, creature or object and date. Observation only, no physical interaction. Applicable concealment and superior temporal defenses apply.
+Restore yourself | 2 rounds: Restore an identified earlier viable bodily state including HP, missing limbs, organs, physical conditions and internal mana reserve up to current accessible maximum. Retain current memories and location. Mana recovery explicitly allowed. No PP restoration, BI/charge/other resource refund, spark fracture repair, annihilated original identity restoration or historical-use refund. After physical death only if original identity survives and Epoch remains active.
+Rewind a target | 3 rounds: Return an identified creature, object or region to a specified earlier state; reverse injuries, aging, destroyed equipment or physical changes. Rest of universe unchanged except actual causal consequences. No annihilated identity restoration, spark fracture repair, historical ledger refund or PP bypass.
+Create a time bubble | 5 rounds: Establish specified region, participants and independent internal duration. Occupants can work, rest, study and recover resources according to genuinely experienced time and applicable restrictions. Cannot extend wielder's ten-round Epoch, unlock PP or replenish historical uses.
+Time travel | 10 rounds: Transport caster and chosen willing passengers with carried equipment to identified past or future date of current universe; retain memories and physical condition. Uses a complete fresh activation. Sever connection on arrival and end Epoch. Does not permit inter-universe travel or historical ledger replenishment.
+
+Interaction with original spell
+Borrowing is not casting, not a new spark discharge, and does not qualify for spell-cast triggers or new Spark Fracture. Actual learned spell remains conditional. Earlier proposed three-charge stimulation device is superseded; no such charges, recharge by Paradox or attunement. The historical reserve and PP lock cannot be circumvented while retaining benefits.
+
+
 SECTION: TECHNOLOGY AND MAGITECH
 
 ENTRY: M-17 Electromagnetic Sidearm

@@ -220,3 +220,4 @@ path-monstrosity,Monstrosity Path,Gear / estate,T12,T12 specialty + physical dia
 path-ooze,Ooze Path,Gear / estate,T12,T12 specialty + material interface,600 ft; 5-ft patch,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
 path-plant,Plant Path,Gear / estate,T12,T12 specialty + material terrain,600 ft; 10-ft-radius surface,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
 path-undead,Undead Path,Gear / estate,T12,T12 specialty + external recovery interface,Hit; one external healing source,Shared one secondary technique per own turn; no added attack; domain eligibility and T12+ contest
+weapon-epoch-key,The Epoch Key,Gear / estate,SUPERIOR MULTIVERSAL ARTIFACT / T14,"T14 physical; T15 historical temporal and causal operations",5 ft melee; current universe for borrowed Epoch,"T15 effects restricted to prior genuine manifestation; no generic T15 authority"

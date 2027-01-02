@@ -1350,6 +1350,24 @@
     "artwork": "assets/art/faculties/02/weapon-reserve-vespera-faculty-3.svg"
   },
   {
+    "id": "weapon-epoch-key",
+    "name": "The Epoch Key",
+    "kind": "Gear / estate",
+    "artwork": "assets/art/artifacts/02/weapon-epoch-key.svg"
+  },
+  {
+    "id": "weapon-epoch-key-faculty-1",
+    "name": "The Borrowed Epoch",
+    "kind": "artifact faculty",
+    "artwork": "assets/art/faculties/02/weapon-epoch-key-faculty-1.svg"
+  },
+  {
+    "id": "weapon-epoch-key-faculty-2",
+    "name": "The Severed Epoch",
+    "kind": "artifact faculty",
+    "artwork": "assets/art/faculties/02/weapon-epoch-key-faculty-2.svg"
+  },
+  {
     "id": "weapon-v8-m-17-electromagnetic-sidearm",
     "name": "M-17 Electromagnetic Sidearm",
     "kind": "Gear / estate",

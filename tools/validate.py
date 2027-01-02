@@ -33,8 +33,12 @@ for r in registry:
     for path in paths(manifest):assert (char/path).is_file(),path;count+=1
     assert count>0
     print(r['name'],count,'manifest links')
-sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1037,len(records)
+sol=root/'characters/solomon'; records=json.loads((sol/'data/catalog.json').read_text()); assert len(records)==1038,len(records)
 assert next(x for x in records if x['id']=='spell-absolute-epoch')['tier']=='15'
+epoch=next(x for x in records if x['id']=='weapon-epoch-key'); assert epoch['tier'].endswith('T14') and epoch['section']=='WEAPONS — NORMAL LOADOUT'
+assert '1,420' in epoch['body'] and 'internal mana reserve' in epoch['body'] and 'lock PP recovery' in epoch['body']
+assert len(re.findall(r'^ULTIMATE:',epoch['body'],re.M))==2 and len(epoch['subart'])==2
+assert (sol/epoch['artwork']).is_file() and all((sol/a['artwork']).is_file() for a in epoch['subart'])
 assert next(x for x in records if x['id']=='spell-existential-reinforcement-ii')['tier']=='13'
 alice=json.loads((root/'characters/alice/data/master.json').read_text()); assert len(alice['spells'])==616
 assert next(x for x in alice['spells'] if x['id']=='spell-existential-reinforcement-ii')['bi_cost']==2
